@@ -1,0 +1,54 @@
+cards:
+  - id: ch23-k01
+    chapter: "25-ch23.md"
+    section: "23.2.1"
+    rule: "CJC 2.2"
+    kind: exception
+    front: >-
+      How is a judge's good-faith error of fact or law treated under CJC Rule 2.2?
+    back: >-
+      Good-faith errors of fact or law are not violations. (Chapter 23, section 23.2.1)
+  - id: ch23-k02
+    chapter: "25-ch23.md"
+    section: "23.2.2"
+    rule: "CJC 2.15"
+    kind: rule
+    front: >-
+      What must a judge do on knowing that a judge or lawyer committed a violation raising a
+      substantial question of honesty, trustworthiness, or fitness?
+    back: >-
+      Inform the appropriate authority: a mandatory report. Discretion ends when knowledge is
+      certain. (Chapter 23, section 23.2.2)
+  - id: ch23-k03
+    chapter: "25-ch23.md"
+    section: "23.2.2"
+    rule: "CJC 2.15"
+    kind: condition
+    front: >-
+      What must a judge do with information indicating a substantial likelihood that a judge or
+      lawyer violated a rule?
+    back: >-
+      Take appropriate action, with discretion as to form: a direct conversation, a referral, or
+      another proportionate response. (Chapter 23, section 23.2.2)
+  - id: ch23-k04
+    chapter: "25-ch23.md"
+    section: "23.2.2"
+    rule: "CJC 2.15"
+    kind: trap
+    front: >-
+      What duty does mere suspicion of a violation place on a judge under CJC Rule 2.15?
+    back: >-
+      Mere suspicion sits below even the substantial-likelihood threshold and triggers no duty.
+      (Chapter 23, section 23.2.2)
+  - id: ch23-k05
+    chapter: "25-ch23.md"
+    section: "23.4.1"
+    rule: "CJC 2.9"
+    kind: rule
+    front: >-
+      What must a judge do on inadvertently receiving an ex parte communication bearing on the
+      substance of a matter?
+    back: >-
+      Promptly tell every party what the communication contained and give them an opportunity to
+      respond. Receipt triggers the duty, not reliance: the judge's disagreement with the contents
+      is irrelevant. (Chapter 23, section 23.4.1)

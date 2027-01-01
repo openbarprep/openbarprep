@@ -1,0 +1,1179 @@
+questions:
+- id: bank-0112
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  - "1.12(d)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Arbitrator heard a three-party dispute over a failed chiller at a municipal ice rink, sitting
+    as the sole neutral chosen jointly by Owner, Contractor and Manufacturer. Arbitrator took evidence
+    for four days and wrote the award. Two years later Arbitrator returned to private practice, and
+    Contractor asked Arbitrator to bring a fresh suit against Manufacturer arising out of the same
+    chiller failure. Arbitrator described the earlier role in detail to Owner and to Contractor,
+    including what the hearing had revealed, and each of them signed a letter of agreement. "We stand
+    on our rights and we object," Manufacturer's general counsel wrote back. Arbitrator accepted
+    the engagement, filed the suit in the county court, and sent the file to a paralegal who had
+    handled the arbitration billing. Is Arbitrator subject to discipline?
+  options:
+    A: "Yes, because Manufacturer withheld its agreement to the new suit."
+    B: "Yes, because Arbitrator wrote the award that ended the chiller arbitration."
+    C: "No, because two of the three parties to the arbitration signed letters of agreement."
+    D: >-
+      No, because an arbitrator chosen by a party as its own partisan on a multimember panel may
+      later represent that party.
+  answer: A
+  why_right: >-
+    A lawyer who participated personally and substantially as an arbitrator, mediator, judge or other
+    third-party neutral may not afterward represent anyone in connection with that matter unless
+    all parties to the proceeding give informed consent, confirmed in writing (Rule 1.12(a)). All
+    means all: a majority does not suffice, and the new client's own agreement settles nothing. Arbitrator
+    sat as the sole neutral, took four days of evidence and wrote the award, which is participation
+    at the center of the matter. Manufacturer was a party to that arbitration and refused. One refusal
+    is dispositive, so Arbitrator was personally disqualified from the new suit over the same chiller
+    failure. (Chapter 9, section 9.2.2)
+  why_wrong:
+    B: >-
+      Arbitrator did write the award, and that participation is what brings the restriction into
+      play at all. Participation is the condition rather than the answer. What decides the outcome
+      is consent, which has to come from every party to the proceeding, and Manufacturer's general
+      counsel refused to give it.
+    C: >-
+      Written agreement from Owner and Contractor covers two of the three parties to the arbitration.
+      The consent requirement is unanimous: a former neutral stays disqualified until every party
+      to that proceeding has agreed, and Manufacturer is one of the three. A majority of the parties
+      leaves the bar exactly where it stood.
+    D: >-
+      An arbitrator selected as a partisan of a party on a multimember panel may afterward represent
+      that party, and that is a genuine exception (Rule 1.12(d)). It does not reach Arbitrator, who
+      sat alone and was chosen by all three sides as the neutral decisionmaker. The exception turns
+      on how the arbitrator was appointed, not on how the award came out.
+- id: bank-0113
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(e)"
+  rules:
+  - "1.11(e)"
+  - "1.11(a)(2)"
+  - "1.11(b)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    For six years Attorney served as staff counsel to a state licensing agency, drafting general
+    regulations on apprentice hours for the electrical trades. Enforcement files stayed with a separate
+    unit down the hall. A trade association has now asked Attorney to challenge those same regulations
+    in court for a flat fee of $40,000. Is it proper for Attorney to accept?
+  options:
+    A: "Yes, if the licensing agency approves the challenge in writing."
+    B: >-
+      Yes, if the apprentice-hour rules bound the electrical trades at large rather than a named
+      licensee.
+    C: "No, because Attorney worked on the very rules now challenged."
+    D: "No, unless Attorney is screened from the file and takes no share of the fee."
+  answer: B
+  why_right: >-
+    A former government lawyer may not represent a client in connection with a matter in which the
+    lawyer participated personally and substantially, absent the appropriate government agency's
+    informed consent, confirmed in writing (Rule 1.11(a)(2)). The bar runs to a matter, and the rule
+    defines that word: a proceeding, application, request for a ruling, contract, claim, controversy,
+    investigation, charge, accusation, arrest or other particular matter involving a specific party
+    or parties (Rule 1.11(e)). General rulemaking involves no specific party and falls outside the
+    definition. Attorney drafted rules of general application and handled no enforcement file, so
+    nothing bars the challenge. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      Agency consent is what the rule demands once a former government lawyer is disqualified. Attorney
+      is not, because rulemaking of general application is not a matter within the definition. An
+      approval that no rule requires is not a condition on accepting the work.
+    C: >-
+      Attorney did work on these regulations, and that work was real. Disqualification still needs
+      a matter involving a specific party or parties, and a regulation written for an entire trade
+      involves none. Participation alone does not disqualify; participation in a matter does.
+    D: >-
+      Three conditions let the rest of a firm continue after a former government lawyer is personally
+      disqualified: a timely screen, no part of the fee to that lawyer, and prompt written notice
+      to the appropriate government agency (Rule 1.11(b)). That cure releases colleagues, never the
+      disqualified lawyer, and no disqualification arose here for it to cure.
+- id: bank-0114
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  - "1.12(c)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Clerk spent a year working for Judge on a state appellate court. During that year an appeal came
+    up about a collapsed retaining wall at a quarry. Clerk read the whole record, researched the
+    controlling point, and wrote the draft the court published almost unchanged. Clerk has since
+    joined Firm. The quarry Owner now wants Firm to handle the remand proceedings in that same case
+    and asked for Clerk by name. Counsel for the wall's builder, the appellee on that appeal, objects
+    to Clerk and withholds the builder's agreement. Owner has signed a letter saying that Clerk may
+    act. Is Clerk subject to disqualification?
+  options:
+    A: "Yes, because consent from every party to the appeal has not been obtained."
+    B: "Yes, because a law clerk may never appear in a case the clerk's judge decided."
+    C: "No, because a clerk's draft belongs to the court as its own work product."
+    D: "No, because Firm may screen Clerk from the file, withhold the fee and notify the parties."
+  answer: A
+  why_right: >-
+    The bar on later representation reaches a lawyer who participated personally and substantially
+    as a judge or other adjudicative officer, and equally a law clerk to such a person; that lawyer
+    may not represent anyone in connection with the matter unless all parties to the proceeding give
+    informed consent, confirmed in writing (Rule 1.12(a)). Clerk read the record, researched the
+    controlling point and wrote the opinion the court published. That is participation at the heart
+    of the appeal, and the remand is the same case continuing. The builder appeared as a party on
+    that appeal and withholds the agreement that would open the door. (Chapter 9, section 9.2.2)
+  why_wrong:
+    B: >-
+      Disqualification here is neither permanent nor absolute. Informed consent from all parties
+      to the proceeding, confirmed in writing, lifts it, which is exactly why the missing agreement
+      decides matters. Put as a flat prohibition on ever appearing in a case the clerk's judge decided,
+      the proposition is wrong.
+    C: >-
+      Authorship of a published opinion belongs to the court, and that is the reason for the restriction
+      rather than an escape from it. A lawyer who worked the record and drafted the decision carries
+      the same knowledge of the case whichever name appears above it.
+    D: >-
+      Walling the disqualified lawyer off, paying nothing out of the matter and giving prompt written
+      notice to the parties and any appropriate tribunal is what lets a firm's other lawyers keep
+      the case (Rule 1.12(c)). It cures the firm's imputed conflict and never the disqualified lawyer's
+      own. Firm proposes to hand the file to the one lawyer who must stay out of it.
+- id: bank-0115
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(c)"
+  rules:
+  - "1.11(c)"
+  - "1.11(b)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Alpha spent eight years as a lawyer in a state revenue department, where the work ran to auditing
+    rather than litigation. Alpha reviewed sealed audit files on a chain of self-storage yards, files
+    a statute keeps confidential and that have stayed inside the department since the day they were
+    opened. The audits set out pricing figures that would badly damage the chain if a competitor
+    saw them. Proceedings against the chain were run by a separate enforcement section two floors
+    up, and Alpha's contact with the company stopped at the audit files. Alpha left the department
+    in April and joined Firm, a thirty-lawyer practice that represents a competing operator in a
+    private antitrust suit against the chain. On Alpha's first morning the managing Partner circulated
+    a memorandum sealing Alpha off from the storage case, and the accounting department was instructed
+    to keep the fee away from Alpha. Both instructions have held. The revenue department learned
+    of Alpha's move from a bar journal notice. The competing operator has spent $1,400,000 on the
+    antitrust case and wants it tried this year. Firm's trial team has deposed three of the chain's
+    regional managers, retained an economist, and booked a courtroom for the fall. May Firm continue
+    the antitrust suit?
+  options:
+    A: "Yes, if the revenue department reviews the wall and approves it in writing."
+    B: "Yes, because Firm screened Alpha on arrival and paid Alpha nothing out of the fee."
+    C: "No, because prompt written notice of the screen never reached the revenue department."
+    D: >-
+      No, because a lawyer holding sealed government files about a person may never act against that
+      person.
+  answer: B
+  why_right: >-
+    A lawyer who knows he holds confidential government information about a person, acquired while
+    the lawyer was a public officer or employee, meaning information obtained under governmental
+    authority that the government is prohibited by law from disclosing
+    and that is not otherwise available to the public, may not represent a private client whose interests
+    are adverse to that person in a matter where the information could be used to that person's material
+    disadvantage (Rule 1.11(c)). The firm's cure under that paragraph is timely screening plus no
+    apportionment of the fee. Written notice to the agency is not part of it; that requirement belongs
+    to the imputation rule for matters the lawyer personally handled (Rule 1.11(b)). Firm screened
+    Alpha on arrival and paid Alpha nothing from the case. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      Approval from the revenue department would be a comfort, but the paragraph on confidential
+      government information does not put the firm's position in the agency's hands. Screening plus
+      the fee bar is the whole cure. Waiting on a consent nobody has to give would strand the competing
+      operator for no reason.
+    C: >-
+      Written notice to the appropriate government agency, promptly given, is a real requirement,
+      and it applies where the firm is curing a disqualification arising from a matter the lawyer
+      handled personally and substantially in government service. Alpha handled no proceeding against
+      the chain. This disqualification rests on knowledge of confidential government information,
+      and that paragraph asks only for the screen and the fee bar.
+    D: >-
+      Sealed audit files do not put a person permanently beyond a lawyer's reach. The restriction
+      bites where the private client's interests are adverse to that person in a matter in which
+      the information could be used to that person's material disadvantage, and even then the firm
+      may go on once the lawyer is screened and paid nothing from the fee. As an absolute bar it
+      states a rule that does not exist.
+- id: bank-0116
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.3"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  - "2.4(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney mediated a dispute between Developer and the Contractor who built a parking deck, resolving
+    a claim about cracked concrete on the third level. The mediation ended in a signed settlement
+    two years ago. Developer has now asked Attorney to act for it in a suit against a different builder
+    over a leaking roof on an office block across the city. The two buildings stand four miles apart,
+    and the new case rests on a separate contract, separate drawings and a separate set of witnesses.
+    Contractor learned of the filing from a court notice and has stayed out of it. Is it proper for
+    Attorney to act for Developer in the roof suit?
+  options:
+    A: "Yes, unless the roof suit is the parking-deck dispute in another form."
+    B: "Yes, because the parties to a mediation were never the neutral's clients."
+    C: "No, because Developer sat as a party in the mediation Attorney conducted."
+    D: >-
+      No, because a former mediator needs written agreement from every mediation party before acting
+      for any of them in a later dispute.
+  answer: A
+  why_right: >-
+    A lawyer who participated personally and substantially as a mediator may not afterward represent
+    anyone in connection with that matter without informed consent from all parties, confirmed in
+    writing (Rule 1.12(a)). The restriction is fixed to the matter the lawyer handled as a neutral,
+    not to the people who appeared in it. The parking deck claim over cracked concrete settled two
+    years ago. The roof suit is against a different builder, on a different building, and rests on
+    a separate contract, separate drawings and separate witnesses. Because it is a different matter,
+    no consent from anyone is needed. (Chapter 18, section 18.3)
+  why_wrong:
+    B: >-
+      A lawyer assisting two or more persons who are not clients to reach a resolution serves as
+      a third-party neutral, so neither Developer nor Contractor was ever Attorney's client (Rule
+      2.4(a)). That is why a separate rule governs a former neutral's later work at all. It would
+      not save Attorney if the second suit were the mediated dispute wearing new clothes.
+    C: >-
+      Developer's presence in the mediation is what makes this look dangerous. Disqualification attaches
+      to the matter rather than to the party, so a lawyer who served as a neutral may act for a former
+      mediation party on any other matter. The parking deck and the office roof are different disputes.
+    D: >-
+      Informed consent from all parties, confirmed in writing, is what a former neutral needs before
+      appearing in the matter mediated. Stretched to cover any later work for a mediation party,
+      that requirement states no rule at all. Contractor's agreement was owed on the parking deck
+      claim and on that claim alone.
+- id: bank-0117
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.1.1"
+  primary_rule: "2.1"
+  rules:
+  - "2.1"
+  - "4.1(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, a cooperative that harvests and dries kelp, asked Attorney whether it could keep selling
+    a seaweed supplement in three other states while the product stayed unregistered. Attorney wrote
+    back that the registration statute in each of those states had stood unamended for a decade,
+    that the trade press had recorded ten quiet years in the sector, and that enforcement resources
+    there ran to fortified beverages instead. Every one of those statements was accurate. Attorney
+    had learned six weeks earlier that regulators in two of the three states had opened a joint inquiry
+    into this exact supplement, and kept that out of the letter. Client read the reply as a green
+    light, leased a second drying shed and doubled its shipments. Was it proper for Attorney to send
+    the letter?
+  options:
+    A: "Yes, because every sentence in the letter was accurate."
+    B: "Yes, because a lawyer need not discuss moral or economic factors."
+    C: "Yes, because Client suffered no measurable loss from the expansion."
+    D: "No, because the advice as a whole understated the risk of an unregistered sale."
+  answer: D
+  why_right: >-
+    A lawyer shall exercise independent professional judgment and render candid advice (Rule 2.1).
+    Candor runs to the overall conclusion, not only to the individual premises, so a series of accurate
+    sentences that combine into a misleading picture of the risk still violates the rule. Attorney's
+    three statements were each true and together read as approval of an unregistered sale. The one
+    fact that would have changed how Client received them, a joint inquiry by regulators in two of
+    the three states into this very supplement, was known to Attorney and left out. The letter failed
+    the candid advice the rule demands. (Chapter 18, section 18.1.1)
+  why_wrong:
+    A: >-
+      Checking the advice sentence by sentence is precisely the audit that misses this failure. Candid
+      advice is measured by the conclusion the client is left holding, and Client was left believing
+      an unregistered sale carried no live risk. A letter can be true in every line and still misstate
+      the danger.
+    B: >-
+      A lawyer may refer to moral, economic, social and political considerations in giving advice,
+      and that broader counseling is permitted rather than required. Nothing in this letter called
+      for a moral dimension. What it needed was the pending inquiry, which goes straight to the legal
+      risk Client asked about.
+    C: >-
+      Advice that is not candid breaches the duty the moment it is given, and nothing in Rule 2.1
+      waits on the client's balance sheet. The letter was improper when it went out. Client's expansion
+      may prove costly or profitable, and the violation is the same either way.
+- id: bank-0118
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(b)"
+  rules:
+  - "1.12(b)"
+  - "1.12(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Mediator, a lawyer, was appointed by a court to mediate a dispute between the operator of a drive-in
+    cinema and the family that owns the land under it. The mediation ran three months. Mediator held
+    six sessions, read the ground lease, priced the disputed improvements and drafted two settlement
+    proposals. Midway through that period Mediator decided to leave solo practice and asked a recruiter
+    to approach four firms in the city. Two of the resulting interviews were long ones with the managing
+    Partner of the firm acting for the landowning family, and they reached compensation and a start
+    date at the turn of the year. Mediator kept the interviews private and steered them away from
+    the dispute. The court's appointment order set fees and deadlines and stopped there. Sessions
+    continued for another five weeks and ended in impasse. A month later the firm put an offer in
+    writing, and Mediator turned it down. Is Mediator subject to discipline?
+  options:
+    A: "Yes, because a neutral must report employment talks to both sides at once."
+    B: "Yes, because Mediator negotiated for employment with counsel for a party."
+    C: >-
+      No, because all parties to a proceeding may give written consent to a former neutral's later
+      representation.
+    D: "No, because Mediator declined the offer and the mediation ended in impasse."
+  answer: B
+  why_right: >-
+    A lawyer participating personally and substantially as a judge, other adjudicative officer, arbitrator,
+    mediator or other third-party neutral shall not negotiate for employment with any person who
+    is involved as a party, or as lawyer for a party, in that matter (Rule 1.12(b)). The prohibition
+    runs while the lawyer is serving. It does not wait for an offer and does not turn on acceptance.
+    Mediator ran six sessions, priced the improvements and drafted proposals, which is participation
+    of the deepest kind. The two interviews were with the managing partner of the firm acting for
+    one side, and they reached pay and a start date while the mediation was still live. (Chapter
+    9, section 9.2.2)
+  why_wrong:
+    A: >-
+      No duty to announce job talks appears in this restriction, and telling both sides would not
+      make them permissible. What the rule forbids is the negotiation itself, for as long as the
+      lawyer serves as the neutral. A mediator who reports the interviews to the room has still had
+      them.
+    C: >-
+      All parties to a proceeding may give informed consent, confirmed in writing, and that consent
+      lets a former neutral represent someone in the matter afterward (Rule 1.12(a)). Mediator has
+      taken on no such representation. What Mediator did was court an employer on one side of a live
+      mediation, and no party consent was sought for that.
+    D: >-
+      Refusing the job at the end leaves the negotiation exactly where it happened. The prohibition
+      runs to the discussion rather than to its result, because a neutral weighing an offer from
+      one side's firm is compromised while the sessions continue. The impasse says nothing about
+      the five weeks that followed the interviews.
+- id: bank-0119
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(d)(2)(ii)"
+  rules:
+  - "1.11(d)(2)(ii)"
+  - "1.11(d)(2)(i)"
+  - "1.12(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney is a staff lawyer at a county housing agency and is running the agency's enforcement
+    case against a landlord who owns four buildings. While that case is pending, Attorney applies
+    to the firm defending the landlord and meets its hiring Partner twice to discuss salary. The
+    firm has since offered Attorney $185,000 a year and a corner office. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney sought private work from counsel for an opposing party."
+    B: >-
+      Yes, because a government lawyer may take private employment only after leaving public service.
+    C: "No, because a law clerk may negotiate for employment after notifying the judge."
+    D: "No, because Attorney can refuse the offer."
+  answer: A
+  why_right: >-
+    Except as law may otherwise expressly permit, a lawyer currently serving as a public officer
+    or employee shall not negotiate for private employment with any person who is involved as a party,
+    or as lawyer for a party, in a matter in which the lawyer is participating personally and substantially
+    (Rule 1.11(d)(2)(ii)). Attorney is running the agency's enforcement case against the landlord,
+    which is participation of exactly that kind, and the firm approached is the landlord's counsel
+    in that very case. Two salary meetings are negotiation. The conduct is prohibited whether or
+    not a job follows. (Chapter 9, section 9.2.1)
+  why_wrong:
+    B: >-
+      Public employment does not have to end before a lawyer may look for private work, and the restriction
+      is narrower and sharper than that. It forbids negotiating with a person involved as a party,
+      or as lawyer for a party, in a matter the lawyer is handling personally and substantially.
+      Every other employer in the city stays open.
+    C: >-
+      A lawyer serving as a law clerk to a judge, other adjudicative officer or arbitrator may negotiate
+      for private employment with a party or counsel in the matter, provided the judge or officer
+      is notified first (Rule 1.12(b)). Attorney holds no clerkship and litigates for the agency,
+      so the carve-out has nothing to attach to.
+    D: >-
+      The violation was complete at the negotiation. A government lawyer weighing an opponent's payroll
+      while running the case against that opponent is the danger addressed, and a refusal afterward
+      does not reach back to undo it.
+- id: bank-0120
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(c)"
+  rules:
+  - "1.12(c)"
+  - "1.12(a)"
+  call_family: disqualified
+  difficulty: 1
+  stem: >-
+    Beta mediated a dispute between a rope-making mill and the Contractor that rebuilt its spinning
+    floor, running four sessions and drafting the term sheet the two sides nearly signed. The mediation
+    ended in impasse. Beta then joined Firm. "Beta already knows every number in the file," the mill's
+    president wrote, asking Firm to litigate the same dispute and to put Beta in charge of it. Firm
+    answered with a different plan: a written wall sealing Beta out of the matter from the first
+    day, an accounting instruction diverting every dollar of the fee away from Beta, and prompt written
+    notice of both to the Contractor and to the court. Contractor's counsel read the notice and filed
+    an objection the same afternoon. The case is set for trial in fourteen months. Is Firm subject
+    to disqualification?
+  options:
+    A: "Yes, because the Contractor withheld its agreement to the representation."
+    B: "Yes, because a firm may never litigate a matter that one of its own lawyers once mediated."
+    C: "No, because the screen, the fee bar and the notice let Firm keep the case."
+    D: "No, because Beta may run the case once every mediation party receives written notice."
+  answer: C
+  why_right: >-
+    A lawyer who participated personally and substantially as a mediator may not later represent
+    anyone in connection with that matter without informed consent from all parties, confirmed in
+    writing (Rule 1.12(a)). That personal disqualification is imputed to the lawyer's firm, but the
+    firm may keep the matter where the disqualified lawyer is timely screened from any participation
+    and apportioned no part of the fee, and prompt written notice goes to the parties and any appropriate
+    tribunal (Rule 1.12(c)). Firm's plan supplies each of those. Beta stays out of the case and takes
+    nothing from it, and the Contractor and the court were told at once. (Chapter 9, section 9.2.2)
+  why_wrong:
+    A: >-
+      Consent from every party to the mediation, confirmed in writing, is what Beta would need to
+      appear in this case personally, and the Contractor's refusal shuts that door on Beta. The firm
+      travels a different road. Screening is offered by the rule without asking the parties' permission.
+    B: >-
+      A mediation does not close the courthouse to the mediator's whole firm. The imputed conflict
+      is real, and the rules supply a route through it: screen the disqualified lawyer, keep the
+      fee away, notify the parties and the tribunal. As a permanent bar on the firm the proposition
+      is false.
+    D: >-
+      Notice is one of the conditions that frees Beta's colleagues, and it does nothing for Beta.
+      A former mediator returns to the matter only on informed consent from every party, confirmed
+      in writing. Contractor's objection leaves Beta out of this case however many notices go out.
+- id: bank-0121
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.3"
+  primary_rule: "2.4(b)"
+  rules:
+  - "2.4(b)"
+  - "2.4(a)"
+  - "1.12(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney agreed to serve as the neutral in a private mediation between two families who share
+    a well on a rural road. The dispute had run for six years and had already consumed a surveyor's
+    report, a county hearing and a fence. One family arrived with counsel. The other arrived alone,
+    and its members treated Attorney as their own lawyer from the first hour. "Should we hold out
+    for the pump house?" one of them asked, and later, "If we tell you what we can really afford,
+    does that stay in this room?" Attorney offered practical suggestions in reply and moved the discussion
+    along. The mediation settled that afternoon on terms both families called fair, and the agreement
+    was recorded with the county. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because a neutral owes both families the same duty."
+    B: "Yes, if the settlement treated the two families evenly."
+    C: >-
+      No, because a lawyer who served as a neutral may not later represent anyone in that same matter.
+    D: "No, because Attorney left an unrepresented party believing Attorney was its lawyer."
+  answer: D
+  why_right: >-
+    A lawyer serves as a third-party neutral when assisting two or more persons who are not clients
+    to reach a resolution of a dispute (Rule 2.4(a)). Such a lawyer shall inform unrepresented parties
+    that the lawyer is not representing them, and where the lawyer knows or reasonably should know
+    that a party does not understand the role, shall explain the difference between serving as a
+    neutral and acting as counsel (Rule 2.4(b)). The unrepresented family asked Attorney what to
+    do and whether their answers would stay private, which shows they took Attorney for their own
+    lawyer. Attorney said nothing to correct that and gave advice instead. (Chapter 18, section 18.3)
+  why_wrong:
+    A: >-
+      Even-handedness is the neutral's job and Attorney may well have delivered it. The duty broken
+      here is a duty to speak, telling an unrepresented party outright that the lawyer is not that
+      party's lawyer. Balance in the room does not substitute for saying so.
+    B: >-
+      A fair outcome does not cure a party's misunderstanding about whom the lawyer in the room belongs
+      to. The warning is owed at the point the party may be confiding in someone they believe is
+      on their side, long before any settlement figure exists.
+    C: >-
+      A lawyer who participated personally and substantially as a neutral may not afterward represent
+      anyone in connection with that matter without informed consent from all parties, confirmed
+      in writing (Rule 1.12(a)). Attorney has taken on no later representation. The failure lies
+      inside the mediation itself.
+- id: bank-0122
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  - "1.12(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha sat as the sole arbitrator in a dispute between the Owner of a seaside carousel and the
+    Contractor who restored its horses, and issued an award after a two-day hearing. Owner paid the
+    award in full and the file closed. Eighteen months later Contractor asked Alpha, by then practicing
+    law again, to sue Owner over a separate invoice arising out of the same restoration contract.
+    Alpha met Owner and Contractor separately, walked each of them through the arbitrator's role,
+    described what the hearing had revealed and how that knowledge might now be used, and answered
+    their questions for an hour. "I want you to see exactly what you are agreeing to," Alpha told
+    Owner. Each of them then signed a letter permitting Alpha to act for Contractor in the new suit.
+    An Insurer had funded part of Owner's restoration budget and watched the arbitration from the
+    outside; its role ended with a check, and the award bound the two parties who appeared. Alpha's
+    new firm has eleven other lawyers, and the file sits with Alpha alone, who will take the full
+    fee. Alpha filed the suit in a county court that puts restoration disputes on an expedited calendar.
+    Is Alpha subject to discipline?
+  options:
+    A: "Yes, because the Insurer that funded the restoration budget signed nothing."
+    B: "Yes, because a lawyer who arbitrated a dispute is barred from that matter for life."
+    C: "No, because both parties to the arbitration agreed in writing after a full explanation."
+    D: >-
+      No, because a former arbitrator may take the matter once the new firm screens him, withholds
+      the fee and notifies the parties.
+  answer: C
+  why_right: >-
+    A lawyer who participated personally and substantially as an arbitrator may not afterward represent
+    anyone in connection with that matter unless all parties to the proceeding give informed consent,
+    confirmed in writing (Rule 1.12(a)). The consent comes from the parties to that proceeding, the
+    people who were actually in it, and not from everyone with money at stake. Owner and Contractor
+    were the parties. Alpha explained the former role and what it revealed, took each one's agreement,
+    and holds a signed letter from each. The Insurer funded a budget but watched from outside, so
+    its silence costs nothing. (Chapter 9, section 9.2.2)
+  why_wrong:
+    A: >-
+      Money in the background does not make a party. Consent is counted among the parties to the
+      proceeding in which the lawyer served, and the Insurer was not one of them: it never appeared,
+      presented no case, and was not bound by the award.
+    B: >-
+      A former arbitrator is not shut out of the matter for good. The disqualification lifts on informed
+      consent from all parties to the proceeding, confirmed in writing, which is the very step Alpha
+      took with Owner and with Contractor. A lifetime bar would leave that consent paragraph with
+      nothing to do.
+    D: >-
+      The route a firm takes when a disqualified former neutral is among its lawyers is a timely
+      screen, no share of the fee, and prompt written notice to the parties and any appropriate tribunal
+      (Rule 1.12(c)). It cures the firm's imputed conflict and never the neutral's own. Alpha needs
+      none of it, because every party has agreed.
+- id: bank-0123
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(b)"
+  rules:
+  - "1.11(b)"
+  - "1.11(a)(2)"
+  - "1.11(e)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Alpha served five years as a lawyer in a city law department. In that time Alpha drafted, negotiated
+    and signed off on a franchise agreement letting a telecommunications Company string fiber-optic
+    cable through the city's utility conduits, attending every bargaining session and writing the
+    indemnity clause by hand. Alpha also reviewed dozens of routine encroachment permits and sat
+    on a committee that produced a general policy on conduit pricing for all future franchisees.
+    Alpha left the city in June and joined Firm, a twelve-lawyer practice. Company then asked Firm
+    to sue the city for refusing to widen a conduit under the franchise, and the dispute turns on
+    the indemnity clause Alpha wrote. Firm gave the case to Beta and opened a conflicts memorandum
+    the same morning. The memorandum lists two items: a wall sealing Alpha out of every file and
+    every conversation about the case, and an instruction keeping the entire fee away from Alpha.
+    Beta filed the complaint on a Tuesday. May Firm take the case?
+  options:
+    A: "Yes, because Firm walled Alpha off early."
+    B: "Yes, if the conduit-pricing policy Alpha helped write governs every franchisee alike."
+    C: "No, unless the city agrees in writing to Firm's appearance against it."
+    D: "No, because the city law department was owed prompt written notice."
+  answer: D
+  why_right: >-
+    A lawyer who formerly served as a public officer or employee may not represent a client in connection
+    with a matter in which the lawyer participated personally and substantially, absent the agency's
+    informed consent, confirmed in writing (Rule 1.11(a)(2)). Alpha negotiated the franchise and
+    wrote the indemnity clause now in dispute, so the personal disqualification is plain. Where a
+    lawyer is disqualified that way, the firm may proceed only if the disqualified lawyer is timely
+    screened, is apportioned no part of the fee, and prompt written notice goes to the appropriate
+    government agency (Rule 1.11(b)). Firm's memorandum carries the screen and the fee bar. The notice
+    the paragraph also demands went nowhere, and notice, not consent, was what the city was owed.
+    (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      Timeliness of the screen is one requirement and Firm met it. The imputation paragraph is conjunctive:
+      the screen, the fee bar and prompt written notice to the appropriate government agency must
+      all be in place. A wall built on day one does not supply the notice.
+    B: >-
+      The conduit-pricing policy Alpha helped write applies generally and involves no specific party,
+      so it could not disqualify anyone (Rule 1.11(e)). That is beside the point. The franchise agreement
+      Alpha negotiated with one company, and the indemnity clause Alpha drafted, involve a specific
+      party and are what the new suit is about.
+    C: >-
+      Informed consent from the appropriate government agency, confirmed in writing, is the route
+      by which Alpha personally could take this matter on. It is not what the firm needs. A firm
+      carrying a disqualified former government lawyer proceeds by screening, withholding the fee
+      and giving notice, and it does not have to ask the agency's permission.
+- id: bank-0124
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  - "1.12(c)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    Judge sat on a trial court for eleven years. In the first week a wrongful-death suit over a collapsed
+    grandstand landed on Judge's docket. Judge signed the opening docket entry and sent the case
+    to another division under the court's rotation. The pleadings stayed in the envelope. Judge has
+    since left the bench for Firm, and the grandstand builder wants Judge to try its defense. Is
+    Judge subject to disqualification?
+  options:
+    A: "Yes, because the case was assigned to Judge on the bench."
+    B: "Yes, because a former judge may never appear in a case once docketed before that judge."
+    C: "No, unless Judge reached the merits of the wrongful-death suit."
+    D: "No, because Firm may screen Judge, withhold the fee and notify the parties."
+  answer: C
+  why_right: >-
+    The bar on a former judge or other adjudicative officer representing anyone in a matter reaches
+    only a matter in which the lawyer participated personally and substantially (Rule 1.12(a)). A
+    former judge who exercised remote or incidental administrative responsibility that did not affect
+    the merits, such as assigning a case to another judge or signing a docket entry, is not disqualified.
+    Judge signed the opening entry, sent the case to another division under the rotation, and left
+    the pleadings in the envelope. That is administration rather than adjudication, so no personal
+    disqualification arose and Firm may put Judge on the defense. (Chapter 9, section 9.2.2)
+  why_wrong:
+    A: >-
+      Assignment put the file on Judge's calendar for a matter of days and no longer. What disqualifies
+      is actual, meaningful participation in the matter, and a docket entry followed by a transfer
+      is neither. A case number on a calendar is not participation.
+    B: >-
+      A docket number does not brand a case off limits for life. What matters is whether the former
+      judge participated personally and substantially, and a judge who moved the file along under
+      a rotation did not. Even real participation yields to written consent from all parties, so
+      the absolute form of that proposition is wrong.
+    D: >-
+      Where one of a firm's lawyers is personally disqualified as a former judge or neutral, the
+      firm keeps the case by screening that lawyer, withholding the fee and notifying the parties
+      and any appropriate tribunal in writing (Rule 1.12(c)). Judge may try the case in person, so
+      the firm needs no screen at all.
+- id: bank-0125
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.1.1"
+  primary_rule: "2.1"
+  rules:
+  - "2.1"
+  - "1.4(a)"
+  - "4.1(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client retained Attorney to register a trademark for a line of hand-poured candles. At the filing
+    meeting Client mentioned in passing that the candles would ship in cartons already printed with
+    a competitor's recycling emblem. "We bought 40,000 of them at auction, and they are perfectly
+    good boxes," Client said. Attorney knew the practice would draw an infringement claim worth many
+    times the trademark work, and knew Client had asked about the registration alone. Attorney finished
+    the application, sent Client the receipt, and left the cartons out of the conversation. The mark
+    registered nine months later. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because Client asked only about registration."
+    B: "Yes, because a lawyer need not volunteer facts to an opposing party."
+    C: "No, unless the cartons had already been bought when Client mentioned them."
+    D: >-
+      No, because the carton plan was likely to bring Client substantial adverse legal consequences.
+  answer: D
+  why_right: >-
+    A lawyer shall exercise independent professional judgment and render candid advice (Rule 2.1).
+    A lawyer may volunteer advice the client did not ask for, and where the lawyer knows the client
+    is contemplating a course of action related to the representation that will likely produce substantial
+    adverse legal consequences, offering that advice may be required (Rule 1.4(a)). Attorney knew
+    the cartons carried a competitor's emblem, knew the exposure that would follow, and knew the
+    shipping plan sat alongside the very mark being registered. Silence left Client walking into
+    a claim larger than the matter Attorney was hired for. (Chapter 18, section 18.1.1)
+  why_wrong:
+    A: >-
+      The client's question sets the assignment, not the outer edge of the lawyer's duty. Where the
+      lawyer knows the client is heading into substantial adverse legal consequences on something
+      bound up with the representation, offering the advice may be required even though nobody asked
+      for it.
+    B: >-
+      There is generally no duty to volunteer unfavorable facts to an opposing party or to correct
+      that party's misapprehension (Rule 4.1(a)). This duty runs the other way. It is owed to Client,
+      whose own plan Attorney watched go forward in silence.
+    C: >-
+      Cartons bought at auction months earlier are not the conduct in issue. What Client was contemplating
+      was shipping candles in them, and that plan lay ahead of the filing meeting. Where the lawyer
+      knows a client is heading toward substantial adverse legal consequences on something bound
+      up with the representation, offering the advice may be required, and a purchase already made
+      does not retire the duty.
+- id: bank-0126
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.3"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  - "2.4(a)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney arbitrated a dispute between two partners in a salt mine and issued the award. A year
+    later a Bank that had lent the mine working capital, a stranger to the arbitration, asked Attorney
+    to sue both partners on the loan. The claim turns on the accounting the award resolved. Both
+    partners have learned of the request and both object. The mine reopened its second shaft in March.
+    Is it proper for Attorney to bring the suit?
+  options:
+    A: "Yes, because the Bank stayed outside the arbitration as a stranger to it."
+    B: "Yes, because the partners were never clients."
+    C: "No, because a lawyer who issued an award may never act against those parties."
+    D: "No, because the bar reaches representing anyone in connection with that matter."
+  answer: D
+  why_right: >-
+    A lawyer who participated personally and substantially as an arbitrator must not thereafter represent
+    anyone in connection with that matter, and the bar is not limited to the parties; it lifts only
+    where all parties to the proceeding give informed consent, confirmed in writing (Rule 1.12(a)).
+    The Bank sat outside the arbitration, which is what makes it look like a safe client and is not
+    what the rule asks about. The loan claim turns on the same accounting the award resolved, so
+    this is that matter in another form, and Attorney may act in it for no one at all while both
+    partners withhold their agreement. (Chapter 18, section 18.3)
+  why_wrong:
+    A: >-
+      A stranger to the arbitration is still someone. Disqualification is built around the matter
+      rather than around the identity of the new client, and the agreement that would lift it belongs
+      to the two partners who arbitrated. Who walked in the door to hire Attorney changes nothing.
+    B: >-
+      Parties to an arbitration are not the neutral's clients, and no client-lawyer relationship
+      arose with either partner (Rule 2.4(a)). That is precisely why a separate rule governs the
+      neutral's later work. It bars representation in the matter on anything short of all-party consent,
+      without regard to whether anyone was ever a client.
+    C: >-
+      No former arbitrator carries a standing bar against the people who appeared. The restriction
+      is tied to the matter the lawyer decided, and it lifts where all parties to that proceeding
+      give informed consent, confirmed in writing. Attorney could act against these partners tomorrow
+      in a dispute the award never touched. What stops this suit is that it turns on the accounting
+      the award resolved.
+- id: bank-0127
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(a)(2)"
+  rules:
+  - "1.11(a)(2)"
+  - "1.11(b)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney spent three years as a lawyer for a state park agency and personally litigated the agency's
+    suit to cancel a concession lease at a lakeside campground. Attorney is now in private practice,
+    and the concessionaire has asked Attorney to defend that same suit for a fee of $75,000. The
+    request has sat on the agency's desk for three weeks, unanswered. May Attorney take the case?
+  options:
+    A: "Yes, because the government job has ended."
+    B: "Yes, if the concessionaire's file is screened from the firm's other lawyers."
+    C: "No, unless the concessionaire waives the conflict in writing."
+    D: "No, because the agency's written consent is still outstanding."
+  answer: D
+  why_right: >-
+    Except as law may otherwise expressly permit, a lawyer who formerly served as a public officer
+    or government employee shall not represent a client in connection with a matter in which the
+    lawyer participated personally and substantially, unless the appropriate government agency gives
+    informed consent, confirmed in writing (Rule 1.11(a)(2)). Attorney litigated the cancellation
+    suit for the agency, which is participation of exactly that kind, and the case the concessionaire
+    wants defended is that same suit. Silence from the agency is not consent. Until the department
+    answers in writing, Attorney is personally disqualified. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      Leaving public employment ends the job, not the conflict. The restriction exists to stop a
+      lawyer from turning work done under government authority into an advantage for a private client,
+      and it applies whether or not the lawyer is now adverse to the former employer.
+    B: >-
+      Screening a lawyer out of the case, with no share of the fee, is what allows the rest of a
+      firm to keep a matter after one of its lawyers is personally disqualified as a former government
+      lawyer (Rule 1.11(b)). It does nothing for the disqualified lawyer, who is out of the matter
+      until the agency consents.
+    C: >-
+      The concessionaire is the new client and can waive nothing here. The consent called for comes
+      from the appropriate government agency, whose interests the restriction protects. A private
+      client's blessing does not reach a duty owed to the public employer.
+- id: bank-0128
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.3"
+  primary_rule: "1.12(b)"
+  rules:
+  - "1.12(b)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    For five weeks Judge presided over a jury trial about a grain elevator that collapsed during
+    the second harvest it held, ruling on every objection and charging the jury at the end. The parties
+    had spent $600,000 on engineering experts before opening statements. Halfway through the trial
+    Judge decided to leave the bench and sent a resume to four litigation firms. One of them, a sixty-lawyer
+    shop, wrote back the same week; it files the tax returns of Plaintiff's parent company. Over
+    lunch the shop's hiring partner discussed a salary of $340,000 and a two-year partnership track.
+    Judge kept the lunch out of the courtroom, took the verdict in May and entered judgment in June.
+    The losing side has appealed. Is Judge subject to discipline?
+  options:
+    A: "Yes, because a judge may not job-hunt at all while a trial is running."
+    B: >-
+      Yes, unless the shop's tax work for Plaintiff's parent company had ended before the trial opened.
+    C: "No, because a law clerk may negotiate with counsel in a case after notifying the judge."
+    D: "No, because the shop acted for neither side in the grain-elevator case."
+  answer: D
+  why_right: >-
+    A judge, adjudicative officer, arbitrator, mediator or other neutral must not negotiate for employment
+    with any person involved as a party, or as lawyer for a party, in a matter in which the lawyer
+    is participating personally and substantially (Rule 1.12(b)). The bar names the people in the
+    case; it does not close the job market to a lawyer still sitting on one. Judge tried the grain-elevator
+    case from the first objection through the judgment, so participation is beyond argument. The
+    shop across the lunch table was neither a party to that case nor counsel in it, and unrelated
+    tax work for a corporate parent makes a firm neither. Judge negotiated with a stranger to the
+    trial. (Chapter 18, section 18.3)
+  why_wrong:
+    A: >-
+      Leaving the bench for private practice is not itself misconduct, and no rule shuts a serving
+      judge out of the job market. What is forbidden is negotiating with someone involved as a party,
+      or as lawyer for a party, in the matter the judge is hearing. Judge wrote to four firms and
+      lunched with one of them, and none of the four stood in the grain-elevator case.
+    B: >-
+      A corporate parent is not a party to its subsidiary's lawsuit, and a firm that files that parent's
+      tax returns is not counsel for Plaintiff. When the tax work began or ended moves neither point.
+      What matters is who is involved as a party or as a party's lawyer in the matter the judge is
+      trying, and this shop was involved in it at no point.
+    C: >-
+      A law clerk to a judge or other adjudicative officer may negotiate with a party or with counsel
+      in the case, but only after telling the judge (Rule 1.12(b)). That route belongs to clerks
+      alone; a judge on the bench has nothing like it, and here there was nothing to cure. Judge
+      was hearing the trial rather than clerking in it, and the shop at the lunch table stood on
+      neither side.
+- id: bank-0129
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.1.2"
+  primary_rule: "2.3(b)"
+  rules:
+  - "2.3(b)"
+  - "2.3(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney has acted for Client, a commercial laundry, for nine years on permits and leases. Client
+    agreed to sell the business, and the Buyer's bank made the sale conditional on an opinion letter
+    from Client's own counsel about the status of the laundry's wastewater discharge permit. Client's
+    chief executive asked Attorney to write it. "The bank reads two pages and signs, so keep it short,"
+    the chief executive said. Attorney had prepared two similar permit opinions for lenders in earlier
+    sales of Client's other sites. While assembling the exhibits Attorney found that the last renewal
+    form understated the daily discharge volume by half, an error that had slipped past the regulator
+    and had stayed outside the Buyer's diligence file. Stated honestly, the position would let the
+    bank walk away or reprice the sale sharply downward. Attorney's instructions from Client ran
+    to the exhibits and the deadline. Attorney sent the letter with the true figures, told Client
+    that evening, and billed the work at the standard rate. Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless Client's instructions had left the letter's contents to Attorney's judgment."
+    B: "Yes, because Client's consent was needed before the letter went to the bank."
+    C: "No, because the letter stated the discharge figures truthfully."
+    D: "No, because Attorney was bound to write the letter the chief executive asked for."
+  answer: B
+  why_right: >-
+    A lawyer may provide an evaluation of a matter affecting a client for a third party's use where
+    the lawyer reasonably believes making it is compatible with other aspects of the relationship
+    with the client (Rule 2.3(a)). Compatibility is the first gate, not the whole test. Where the
+    lawyer knows or reasonably should know the evaluation is likely to affect the client's interests
+    materially and adversely, the lawyer shall not provide it unless the client gives informed consent
+    (Rule 2.3(b)). Attorney learned that honest figures would let the bank walk away or cut the price
+    sharply, which is material adverse effect. Consent had to come before the letter, not after it.
+    (Chapter 18, section 18.1.2)
+  why_wrong:
+    A: >-
+      A free hand over the contents is not the client's agreement that the evaluation may go out.
+      Informed consent means agreement after the client has been adequately informed of the important
+      possible effects on its interests, including what the evaluation will reveal. Client heard
+      about the understated volume that evening, by which time the bank already had the letter.
+    C: >-
+      Truthfulness is required and Attorney supplied it, since an evaluation may never knowingly
+      state a material fact or law falsely. Satisfying that requirement does not answer the separate
+      one. Once the honest version was going to damage Client's position in the sale, consent had
+      to be obtained first.
+    D: >-
+      No request from a client obliges a lawyer to send an evaluation to a third party. Where the
+      lawyer knows the honest version is likely to affect the client's interests materially and adversely,
+      the evaluation may not go out at all until the client consents. A request for two short pages
+      on the permit is a reason to go back to Client, not a command to write.
+- id: bank-0130
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(b)"
+  rules:
+  - "1.12(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Clerk, a licensed lawyer, works for Judge, who is trying a suit over a cracked swimming-pool
+    shell. Clerk has drafted every order in the case. Clerk interviewed for an associate position
+    with the firm representing the pool builder and discussed a salary of $150,000, then told Judge
+    about the interview the following week. The firm has since offered Clerk the job. Is Clerk subject
+    to discipline?
+  options:
+    A: "Yes, because a law clerk may take no job with counsel in a pending case."
+    B: "Yes, because a clerk must give the judge advance notice of such talks."
+    C: "No, because a clerk may seek work with counsel in the case."
+    D: "No, if Clerk turns the offer down."
+  answer: B
+  why_right: >-
+    A lawyer participating personally and substantially as a judge, adjudicative officer or neutral
+    shall not negotiate for employment with a party or a party's lawyer in that matter, and a law
+    clerk to such a person may do so only after notifying the judge or officer (Rule 1.12(b)). The
+    notice comes first. It exists so the judge can decide what to do about the clerk's involvement
+    before the clerk's interest in the firm attaches, which is impossible once the interview is over.
+    Clerk drafted every order in the case, interviewed with the builder's firm, discussed pay, and
+    told Judge a week later. (Chapter 9, section 9.2.2)
+  why_wrong:
+    A: >-
+      A clerk is not barred from approaching counsel in a pending case, and the rule opens that door
+      on a condition. The condition is advance notice to the judge or officer. Stated as a flat prohibition
+      the proposition is wrong, and it hides the requirement Clerk actually broke.
+    C: >-
+      A law clerk may indeed negotiate for employment with a party or counsel in the matter, which
+      sets clerks apart from judges and other neutrals. The permission carries its own condition.
+      It runs only after the clerk has notified the judge or officer, and Clerk reversed that order.
+    D: >-
+      A declined offer does not erase the conversation that produced it. Clerk had to notify Judge
+      before talking terms with the builder's firm, and the requirement was broken the moment the
+      interview happened. What Clerk decides about the offer now cannot reach back and supply notice
+      that was owed beforehand.
+- id: bank-0131
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(b)"
+  rules:
+  - "1.11(b)"
+  - "1.11(a)(2)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Gamma handled a single condemnation case for a state highway agency, taking the deposition of
+    the landowner and arguing the valuation motion over two days. Gamma has since joined Firm. The
+    landowner asked Firm to handle the appeal in that condemnation. Firm walled Gamma off before
+    opening a file, arranged for the fee to bypass Gamma entirely, and wrote to the agency describing
+    the wall and Gamma's earlier work. "We refuse our consent, and we expect Firm to decline the
+    appeal," the agency's chief counsel wrote back. Firm took the appeal, staffed it with two associates
+    who arrived after Gamma, and filed the brief in September. Is Firm subject to disqualification?
+  options:
+    A: "Yes, because the agency refused its consent and demanded that Firm decline."
+    B: "Yes, unless the landowner also consents to the screening arrangement."
+    C: >-
+      No, if Gamma's work in the condemnation ran to routine procedure and stopped short of the merits.
+    D: "No, because the agency was entitled to notice rather than a veto."
+  answer: D
+  why_right: >-
+    Where a lawyer is personally disqualified because of a matter handled personally and substantially
+    in government service, the rest of the firm may still act if the disqualified lawyer is timely
+    screened from any participation, is apportioned no part of the fee, and prompt written notice
+    is given to the appropriate government agency (Rule 1.11(b)). The notice exists so the agency
+    can check compliance. It is not a request for permission, and advance consent is no part of the
+    firm's route. Firm screened Gamma before opening the file, cut Gamma out of the fee and wrote
+    to the agency. The refusal undoes none of that. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      Agency consent, confirmed in writing, is what Gamma personally would need to appear in this
+      condemnation, and the refusal shuts that door on Gamma (Rule 1.11(a)(2)). The firm walks a
+      different path. Screening plus the fee bar plus notice is complete on its own terms, and the
+      agency's answer to the letter is not a condition of it.
+    B: >-
+      The landowner is the client the firm proposes to serve and holds no interest the screening
+      conditions protect. Those conditions guard the government's side of the revolving door. Consent
+      from the new client neither adds to them nor is missing from them.
+    C: >-
+      A deposition taken and a valuation motion argued is actual, meaningful participation in the
+      case, not routine paperwork. Gamma is personally disqualified, and that is the premise of the
+      screening analysis rather than an escape from it.
+- id: bank-0132
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(d)"
+  rules:
+  - "1.12(d)"
+  - "1.12(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A three-member arbitration panel heard a dispute over a failed brick kiln that had cost its Owner
+    two firing seasons. Each side named one arbitrator of its own choosing, and those two selected
+    the chair, following the rules of the trade association whose form contract governed the sale.
+    Attorney sat on the panel as the arbitrator the kiln's Owner named, took part in four days of
+    hearings, and joined the majority that awarded Owner its losses. A court confirmed the award
+    and the money was paid. Owner has now asked Attorney to act as counsel in a related suit over
+    the same kiln failure. The chair has since retired to a farm in the next county. Is it proper
+    for Attorney to act as counsel for Owner?
+  options:
+    A: "Yes, because Attorney sat as Owner's own partisan on the panel."
+    B: "Yes, if the opposing side does not object."
+    C: "No, because Attorney joined the majority that decided the award."
+    D: "No, unless every party to the arbitration consents in writing."
+  answer: A
+  why_right: >-
+    A lawyer who participated personally and substantially as an arbitrator ordinarily may not afterward
+    represent anyone in connection with that matter without informed consent from all parties, confirmed
+    in writing (Rule 1.12(a)). An arbitrator selected as a partisan of a party on a multimember panel
+    sits outside that prohibition and is not barred from later representing that party (Rule 1.12(d)).
+    Attorney was named by Owner as Owner's own partisan on a three-member panel, chosen that way
+    from the outset. The role was never a neutral one, so acting for Owner now raises no conflict
+    under this rule. (Chapter 9, section 9.2.2)
+  why_wrong:
+    B: >-
+      Silence from the other side is not what makes this proper. The partisan exception operates
+      by itself once the lawyer was selected as a party's partisan on a multimember panel. Objection
+      or no objection, the analysis comes out the same.
+    C: >-
+      Attorney did sit on the panel and did share in the award. The exception is written for exactly
+      that lawyer. Because the appointment was partisan from the start, taking part in the decision
+      does not carry the disqualification a neutral's participation would.
+    D: >-
+      Unanimous agreement from every party to the proceeding, given after disclosure and confirmed
+      in writing, is exactly what a former arbitrator needs before representing anyone in connection
+      with that matter (Rule 1.12(a)). That command governs the panel's neutrals. A lawyer each side
+      chose as its own appointee falls outside it, so no agreement from the other side is needed.
+- id: bank-0133
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(d)(2)(i)"
+  rules:
+  - "1.11(d)(2)(i)"
+  - "1.9(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Before joining a city prosecutor's office, Beta spent four years in private practice and personally
+    negotiated the settlement of a wage claim brought by a group of dishwashers against a restaurant
+    Company. Beta is now assigned to review that same Company's compliance with a city licensing
+    order, a proceeding that grew out of the same wage complaints and involves the same restaurant
+    group. Beta walked into the supervisor's office and described the earlier work in detail. "That
+    was years ago, and we have plenty to do," the supervisor answered, sending Beta back to the file
+    with a spoken blessing. Beta has since read four hundred pages of payroll records. Is Beta subject
+    to discipline?
+  options:
+    A: "Yes, unless the dishwashers' claim has since been paid in full."
+    B: "Yes, because the city's consent had to come in writing."
+    C: "No, because Beta disclosed the earlier work to a supervisor."
+    D: >-
+      No, because a lawyer may not use a former client's information to that client's disadvantage.
+  answer: B
+  why_right: >-
+    Except as law may otherwise expressly permit, a lawyer currently serving as a public officer
+    or employee shall not participate in a matter in which the lawyer participated personally and
+    substantially while in private practice or nongovernmental employment, unless the appropriate
+    government agency gives its informed consent, confirmed in writing (Rule 1.11(d)(2)(i)). Beta
+    negotiated the settlement of the wage claim in private practice and now reviews the licensing
+    order that grew out of the same complaints against the same restaurant group. A supervisor's
+    spoken blessing is not the written confirmation the rule requires. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      Payment of the dishwashers' claim would close the old file and change nothing about the new
+      one. The restriction asks whether the lawyer participated personally and substantially in this
+      matter before entering government service, not whether the earlier dispute is still alive.
+    C: >-
+      Telling a supervisor is the sensible first step and it is not the requirement. What is called
+      for is the appropriate government agency's informed consent, confirmed in writing. Disclosure
+      without that written confirmation leaves Beta working on a matter the rule closes off.
+    D: >-
+      A lawyer may not use information relating to a former client's representation to that client's
+      disadvantage except as the rules permit, and that duty is real and continuing (Rule 1.9(c)).
+      Nobody says Beta used anything. The problem is participation itself in a matter Beta once handled
+      for the other side.
+- id: bank-0134
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(c)"
+  rules:
+  - "1.12(c)"
+  - "1.12(a)"
+  - "1.11(b)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    Alpha served as the court-appointed neutral evaluator in a dispute between a Manufacturer of
+    prosthetic limbs and its resin Supplier, and issued a written assessment of the claims. Alpha
+    then joined Firm, and Supplier asked Firm to try the case. Firm sealed Alpha off from the start,
+    kept the fee away from Alpha, and wrote promptly to the state office that runs the evaluator
+    program. Manufacturer read about it in a bar journal. Is Firm subject to disqualification?
+  options:
+    A: "Yes, because Manufacturer would have to agree in writing to the arrangement."
+    B: "Yes, because the parties and the court heard nothing about the wall."
+    C: "No, because Alpha is sealed off and takes nothing from the matter."
+    D: >-
+      No, because prompt written notice to the appropriate government agency is what completes a
+      screen, and Firm sent exactly that.
+  answer: B
+  why_right: >-
+    A lawyer who participated personally and substantially as a third-party neutral is personally
+    disqualified from the matter, and the firm may keep it only where the disqualified lawyer is
+    timely screened from any participation and apportioned no part of the fee, and prompt written
+    notice is given to the parties and any appropriate tribunal (Rule 1.12(c)). Notice under this
+    rule runs to the parties and the court so that they can check compliance. Firm built the wall
+    and withheld the fee but wrote to a program office instead. Manufacturer and the trial court,
+    the recipients the rule names, learned of the move elsewhere. (Chapter 9, section 9.2.2)
+  why_wrong:
+    A: >-
+      Written agreement from Manufacturer would let Alpha appear in person, since informed consent
+      from all parties confirmed in writing lifts a former neutral's own disqualification (Rule 1.12(a)).
+      The firm has a separate route that asks for no consent. What that route requires, and what
+      is missing, is notice to the parties and the tribunal.
+    C: >-
+      The wall and the fee bar are two of the conditions and Firm satisfied both. They operate together
+      with prompt written notice, and a firm that supplies part of the package has not met it. Sealing
+      Alpha off while the other side and the court stay in the dark is what the notice requirement
+      forbids.
+    D: >-
+      Notice to the appropriate government agency, in writing and without delay, is exactly right
+      for a firm curing the disqualification of a former government lawyer (Rule 1.11(b)). A former
+      neutral's disqualification is cured on different terms. That notice goes to the parties to
+      the proceeding and to any appropriate tribunal.
+- id: bank-0135
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.1.1"
+  primary_rule: "2.1"
+  rules:
+  - "2.1"
+  - "1.2(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Client, who runs a small neon-sign restoration shop, asked Attorney whether a proposed lease
+    of a second workshop was a good deal. Attorney's figures showed the escalation clause would push
+    the rent past what the shop could carry within four years. Client was plainly excited about the
+    space. Attorney called the lease workable and mentioned the escalation clause as a detail to
+    watch. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer must recommend against any lease carrying an escalation clause."
+    B: "Yes, because Attorney trimmed the assessment to match Client's enthusiasm."
+    C: "No, because the choice belongs to Client."
+    D: "No, if escalation clauses of this kind are common in commercial leases."
+  answer: B
+  why_right: >-
+    A lawyer shall exercise independent professional judgment and render candid advice (Rule 2.1).
+    Advice trimmed to please the client, where the trimming makes it misleading, breaches that duty.
+    Attorney's own figures showed the escalation clause would push the rent past what the shop could
+    carry within four years. Told the lease was workable, with the clause offered as a detail to
+    watch, Client heard approval of a deal Attorney knew would fail. Client's excitement about the
+    space is why the honest answer was owed, not a reason to shade it. (Chapter 18, section 18.1.1)
+  why_wrong:
+    A: >-
+      Nothing in the duty to advise requires a lawyer to oppose escalation clauses as a class. Some
+      are harmless and some are ruinous, and candid advice says which this one is. A blanket rule
+      against them would replace the judgment Client is paying for.
+    C: >-
+      Whether to sign the lease belongs to Client, who decides the objectives of the representation
+      (Rule 1.2(a)). That allocation is what makes candid advice matter, because the person making
+      the decision has to be told what the numbers show. Attorney's job was to supply the assessment,
+      and it was not supplied.
+    D: >-
+      Escalation clauses appear in many commercial leases, and their frequency says nothing about
+      what this one does to this shop. Attorney had run the figures and knew the rent would outgrow
+      the business within four years. That conclusion is what Client asked for.

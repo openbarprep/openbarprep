@@ -1,0 +1,480 @@
+questions:
+- id: sim3-51
+  tier: sim
+  chapter: "13-ch11.md"
+  section: "11.2.2"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney is a sole practitioner who has represented the owner of an umbrella-repair shop in supply
+    and lease matters for nine years. Attorney keeps her only case calendar on a personal laptop, has
+    never arranged for another lawyer to step in if she becomes unable to work, and has told no one
+    where her files are kept or which deadlines are approaching. Nothing has ever gone wrong: no deadline
+    has been missed and no client has complained. Is Attorney subject to discipline for running her
+    practice this way, before anything has actually gone wrong?
+  options:
+    A: "No, because nothing has yet gone wrong with any of Attorney's matters."
+    B: "Yes, if reasonable diligence toward live client matters calls for some plan against sudden incapacity."
+    C: "No, because a succession plan is required only for lawyers who practice with partners."
+    D: "Yes, only if Attorney has filed a written succession plan with her state bar."
+  answer: B
+  why_right: >-
+    Reasonable diligence under Rule 1.3 is judged by whether adequate arrangements are in place for
+    matters still pending, not by a track record so far. The comment to Rule 1.3 recognizes that
+    diligence toward pending matters can call on a sole practitioner to plan for the contingency of
+    death or disability, so that another lawyer can review files, notify clients, and take any protective
+    action a matter needs. Attorney has live matters, including the umbrella shop's, and has arranged
+    nothing, on paper or otherwise, for another lawyer to do any of that. The absence of any plan is
+    what exposes Attorney here, independent of whether a deadline has slipped yet. (Chapter 11, section
+    11.2.2)
+  why_wrong:
+    A: >-
+      A lawyer's diligence is measured by whether reasonable steps are in place for matters still pending,
+      not by what has or has not gone wrong up to now. A sole practitioner with live deadlines who has
+      arranged nothing for the day she cannot act has left that gap open regardless of her record so far.
+    C: >-
+      The comment runs the other way: it speaks specifically to sole practitioners, precisely because
+      they have no partner positioned to step in automatically. Lawyers who practice with partners answer
+      to the same diligence duty through different means, not to a rule that exempts solo practice.
+    D: >-
+      The comment calls for a plan, not necessarily a written one, and nothing requires filing it with
+      anyone. Putting the plan in writing is prudent practice rather than something the Rule itself demands,
+      and conditioning the duty on a filing misses what actually exposes Attorney: she arranged nothing at all.
+- id: sim3-52
+  tier: sim
+  chapter: "14-ch12.md"
+  section: "12.2.3"
+  primary_rule: "malicious prosecution defense"
+  rules:
+  - "malicious prosecution defense"
+  - "litigation privilege"
+  call_family: civil
+  difficulty: 3
+  stem: >-
+    A model-train hobby shop's owner asked Attorney to sue a wholesaler for fraud after the shop's own
+    ledgers, reviewed by a forensic accountant, appeared to show the wholesaler had double-billed for
+    three years of shipments. Attorney filed the fraud claim after reviewing the ledgers and the accountant's
+    report. At trial, cross-examination dismantled the accountant's methodology, and the jury found no
+    fraud. The wholesaler then sued Attorney for malicious prosecution over the filing. Is Attorney entitled
+    to prevail on the malicious-prosecution claim?
+  options:
+    A: "Yes, unless Attorney lacked a reasonable basis, at filing, to believe the fraud claim had merit."
+    B: "Yes, because a claim for malicious prosecution may never be brought against a lawyer."
+    C: "No, because the jury's verdict shows the claim was not meritorious."
+    D: "No, unless the wholesaler's own conduct caused the false ledger entries."
+  answer: A
+  why_right: >-
+    Probable cause at filing is a complete defense to malicious prosecution, even where the underlying
+    claim ultimately fails. The question is what Attorney reasonably believed when the fraud claim was
+    filed, not how the case came out. Ledgers appearing to show years of double-billing, reviewed and
+    confirmed by a forensic accountant before the complaint went in, gave Attorney a reasonable basis
+    to believe the claim had merit at that time. That the accountant's methodology later collapsed on
+    cross-examination speaks to the strength of proof at trial, not to whether probable cause existed
+    when Attorney filed. (Chapter 12, section 12.2.3)
+  why_wrong:
+    B: >-
+      Lawyers are proper defendants in a malicious-prosecution suit over their own filings; the defense
+      that protects them is probable cause at filing, not an absolute immunity from the claim itself.
+    C: >-
+      An eventual defense verdict does not rewrite what was reasonable to believe when the complaint
+      was filed. Malicious prosecution asks about the state of the evidence at filing, and a claim that
+      later fails at trial can still have been filed with probable cause.
+    D: >-
+      Who created the underlying entries in the ledgers has no bearing on whether Attorney had a reasonable
+      basis to rely on them and the accountant's analysis at the time of filing. The malicious-prosecution
+      defense turns on Attorney's own reasonable belief, not on how the ledgers came to look the way they did.
+- id: sim3-53
+  tier: sim
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Two friends decide to open a kombucha brewery together and ask Attorney to form the LLC and draft
+    the operating agreement for both of them jointly. One friend is putting up nearly all the startup
+    cash while the other is contributing sweat equity, and they want Attorney to draft buy-out,
+    veto, and profit-distribution terms that balance those competing interests. Attorney drafts the
+    documents without disclosing the material-limitation conflict, obtaining informed consent confirmed
+    in writing, or explaining that communications between them will not be privileged if they later
+    litigate. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because both founders want the brewery to succeed, so no conflict requires disclosure."
+    B: "Yes, unless one of the two later asks Attorney to keep something from the other."
+    C: >-
+      No, because joint representation here needed disclosure of the conflict, informed consent
+      confirmed in writing, and a privilege warning.
+    D: "No, because a lawyer may never represent both founders of a new business together."
+  answer: C
+  why_right: >-
+    A lawyer may represent multiple parties forming a business venture where their interests are generally
+    aligned, but where present differences in contributions and control terms create a significant risk
+    of material limitation (Rule 1.7(a)(2), Comment [28]), the lawyer must disclose the conflict, explain
+    the sharing and privilege implications (Comments [18], [30], [31]), and obtain each client's informed
+    consent, confirmed in writing (Rule 1.7(b)(4)). Attorney skipped all of those steps. (Chapter 8,
+    section 8.1.3)
+  why_wrong:
+    A: >-
+      Sharing an overall business goal does not erase a present significant risk of material limitation
+      when one founder is funding the venture and the other is contributing labor under contested
+      buy-out and control terms.
+    B: >-
+      A later request to keep something back is what would force Attorney to withdraw from the joint
+      representation; it does not retroactively supply the disclosure, consent, and privilege warning
+      that were owed before the drafting ever began.
+    D: >-
+      Representing business co-founders together is expressly contemplated and permitted when the lawyer
+      follows the required procedure. The problem here is how Attorney went about it, not that two founders
+      were represented together at all.
+- id: sim3-54
+  tier: sim
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  - "1.12(c)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney served as the mediator in a dispute among three co-owners of a marina over dock-fee allocation,
+    a role in which she reviewed each co-owner's slip-rental records and helped the three reach a settlement.
+    Two years later, one of the three co-owners asks Attorney to represent him against the other two in
+    litigation to enforce the dock-fee terms of the settlement the mediation produced. The other two refuse
+    to consent to Attorney's involvement. The co-owner who wants to hire her says his own consent should
+    be enough, since he is the only one who would become her client. May Attorney take the new representation?
+  options:
+    A: "Yes, because the co-owner who wants to hire her is the only person who would become her client."
+    B: "Yes, if Attorney remembers none of the specific figures from the mediation."
+    C: "No, unless Attorney is first screened from any fee earned on the new matter."
+    D: "No, because every party to the mediation must consent, and two of the three have refused."
+  answer: D
+  why_right: >-
+    A lawyer who served as a mediator, judge, arbitrator, or other third-party neutral may not later
+    represent anyone in the same matter the lawyer personally and substantially participated in, unless
+    all parties to that earlier proceeding give informed consent confirmed in writing. All parties means
+    everyone who took part in the mediation, not only whoever later shows up wanting to be the client,
+    and consent from fewer than that is not enough even if a majority agree. Two of the three co-owners
+    have refused, so the bar holds regardless of how willing the third co-owner is to proceed. (Chapter
+    9, section 9.2.2)
+  why_wrong:
+    A: >-
+      Consent for this bar is not measured by who the new client would be; it requires consent from
+      every party to the original proceeding, precisely because a mediator learns things bearing on
+      all sides, not only the side that later comes calling.
+    B: >-
+      A screening cure for this bar depends on timely isolation, no fee share, and prompt written notice
+      to the parties and any appropriate tribunal, not on Attorney's own memory of the figures. Memory
+      of the details does not substitute for consent from the two co-owners who withheld it.
+    C: >-
+      Screening answers whether Attorney's own firm may stay in the matter if Attorney herself is barred;
+      it does not answer whether Attorney personally may take the representation. Attorney's own bar
+      turns on consent from all three original parties, and that consent is missing here regardless
+      of any screen her firm might set up.
+- id: sim3-55
+  tier: sim
+  chapter: "15-ch13.md"
+  section: "13.1.2"
+  primary_rule: "3.2"
+  rules:
+  - "3.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represents a creamery being sued by a distributor over a shipment of aged cheese that
+    arrived moldy. The creamery's owner has told Attorney, in as many words, that a competing creamery
+    is closing its own aging caves within the year, and that dragging out the distributor's suit for
+    as long as possible will let the creamery court the competitor's accounts before word of any judgment
+    gets out. Attorney has asked for four continuances so far, none tied to a discovery dispute, a
+    witness's unavailability, or any other case-specific need. Is Attorney subject to discipline?
+  options:
+    A: "No, if the continuances served the creamery's own commercial interests as its owner described them."
+    B: "Yes, because a lawyer may never ask for more than one continuance in the same case."
+    C: "Yes, unless the continuances serve some purpose besides delaying the case for the creamery's advantage."
+    D: "No, because the creamery's owner, not Attorney, chose to delay the case."
+  answer: C
+  why_right: >-
+    Rule 3.2 requires reasonable efforts to expedite litigation consistent with the client's interests,
+    and realizing a financial or other benefit from delay that is otherwise improper is not a legitimate
+    client interest the rule recognizes, even though the client plainly benefits from it. The test asks
+    whether a competent lawyer acting in good faith would see a substantial purpose in the continuance
+    other than delay. Four continuances tied to nothing but the owner's wish to outlast a closing competitor,
+    and to nothing about the case itself, fail that test. (Chapter 13, section 13.1.2)
+  why_wrong:
+    A: >-
+      The rule's own text ties reasonable efforts to expedite to the client's interests, but Rule 3.2
+      does not treat every commercial wish of the client as a legitimate one. A financial benefit
+      realized purely from otherwise improper delay is the interest the rule expressly refuses to honor.
+    B: >-
+      Rule 3.2 sets no numerical limit on continuances; a case with genuine discovery disputes or unavailable
+      witnesses could properly need several. What condemns these four is their shared purpose, not their count.
+    D: >-
+      Attorney is the one who filed each continuance motion and is the one bound by Rule 3.2's duty
+      to make reasonable efforts to expedite the litigation. That the owner wanted the delay explains
+      why Attorney sought it; it does not transfer Attorney's own professional obligation to the client.
+- id: sim3-56
+  tier: sim
+  chapter: "16-ch14.md"
+  section: "14.1.4"
+  primary_rule: "4.4(b)"
+  rules:
+  - "4.4(b)"
+  - "3.4(f)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney represents a taxidermy studio in a supply dispute with a hide tannery. On a Friday afternoon,
+    the tannery's paralegal, replying to the wrong thread, sent Attorney's inbox a six-page memo analyzing
+    the tannery's litigation exposure and settlement authority. The subject line still read "PRIVILEGED,
+    internal only." Attorney read the whole memo before noticing the sender's mistake. What must Attorney
+    do next?
+  options:
+    A: "Promptly notify the sender that the memo appears to have reached Attorney by mistake."
+    B: "Return or destroy the memo without reading any further copies of it."
+    C: "Refrain from using anything in the memo unless a court later orders otherwise."
+    D: "Say nothing, because the studio's own lawyer owes no duty to the sender of a misdirected memo."
+  answer: A
+  why_right: >-
+    Rule 4.4(b) requires a lawyer who receives a document relating to the representation of a client
+    and knows or reasonably should know it was sent by mistake to promptly notify the sender. That
+    notification is the whole of the express obligation the paragraph imposes. Whether to return the
+    memo, destroy it, or decline to read any further copies is a matter of professional judgment ordinarily
+    left to the receiving lawyer, not a separate command the rule adds on top of notice. A memo captioned
+    "PRIVILEGED" sent to the wrong recipient is squarely the mistake the paragraph addresses. (Chapter
+    14, section 14.1.4)
+  why_wrong:
+    B: >-
+      This overcorrects the duty. Rule 4.4(b) says nothing about returning or destroying the document;
+      that choice belongs to the lawyer's own professional judgment, and treating it as mandatory adds
+      a requirement the paragraph does not contain.
+    C: >-
+      Whether the misdirected memo can later be used is not answered by Rule 4.4(b) at all; the paragraph's
+      only command is notice to the sender. Waiting on a hypothetical court order confuses this notice
+      duty with a separate question the rule does not reach.
+    D: >-
+      The duty in Rule 4.4(b) runs to any lawyer who receives an inadvertently sent document relating
+      to a representation, regardless of whether that lawyer otherwise owes the sender anything. Receiving
+      the memo by the tannery's own mistake is what triggers the notice duty.
+- id: sim3-57
+  tier: sim
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  primary_rule: "3.8(d)"
+  rules:
+  - "3.8(d)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    A prosecutor is trying an embezzlement case against the office manager of a piano-tuning business.
+    Two weeks before trial, the crime lab reports that a fingerprint on the missing cash box does not
+    match the defendant. The prosecutor privately believes the print is smudged and unreliable and
+    plans to challenge its admissibility if the defense ever raises it. She has not turned over the
+    report. Must the prosecutor disclose the fingerprint report to the defense now?
+  options:
+    A: "No, because the prosecutor may withhold evidence she reasonably believes is unreliable."
+    B: "No, unless the defense has specifically requested this category of fingerprint evidence already."
+    C: "Yes, unless the prosecutor first establishes that the smudged print would be admissible at trial."
+    D: >-
+      Yes, because the report tends to negate guilt, whatever the prosecutor thinks of its
+      reliability.
+  answer: D
+  why_right: >-
+    Rule 3.8(d) requires a prosecutor to make timely disclosure to the defense of evidence or information
+    known to the prosecutor that tends to negate the guilt of the accused. That duty is unconditional:
+    the prosecutor's own assessment of the evidence's weight, reliability, or eventual admissibility
+    has no bearing on whether disclosure is owed. A fingerprint on the cash box that does not match
+    the defendant tends to negate guilt on its face, and the prosecutor's private doubts about the
+    print do not excuse withholding it. (Chapter 15, section 15.3.1)
+  why_wrong:
+    A: >-
+      This is the very judgment Rule 3.8(d) takes away from the prosecutor. Disclosure does not wait
+      on the prosecutor's own view of reliability; once the evidence tends to negate guilt, it must
+      be turned over, and any argument about reliability belongs to the defense and the jury.
+    B: >-
+      The duty to disclose exculpatory evidence arises from the prosecutor's own knowledge of it, not
+      from a defense request. Rule 3.8(d) applies whether or not the defense has asked for this particular
+      category of evidence.
+    C: >-
+      Admissibility is a question for the court once the evidence is in the case, not a gate the prosecutor
+      may close before disclosure. Timely disclosure lets the defense raise admissibility itself; withholding
+      the report until that question is resolved defeats the purpose of the rule.
+- id: sim3-58
+  tier: sim
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1(b)"
+  rules:
+  - "8.1(b)"
+  - "1.6(a)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Beta, a lawyer, agreed to serve as a character reference for a bar applicant who once worked summers
+    at Beta's family's orchid nursery. The application's employment history lists the nursery job and
+    states that the applicant left it voluntarily to return to school. Beta clearly remembers that he
+    was in fact let go for pocketing cash receipts. Beta has never been the applicant's lawyer and has
+    no attorney-client relationship with him. Must Beta disclose what she remembers to the admissions
+    committee?
+  options:
+    A: "Yes, only if Beta's memory of an incident this old amounts to more than a passing impression."
+    B: "Yes, unless Beta's knowledge came from serving as the applicant's own retained lawyer at the time."
+    C: "No, because Beta was asked only to write a character letter, not to conduct an investigation."
+    D: "No, unless the admissions committee specifically asks Beta whether the applicant was ever dishonest."
+  answer: B
+  why_right: >-
+    A lawyer connected with a bar admission matter, including one acting as a character reference,
+    must not knowingly fail to disclose a fact necessary to correct a known misapprehension left by
+    an incomplete application, and Rule 1.6 confidentiality is one of only two recognized excuses for
+    silence. That excuse depends on an attorney-client relationship existing in the first place. Beta
+    was never the applicant's lawyer, so nothing shields what she remembers, and the general duty to
+    disclose applies in full. (Chapter 1, section 1.1.2)
+  why_wrong:
+    A: >-
+      The stem already tells us Beta clearly remembers the firing, so there is no genuine doubt about
+      her recollection to test here. Once a lawyer actually knows a fact bearing on the application,
+      the duty attaches; it does not wait for an even sharper degree of certainty than actual knowledge
+      already supplies.
+    C: >-
+      Rule 8.1 imposes no duty to investigate, but it does require correcting a known misapprehension
+      once the lawyer already possesses the information, whether or not anyone asked her to dig for
+      it. Beta was not obligated to search her memory, but she was obligated to speak once she found it there.
+    D: >-
+      The duty to correct a known misapprehension does not wait for the committee to ask the right
+      question. It is triggered by what the lawyer knows and by the gap that knowledge would fill in
+      the application, not by whether a specific inquiry happens to reach the topic.
+- id: sim3-59
+  tier: sim
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(a)"
+  rules:
+  - "5.4(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney recovered $90,000 for the owner of an ice-cream-truck fleet after one of its trucks was
+    rear-ended. The mechanic who services the fleet's trucks had told the owner to call Attorney, and
+    Attorney had promised the mechanic, before the case settled, ten percent of any fee earned on referrals
+    the mechanic sent over the years. Attorney paid the mechanic his ten percent out of the fee. Is
+    Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, unless the mechanic were a firm employee sharing in the firm's overall profits.
+    B: "Yes, unless the fleet owner disclosed the arrangement to the mechanic in advance."
+    C: "No, because the mechanic's tip led directly to the representation."
+    D: "No, if the fleet owner knew Attorney and the mechanic had an arrangement."
+  answer: A
+  why_right: >-
+    Rule 5.4(a) bars sharing legal fees with a nonlawyer except for four narrow situations, none of
+    which fits a referral cut like this one: paying an estate or named person after a lawyer's death,
+    paying the purchase price for a deceased or disabled lawyer's practice, including nonlawyer employees
+    in a compensation or retirement plan based on overall firm profit, and sharing a court-awarded fee
+    with a qualifying nonprofit. A percentage of one specific fee, paid to a mechanic for referrals
+    he sent over the years, matches none of these, and no client's or referral source's own consent
+    is part of any of them. (Chapter 3, section 3.1)
+  why_wrong:
+    B: >-
+      Rule 5.4(a)'s four exceptions do not include disclosure to the client or to the referral source;
+      the paragraph is written without a consent-based cure at all. Telling the fleet owner about the
+      arrangement does not turn a percentage-of-fee payment into one of the four permitted categories.
+    C: >-
+      How effective the mechanic's tip turned out to be does not matter to Rule 5.4(a). The paragraph
+      regulates the structure of the payment, a cut of a specific fee, not whether the referral it rewarded
+      was a good one.
+    D: >-
+      The fleet owner's awareness of the arrangement is not among the four conditions that excuse fee
+      sharing with a nonlawyer, and there is no exception in the rule for an informed client. What matters
+      is which of the four narrow categories the payment fits, and this one fits none of them.
+- id: sim3-60
+  tier: sim
+  chapter: "23-ch21.md"
+  section: "21.2.1"
+  primary_rule: "7.2(d)"
+  rules:
+  - "7.2(d)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney mails postcards to households near the county fairground, offering free consultations
+    for anyone hurt on a hot-air-balloon tour and describing the contingency-fee terms Attorney charges.
+    The postcard displays a wordless graphic logo, a social-media handle, and a QR code linking to a
+    booking page, but names no lawyer or firm anywhere and gives no address or phone number.
+    Is the postcard proper?
+  options:
+    A: "Yes, because the postcard states its contingency-fee terms accurately and without any exaggeration."
+    B: "Yes, if the QR code eventually reaches a working phone number."
+    C: "No, unless the postcard also names a lawyer or firm responsible for its content."
+    D: "No, because free consultations may not be advertised to the general public."
+  answer: C
+  why_right: >-
+    Every communication a lawyer makes under the advertising rules, postcards included, must include
+    the name of, and contact information for, at least one lawyer or law firm responsible for its content.
+    A logo, a social-media handle, and a QR code are not that; nothing on the card itself names anyone
+    answerable for what it says, and a reader has to leave the postcard and scan a code just to find
+    out who sent it. The accuracy of the fee terms does not fill that gap. (Chapter 21, section 21.2.1)
+  why_wrong:
+    A: >-
+      Truthful fee terms satisfy a different requirement of the advertising rules and say nothing about
+      whether the communication names a lawyer or firm responsible for it. Both requirements apply
+      independently, and meeting one does not excuse missing the other.
+    B: >-
+      What the QR code eventually leads to does not cure the omission on the card itself. The requirement
+      is that the communication include the name and contact information directly, not that a working
+      number exist somewhere down a chain of clicks.
+    D: >-
+      Offering a free consultation to the public is ordinary, permitted advertising content and raises
+      no separate problem here. What makes this postcard improper is the missing identification, not
+      the offer of a free consultation.
+- id: sim3-61
+  tier: sim
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(b)(3)"
+  rules:
+  - "1.16(b)(3)"
+  - "1.16(a)(4)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney represents an antique-clock restoration shop being sued for consumer fraud over a transaction
+    from last spring. While preparing the defense, Attorney discovered that two years ago the shop's
+    owner used a bill-of-sale template Attorney had drafted for the shop's routine retail sales to
+    sell three customers machine-made replicas as restored nineteenth-century originals. The owner
+    told Attorney, "That's over, we don't do that anymore, just win the case in front of us now," and
+    the two matters share no witnesses or documents. May Attorney withdraw from the current fraud defense
+    because of what Attorney learned about the replica sales?
+  options:
+    A: "Yes, unless the replica sales caused no provable loss to the three customers."
+    B: "Yes, because the owner has already used Attorney's own work to carry out a fraud."
+    C: "No, because withdrawal for a client's fraud is available only while the fraud is still ongoing."
+    D: "No, unless a court has already found that the replica sales were fraudulent."
+  answer: B
+  why_right: >-
+    A lawyer may withdraw where the client has used the lawyer's services to perpetrate a crime or
+    fraud, and that ground does not require the fraud to still be in progress. Attorney's own
+    bill-of-sale template was the very document the owner used to pass off replicas as restored
+    originals to three customers. That the scheme is complete and unrelated to the current suit does
+    not close the door; it is simply the permissive ground that fits these facts, distinct from the
+    mandatory ground that would apply if the owner were using Attorney's services to further a fraud
+    right now. Because the suit is pending, Rule 1.16(c) still requires Attorney to comply with any
+    law demanding notice to or permission from the court. (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      Whether the three customers could prove a dollar loss is not part of this withdrawal ground.
+      The ground turns on whether the client used the lawyer's services to carry out the fraud, which
+      the bill-of-sale template did, regardless of how provable the customers' damages later turn out to be.
+    C: >-
+      This describes the mandatory ground that applies when a client is using the lawyer's services
+      to further an ongoing crime or fraud. A completed fraud that already used the lawyer's work supports
+      a separate, permissive ground for withdrawal, not no ground at all.
+    D: >-
+      Withdrawal on this ground depends on whether the owner used Attorney's services for a fraud,
+      which the owner's own words confirm, not on a prior judicial finding. Requiring a court to
+      have already ruled on the replica sales would leave Attorney bound to continue on a matter
+      Attorney's own work helped make possible.

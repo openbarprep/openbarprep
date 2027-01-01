@@ -1,0 +1,122 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "openbarreview-site",
+	// Written by `npm run stage-bundle` after the OpenNext build: OpenNext's
+	// own `.open-next/worker.js` with the edge copy of the public reading pages
+	// in front of it (src/lib/edge-cache.ts). It must sit in `.open-next/`,
+	// the worker's filesystem root (see the content note below).
+	"main": ".open-next/obr-worker.js",
+	"compatibility_date": "2026-09-13",
+	"compatibility_flags": ["nodejs_compat"],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	// The content loaders read `courses/` from disk at request time. Workers
+	// have a read-only virtual filesystem rooted at the bundle, so the files
+	// must be uploaded as modules: these two lines put them there. PDFs are not
+	// in the list on purpose - they go to the assets directory instead, because
+	// nothing on the server opens them and the set of PDFs is 11 MB that would
+	// only make every upload bigger. (The worker cap is 64 MiB uncompressed.)
+	"find_additional_modules": true,
+	"rules": [
+		{ "type": "Text", "globs": ["courses/**/*.md", "courses/**/*.yaml"], "fallthrough": true },
+		{ "type": "Text", "globs": ["courses/**/*.json"], "fallthrough": true }
+	],
+	// The database connection goes through Hyperdrive, not straight to Supabase.
+	// Two reasons, in order of importance:
+	//
+	// 1. A worker reuses one isolate across requests, and a socket opened during
+	//    one request may not be written to during the next - the runtime throws
+	//    "Cannot perform I/O on behalf of a different request", postgres.js never
+	//    settles the promise, and Cloudflare kills the request as hung. So the
+	//    client is built per request (see `src/lib/db/index.ts`), which without
+	//    Hyperdrive would mean a fresh TLS handshake and password auth every
+	//    time: measured at ~1.45s per request against the Supabase pooler.
+	//    Through Hyperdrive the same query is ~0.27s, because Cloudflare holds
+	//    the pool to the origin.
+	// 2. Response caching is DISABLED on this config (`--caching-disabled`).
+	//    Progress is read straight back after it is written; a 60s stale read
+	//    would show a reader the wrong answer count.
+	//
+	// The origin is Supabase's SESSION pooler (port 5432), not the direct host
+	// Cloudflare's Supabase guide names: this project's `db.<ref>.supabase.co`
+	// resolves to AAAA only, and Hyperdrive needs an IPv4 origin.
+	"hyperdrive": [
+		{ "binding": "HYPERDRIVE", "id": "eb0abac93d9e4c7187764896ba899d78" }
+	],
+	// Runs the worker beside the database (Supabase, North Virginia), not near
+	// the reader. A signed-in page makes many trips to the database and to
+	// Supabase's sign-in service; from far away each one crosses the ocean. The
+	// cost: every page the worker answers, the edge copy included, now makes
+	// one trip to Virginia, so signed-out pages get slower for readers far from
+	// it. Files in the assets folder are still served near the reader. A named
+	// region, not "smart": Smart Placement needs steady traffic from several
+	// places to decide. Removing this block alone
+	// is not proven to clear it.
+	"placement": { "region": "aws:us-east-1" },
+	// The custom domain, bought 5 Oct 2026 and already a zone in this
+	// Cloudflare account. The bare domain is the main address; www
+	// reaches the same worker, whose middleware redirects it to the bare
+	// domain (src/lib/canonical-host.ts). NEXT_PUBLIC_SITE_URL under "vars" is
+	// the same address, and the deploy needs it in the build environment as
+	// well (it is inlined at build time, so wrangler.jsonc alone does not
+	// change it).
+	//
+	// "custom_domain": true is what makes Cloudflare create the DNS record and
+	// the certificate for the worker; a plain route would need a record of its
+	// own already pointing somewhere.
+	"routes": [
+		{ "pattern": "openbarprep.com", "custom_domain": true },
+		{ "pattern": "www.openbarprep.com", "custom_domain": true }
+	],
+	// Wrangler turns the workers.dev address off by default once "routes" is
+	// set. Kept on so links to the temporary address still arrive: the
+	// middleware redirects them to the bare domain. Set to false to retire it.
+	"workers_dev": true,
+	// Workers Logs, kept on (December audit, BE-15). Cloudflare stores one
+	// line for every visit the worker answers, plus whatever the code writes
+	// with `console`, for 7 days; the code writes one short line where it
+	// swallows an error (`src/lib/log.ts`: no emails, passwords, tokens,
+	// cookies or user ids). An error no code catches is printed by Next.js
+	// itself and is kept too: the database's errors carry no values sent with
+	// a question (`src/lib/db/safe-errors.ts`), but such a print is not
+	// scrubbed line by line as `src/lib/log.ts` scrubs. Named here so a
+	// deploy cannot switch it off: a
+	// switch set by hand in the dashboard is replaced by what this file says
+	// at the next deploy. "enabled" is Cloudflare's short form for
+	// "logs.enabled"; it turns on logs only, not traces.
+	//
+	// "redact_query_string" takes everything after the "?" out of the
+	// address in each visit's line. The emailed links carry a one-time code
+	// there (`/auth/confirm?token_hash=...`, `/auth/callback?code=...`), and
+	// that must not sit in a log. The price is that `?failed=...` and
+	// `?next=...` are not in the logs either.
+	//
+	// Cost on the paid Workers plan (Cloudflare's Observability pricing, in
+	// force since 1 Dec 2026): 50 GB of logs taken in per billing month and
+	// 10 GB-months of storage are included, shared by the whole account;
+	// past that, $0.25 per GB taken in and $0.10 per GB-month stored. To
+	// keep fewer lines, add "head_sampling_rate" (0 to 1).
+	"observability": {
+		"enabled": true,
+		"redact_query_string": true
+	},
+	// The robot check's secret (Cloudflare Turnstile; Stage 8 B, E5;
+	// src/lib/turnstile.ts). The owner sets it once on the live worker with
+	// `npx wrangler secret put TURNSTILE_SECRET_KEY`; it is never in a file
+	// and never in the built worker (scripts/check-bundle-env.ts). Naming it
+	// here does two things: a deploy stops with a plain message while it is
+	// not set, and `wrangler dev` (`npm run preview`) passes it in from the
+	// shell. With this list present, `wrangler dev` hands the worker only the
+	// names under "vars" and here, no longer every line of `.env.local`
+	// (those values already reach the worker through the build's
+	// next-env.mjs).
+	"secrets": { "required": ["TURNSTILE_SECRET_KEY"] },
+	"vars": {
+		// The public origin. Auth redirect links are built from it, so this is
+		// the address readers' password-reset mail points at. It changes on the
+		// same day as the routes above, not later.
+		"NEXT_PUBLIC_SITE_URL": "https://openbarprep.com"
+	}
+}

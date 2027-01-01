@@ -1,0 +1,171 @@
+/* Progress: the readiness number as the page's heading, the five counts, the
+   twelve subjects, and the four conditions.
+
+   The grammar is the practice hub's and the results screen's, deliberately —
+   mono labels, hairline rows, blocks under `.subj-h` headings — because a
+   reader who has used either already knows how to read this one. What it does
+   not borrow is `.prac-row` itself: these rows carry three cells, not six, and
+   two stylesheets sharing one grid is how a column ends up sized for a screen
+   it is not on.
+
+   The readiness block, the number and the twenty segments are Today's
+   (`.rdy`, `.segbar` in today.css) — the same component, so the same rules.
+   All this file does to them is give the block room to be a heading. */
+
+.prgwrap { max-width: var(--page); }
+
+/* The block is the top of the page here, not a card in a column, so it drops
+   Today's 2px top rule: there the rule opens the left column, here it would
+   sit under the page's own label and read as an underline for it. The
+   `PROGRESS` label above is the opening; the block is the heading. Its WIDTH
+   is set once, in today.css, off `--page` less the rail — the same meter for
+   the same number on both screens — so nothing about it is set here. */
+.prgwrap .rdy {
+  border-top: 0;
+  padding-top: 0;
+  margin: 18px 0 12px;
+}
+
+/* The streak and the recent accuracy: the two facts that are about how it is
+   going rather than how much is done, so they sit with the number and not in
+   the list of counts. */
+.prg-sub {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600);
+  margin: 0 0 44px;
+  font-variant-numeric: tabular-nums;
+}
+
+.prg-blk { margin-bottom: 44px; }
+
+/* ── the five counts ───────────────────────────────────────────────────── */
+
+/* Title, facts, and the word that says what a click does. The facts cell is
+   fixed so the five of them line up down the block; on a phone the row folds
+   to a title with its facts under it, the way a practice row does. */
+.prg-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px 76px;
+  gap: 16px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--g150);
+  padding: 14px 0;
+  transition: background .12s ease;
+}
+.prg-row:hover { background: var(--g50); }
+.prg-title {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -.018em;
+  line-height: 1.25;
+}
+.prg-facts { font-variant-numeric: tabular-nums; color: var(--g900); }
+.prg-act { text-align: right; white-space: nowrap; }
+.prg-row:hover .prac-go { color: var(--ink); }
+.prg-row:hover .prac-go-arw,
+.prg-row:focus-visible .prac-go-arw { opacity: 1; }
+
+/* ── by subject ────────────────────────────────────────────────────────── */
+
+/* The results screen's twelve-row table with one column added: a bar, so the
+   twelve numbers can be compared by looking rather than by reading. */
+.prg-srow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px 132px 64px;
+  gap: 16px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--g150);
+  padding: 12px 0;
+}
+.prg-subj {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -.015em;
+}
+/* Grey, every one of them. Twelve amber bars down a page would be twelve
+   alarms; the one thing worth pointing at is the weakest number beside them. */
+.prg-bar {
+  display: block;
+  height: 4px;
+  background: var(--g150);
+  overflow: hidden;
+  /* Baseline-aligned with the text beside it rather than hanging off the
+     cap height, which is where a 4px block otherwise lands. */
+  transform: translateY(-3px);
+}
+.prg-bar-fill { display: block; height: 100%; background: var(--g400); }
+.prg-pct { text-align: right; color: var(--g900); font-variant-numeric: tabular-nums; }
+/* "not yet" is a fact about a subject, not a placeholder: at `--g400` it was
+   2.5:1. The percentages beside it are `--g900`, so `--g600` is still plainly
+   the quieter of the two. */
+.prg-pct i { color: var(--g600); font-style: normal; }
+/* The one number on the block that is a state and not a fact: the subject the
+   answers say is furthest behind. 12px is text, so the deep amber. */
+.prg-pct-weak { color: var(--sig-deep); font-weight: 600; }
+
+/* ── ready when ────────────────────────────────────────────────────────── */
+
+.prg-cond {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) 232px;
+  gap: 16px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--g150);
+  padding: 12px 0;
+}
+/* Both marks sit at `--g600` (5.74:1). The outstanding dot was `--g300`,
+   which is 1.56:1 on paper: a glyph nobody could see, in the column whose
+   whole job is to say which of the four lines is still owed. The difference
+   between the two states is carried by the glyph (a dot against a tick) and
+   by the name beside it, not by a grey too faint to read. Still not ink:
+   an ink tick would have made the finished rows the darkest thing here. */
+.prg-cond-mark {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--g600);
+}
+.prg-cond-name {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -.015em;
+  /* The conditions still outstanding are the four lines on this page a reader
+     has come for. `--g400` printed them at 2.5:1 — fainter than the ones
+     already done, which is the wrong way round and below the bar besides. */
+  color: var(--g600);
+}
+.prg-cond-done .prg-cond-name { color: var(--g900); }
+.prg-cond-state { text-align: right; }
+/* What is still owed is the sentence on this block worth reading, so it is
+   the one in ink; a condition already met says "done" and goes quiet. */
+.prg-cond .prg-cond-state { color: var(--g900); }
+/* `--g600` (5.74:1), not `--g500` (3.95:1): "done" is a word a reader reads,
+   and 3.95:1 is under the bar for text at any size below 18.66px. */
+.prg-cond-done .prg-cond-state { color: var(--g600); }
+
+@media (max-width: 780px) {
+  .prg-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 14px;
+  }
+  .prg-title { flex: 1 1 200px; min-width: 0; }
+  .prg-facts { flex: 1 0 100%; order: 3; }
+  .prg-act { margin-left: auto; flex: 0 0 auto; }
+  .prac-go-arw { display: none; }
+
+  /* The subject's bar takes its own line under the name and the band, where
+     it has the width to be read. */
+  .prg-srow { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 14px; }
+  .prg-srow .prac-m:first-of-type { grid-column: 1; }
+  .prg-pct { grid-column: 2; grid-row: 1; }
+  .prg-bar { grid-column: 1 / -1; transform: none; margin-top: 6px; }
+
+  .prg-cond { grid-template-columns: 24px minmax(0, 1fr); gap: 4px 12px; }
+  .prg-cond-state { grid-column: 2; text-align: left; }
+}

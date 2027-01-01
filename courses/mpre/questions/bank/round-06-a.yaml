@@ -1,0 +1,1217 @@
+questions:
+- id: bank-0267
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.2"
+  primary_rule: "3.3(a)(2)"
+  rules:
+  - "3.3(a)(2)"
+  - "3.3(c)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Three lot owners sued to void a $1,400 special assessment that a homeowners association levied
+    on each lot to rebuild a seawall. Attorney represents the association in the trial court of the
+    state whose law governs. Six weeks before argument, Attorney read a ruling handed down by that
+    state's highest court: an assessment of this kind is valid only after a two-thirds vote of the
+    owners, a vote the board skipped. Attorney has a genuine distinction ready: the seawall in that
+    case protected a public beach, while this one shelters private lots. The brief filed by counsel
+    for the three owners rests on four intermediate appellate decisions and stops there. Attorney
+    plans to argue that the assessment stands and to hold the distinction in reserve for oral argument.
+    Must Attorney cite the highest court decision in the brief?
+  options:
+    A: >-
+      Yes, because a lawyer must disclose controlling authority directly adverse to the client that
+      the opposition has left uncited.
+    B: >-
+      Yes, because a lawyer must disclose every decision of that state's highest court that bears
+      in any way on the dispute.
+    C: "No, because a decision from a different state is not controlling here."
+    D: "No, because Attorney can distinguish the seawall decision from this dispute."
+  answer: A
+  why_right: >-
+    A lawyer must disclose to the tribunal legal authority in the controlling jurisdiction known
+    to be directly adverse to the client's position when opposing counsel has left it undisclosed.
+    Rule 3.3(a)(2). What matters is that the authority comes from the jurisdiction whose law governs,
+    not the level of court that issued it, and the ability to distinguish the case never excuses
+    disclosure: disclose first, distinguish afterward. The two-thirds holding comes from the highest
+    court of the very state whose law governs this assessment, it runs squarely against the association's
+    position, and the owners' brief rests on other cases entirely. Attorney must cite it, and may
+    then argue the public beach distinction. (Chapter 13, section 13.2.2)
+  why_wrong:
+    B: >-
+      Sweeping in every decision of the state's highest court demands far more than the rule does.
+      The obligation reaches authority in the controlling jurisdiction that is directly adverse to
+      the client's position and left uncited by opposing counsel; a helpful decision, or one that
+      merely grazes the subject, stays out of the brief. Breadth is the flaw here rather than direction.
+      The two-thirds holding goes in because it runs against the association.
+    C: >-
+      Out-of-state authority in a state-law matter does escape the duty, and that limit is real.
+      It answers a different case. This decision issued from the highest court of the same state
+      whose law governs the assessment, which places it inside the controlling jurisdiction and inside
+      the duty.
+    D: >-
+      Distinguishing the case is the argument Attorney gets to make second. The duty to disclose
+      applies even where the lawyer can reasonably distinguish the adverse decision, because the
+      tribunal rather than the advocate weighs how far a distinction carries. Attorney keeps the
+      distinction and loses the silence.
+- id: bank-0268
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.2.1"
+  primary_rule: "3.5(b)"
+  rules:
+  - "3.5(b)"
+  - "3.3(d)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    In a suit over a damaged pipe organ, a motion to compel production of appraisal records was pending.
+    Attorney emailed opposing counsel to ask whether a call to chambers would be acceptable, and
+    opposing counsel wrote back, "Go ahead and call the judge; that is fine with me." Attorney then
+    telephoned the judge and spent twenty minutes explaining why the records mattered to the defense.
+    He raised only arguments he was prepared to make in open court, and the judge listened and thanked
+    him. Local rules and the court's standing orders are silent about calls of this kind. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because every pending motion must be decided on written submissions."
+    B: "Yes, because only law or a court order authorizes ex parte contact."
+    C: "Yes, unless opposing counsel agreed to the telephone call before Attorney placed it."
+    D: "No, because a letter copied to opposing counsel is not ex parte."
+  answer: B
+  why_right: >-
+    During a proceeding a lawyer may not communicate ex parte with a judge unless authorized to do
+    so by law or court order. Rule 3.5(b). A contact is ex parte when it reaches the judge without
+    notice to the other parties, leaving them no chance to be heard on it, and the adversary's consent
+    is not authorization; only law or a court order supplies that. An unannounced telephone call
+    about the merits of a pending motion is the paradigm case. Attorney had a permission from opposing
+    counsel and nothing from the rules or the court, so his telephone call to chambers was improper.
+    (Chapter 14, section 14.2.1)
+  why_wrong:
+    A: >-
+      Motions are argued orally every day, and courts routinely hear from both sides on the record.
+      This proposition invents a universal paper-only rule that no jurisdiction imposes. What made
+      the telephone call improper was that one side alone reached the judge, not that speech reached
+      the judge at all.
+    C: >-
+      Consent from the other side feels like the thing that cures a one-sided contact, and it is
+      the trap. Rule 3.5(b) authorizes ex parte communication only where law or a court order allows
+      it. Opposing counsel's blessing has no power to supply that authorization.
+    D: >-
+      A written communication to a judge does escape the ex parte category when opposing counsel
+      receives a contemporaneous copy, and lawyers write to chambers on that footing every week.
+      Attorney wrote nothing. He telephoned the judge about a pending motion with the other side
+      absent, and an oral communication about the merits requires prior notice.
+- id: bank-0269
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney represents a caterer in a civil suit over a spoiled wedding banquet. A line cook has
+    described the walk-in cooler temperature in a way that clashes with three delivery logs and with
+    what he told a health inspector. Attorney has settled into a firm belief that the account is
+    invented, and proof of that is beyond him. Must Attorney call the cook to the stand?
+  options:
+    A: "Yes, because only knowledge permits refusal."
+    B: "Yes, because a criminal defendant may testify despite counsel's doubts."
+    C: "No, if it is reasonable for Attorney to think the story fabricated."
+    D: "No, because a civil litigant has no right to present testimony through counsel."
+  answer: C
+  why_right: >-
+    A lawyer may refuse to offer evidence, other than the testimony of a defendant in a criminal
+    matter, that the lawyer reasonably believes is false. Rule 3.3(a)(3). Refusal on reasonable belief
+    is permissive: knowledge compels a lawyer to withhold evidence, while a well-founded belief short
+    of knowledge merely opens the door. Attorney's belief rests on three delivery logs and the cook's
+    own account to an inspector, and this is a civil suit, so the criminal defendant's protected
+    right to take the stand is out of the picture. Where that belief is reasonable, the cook may
+    be left off the witness list. (Chapter 13, section 13.2.3)
+  why_wrong:
+    A: >-
+      Knowledge is the trigger for the mandatory side of the rule, and this answer borrows it for
+      the permissive side. A lawyer who merely believes evidence is false may still refuse to offer
+      it. Demanding actual knowledge before a lawyer may leave a witness out states half the rule
+      and calls it the whole.
+    B: >-
+      Criminal defendants must indeed be allowed to testify even where counsel believes the account
+      false, and that carve-out sits in the rule itself. A caterer defending a civil claim is not
+      a criminal defendant, and the cook is a witness rather than a party, so the exception has no
+      work to do.
+    D: >-
+      Civil litigants present testimony through counsel constantly, and no rule strips them of that.
+      The proposition is false as stated. What lets Attorney hold this witness back is a reasonable
+      belief in the falsity of the account, a permission granted to the lawyer rather than a disability
+      imposed on the client.
+- id: bank-0270
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  primary_rule: "3.3(c)"
+  rules:
+  - "3.3(c)"
+  - "3.3(a)(3)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney tried a civil fraud case for a mushroom farm that lost a supply contract, and the jury
+    returned a $310,000 verdict for the farm. Two witnesses carried the farm's case: its bookkeeper,
+    who described the contract meetings, and an agronomist who valued the lost crop. The appeal is
+    fully briefed and awaiting argument. Last week the bookkeeper telephoned Attorney and said, "The
+    meeting in the second week of March never happened. I made it up because I thought it would help."
+    That meeting was the centerpiece of the farm's damages case. Attorney relayed the call to the
+    farm's owner and told him the account has to be corrected. The owner answered that the verdict
+    is in, the trial is over, and the appeal concerns the damages calculation alone. Must Attorney
+    take any further step?
+  options:
+    A: >-
+      Yes, because a lawyer must withdraw whenever a client declines the lawyer's advice on a material
+      point.
+    B: >-
+      Yes, because the duty of candor runs until the proceeding concludes and survives the client's
+      refusal.
+    C: "No, because the obligation ends when the judgment is affirmed on appeal."
+    D: >-
+      No, because a lawyer who has urged the client to correct false evidence has taken the reasonable
+      remedial measure the situation called for.
+  answer: B
+  why_right: >-
+    The duties of candor continue to the conclusion of the proceeding and apply even where
+    compliance requires disclosing information otherwise protected by Rule 1.6. Rule 3.3(c). A
+    proceeding concludes when a final judgment has been affirmed on appeal or the time for review
+    has passed, so an appeal awaiting argument is a live proceeding. Client refusal at step one
+    moves the analysis forward rather than ending it: Attorney must next consider withdrawal, and
+    since withdrawing would leave the fabricated meeting standing in the record, he must disclose to
+    the appellate tribunal. Attorney has more to do. (Chapter 13, section 13.2.3)
+  why_wrong:
+    A: >-
+      Withdrawal comes up here only as something to consider, because false material evidence is in
+      the record, not because the client turned down advice. No rule makes a lawyer quit every time
+      a client rejects a recommendation on a material question; disagreement of that kind is
+      ordinary and is handled by counseling.
+    C: >-
+      Affirmance on appeal is one of the two events that end the obligation, and that is accurately
+      stated. This appeal has been briefed and not yet argued, so no judgment has been affirmed and
+      no review period has run. The duty is at its most live precisely now.
+    D: >-
+      Counseling the client is step one of an ordered protocol, and the protocol does not stop where
+      the client stops. When persuasion fails, the lawyer considers withdrawal, and where that is
+      not permitted or would leave the false evidence in place, disclosure to the tribunal follows.
+      Attorney closed the file at the first step.
+- id: bank-0271
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.1.3"
+  primary_rule: "3.4(e)"
+  rules:
+  - "3.4(e)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Plaintiff was hurt when a grandstand collapsed at a county fair, and the trial came down to whether
+    a bolt inspection had happened. Attorney, who represents Plaintiff, called the fairground's former
+    maintenance lead, who testified that the inspection was skipped. In closing, Attorney said, "I
+    have known this witness for eleven years. I know he is telling you the truth, and I know the
+    defendant is at fault." Attorney sincerely believed both sentences when he spoke them. The trial
+    judge stayed silent, and defense counsel let the argument pass. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not state a personal opinion about a witness's credibility."
+    B: "Yes, because a lawyer may not argue what the evidence shows."
+    C: "Yes, unless Attorney sincerely believed what he told the jury."
+    D: "No, because a lawyer may allude at trial to any matter admissible evidence will support."
+  answer: A
+  why_right: >-
+    At trial a lawyer shall not assert personal knowledge of facts in issue except when testifying,
+    or state a personal opinion as to the justness of a cause, the credibility of a witness, the
+    culpability of a civil litigant or the guilt or innocence of an accused. Rule 3.4(e). The prohibition
+    falls on the act of putting the advocate's own belief into the scales, so sincerity is beside
+    the point. Attorney vouched twice in one breath: for the maintenance lead's truthfulness and
+    for the defendant's fault. 'The evidence shows' would have been argument; 'I know' is the violation.
+    (Chapter 14, section 14.1.3)
+  why_wrong:
+    B: >-
+      Arguing the evidence is the advocate's whole function, and nothing bars it. This proposition
+      inverts the rule. What Rule 3.4(e) forbids is the personal opinion laid alongside the evidence,
+      so Attorney could have said the testimony was unshaken and stayed well inside the line.
+    C: >-
+      Belief is what the answer treats as a defense, and it is the reason the violation is easy to
+      miss. A lawyer who genuinely believed the words has still inserted a personal opinion about
+      a witness's credibility and a civil litigant's culpability. Honest vouching is vouching.
+    D: >-
+      Alluding to matters that admissible evidence will support is permitted, and the inspection
+      testimony was certainly fair game. That permission covers the subject matter of argument, not
+      the advocate's own endorsement of it. The offending words were 'I know', which no quantity
+      of admissible evidence licenses.
+- id: bank-0272
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  primary_rule: "3.3(a)(1)"
+  rules:
+  - "3.3(a)(1)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    At a hearing on fees in a guardianship matter, the judge remarked that the ward's estate had
+    been valued at $480,000 in the inventory. That figure appears nowhere in the record; the judge
+    had picked it up from a newspaper story about an unrelated family. Attorney, who represents the
+    guardian, let the remark pass and moved on to the hourly rates. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because a lawyer may not contradict a judge in open court."
+    B: "Yes, unless the mistaken valuation can be traced to Attorney or to his client."
+    C: "No, because judges' errors must be corrected."
+    D: "No, because a material falsehood already before the tribunal must be set right by counsel."
+  answer: B
+  why_right: >-
+    A lawyer shall not knowingly make a false statement of fact to a tribunal or fail to correct
+    a false statement of material fact previously made to the tribunal by the lawyer. Rule 3.3(a)(1).
+    The correction duty is keyed to the lawyer's own statement, and a judge's mistaken factual premise
+    requires correction only where the lawyer or the client caused the mistake. The number reached
+    the bench through a newspaper story about a different family, with neither Attorney nor his client
+    in the chain. On those facts silence is permitted, and the condition stated in this choice is
+    exactly what would flip the answer. (Chapter 13, section 13.2.1)
+  why_wrong:
+    A: >-
+      Contradicting the bench is permitted, and a lawyer who has misled a court is required to do
+      it out loud. Put as a prohibition the proposition is false, and it would make the correction
+      duty impossible to perform. Silence is proper here for a different reason: the mistaken figure
+      traveled from a newspaper story to the judge without passing through Attorney or his client.
+    C: >-
+      Judges misstate things, and lawyers are not their proofreaders. A duty to correct every material
+      error a court utters aloud appears in no rule and would be unworkable in practice. The duty
+      attaches to falsehoods the lawyer or the client is responsible for putting in front of the
+      tribunal.
+    D: >-
+      Correcting a false statement of material fact previously made to the tribunal is a genuine
+      and frequently tested duty, and it applies even where the original statement was made in good
+      faith. It is aimed at the lawyer's own statements. Attorney made none; the $480,000 figure
+      came from the bench.
+- id: bank-0273
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.4"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Plaintiff, a church, sued a moving company after a ninety-year-old pipe organ came back from
+    storage with a cracked wind chest, and Attorney defends the company. The company runs six trucks
+    out of a yard beside the rail line, and its insurer sent an adjuster who photographed the crate
+    and closed her file within a fortnight. The church's music director has already testified about
+    the rehearsal calendar the damage upset. Attorney intends to call the company's dispatcher, who
+    will say that the truck's air-ride suspension was serviced two weeks before the move, a date
+    the service invoice confirms, and that the church's own volunteers built the crate. In the yard
+    last month the dispatcher gave Attorney a different account of the crate: "I built it myself
+    with two day workers. The volunteers carried boxes." At trial Attorney took the dispatcher through
+    the suspension service and then asked who had built the crate. The dispatcher answered that the
+    volunteers had. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because a lawyer may not call a witness whose account of events he knows to be false in
+      part.
+    B: >-
+      Yes, because a lawyer may not elicit testimony from a witness that the lawyer knows to be false.
+    C: "No, because a lawyer may call a witness whose testimony will be false only in part."
+    D: "No, because the dispatcher gave that answer, not Attorney himself."
+  answer: B
+  why_right: >-
+    Evidence the lawyer knows to be false may not be offered. Rule 3.3(a)(3). Where only part of
+    a witness's testimony will be false, the lawyer may call the witness and must simply refrain
+    from drawing out the false portion; Comments [6] and [7] lay that discipline on every lawyer,
+    in civil matters and criminal ones alike. The dispatcher had two things to say, one of them true
+    and confirmed by the service invoice. Attorney could have taken the suspension evidence and stopped
+    there. He put the crate question instead and drew an answer he knew to be untrue, which is offering
+    false evidence. (Chapter 13, section 13.2.4)
+  why_wrong:
+    A: >-
+      Calling this witness was never the trouble. The suspension evidence was true, documented and
+      Attorney's to use, and a partly false account does not put a whole witness off limits; a rule
+      of that width would cost clients every honest word such a witness has to give. The line runs
+      between calling the dispatcher and asking him who built the crate.
+    C: >-
+      Permission to call a witness whose testimony will be false in part is genuine and is stated
+      plainly. It arrives with the condition that decides this case: the false portion must be left
+      unelicited. Attorney had the benefit of the permission until the moment he asked about the
+      crate.
+    D: >-
+      Advocates offer evidence through the mouths of witnesses, so a prohibition reaching only the
+      lawyer's own words would reach almost nothing at trial. What Rule 3.3(a)(3) forbids is offering
+      the evidence, and a question framed to draw out a known falsehood is how an advocate offers
+      it. The answer was Attorney's doing.
+- id: bank-0274
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.5"
+  primary_rule: "3.3(d)"
+  rules:
+  - "3.3(d)"
+  - "3.3(a)(1)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney applied ex parte on behalf of a dairy cooperative for an order impounding a refrigerated
+    trailer that holds $58,000 of the cooperative's cheese. He filed the papers and is to appear
+    alone before the judge at 7 a.m. The papers set out the cooperative's supply contract, the delivery
+    schedule, the storage temperature the cheese requires, and photographs of the trailer taken at
+    a truck stop. Attorney knows three further things. The trailer's owner holds a warehouse lien
+    recorded two years ago, which would narrow any order the judge could issue. A small claims court
+    turned down a similar impoundment last spring on a different theory. And the cheese has nine
+    days of shelf life left. Is it proper for Attorney to present the application as drafted?
+  options:
+    A: "Yes, because the lien is a matter of public record the judge is free to look up."
+    B: "Yes, unless a statement in the papers is knowingly false."
+    C: "No, because everything known about the other side's finances must be volunteered."
+    D: >-
+      No, because in an ex parte proceeding a lawyer must disclose the material facts that cut against
+      the client.
+  answer: D
+  why_right: >-
+    In an ex parte proceeding a lawyer shall inform the tribunal of all material facts known to the
+    lawyer that will enable the tribunal to make an informed decision, whether or not the facts are
+    adverse. Rule 3.3(d). The duty is affirmative: with no opponent in the room, volunteering the
+    harmful facts is the lawyer's job, not merely refraining from lying about them. A recorded warehouse
+    lien that would narrow the very order sought is material by any measure. The application as drafted
+    leaves it out, so Attorney must put the lien in front of the judge. (Chapter 13, section 13.2.5)
+  why_wrong:
+    A: >-
+      Public availability is a comforting thought and does no work here. A judge hearing an emergency
+      application at 7 a.m. searches no registries, which is the whole reason the rule places the
+      burden on the only lawyer present. Accessibility somewhere else has never substituted for disclosure.
+    B: >-
+      The bar on knowingly false statements of fact to a tribunal is real, and Attorney has told
+      the judge nothing untrue. That is the point: Rule 3.3(d) demands more than accuracy in an ex
+      parte proceeding. Silence about a material adverse fact breaches it even where every word filed
+      is true.
+    C: >-
+      Financial affairs at large sit outside this duty, which runs to facts material to the decision
+      the tribunal is about to make. Stated that broadly the proposition is false and would turn
+      an emergency application into an audit. The lien qualifies because it shapes the order, not
+      because it concerns money.
+- id: bank-0275
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.1.4"
+  primary_rule: "3.4(f)"
+  rules:
+  - "3.4(f)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    The owner of a new koi pond sued the installer after the liner split and the fish died. Attorney
+    represents the installer, who works alone out of a pickup truck. The homeowner's lawyer has begun
+    telephoning people who were around during the two days of digging, and one of them is a school-bus
+    driver who has lived next door to the installer for twenty years. She watched most of the work
+    from her own yard and carried out iced tea on the second afternoon. Whatever the jury makes of
+    the liner, her own affairs stand where they are. Attorney would like to telephone her and ask
+    her to turn the interview down. May Attorney ask the neighbor to decline the interview?
+  options:
+    A: "Yes, because staying quiet would cost the neighbor nothing."
+    B: "Yes, because a witness is free to decline an interview with the other side's lawyer."
+    C: "No, because the neighbor is not a relative, employee or agent of the client."
+    D: "No, because a lawyer may not ask a witness to stay silent."
+  answer: C
+  why_right: >-
+    A lawyer shall not request a person other than a client to refrain from voluntarily giving relevant
+    information to another party unless the person is a relative, employee or other agent of a client
+    and the lawyer reasonably believes that person's interests will not be adversely affected. Rule
+    3.4(f). Both conditions must hold, and the first of them is a closed list of relationships. The
+    woman next door drives a school bus, watched from her own yard, and stands outside the installer's
+    family and his payroll alike. Twenty years of friendship is not one of the three listed ties,
+    so the request is closed to Attorney. (Chapter 14, section 14.1.4)
+  why_wrong:
+    A: >-
+      Freedom from harm to her own position is the rule's second condition, and Attorney has read
+      that half correctly. Second conditions are reached only once the first is satisfied. Because
+      the neighbor holds none of the three relationships the rule lists, the state of her interests
+      never comes up for weighing.
+    B: >-
+      A witness may indeed refuse to speak with either side, and nothing obliges this one to sit
+      for an interview. What she is free to decide on her own is a separate subject from what a lawyer
+      may ask her to do. Rule 3.4(f) polices the request, and this request has nowhere to land.
+    D: >-
+      Requests of just this kind are permitted where the person is a client's relative, employee
+      or agent and silence would cost that person nothing, so a flat prohibition misstates the rule.
+      What sinks Attorney is the neighbor's standing rather than the asking itself. A cousin on the
+      installer's payroll could be asked.
+- id: bank-0289
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  primary_rule: "3.3(c)"
+  rules:
+  - "3.3(c)"
+  - "3.3(a)(3)"
+  - "1.6(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Attorney represents a wind-farm developer in a binding arbitration over a turbine-blade supply
+    contract, and the panel has heard four days of evidence. The developer's project engineer testified
+    that a batch of blades passed a resonance test in June. After the hearing, the engineer told
+    Attorney that the test was run in August and failed. Attorney urged the developer to correct
+    the testimony. The chief executive answered, "It all came from us in confidence, and you will
+    keep it that way." Attorney moved to withdraw, and the panel denied the motion. The award is
+    still to come. Which of the following must Attorney now do?
+  options:
+    A: "Wait for the award and then move to vacate it."
+    B: "Keep the engineer's account in confidence and stop relying on the resonance evidence."
+    C: "Ask the developer for permission to inform the panel and abide by the answer."
+    D: "Disclose the falsity to the arbitration panel."
+  answer: D
+  why_right: >-
+    Arbitrators in a binding arbitration are a tribunal, so the duties of candor apply to this
+    panel. Where a client has offered material evidence and the lawyer comes to know of its falsity,
+    the lawyer must urge the client to correct it and, if the client refuses and withdrawal is not
+    permitted or would not undo the false evidence, disclose to the tribunal. Rule 3.3(a)(3). Rule
+    3.3(c) carries that duty past confidentiality and keeps it alive until the proceeding concludes.
+    Both conditions are met: the developer refused and the panel denied withdrawal. With the award
+    outstanding and the false test date in the record, step three is now mandatory. (Chapter 13,
+    section 13.2.3)
+  why_wrong:
+    A: >-
+      Moving to vacate an award later attacks the outcome instead of correcting the record, and it
+      leaves the panel deciding on evidence Attorney knows to be false. The duty runs until the proceeding
+      concludes, and this one has not. Waiting converts a live obligation into a lost one.
+    B: >-
+      Withholding further reliance on the resonance evidence leaves the engineer's sworn June date
+      standing in front of the panel, which is the harm the protocol exists to repair. Going quiet
+      is not a remedial measure. Once withdrawal has been denied, only disclosure removes the falsehood
+      from the panel's view.
+    C: >-
+      Permission from the client is what step one sought and failed to obtain, and the chief executive's
+      answer was an instruction to stay silent. Making step three contingent on the client's agreement
+      would let the developer hold the panel's decision hostage to its own fraud, which the rule
+      refuses to allow.
+- id: bank-0276
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.2"
+  primary_rule: "3.3(a)(2)"
+  rules:
+  - "3.3(a)(2)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    In a suit over a contract to install stage rigging in a civic auditorium, the law of the state
+    where the suit was filed governs. Attorney represents the rigging contractor. Two weeks before
+    her brief was due, Attorney found a decision of a neighboring state's highest court that rejects
+    the reading of the warranty clause her argument depends on, and the papers filed by the auditorium's
+    counsel reach nothing like it. Attorney filed her brief and left the decision out of it. Was
+    Attorney's conduct proper?
+  options:
+    A: "Yes, because a brief need cite only the decisions it relies on."
+    B: "Yes, because adverse authority from another state may be left out in a state-law matter."
+    C: "No, because known authority directly adverse to the client must be disclosed."
+    D: "No, because a lawyer may not tell a judge something untrue about the governing law."
+  answer: B
+  why_right: >-
+    The disclosure duty reaches legal authority in the controlling jurisdiction known to be directly
+    adverse to the client's position and undisclosed by opposing counsel. Rule 3.3(a)(2). The controlling
+    jurisdiction is the one whose law governs the dispute, and adverse out-of-state cases in a state-law
+    matter fall outside the duty; what matters is the source of the authority rather than the rank
+    of the court. This contract dispute runs on the law of the forum state, and the troublesome decision
+    belongs to a neighboring state's courts. Attorney could argue her own state's law and leave that
+    case alone. (Chapter 13, section 13.2.2)
+  why_wrong:
+    A: >-
+      Selecting the cases an argument leans on is one thing; the disclosure duty sits on top of that
+      choice and would have forced this decision into the brief had it come from the forum state's
+      courts. As a general proposition it is false. Attorney is saved by geography, not by editorial
+      freedom.
+    C: >-
+      Directly adverse to the client and known to the lawyer are both satisfied by this decision.
+      What is missing is the requirement that the authority come from the controlling jurisdiction.
+      Dropping that element turns a bounded duty into a duty to brief the case law of every state.
+    D: >-
+      Knowingly false statements of law to a court are forbidden, and legal argument built on one
+      is dishonesty toward the tribunal. Attorney told the judge nothing untrue. She filed a brief
+      arguing the forum state's law and left a neighboring state's decision out of it, which is an
+      omission rather than a misstatement, and an omission the disclosure duty does not reach.
+- id: bank-0277
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  primary_rule: "3.3(a)(1)"
+  rules:
+  - "3.3(a)(1)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    At a hearing on a motion to lift a stay, Attorney told the court that a related arbitration had
+    ended in an award of $92,000 against his client, a figure the client's finance director had given
+    him that morning. Three weeks later the client's accountant sent Attorney the award itself, which
+    reads $192,000. The judge has taken the motion under advisement and has yet to rule. Attorney's
+    client would prefer the smaller number to stay where it sits. Is it proper for Attorney to let
+    the figure stand?
+  options:
+    A: "Yes, because what the rule forbids is a knowing falsehood."
+    B: "Yes, unless the court relies on the figure when it rules on the stay."
+    C: "No, because a lawyer must verify every figure a client supplies."
+    D: >-
+      No, because a lawyer must correct a false statement of material fact previously made to the
+      tribunal.
+  answer: D
+  why_right: >-
+    A lawyer shall not fail to correct a false statement of material fact previously made to the
+    tribunal by the lawyer. Rule 3.3(a)(1). The correction duty applies even where the original statement
+    was made in good faith, and reliance by the court is not a precondition; the duty arises when
+    the lawyer learns the truth. Attorney spoke honestly on the finance director's number, and the
+    award document has since put the real figure of $192,000 in his hands. That the motion is still
+    under advisement removes no obligation. He must correct the record at the next opportunity. (Chapter
+    13, section 13.2.1)
+  why_wrong:
+    A: >-
+      Knowingly false statements are the first half of this rule, and Attorney made none: the $92,000
+      figure was honest when he spoke it. The second half is what catches him. A statement innocent
+      at the time still has to be corrected once the lawyer learns it was wrong.
+    B: >-
+      Waiting for the court to act on the number has an appealing logic and states a condition the
+      rule never imposes. Neither reliance nor harm is a precondition to the correction duty. If
+      the judge rules on the smaller figure, the damage is done and the duty was breached three weeks
+      earlier.
+    C: >-
+      Repeating a client's figure without auditing it is ordinary practice and breaks no rule; a
+      lawyer may speak on the basis of what the client supplies. The obligation this answer invents
+      would stop most hearings dead. What Attorney owes is correction after the fact, not verification
+      before it.
+- id: bank-0278
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  - "3.3(c)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Plaintiff, a cyclist, sued the operator of a food truck after a collision in a shopping-center
+    lot. Attorney represents the operator. The truck is one of four the operator runs out of a commissary
+    kitchen. It carries a dashcam whose footage is overwritten every thirty days as a matter of routine,
+    which happened here months before suit was filed. The operator's insurer assigned an adjuster
+    who inspected the bumper, photographed the lot, and closed her file in April. The discovery has
+    been long. The cyclist's lawyer deposed the commissary manager, who described the propane inspection
+    schedule, the route the truck takes on weekends, and a food-safety class the operator's staff
+    attend each spring. Attorney defended that deposition and objected twice. Last month the operator
+    himself was deposed, and he testified that he had finished for the day and was driving the truck
+    home when the collision happened. Yesterday the operator's brother telephoned Attorney and read
+    out a message the operator had sent that afternoon: "I am three stops behind. Cutting through
+    the lot to make them up." Attorney checked the commissary's dispatch log, which puts the truck
+    on its route at the time, and he is now certain of the answer's falsity. Must Attorney take steps
+    to correct the record?
+  options:
+    A: "Yes, because the duty to correct false evidence reaches a client's deposition testimony."
+    B: "Yes, because a lawyer must check a client's answers against the company's records."
+    C: "No, unless the operator repeats the answer at trial."
+    D: "No, because a lawyer may refuse to offer testimony he reasonably believes to be false."
+  answer: A
+  why_right: >-
+    Where a lawyer's client has offered material evidence and the lawyer comes to know of its
+    falsity, the lawyer shall take reasonable remedial measures, including disclosure to the
+    tribunal if necessary. Rule 3.3(a)(3). The rule also applies when the lawyer represents a client
+    in an ancillary proceeding conducted under the tribunal's adjudicative authority, so a client
+    who testifies falsely at a deposition triggers the same protocol. Attorney's certainty rests on
+    the message and the dispatch log together, which is knowledge rather than suspicion. He must
+    urge the operator to correct the answer and, if the operator refuses and withdrawal is not
+    permitted or would not undo it, disclose. (Chapter 13, section 13.2.3)
+  why_wrong:
+    B: >-
+      Auditing a client's sworn answers against the company's paperwork is no part of an advocate's
+      job, and a lawyer may take testimony as the client gives it until something shows it to be
+      untrue. Stated as a standing duty of verification this is false. What binds Attorney arrived
+      afterward, in the message the brother read out and the dispatch log that matched it.
+    C: >-
+      Confining the protocol to the courtroom is the intuitive reading and the wrong one. Depositions
+      are ancillary proceedings conducted under the tribunal's adjudicative authority, and false
+      testimony a client gives in one carries the same remedial consequences as false testimony from
+      the stand.
+    D: >-
+      Permissive refusal on reasonable belief is a genuine option for evidence a lawyer has yet to
+      offer. This evidence is already offered, and Attorney is past belief into knowledge. Once false
+      testimony is in the record, what matters stops being whether to offer it and becomes how to
+      repair it.
+- id: bank-0279
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  primary_rule: "3.3(c)"
+  rules:
+  - "3.3(c)"
+  - "3.3(a)(3)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney defended a landscaping company sued over a damaged irrigation main. He called the company's
+    crew leader, who testified that the trench had been marked in orange paint. Judgment for the
+    company was affirmed on appeal fourteen months ago, and the review window has closed. Last week
+    the crew leader told Attorney that the paint went down after the break. Must Attorney report
+    the conversation to the court?
+  options:
+    A: "Yes, because false material evidence calls for remedial measures."
+    B: "Yes, because the duty ends only when the judgment is satisfied."
+    C: >-
+      No, because the proceeding ended when the appeal was resolved and the time to seek review lapsed.
+    D: "No, because the false testimony came from a witness rather than from the client."
+  answer: C
+  why_right: >-
+    The duties of candor continue to the conclusion of the proceeding. Rule 3.3(c). A proceeding
+    has concluded when a final judgment has been affirmed on appeal or the time for review has passed,
+    which sets a definite endpoint for the obligation to rectify false evidence. Judgment for the
+    landscaping company was affirmed more than a year ago and the review window has shut, so no live
+    proceeding remains in which the crew leader's account could be corrected. Falsity learned after
+    that point creates no disclosure obligation, and Attorney may keep the conversation to himself.
+    (Chapter 13, section 13.2.3)
+  why_wrong:
+    A: >-
+      Remedial measures on learning that material evidence is false are mandatory while a proceeding
+      is live, and that duty overrides confidentiality when it applies. Timing is what defeats it
+      here. The obligation expired with the appeal, well before the crew leader's account of the
+      painting.
+    B: >-
+      The duty of candor has a definite endpoint, and payment of the judgment is not it. A proceeding
+      has concluded when a final judgment has been affirmed on appeal or the time for review has
+      passed, and both of those happened here more than a year ago. An obligation running until a
+      judgment was satisfied could last for decades and would attach to a case in which nothing remains
+      to be decided.
+    D: >-
+      Who offered the false evidence makes no difference: the remedial duty reaches material evidence
+      offered by the lawyer, the client, or a witness the lawyer called. Drawing the line at the
+      client's own testimony states a limit the rule does not contain. What frees Attorney is the
+      close of the proceeding, not the identity of the person who spoke.
+- id: bank-0280
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  primary_rule: "3.3(a)(1)"
+  rules:
+  - "3.3(a)(1)"
+  - "3.3(a)(2)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney represents a homeowner in a boundary suit over a strip of land between two lots.
+
+
+    The strip is eleven feet wide and carries a gravel drive that both households have used for years.
+    The record holds a survey from the nineteen-seventies, an aerial photograph taken two decades
+    later, and a deed reference the county recorder has twice been asked to fix. Attorney's client
+    keeps a garden shed on the strip; the neighbor stacks firewood at the other end of it. A surveyor
+    hired five years ago produced a sketch that both sides now ignore.
+
+
+    At the hearing on cross-motions, the argument turned on the limitation period for a claim of
+    adverse possession. Attorney told the judge, 'The period in this state is seven years, and my
+    client has run it twice over.' The period in this state is fifteen years, which Attorney learned
+    when he read the statute the week before, and on a fifteen-year period his client's claim falls
+    short by two years. The neighbor's brief had quoted the fifteen-year statute. Attorney also has
+    a theory of acquiescence that he believes is strong and that stands free of the limitation
+    period.
+
+
+    Two days later the judge denied both motions on a ground that says nothing about the limitation
+    period, and set the case for trial in March. Is it proper for Attorney to say nothing further
+    about the period?
+  options:
+    A: "Yes, because the acquiescence theory carries the case without the limitation period."
+    B: "Yes, because a statement about the governing law is argument rather than evidence."
+    C: >-
+      No, because a lawyer must disclose controlling authority directly adverse to the client's position.
+    D: "No, because a knowingly false statement of law to a court is forbidden."
+  answer: D
+  why_right: >-
+    A lawyer shall not knowingly make a false statement of fact or law to a tribunal, and shall not
+    fail to correct a false statement of material fact or law previously made to the tribunal by
+    the lawyer. Rule 3.3(a)(1). Legal argument built on a knowingly false statement of law is dishonesty
+    toward the court. Attorney read the statute the week before the hearing and told the judge the
+    period was seven years when he knew it was fifteen. The statement was false when made and false
+    now, and it must be corrected. (Chapter 13, section 13.2.1)
+  why_wrong:
+    A: >-
+      A second route to victory is a comfort to the client and nothing to the tribunal. The rule
+      reaches the false statement itself, not the margin of the case; a court is entitled to the
+      right limitation period whichever theory eventually prevails.
+    B: >-
+      Argument is no license to misstate the law. Rule 3.3(a)(1) reaches statements of law as squarely
+      as statements of fact, and legal argument built on a knowingly false statement of law is dishonesty
+      toward the tribunal, so the proposition is false as stated. Attorney did not press a debatable
+      reading of the statute. He gave the judge a figure he had read the week before and knew to
+      be wrong.
+    C: >-
+      Disclosing controlling adverse authority the other side has left uncited is a real and
+      separate duty, and it ended here once the neighbor's brief quoted the statute. Attorney's
+      fault is another one: he misstated the governing period out loud. This is a false statement of
+      law, not a buried precedent.
+- id: bank-0281
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.2.1"
+  primary_rule: "3.5(d)"
+  rules:
+  - "3.5(d)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    A deposition in a suit over a failed vineyard irrigation system has run three days. Attorney,
+    defending the deponent, has objected to sixty of the last seventy questions in speeches several
+    sentences long, has instructed the witness to pause and count to five after every question, and
+    told opposing counsel, "I have all week for this. You do not." He walked out twice to take calls
+    in the middle of an answer. The deposition is being taken in a hotel conference room, with the
+    judge miles away. May Attorney continue the deposition in that fashion?
+  options:
+    A: "Yes, unless a judge was present to rule on the objections."
+    B: "Yes, because vigorous deposition advocacy is protected by the adversary system."
+    C: >-
+      No, because a lawyer who obstructs a deposition answers to the court's sanction power rather
+      than to the disciplinary authority.
+    D: "No, because the ban on conduct intended to disrupt a tribunal reaches a deposition."
+  answer: D
+  why_right: >-
+    A lawyer shall not engage in conduct intended to disrupt a tribunal. Rule 3.5(d). That duty applies
+    to any proceeding of a tribunal, a deposition included, so the absence of a judge from the room
+    changes nothing. Speaking objections to sixty of seventy questions, a manufactured pause after
+    each one, a promise to outlast opposing counsel and repeated walkouts mid-answer are calculated
+    to obstruct rather than to protect the record. Vigorous advocacy inside the rules is protected;
+    this is the conduct the rule was written to stop. (Chapter 14, section 14.2.1)
+  why_wrong:
+    A: >-
+      Geography is the whole appeal of this answer and none of its substance. The duty to refrain
+      from disruptive conduct extends to any proceeding of a tribunal, and a deposition is one. A
+      hotel conference room is as covered as a courtroom.
+    B: >-
+      Forceful examination and well-founded objections are protected, and defending a deposition
+      hard is part of the job. The protection stops at conduct calculated to obstruct the proceeding.
+      Counting to five after every question and leaving the room mid-answer serve delay, not the
+      record.
+    C: >-
+      Sanctions are certainly available, and this answer treats them as a substitute for discipline.
+      They are cumulative. A court's power to sanction obstruction has never displaced the disciplinary
+      consequences of conduct intended to disrupt a tribunal.
+- id: bank-0282
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.3.1"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney is appointed to defend Defendant on a charge of stripping copper wire from a vacant
+    mill. Defendant insists on taking the stand to say that he spent the evening at a birthday party.
+    Two guests have told Attorney's investigator that Defendant left before dark, and Attorney has
+    come to believe the alibi is invented. May Attorney refuse to call Defendant to the stand?
+  options:
+    A: "Yes, because refusal is permitted on a reasonable belief."
+    B: "Yes, if the alibi witnesses are credible."
+    C: >-
+      No, because a criminal defendant may testify unless the lawyer knows the testimony is false.
+    D: "No, because a lawyer must present the defense that the client has chosen."
+  answer: C
+  why_right: >-
+    A lawyer may refuse to offer evidence, other than the testimony of a defendant in a criminal
+    matter, that the lawyer reasonably believes is false. Rule 3.3(a)(3). The carve-out is the point:
+    because of the special protections given criminal defendants, a lawyer who believes but does
+    not know that the testimony will be false must honor the client's decision to testify. Two guests
+    who put Defendant elsewhere before dark build belief rather than knowledge. Defendant takes the
+    stand, and Attorney's options would change only if he came to know the alibi was false. (Chapter
+    7, section 7.3.1)
+  why_wrong:
+    A: >-
+      Permissive refusal on reasonable belief is stated in the rule, and it stops one word short
+      of this case. The permission expressly excludes the testimony of a defendant in a criminal
+      matter. Attorney's client is exactly the witness the exception protects.
+    B: >-
+      Credibility of the two guests would matter if reasonableness of belief were the test for a
+      criminal defendant's testimony, and it is not. However convincing the investigator's witnesses
+      are, belief remains belief. Only knowledge lets Attorney keep his client off the stand.
+    D: >-
+      A defense is not the client's to dictate in every particular. A lawyer may refuse to offer
+      evidence he reasonably believes to be false, and that permission would be hollow if the client's
+      preference settled the matter, so the proposition is false as stated. Defendant reaches the
+      stand on the narrow express exception for the testimony of a defendant in a criminal matter.
+- id: bank-0283
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.5"
+  primary_rule: "3.3(b)"
+  rules:
+  - "3.3(b)"
+  - "1.6(b)(1)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    A jury is hearing a suit brought by a beekeeper against a crop-dusting service over a collapsed
+    apiary. Attorney represents the beekeeper. During the lunch break on the third day, the beekeeper's
+    cousin, who has sat through every session as a spectator, told Attorney with some pride: "I know
+    one of the jurors from the bowling league. I offered him $500 to talk sense into the rest of
+    them, and he took the money." He held out his phone, where a payment app recorded $500 sent on
+    Tuesday evening and the juror's reply sat underneath it: "It is done. Not another word." The
+    cousin acted on his own and is a stranger to the representation. Must Attorney do anything about
+    the offer?
+  options:
+    A: "Yes, unless the beekeeper instructs Attorney to keep the conversation private."
+    B: "Yes, because the duty covers criminal conduct related to the proceeding by any person."
+    C: "No, because the cousin is a stranger to the representation."
+    D: "No, because a lawyer may reveal a client's confidence to prevent substantial bodily harm."
+  answer: B
+  why_right: >-
+    A lawyer who represents a client in an adjudicative proceeding and who knows that a person intends
+    to engage, is engaging or has engaged in criminal or fraudulent conduct related to the proceeding
+    shall take reasonable remedial measures, including disclosure to the tribunal if necessary. Rule
+    3.3(b). 'A person' is not limited to the client; a third party's approach to a juror triggers
+    the duty just as the client's would. Bribing a juror is squarely the conduct the rule names.
+    The payment record and the juror's reply carry Attorney past suspicion to knowledge, so he must
+    act rather than return from lunch and carry on. (Chapter 13, section 13.2.5)
+  why_wrong:
+    A: >-
+      Client instructions cannot switch this duty off, and Rule 3.3(c) carries the obligations of
+      candor past confidentiality where the two collide. Nothing in the rule conditions remedial
+      measures on the client's permission. A gate that looks like consent is the most inviting wrong
+      answer here.
+    C: >-
+      Distance from the case is exactly what this answer treats as decisive, and the rule forecloses
+      it. The duty is triggered by criminal or fraudulent conduct related to the proceeding by any
+      person, which is written to reach witnesses, relatives and volunteers as much as clients.
+    D: >-
+      Revealing a confidence to prevent reasonably certain death or substantial bodily harm is a
+      real permission and belongs to a different problem. Nobody is in physical danger here. The
+      rule that governs is the mandatory duty to protect the proceeding from a bribed juror.
+- id: bank-0284
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.2"
+  primary_rule: "3.3(a)(2)"
+  rules:
+  - "3.3(a)(2)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Under the law of the state where the city sits, a challenge to a city ordinance capping short-term
+    rental permits at three per block is before the trial court on cross-motions. Attorney represents
+    the permit holders. Her opening brief argued that the cap is preempted by a state licensing statute,
+    and it ran to twenty-eight pages with a table of the permits issued on each block. The city's
+    opposition brief cited, quoted and argued at length a decision of that state's highest court
+    holding that a similar cap survives preemption, and devoted four pages to why the decision controls.
+    The city also filed a declaration from its licensing officer. Her reply is due Monday. She intends
+    to argue that the decision rests on a different enabling statute, and to spend the reply on that
+    argument rather than on the decision itself. Must Attorney cite the decision in her reply brief?
+  options:
+    A: "Yes, because the duty attaches to each brief a lawyer files."
+    B: "Yes, because an adverse decision must be disclosed before it is distinguished."
+    C: "No, if the enabling statute in that decision differs from the one at issue here."
+    D: "No, because the disclosure duty falls away once opposing counsel discloses the authority."
+  answer: D
+  why_right: >-
+    The duty runs to controlling authority directly adverse to the client's position that has not
+    been disclosed by opposing counsel. Rule 3.3(a)(2). Non-disclosure by the other side is an element
+    of the duty, so where opposing counsel discloses the adverse authority the duty is eliminated.
+    The city's opposition cited, quoted and argued the high court decision across four pages, which
+    puts it in front of the judge as fully as Attorney could. She may spend her reply on the enabling-statute
+    distinction, and the underlying case remains squarely before the court. (Chapter 13, section
+    13.2.2)
+  why_wrong:
+    A: >-
+      Filing-by-filing repetition has a tidy sound and finds no support in the rule. What the rule
+      wants is that the tribunal learn of the controlling adverse authority, and once it has, from
+      either side, the obligation is spent. Nothing requires a lawyer to re-cite in reply what the
+      opposition briefed at length.
+    B: >-
+      Disclose first and distinguish second is exactly right when the adverse case is still hidden
+      from the court, and it is the classic trap for a lawyer who thinks a good distinction excuses
+      silence. Here the case is not hidden. The city put it in the record, leaving Attorney only
+      the distinguishing to do.
+    C: >-
+      A difference in the enabling statute is the argument Attorney wants to make, and it bears on
+      whether the decision controls rather than on whether it must be disclosed. Disclosure never
+      turns on the strength of the answer to a case. What frees her is the city's own citation of
+      it.
+- id: bank-0285
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.1.1"
+  primary_rule: "3.4(a)"
+  rules:
+  - "3.4(a)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A dental laboratory received a letter from a lawyer for an orthodontic practice threatening suit
+    over 300 defective aligners and demanding $240,000. Attorney, who advises the laboratory, read
+    the letter on a Tuesday. The laboratory's operations manager telephoned the next morning and
+    said, "The system purges the resin-batch logs every 90 days. The batch they are complaining about
+    ages out on Friday. Do you want me to hold it?" The laboratory has run that purge for six years
+    and has applied it evenly across every batch. Attorney is inclined to answer that the schedule
+    should run as usual, since the practice has yet to file suit and may well settle. May Attorney
+    give that instruction?
+  options:
+    A: "Yes, because routine destruction under a consistently applied retention policy is lawful."
+    B: "Yes, unless the orthodontic practice serves a preservation demand before Friday."
+    C: "No, because the duty to preserve arises once litigation is reasonably anticipated."
+    D: "No, because such advice is always improper."
+  answer: C
+  why_right: >-
+    A lawyer shall not unlawfully obstruct another party's access to evidence or unlawfully alter,
+    destroy or conceal a document or other material having potential evidentiary value, and shall
+    not counsel or assist another person to do so. Rule 3.4(a). Routine destruction under a lawful
+    retention policy is permissible until litigation is reasonably anticipated; after that point,
+    destroying relevant material is obstruction whatever the policy says and however evenly it has
+    been applied. A demand letter from opposing counsel threatening suit over the very batch in question
+    puts litigation in view. Attorney must tell the manager to hold the logs. (Chapter 14, section
+    14.1.1)
+  why_wrong:
+    A: >-
+      Consistent application of a retention policy is genuinely protective, and it protected this
+      laboratory until Tuesday. The hedge in the rule is the word unlawful, and the demand letter
+      is what makes the next purge unlawful. A policy cannot immunize destruction that begins after
+      litigation comes into view.
+    B: >-
+      A formal preservation demand would remove all doubt, and its absence removes none. The trigger
+      is reasonable anticipation of litigation, which a letter threatening suit over 300 aligners
+      supplies on its own. Building the answer around a demand that never arrives sets the line in
+      the wrong place.
+    D: >-
+      Advising a client on its lawful document-retention policy is ordinary and permitted work, and
+      lawyers do it constantly. This proposition forbids something no rule forbids. Attorney's problem
+      is the timing of this particular instruction, not the subject of it.
+- id: bank-0286
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.3.1"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  - "3.3(c)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Two months ago a member of a climbing gym tore a ligament falling from a bouldering wall, and
+    his suit against the gym is being tried to the bench. Attorney represents the gym, which occupies
+    a converted grain warehouse and runs a youth league on weekends. The member signed a waiver at
+    the front desk, and the judge has reserved decision on what the waiver covers. The gym's manager
+    testified this morning that the crash pads under that wall had been replaced in March, and added
+    that the holds on the wall are repainted every spring. During the recess Attorney telephoned
+    the supplier, who pulled the shipping records: the pads left the warehouse in September, months
+    after the fall. Attorney is now certain the testimony was false. He has said nothing to the manager
+    or to the gym's owner. He plans to tell the judge as soon as court resumes, taking the view that
+    candor comes first and the gym can find another lawyer. May Attorney take the matter to the judge
+    now?
+  options:
+    A: "Yes, because candor to the tribunal overrides the duty of confidentiality."
+    B: "Yes, if the gym can retain replacement counsel without delaying the trial."
+    C: "No, because the client must consent first."
+    D: "No, because disclosure comes only after the lawyer has urged the client to correct it."
+  answer: D
+  why_right: >-
+    On learning of false testimony the lawyer must first urge the client to rectify it. Disclosure
+    to the tribunal follows if the client refuses and withdrawal is not permitted or would not undo
+    the false evidence. Rule 3.3(a)(3). The three steps are ordered, and actual knowledge starts
+    them at step one rather than at step three. Attorney has the knowledge, from the supplier's
+    shipping date, and has yet to speak to the manager or to the owner. Going straight to the judge
+    skips that conversation and is premature, however sound his instinct about candor. (Chapter 7,
+    section 7.3.1)
+  why_wrong:
+    A: >-
+      Candor does override confidentiality, and Rule 3.3(c) says so in terms: the duties apply even
+      where compliance requires disclosing information otherwise protected. That settles whether
+      Attorney may ever speak, and says nothing about when. The sequence is what he has broken.
+    B: >-
+      Replacement counsel touches step two, and this answer moves it to the front of the line.
+      Withdrawal is considered after the client has been urged to correct the record, and a smooth
+      handover is no substitute for that conversation. The gym's ability to hire someone else is
+      beside the point today.
+    C: >-
+      Permission from the client is precisely what the protocol does not require, which is why step
+      three exists at all. A client who consented would correct the testimony at step one. Making
+      disclosure contingent on the client's agreement would let the client keep the lawyer silent,
+      and the rule refuses that outcome.
+- id: bank-0287
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  primary_rule: "3.3(a)(1)"
+  rules:
+  - "3.3(a)(1)"
+  - "3.3(d)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney told the court at a case-management conference that his client, a curling club, had
+    mailed its notice of claim on the 12th of the month, a date the club's secretary gave him from
+    memory. Three weeks later Attorney came across a postage meter tape in the file bearing the 22nd.
+    The tape is smudged at the second digit, the club runs two meters at different addresses, and
+    the secretary holds to the earlier date. Must Attorney tell the court that the mailing date may
+    be wrong?
+  options:
+    A: "Yes, because doubt triggers the correction duty."
+    B: "Yes, unless the club's secretary confirms the earlier date in writing."
+    C: "No, because material adverse facts must be disclosed ex parte."
+    D: "No, because the correction duty runs on knowledge rather than suspicion."
+  answer: D
+  why_right: >-
+    The duty to correct a false statement of material fact previously made to the tribunal is triggered
+    by knowledge. Rule 3.3(a)(1). Actual knowledge is what starts the clock; suspicion does not,
+    though knowledge can be inferred from the circumstances and a lawyer cannot ignore an obvious
+    falsehood. A smudged meter tape from a club running two meters, set against the secretary's account,
+    leaves Attorney with a real doubt and nothing more. Nothing here amounts to an obvious falsehood
+    he is shutting his eyes to, so no correction duty has arisen yet. (Chapter 13, section 13.2.1)
+  why_wrong:
+    A: >-
+      Doubt is the standard this answer adopts, and it is far below the one the rule sets. A lawyer
+      who had to correct every statement he came to wonder about would be back before the court weekly.
+      Knowledge is the trigger, and Attorney has a smudged tape and two competing meters.
+    B: >-
+      Written confirmation from the secretary would be prudent housekeeping and settles nothing about
+      the duty. The obligation to correct arises from what the lawyer knows, not from what the client's
+      staff will put in writing. This condition would let a signature substitute for the truth.
+    C: >-
+      Affirmative disclosure of material facts, adverse ones included, is required in an ex parte
+      proceeding, and there the standard really is what the lawyer knows rather than what the lawyer
+      says. A case-management conference with both sides present is not an ex parte proceeding, so
+      that heightened duty never engages.
+- id: bank-0288
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.2"
+  primary_rule: "3.3(a)(2)"
+  rules:
+  - "3.3(a)(2)"
+  - "3.3(c)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Two years ago the court of appeals of the state whose law governs held that a marina may charge
+    a slip-transfer fee only under a filed tariff. Attorney has never seen the decision, though his
+    firm's standard citation search would return it. His brief argues that the marina's fee is lawful.
+    Opposing counsel's brief reads the statute from its text alone. May Attorney file the brief as
+    it stands?
+  options:
+    A: "Yes, unless Attorney learns of the decision before he files."
+    B: >-
+      Yes, because the opposing brief's silence about the decision leaves Attorney free to read the
+      statute his own way.
+    C: >-
+      No, because a lawyer must search the controlling jurisdiction for adverse decisions before
+      filing a brief.
+    D: "No, because that court of appeals sits in the controlling jurisdiction."
+  answer: A
+  why_right: >-
+    A lawyer must disclose to the tribunal legal authority in the controlling jurisdiction known
+    to the lawyer to be directly adverse to the client's position and not disclosed by opposing counsel.
+    Rule 3.3(a)(2). The duty runs on what the lawyer knows, and Rule 3.3(c) then keeps it alive to
+    the conclusion of the proceeding, so a controlling case must be disclosed as soon as the lawyer
+    learns of it. Attorney has never seen the court of appeals decision, and a search his firm could
+    have run does not put the case in his hands. He may file the brief as it stands; should the decision
+    reach him first, the brief may not go in without it. (Chapter 13, section 13.2.2)
+  why_wrong:
+    B: >-
+      Silence from the other side is the condition that brings the duty into play, not the one that
+      lifts it: what must be disclosed is controlling adverse authority opposing counsel has left
+      uncited. Read the other way round, two lawyers could keep a governing case from the judge by
+      tacitly agreeing to ignore it. What answers this is Attorney's ignorance of the decision, not
+      the opponent's.
+    C: >-
+      No such standing obligation exists. The disclosure duty attaches to authority the lawyer knows
+      to be directly adverse, and a requirement to hunt for adverse cases before every filing would
+      be a different rule altogether. Attorney's research may be thin and the marina may lose the
+      motion once the decision surfaces, but candor to the tribunal is not what he has broken.
+    D: >-
+      The level of the court makes no difference: authority is controlling because it comes from
+      the jurisdiction whose law governs, so a decision of that state's court of appeals sits inside
+      the duty exactly as a decision of its highest court would. True as that is, it decides nothing
+      here. The duty reaches what the lawyer knows, and Attorney has not read the case.
+- id: bank-0290
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.2.2"
+  primary_rule: "3.5(c)"
+  rules:
+  - "3.5(c)"
+  - "3.5(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A jury returned a defense verdict in a suit over a botched taxidermy commission, and the judge
+    discharged the panel. Attorney, who represented the plaintiff, wants to learn how the jurors
+    read an expert's testimony about tanning solutions. Two jurors left their telephone numbers with
+    the clerk and said they would be glad to talk. A third told the bailiff on her way out that she
+    would rather be left alone. Post-verdict contact is left untouched by the local rules and by
+    the court's own orders. Attorney plans to telephone the two. Is it proper for Attorney to interview
+    the two jurors?
+  options:
+    A: "Yes, because the jurors offered to talk."
+    B: "Yes, because contact after discharge is permitted where none of the three bars applies."
+    C: "Yes, unless another member of the panel has asked not to be contacted."
+    D: "No, because the ban on contact survives the panel's discharge."
+  answer: B
+  why_right: >-
+    A lawyer shall not communicate with a juror after discharge of the jury if the communication
+    is prohibited by law or court order, if the juror has made known a desire not to communicate,
+    or if the communication involves misrepresentation, coercion, duress or harassment. Rule 3.5(c).
+    Outside those three conditions, post-discharge contact is permitted. The local rules and standing
+    orders here are silent, the two jurors volunteered their numbers, and Attorney wants a straightforward
+    conversation about the expert. The third juror's wish binds Attorney as to her, and it says nothing
+    about the other two. (Chapter 14, section 14.2.2)
+  why_wrong:
+    A: >-
+      Willingness to talk removes one of the three bars and leaves the others standing. Misrepresentation,
+      coercion, duress and harassment remain off limits however cooperative a juror is, and a court
+      order can still cut the conversation short. What opens these two calls is the absence of all
+      three conditions, not the invitation.
+    C: >-
+      A juror who has made known a desire not to communicate is genuinely off limits, and Attorney
+      must respect that. The condition runs juror by juror rather than panel by panel. The third
+      juror's message closes the door on her alone and leaves the two who offered their numbers exactly
+      where they were.
+    D: >-
+      Contact during the proceeding is barred on any topic, and discharge is the event that ends
+      that bar rather than one it outlives. After discharge communication is generally permitted,
+      and the three conditions are exceptions to that permission. Carried past the discharge, the
+      trial ban is stated as law the rule does not contain.
+- id: bank-0291
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    The former manager of an escape room claims she was promised a one-fifth share of ticket revenue
+    and has sued the operator. Attorney represents the operator. The manager has produced a letter
+    on the operator's stationery signed by the operator's late partner. Attorney holds a forensic
+    report concluding that the signature was traced and that the stationery was printed two years
+    after the partner died. Attorney plans to put the letter in evidence during his own case, hand
+    it to the document examiner on the stand, and show the jury how it was made. May Attorney offer
+    the letter?
+  options:
+    A: "Yes, because evidence offered to establish its own falsity falls outside the prohibition."
+    B: "Yes, because a lawyer may offer any exhibit produced in discovery."
+    C: "No, because evidence known to be false may not be offered at all."
+    D: "No, because the forensic report is the way to prove the forgery."
+  answer: A
+  why_right: >-
+    A lawyer shall not offer evidence that the lawyer knows to be false. Rule 3.3(a)(3). The prohibition
+    aims at misleading the trier of fact, so a lawyer does not violate it by offering evidence for
+    the purpose of establishing its falsity. Attorney's plan is the opposite of deception: put the
+    letter before the jury, hand it to the document examiner, and prove through the traced signature
+    and the printing date that it was manufactured. Offered that way the letter helps the jury find
+    the truth, which is the end the rule serves. (Chapter 13, section 13.2.3)
+  why_wrong:
+    B: >-
+      Production in discovery says nothing about whether an exhibit may be offered, and a lawyer
+      who knowingly offered a forgery as genuine would violate the rule whoever handed it over. The
+      proposition is false as stated. What saves Attorney is his purpose, not the letter's provenance.
+    C: >-
+      Offering evidence known to be false is barred, and Attorney knows this letter is a forgery,
+      so the prohibition looks like a perfect fit. It carries an exception for evidence offered to
+      establish its falsity, and that exception describes exactly what Attorney intends.
+    D: >-
+      Expert conclusions about a document ordinarily arrive alongside the document itself, and an
+      examiner explaining a forgery needs the exhibit in front of the jury. No rule confines the
+      proof to the report. This answer invents a limit on how a party may prove a fabrication.

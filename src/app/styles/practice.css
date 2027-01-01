@@ -1,0 +1,811 @@
+/* Practice: the question card, and the block that carries it at the end of a
+   section. The grammar is the section screen's — mono labels, hairline rows,
+   ink for the law and amber only for what the reader did. */
+
+/* The end of a section: a rule under the reading, then the questions. Nothing
+   is boxed; the questions are the last thing on the page, not a sidebar. */
+.qsec {
+  margin-top: 48px;
+  border-top: 2px solid var(--ink);
+  padding-top: 14px;
+}
+.qsec-lab { margin: 0 0 22px; }
+.qsec-none {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .05em;
+  color: var(--g600); /* was --g500: 3.95:1 at 12px; --g600 is 5.74:1 */
+  margin: 0;
+}
+
+/* ── the card ──────────────────────────────────────────────────────────── */
+
+/* The inline card takes the reading's own editorial grid: a mono label in the
+   104px margin, the card beside it on the measure. That is what every other
+   block of a section does, and a question is a block of the section like any
+   other — under 1180px the grid folds and the margin label goes, because
+   there is no margin to put it in. A run gets neither: it has no reading
+   beside it to keep a gutter for, and its head and rail say what the gutter
+   would have said. */
+.qp-col { min-width: 0; }
+.qp-gut { display: none; }
+@media (min-width: 1180px) {
+  .qp-inline {
+    display: grid;
+    grid-template-columns: 104px minmax(0, var(--read));
+    gap: 24px;
+  }
+  .qp-gut {
+    display: block;
+    margin: 0;
+    padding-top: 6px;
+    text-align: right;
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 10px;
+    letter-spacing: .16em;
+    line-height: 1.7;
+    text-transform: uppercase;
+    color: var(--g600); /* was --g500: 3.95:1 at 10px; --g600 is 5.74:1 */
+  }
+  .qp-gut b { display: block; color: var(--ink); font-weight: 600; }
+}
+
+/* Where the reader is, and under which rule. Mono and small like every other
+   label on the page, but NOT uppercased: a rule cite is case-sensitive, and
+   1.6(a) is not 1.6(A). */
+.qp-lab {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .06em;
+  color: var(--g600); /* was --g500: 3.95:1 at 11px; --g600 is 5.74:1 */
+  margin: 0 0 14px;
+}
+.qp-sep { color: var(--g300); }
+
+.qp-stem { font-size: 17px; line-height: 1.6; }
+.qp-stem > :last-child { margin-bottom: 0; }
+.qp-stem p { margin: 0 0 12px; }
+
+/* One choice per hairline row: the letter in its own cell, the text on the
+   measure, the mark on the right. The whole row is the control. */
+.qp-choices {
+  border-top: 1px solid var(--g200);
+  margin-top: 22px;
+}
+.qp-row {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--g200);
+  padding: 14px 2px 14px 0;
+  cursor: pointer;
+}
+.qp-row:hover:not(:disabled) { background: var(--g50); }
+.qp-row:disabled { cursor: default; }
+.qp-ltr {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--g600); /* was --g500: 3.95:1 at 13px; --g600 is 5.74:1 */
+  border-left: 2px solid transparent;
+  padding: 2px 0 0 10px;
+}
+.qp-txt { font-size: 15px; line-height: 1.55; color: var(--g900); }
+.qp-mk {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g400: 2.5:1 at 10px; --g600 is 5.74:1 */
+  padding-top: 4px;
+  white-space: nowrap;
+}
+
+/* Picked, not yet checked: an ink bar on the row and nothing else.
+   Deliberately NOT the amber wash the wrong answer takes — a reader who has
+   picked and not yet checked was being shown the same colour as a reader who
+   has just got it wrong, which is the one thing this card must not say by
+   accident. Picking is not a verdict; it is a bar saying "this one". */
+.qp-row-picked .qp-ltr {
+  color: var(--ink);
+  font-weight: 600;
+  border-left: 3px solid var(--ink);
+  padding-left: 9px;
+}
+
+/* Checked. The right answer is ink from end to end — bar, text, tick and
+   word. It is the law, and it is what went right, and neither of those is a
+   state to point at. The amber on a checked card is the reader's own wrong
+   letter below: that is the thing they are inside, and it is now the only
+   amber here to find. See the amber rule in tokens.css. */
+.qp-row-correct .qp-ltr {
+  color: var(--ink);
+  font-weight: 700;
+  border-left: 3px solid var(--ink);
+  padding-left: 9px;
+}
+.qp-row-correct .qp-txt { font-weight: 600; }
+.qp-row-correct .qp-mk { color: var(--ink); font-weight: 600; }
+.qp-tick { color: var(--ink); }
+
+/* The wrong answer given: a tint behind the row and an amber bar down its
+   edge. The WORDS on the tint are ink, not amber — `--sig-deep` is 4.86:1 on
+   paper but only 4.41:1 on `--sig-tint`, and this row is the one place in the
+   house where the deep amber is asked to sit on the tint rather than on the
+   page. The bar carries the colour; the letter and the mark are read. */
+.qp-row-chosen-wrong { background: var(--sig-tint); }
+.qp-row-chosen-wrong .qp-ltr {
+  color: var(--ink);
+  font-weight: 600;
+  border-left-color: var(--sig);
+}
+.qp-row-chosen-wrong .qp-txt {
+  color: var(--g600);
+  text-decoration: line-through;
+  text-decoration-color: var(--g400);
+}
+.qp-row-chosen-wrong .qp-mk { color: var(--ink); }
+
+.qp-row-out .qp-txt { color: var(--g600); }
+
+/* ── the control ───────────────────────────────────────────────────────── */
+
+.qp-bar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-top: 20px;
+}
+/* The one thing to do on this card, so it is filled: Check, then Next
+   question. An outlined control beside an outlined hint read as two
+   suggestions; the filled one is the sentence the screen is making. */
+.qp-check {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  background: var(--ink);
+  color: var(--paper);
+  border: 1px solid var(--ink);
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background .12s ease, color .12s ease;
+}
+.qp-check:hover:not(:disabled) { background: var(--paper); color: var(--ink); }
+.qp-check:disabled {
+  background: var(--g150);
+  border-color: var(--g300);
+  color: var(--g400);
+  cursor: default;
+}
+.qp-hint {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .05em;
+  color: var(--g600);
+}
+.qp-hint-done { display: block; padding-top: 20px; margin: 0; }
+
+/* ── the four-way explanation ──────────────────────────────────────────── */
+
+.qp-expl { margin-top: 26px; }
+.qp-expl + .qp-bar { border-top: 1px solid var(--g200); }
+.qp-eh {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g500: 3.95:1 at 10px; --g600 is 5.74:1 */
+  margin: 0 0 6px;
+}
+.qp-eb {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 22px;
+  padding-left: 16px;
+  border-left: 1px solid var(--g300);
+}
+.qp-eb > :last-child { margin-bottom: 0; }
+.qp-eb p { margin: 0 0 10px; }
+/* The answer's reason carries the ink edge; the reader's wrong letter carries
+   the amber one, so the two they need are findable without reading the heads. */
+.qp-eb-key { border-left: 3px solid var(--ink); padding-left: 14px; }
+.qp-eb-chosen { border-left: 3px solid var(--sig); padding-left: 14px; }
+/* The report link under the reasons: the grey of the other small mono lines,
+   underlined so it reads as a link. */
+.qp-report {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  color: var(--g600);
+  margin: 0 0 22px;
+}
+.qp-report a { text-decoration: underline; text-underline-offset: 3px; }
+.qp-report a:hover { color: var(--ink); }
+
+/* ── the line under the card ───────────────────────────────────────────── */
+
+.qp-live { margin-top: 18px; }
+.qp-note {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .06em;
+  color: var(--g600); /* was --g500: 3.95:1 at 11px; --g600 is 5.74:1 */
+  margin: 0;
+}
+/* An offer, not a state: nothing about this line is where the reader is or
+   what went worst, so it is ink with the house underline under it. See the
+   amber rule in tokens.css. */
+.qp-note-link {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--g300);
+}
+.qp-note-link:hover { text-decoration-color: var(--sig); }
+/* "Recorded", "Could not save this answer.", "Next review: …" — the card
+   reporting on itself. One step quieter than the offer above it, because it
+   is a receipt and not something to act on. */
+.qp-note-quiet {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  color: var(--g600);
+}
+
+/* On a phone the row's mark drops under its text and the control takes the
+   width. The keyboard hint goes: there is no keyboard. */
+@media (max-width: 640px) {
+  .qp-row { grid-template-columns: 26px minmax(0, 1fr); gap: 10px; }
+  .qp-mk { grid-column: 2; padding-top: 6px; }
+  .qp-ltr { padding-left: 8px; }
+  .qp-bar { gap: 12px; }
+  .qp-check { width: 100%; }
+  .qp-hint { display: none; }
+  .qp-hint-done { display: block; }
+}
+
+/* ── the practice hub ──────────────────────────────────────────────────── */
+
+/* The hub borrows the chapter map's frame (`.mapwrap`, `.maphead`, `.subj-h`)
+   because it is the same kind of screen: blocks of hairline rows under mono
+   headings. It cannot borrow `.chrow` itself: a round row carries different
+   facts in different widths, and one of them (progress) only exists when there
+   is an account, so each kind of row names its own columns below.
+
+   `prac-` and not `p-`: `.prow` is already the downloads list's row, and
+   `public.css` is imported after this file. */
+.prac-blk { margin-bottom: 40px; }
+.prac-best {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600);
+  margin: -24px 0 32px;
+}
+.prac-note { padding: 14px 0; }
+.prac-note .prac-m { margin: 0 0 10px; max-width: 60ch; }
+/* The sentence that defines a miss. Body type, not the mono a count takes:
+   it is a thing to read once, not a fact to scan. The same sentence and the
+   same size on the misses screen — see `.miss-lead`. */
+.prac-lead {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--g700);
+  max-width: var(--read);
+  margin: 0 0 14px;
+}
+/* ONE grid for every row on this page, and every cell named.
+
+   Each block used to size its own columns — rounds one way, sets another, a
+   one-row block a third — so a reader running their eye down the page found
+   the counts stepping left and right between blocks, and the misses and deck
+   titles hanging sixty pixels outside every other title. The blocks are four
+   readings of one list, so they get one set of tracks:
+
+     R#/S#  |  title  |  how many  |  what of  |  how it went  |  the verb
+
+   A row with nothing to say in a cell leaves it empty rather than collapsing
+   the grid, which is what keeps the columns true down the whole page. */
+.prac-row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 120px 180px 180px 76px;
+  /* Column gap only. The one thing that ever takes a second grid row is the
+     progress bar, and a 16px row gap pushed it down into the space between
+     this row's facts and the hairline that ends the row — see `.prac-prog`. */
+  column-gap: 16px;
+  row-gap: 0;
+  align-items: baseline;
+  border-bottom: 1px solid var(--g150);
+  padding: 14px 0;
+  transition: background .12s ease;
+}
+.prac-row:hover { background: var(--g50); }
+/* `R1` and `S4`, not `01` twice. Two blocks of rows both numbered from 01 put
+   two different first rows on one screen. */
+.prac-no {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--g600); /* was --g500: 3.95:1 at 13px; --g600 is 5.74:1 */
+  letter-spacing: .04em;
+}
+.prac-title {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -.018em;
+  line-height: 1.25;
+}
+/* Cells of the row's own grid on a wide screen; on a phone the two wrappers
+   become one flex line under the title, with the facts wrapping inside their
+   own box and the action held at its end. That is the only thing either
+   wrapper is for, so on a wide screen both take themselves out of the box
+   tree and the facts land as the grid's own cells. */
+.prac-meta, .prac-facts { display: contents; }
+/* The three fact cells, named so a row can fill the second and leave the
+   first, or fill two of three, without anything sliding. On a phone the
+   wrappers become real boxes again and these are ignored. */
+.prac-f1 { grid-column: 3; }
+.prac-f2 { grid-column: 4; }
+.prac-f3 { grid-column: 5; }
+.prac-act { grid-column: 6; }
+.prac-m {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600);
+}
+/* The count/noun device, same ruling as `.chrow-m i` in map.css: the noun
+   was `--g400` (2.52:1). At 12px the floor is `--g600` (5.74:1), so the
+   noun sits level with its number here; `--g500` (3.95:1) is only allowed
+   from 15px up. The device survives as the italic slot and the word order. */
+.prac-m i { color: var(--g600); font-style: normal; }
+.prac-act { text-align: right; white-space: nowrap; }
+/* What a click does. 11px in --g700 rather than 10px in --g400: the old pair
+   was 2.5:1 on paper, which is a label you have to already know is there.
+   The arrow is the hover state — the colour barely moves, the arrow arrives. */
+.prac-go {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--g700);
+}
+.prac-go-arw {
+  color: var(--ink);
+  margin-left: 6px;
+  opacity: 0;
+  transition: opacity .12s ease;
+}
+.prac-row:hover .prac-go { color: var(--ink); }
+.prac-row:hover .prac-go-arw,
+.prac-row:focus-visible .prac-go-arw { opacity: 1; }
+
+/* How far through a round this reader is: a bar the width of the row, under
+   the row's facts. It spans every column of the grid, and on a phone it takes
+   its own flex line. Grey — the same grey the progress page draws the same
+   fact in — because eight part-finished rounds drew eight amber bars down
+   this hub and a reader is inside at most one of them. See the amber rule in
+   tokens.css. */
+.prac-prog {
+  grid-column: 1 / -1;
+  display: block;
+  height: 2px;
+  /* Lighter than the `--g150` hairline that ends the row, and pulled up under
+     the facts it belongs to. It used to be the hairline's own colour at twice
+     its weight, sitting 28px under its facts and 15px above the hairline: a
+     second, heavier divider between two rows rather than an underline drawn
+     inside one. 8px above, 15px below, one step lighter than the rule. */
+  background: var(--g100);
+  margin-top: 8px;
+  overflow: hidden;
+}
+.prac-prog-fill { display: block; height: 100%; background: var(--g400); }
+/* A visitor's bar is drawn from their own browser, just after the page is on
+   screen. It sits inside the row's own 14px foot, so nothing under it moves. */
+.prac-row .prac-prog-late { margin-top: 4px; margin-bottom: -6px; }
+/* A round with every question answered — a finished state, so it goes quiet
+   rather than amber. `--g600` and not `--g500`: this is 12px text, and 3.95:1
+   is under the bar for it. */
+.prac-done {
+  color: var(--g600);
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+/* ── runner ────────────────────────────────────────────────────────────── */
+
+/* A run is a screen, not a card in a void. Three things make it one: a head
+   that says where the reader is and how they are doing, a hairline that fills
+   as they answer, and a rail that names the run and prints the keys. The rail
+   sticks beside the card from 1180px up and is simply the screen's heading
+   below that, which is the same fold the section screen's rail takes. */
+.runwrap { max-width: var(--page); }
+.run { display: grid; gap: 28px; }
+.run-main { min-width: 0; max-width: 760px; }
+
+/* The head sticks; the rail's static lines do not.
+
+   Sixty-one questions is a long scroll, and the one fact a reader loses on
+   the way down is where they are in it — which is the fact this line carries.
+   The rail carries the run's NAME, and a name does not change while you read,
+   so pinning it would be pinning something nobody is looking for. `top: 64px`
+   is under the shell's own sticky header; the paper behind it is what keeps
+   the explanations from showing through as they pass. */
+.run-head {
+  position: sticky;
+  top: 64px;
+  z-index: 2;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: var(--paper);
+  padding-top: 10px;
+  padding-bottom: 10px;
+  /* The head's own underline, and the edge the explanations pass beneath
+     once it is stuck. Without it a stem scrolled up to the line touched it.
+     `--g200` is the house hairline — `--g150` is the progress bar's own grey
+     and is all but invisible on paper. */
+  border-bottom: 1px solid var(--g200);
+}
+/* Where the reader is, and the score beside it. 13px mono in ink, not the
+   11px grey it was: on a screen whose whole job is a run, this is the line
+   that says how the run is going. */
+.run-pos {
+  margin: 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .04em;
+  color: var(--ink);
+}
+/* The way out, said out loud. A run used to be left by noticing that the
+   breadcrumb word at the top was a link.
+
+   Also, since B4 in the pre-beta audit, a `<button>` and not only a `<link>`:
+   with at least one answer given this sitting it opens the confirm below
+   instead of navigating straight off the round. `background` and `cursor`
+   are set explicitly so a button wearing this class looks exactly like the
+   link that used to be the only thing here — the browser's own button chrome
+   otherwise shows through where an anchor never had any to begin with. */
+.run-leave {
+  margin-left: auto;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--g600);
+  border: 1px solid var(--g300);
+  padding: 6px 12px;
+  transition: border-color .12s ease, color .12s ease;
+}
+.run-leave:hover { border-color: var(--ink); color: var(--ink); }
+
+/* The confirm itself: the question, then Leave and Stay, both wearing
+   `.run-leave` so neither reads as more official than the way out already
+   did. `--g700` and not `--g600` on the sentence: 11px is under the house's
+   13px floor for `--g600` mono (see `amber-and-measure.test.ts`), and this
+   line is meant to be read, not skimmed the way the button beside it is. */
+.run-leave-ask {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.run-leave-ask .run-leave { margin-left: 0; }
+.run-leave-msg {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .04em;
+  color: var(--g700);
+}
+
+/* How long the run is, without counting. A bar, so `--sig`. */
+.run-prog {
+  height: 2px;
+  background: var(--g150);
+  /* Clear of the head's rule: a 2px bar directly under a 1px hairline reads
+     as one doubled line rather than as a measure under a heading. */
+  margin-top: 12px;
+  margin-bottom: 26px;
+  overflow: hidden;
+}
+.run-prog-fill {
+  display: block;
+  height: 100%;
+  background: var(--sig);
+  transition: width .2s ease;
+}
+
+/* Why a visitor's run opens where it does, and the way back to its first
+   question. `--g700` at 12px, the rule `.run-leave-msg` follows. */
+.run-kept {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin: -10px 0 22px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g700);
+}
+.run-kept-again {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* The rail. Below 1180 it is a block under a 2px ink rule at the top of the
+   screen — the run's own heading — and the keyboard legend drops out of it,
+   because the widths where the rail folds are the widths with no keyboard. */
+.run-rail { border-top: 2px solid var(--ink); padding-top: 12px; }
+.run-rail-kick {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g500: 3.95:1 at 10px; --g600 is 5.74:1 */
+  margin: 0 0 6px;
+}
+.run-rail-name {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -.018em;
+  line-height: 1.25;
+  margin: 0 0 10px;
+}
+.run-rail-note {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600);
+  margin: 0 0 4px;
+}
+/* The one number here that is about how the reader is doing. 12px is text,
+   so it takes the deep amber. */
+.run-rail-miss { color: var(--sig-deep); }
+.run-keys { display: none; margin: 20px 0 0; border-top: 1px solid var(--g200); }
+.run-key {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 10px;
+  border-bottom: 1px solid var(--g150);
+  padding: 7px 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .04em;
+}
+.run-key dt { color: var(--g700); }
+.run-key dd { color: var(--g700); margin: 0; }
+
+@media (min-width: 1180px) {
+  .run {
+    /* The rail and the gap give a little back on a narrow desktop, the way
+       the section grid's do, so the card does not pay for the rail out of the
+       stem. The clamps top out above 1400 and not at it: the rail reaches its
+       280px at 1474, the gap its 48px at 1846.
+
+       The card track is `1fr`, not a width of its own: the card is whatever
+       `--page` leaves after the rail and the gutter. It was `minmax(0, 760px)`,
+       which was only ever reachable because `.runwrap` used to be 1088 —
+       760 + 280 + 48, the sum of the tracks. Under the one page measure that
+       sum is 1060, so a fixed 760 would have left the card short of the track
+       it was in and the rail hanging off the end.
+
+       What the card does NOT do is clear the reading measure at every width
+       it has a rail beside it. `--read` is 62ch, and a `ch` is the advance of
+       `0`, so in Instrument Sans at 17px that is 702px — not the 585 the
+       section screen's column happens to sit at when it is 1180 wide, which
+       is a different number about a different column. Measured on round 1:
+
+           1180    620px    82px short of the measure
+           1264    704px    where it first clears it
+           1360    760px    the widest it gets
+           1440    749px
+           1846+   732px    both clamps topped out
+
+       So from 1180 to about 1264 a question is set narrower than the book it
+       is about. That is the run measure the owner has a ruling parked on; the
+       default is to keep the clamp as it stands, so nothing here is tuned to
+       close the gap until that ruling lands. */
+    grid-template-columns: minmax(0, 1fr) clamp(240px, 19vw, 280px);
+    gap: clamp(32px, 2.6vw, 48px);
+    align-items: start;
+  }
+  /* The rail is written first so it lands above the card when the grid
+     folds; here it is placed back beside it. */
+  .run-rail {
+    grid-column: 2;
+    grid-row: 1;
+    position: sticky;
+    /* Clear of the shell's own sticky 64px header. */
+    top: 88px;
+    border-top: 0;
+    padding-top: 2px;
+    border-left: 1px solid var(--g200);
+    padding-left: 24px;
+  }
+  .run-main { grid-column: 1; grid-row: 1; }
+  .run-keys { display: block; }
+}
+
+/* The end of a run. The score is the one big number on the screen, and it is
+   ink: a finished run's score is what happened, and the amber rule in
+   tokens.css keeps the colour for the thing a reader is inside or the worst
+   number in front of them. The run is over, so it is neither. */
+.run-end { max-width: 760px; }
+.run-end-lab { margin: 0 0 14px; }
+.run-score {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: 1;
+  margin: 0;
+}
+.run-score-n { color: var(--ink); font-weight: 800; }
+
+/* The run, marked.
+
+   The score says one number; this says which questions it is made of. One
+   small cell per question of the run, in the run's own order: filled for
+   right, grey for wrong, an outline for a question never answered. No amber —
+   a finished run is not a thing the reader is inside, and the amber rule in
+   tokens.css keeps the colour for that. It is a picture of the two lines
+   under it, so it is hidden from a screen reader rather than read out as
+   sixty-one list items.
+
+   It comes FIRST, above the number. The end screen used to be a kicker, a
+   number and three buttons in the top quarter of an empty page; the run
+   itself, drawn, is the object that page was missing. */
+.run-ticks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  /* Wide enough for the longest round (61) to stay on one line, so the row
+     reads as one stroke across the screen rather than as a ragged block. It
+     wraps below that width like anything else. */
+  max-width: 620px;
+}
+/* Taller than it is wide: a mark, not a square. Sixty-one squares in a row
+   read as a grid of cells to be counted; sixty-one marks read as a tally. */
+.run-tick {
+  width: 8px;
+  height: 15px;
+  border: 1px solid var(--g300);
+}
+.run-tick-right { background: var(--ink); border-color: var(--ink); }
+.run-tick-wrong { background: var(--g200); border-color: var(--g300); }
+.run-missed {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600); /* was --g500: 3.95:1 at 12px; --g600 is 5.74:1 */
+  margin: 12px 0 0;
+}
+/* Two ways on, weighted. The drill is what a finished run is for, so it is
+   filled; the way back is a hairline beside it. */
+.run-outs {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--ink);
+}
+.run-out {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  padding: 12px 22px;
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  transition: background .12s ease, color .12s ease, border-color .12s ease;
+}
+.run-out-lead { background: var(--ink); color: var(--paper); }
+.run-out-lead:hover { background: var(--paper); color: var(--ink); }
+.run-out-quiet { background: none; color: var(--ink); border-color: var(--g300); }
+.run-out-quiet:hover { border-color: var(--ink); background: var(--g50); }
+
+@media (max-width: 780px) {
+  /* On a phone a row is a title with its facts under it, like the chapter
+     map's rows: the number hangs beside the title's first line. */
+  .prac-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 6px 14px;
+  }
+  .prac-no { flex: 0 0 30px; padding-top: 3px; }
+  .prac-title { flex: 1 1 200px; min-width: 0; }
+  .prac-meta {
+    display: flex;
+    align-items: baseline;
+    flex: 1 0 100%;
+    /* The action never wraps away from the facts: `Run` alone on a line
+       underneath read as a second, empty row. The facts wrap inside their own
+       box instead, and the action holds the end of the first line. */
+    flex-wrap: nowrap;
+    gap: 8px 14px;
+    padding-left: 44px;
+  }
+  /* One fact per line, always. Wrapped, the number of lines a row took
+     depended on how long its strings happened to be — round 1 ("chapter 7")
+     fitted two facts on a line and round 2 ("chapter 10") did not, so two
+     rows of the same kind were two different shapes on the same screen. A
+     column has one shape whatever the strings are. */
+  .prac-facts {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 4px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  /* A row with no number keeps the cell anyway, so its title starts where
+     every other title starts. That is the whole point of one grid. */
+  .prac-act { margin-left: auto; flex: 0 0 auto; }
+  .prac-prog { flex: 1 0 100%; margin-top: 8px; }
+  /* The row's own 6px gap is above it here. */
+  .prac-row .prac-prog-late { margin-top: 0; margin-bottom: -8px; }
+  .prac-go-arw { display: none; }
+}
+
+@media (max-width: 640px) {
+  .run-score { font-size: 33px; }
+  .run-outs { display: grid; gap: 10px; }
+  .run-out { text-align: center; }
+  .run-leave { margin-left: 0; }
+  .prac-meta { gap: 6px 14px; padding-left: 38px; }
+}
+
+/* "Add the 40 answers you gave before signing up?" (F3-08). A hairline box
+   at the top of the page, once, with the two choices as the site's quiet
+   mono buttons; Add is the filled one, because it is the one that keeps
+   something. */
+.vaoffer {
+  max-width: var(--read);
+  margin: 0 0 28px;
+  padding: 14px 16px;
+  border: 1px solid var(--g300);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+}
+.vaoffer-line { margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink); flex: 1 1 260px; }
+.vaoffer-act { display: flex; gap: 10px; }
+.vaoffer-btn {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--g700);
+  background: none;
+  border: 1px solid var(--g300);
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.vaoffer-btn:hover { border-color: var(--ink); color: var(--ink); }
+/* An outline in ink, not a filled button: the offer sits above a page that has
+   a main action of its own. */
+.vaoffer-add { color: var(--ink); border-color: var(--ink); }

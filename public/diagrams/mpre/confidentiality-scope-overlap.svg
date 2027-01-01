@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 414" width="600"
+     role="img" aria-labelledby="cso-t"
+     font-family="'Helvetica Neue', Arial, Helvetica, sans-serif">
+  <title id="cso-t">Rule 1.6 confidentiality drawn around two overlapping doctrines, the attorney-client privilege and work product, with the holder and the waiver rule for each.</title>
+
+  <text x="20" y="22" font-size="17" font-weight="700" fill="#111111">One ethics duty, two evidentiary doctrines</text>
+
+  <rect x="20" y="38" width="560" height="340" rx="4" fill="none" stroke="#111111" stroke-width="2"/>
+  <text x="38" y="64" font-size="14.5" font-weight="700" fill="#111111">Rule 1.6 duty of confidentiality</text>
+  <text x="38" y="84" font-size="12.5" fill="currentColor">Any information relating to the representation, regardless of how the lawyer learned it.</text>
+  <text x="38" y="103" font-size="11.5" fill="#4d4d4d">Prevents voluntary revealing. A valid court order still reaches what it covers.</text>
+  <text x="38" y="120" font-size="11.5" fill="#4d4d4d">Whose it is: the lawyer's ethics duty to the client, and the broadest of the three.</text>
+
+  <rect x="44" y="138" width="284" height="196" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <rect x="264" y="166" width="292" height="196" fill="none" stroke="#111111" stroke-width="1.5"/>
+
+  <text x="60" y="164" font-size="13.5" font-weight="700" fill="#111111">Attorney-client privilege</text>
+  <text x="60" y="187" font-size="12" fill="currentColor">Confidential attorney-client</text>
+  <text x="60" y="203" font-size="12" fill="currentColor">communications made for the</text>
+  <text x="60" y="219" font-size="12" fill="currentColor">purpose of legal assistance.</text>
+  <text x="60" y="243" font-size="11.5" fill="#4d4d4d">Prevents compelled disclosure</text>
+  <text x="60" y="259" font-size="11.5" fill="#4d4d4d">(subpoena, court order).</text>
+  <text x="60" y="283" font-size="11.5" fill="#4d4d4d">Whose it is: the client's. The</text>
+  <text x="60" y="299" font-size="11.5" fill="#4d4d4d">lawyer can waive it only as</text>
+  <text x="60" y="315" font-size="11.5" fill="#4d4d4d">the client's agent.</text>
+
+  <text x="344" y="192" font-size="13.5" font-weight="700" fill="#111111">Work product</text>
+  <text x="344" y="215" font-size="12" fill="currentColor">Material prepared in</text>
+  <text x="344" y="231" font-size="12" fill="currentColor">anticipation of litigation, by</text>
+  <text x="344" y="247" font-size="12" fill="currentColor">the client, lawyer or agent.</text>
+  <text x="344" y="271" font-size="11.5" fill="#4d4d4d">Ordinary yields to substantial</text>
+  <text x="344" y="287" font-size="11.5" fill="#4d4d4d">need plus undue hardship.</text>
+  <text x="344" y="303" font-size="11.5" fill="#4d4d4d">Those do not open opinion.</text>
+  <text x="344" y="327" font-size="11.5" fill="#4d4d4d">Usually the lawyer waives;</text>
+  <text x="344" y="343" font-size="11.5" fill="#4d4d4d">the client can waive too.</text>
+
+  <text x="20" y="400" font-size="12" fill="currentColor">Two separate doctrines. Neither one sits inside the other.</text>
+</svg>

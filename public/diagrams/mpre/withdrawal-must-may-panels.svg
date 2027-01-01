@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="600"
+     role="img" aria-labelledby="wmm-t"
+     font-family="'Helvetica Neue', Arial, Helvetica, sans-serif">
+  <title id="wmm-t">Rule 1.16 side by side: the grounds that compel withdrawal and three of the grounds that merely permit it.</title>
+
+  <text x="20" y="22" font-size="17" font-weight="700" fill="#111111">Rule 1.16: the exit that is forced, and the exit that is offered</text>
+
+  <rect x="20" y="40" width="272" height="236" rx="3" fill="none" stroke="#111111" stroke-width="2"/>
+  <path d="M20 72 H292" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="36" y="62" font-size="14" font-weight="700" fill="#111111">MUST withdraw: Rule 1.16(a)</text>
+  <text x="36" y="92" font-size="11.5" fill="#4d4d4d">All four, and only these four:</text>
+  <text x="36" y="112" font-size="12.5" font-weight="700" fill="#9a6710">1</text>
+  <text x="56" y="112" font-size="12.5" fill="currentColor">The work will result in violating</text>
+  <text x="56" y="128" font-size="12.5" fill="currentColor">the Rules or other law.</text>
+  <text x="36" y="152" font-size="12.5" font-weight="700" fill="#9a6710">2</text>
+  <text x="56" y="152" font-size="12.5" fill="currentColor">The lawyer's condition materially</text>
+  <text x="56" y="168" font-size="12.5" fill="currentColor">impairs the representation.</text>
+  <text x="36" y="192" font-size="12.5" font-weight="700" fill="#9a6710">3</text>
+  <text x="56" y="192" font-size="12.5" fill="currentColor">The client discharges the lawyer.</text>
+  <text x="36" y="214" font-size="12.5" font-weight="700" fill="#9a6710">4</text>
+  <text x="56" y="214" font-size="12" fill="currentColor">After limits are explained, a client</text>
+  <text x="56" y="229" font-size="12" fill="currentColor">or prospective client seeks or</text>
+  <text x="56" y="244" font-size="12" fill="currentColor">persists in using services for a</text>
+  <text x="56" y="259" font-size="12" fill="currentColor">crime or fraud.</text>
+
+  <rect x="308" y="40" width="272" height="236" rx="3" fill="none" stroke="#111111" stroke-width="2"/>
+  <path d="M308 72 H580" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="324" y="62" font-size="14" font-weight="700" fill="#111111">MAY withdraw: Rule 1.16(b)</text>
+  <text x="324" y="92" font-size="11.5" fill="#4d4d4d">Three of the seven:</text>
+  <text x="324" y="112" font-size="12.5" font-weight="700" fill="#9a6710">1</text>
+  <text x="344" y="112" font-size="12.5" fill="currentColor">Withdrawal can be done without</text>
+  <text x="344" y="128" font-size="12.5" fill="currentColor">material adverse effect on the</text>
+  <text x="344" y="144" font-size="12.5" fill="currentColor">client's interests.</text>
+  <text x="324" y="168" font-size="12.5" font-weight="700" fill="#9a6710">2</text>
+  <text x="344" y="168" font-size="12.5" fill="currentColor">The client has already used the</text>
+  <text x="344" y="184" font-size="12.5" fill="currentColor">lawyer's services to perpetrate</text>
+  <text x="344" y="200" font-size="12.5" fill="currentColor">a crime or fraud.</text>
+  <text x="324" y="224" font-size="12.5" font-weight="700" fill="#9a6710">3</text>
+  <text x="344" y="224" font-size="12.5" fill="currentColor">The client fails substantially to</text>
+  <text x="344" y="240" font-size="12.5" fill="currentColor">meet an obligation and has had</text>
+  <text x="344" y="256" font-size="12.5" fill="currentColor">a reasonable warning.</text>
+
+  <rect x="20" y="292" width="560" height="46" rx="3" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <text x="36" y="312" font-size="12.5" fill="currentColor">Either way, Rule 1.16(c) comes first where a tribunal is involved:</text>
+  <text x="36" y="328" font-size="12.5" fill="currentColor">applicable law often requires notice to, or permission of, the court.</text>
+</svg>

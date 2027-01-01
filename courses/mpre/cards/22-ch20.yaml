@@ -1,0 +1,161 @@
+cards:
+- id: "ch20-k01"
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  rule: "1.15(a)"
+  kind: rule
+  front: >-
+    What must a lawyer do with client money received in connection with a representation?
+  back: >-
+    A lawyer shall hold property of clients and third persons separately from the lawyer's
+    own property. Client money received in connection with a representation must be deposited
+    into a client trust account upon receipt. (Chapter 20, section 20.1.1)
+- id: "ch20-k02"
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  rule: "1.15(b)"
+  kind: exception
+  front: >-
+    For what sole purpose may a lawyer deposit personal or firm funds into the client trust account?
+  back: >-
+    A lawyer may deposit personal or firm funds into trust solely to pay bank service charges,
+    only in the amount necessary for that purpose, and accurate records must show which part
+    of the funds is the lawyer's. No other business reason justifies depositing firm funds into
+    the trust account. (Chapter 20, section 20.1.1)
+- id: "ch20-k03"
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  rule: "1.15(a)"
+  kind: trap
+  front: >-
+    At what moment is commingling complete when a lawyer moves trust money to cover a firm
+    expense and repays it days later?
+  back: >-
+    Commingling and misappropriation are complete at the moment of transfer. Intent to restore
+    the money, the brevity of the borrowing, and full repayment are all irrelevant. There is
+    no harmless-borrowing exception. (Chapter 20, section 20.1.1)
+- id: "ch20-k04"
+  chapter: "22-ch20.md"
+  section: "20.1.2"
+  rule: "1.15(c)"
+  kind: rule
+  front: >-
+    Where must money paid to fund services the lawyer has not yet performed be deposited?
+  back: >-
+    Rule 1.15(c) calls this money legal fees and expenses that have been paid in advance.
+    It belongs to the client until those services are performed and must be deposited into
+    client trust. (Chapter 20, section 20.1.2)
+- id: "ch20-k05"
+  chapter: "22-ch20.md"
+  section: "20.1.2"
+  rule: "1.15(c)"
+  kind: trap
+  front: >-
+    What settles whether a payment labeled "nonrefundable, earned on receipt" belongs in trust?
+  back: >-
+    Substance governs, not the contractual label. A fee agreement calling a payment nonrefundable
+    or earned on receipt does not make it so if the payment funds future services. The answer
+    is trust, and any unearned balance must be refunded. (Chapter 20, section 20.1.2)
+- id: "ch20-k06"
+  chapter: "22-ch20.md"
+  section: "20.1.2"
+  rule: "1.15(c)"
+  kind: distinction
+  front: >-
+    What must a payment buy for it to be earned upon receipt and go into the operating account?
+  back: >-
+    Availability alone — reserving the lawyer, preventing the lawyer from representing adversaries
+    — with no connection to future work. That carve-out comes from case law and ABA Formal Opinion
+    505 (2023), not from Rule 1.5 or Rule 1.15. (Chapter 20, section 20.1.2)
+- id: "ch20-k07"
+  chapter: "22-ch20.md"
+  section: "20.2.1"
+  rule: "1.15(a)"
+  kind: rule
+  front: >-
+    What must a lawyer do with non-cash property received for a client or third person?
+  back: >-
+    It must be identified as belonging to that person — labeled, inventoried, and segregated
+    from the lawyer's own property — and appropriately safeguarded at the standard of a
+    professional fiduciary. (Chapter 20, section 20.2.1)
+- id: "ch20-k14"
+  chapter: "22-ch20.md"
+  section: "20.2.1"
+  rule: "1.15(a)"
+  kind: number
+  front: >-
+    How long must a lawyer's books covering client and third-party property be preserved, and
+    from what moment does that period run?
+  back: >-
+    Full, current, and accurate books covering every dollar and item held for a client or third
+    party must be preserved for [five years] after the representation ends, not from receipt.
+    The brackets are the ABA's own: the Model Rule suggests five years; each state sets its own
+    period. (Chapter 20, section 20.2.1)
+- id: "ch20-k08"
+  chapter: "22-ch20.md"
+  section: "20.2.2"
+  rule: "1.15(d)"
+  kind: distinction
+  front: >-
+    Which Rule 1.15(d) duties arise automatically upon receipt, and which arises only when someone asks?
+  back: >-
+    Notification and delivery arise automatically upon receipt; no request is needed. The
+    accounting duty arises upon request only and is not a spontaneous obligation. (A
+    contingent-fee case also needs a written closing statement, without a request: Rule 1.5(c).)
+    (Chapter 20, section 20.2.2)
+- id: "ch20-k09"
+  chapter: "22-ch20.md"
+  section: "20.2.3"
+  rule: "1.15(c)"
+  kind: rule
+  front: >-
+    When may a lawyer withdraw funds from the client trust account?
+  back: >-
+    Only as fees are earned or expenses are incurred. Premature withdrawal is a violation even
+    if the lawyer ultimately earns the full amount. Permissible sequence: work done, then
+    withdraw. (Chapter 20, section 20.2.3)
+- id: "ch20-k10"
+  chapter: "22-ch20.md"
+  section: "20.2.3"
+  rule: "1.15(c)"
+  kind: consequence
+  front: >-
+    What happens to an unearned advance payment of fee or expense when the representation terminates?
+  back: >-
+    Upon termination of the representation, however it comes about, any unearned advance payment
+    of fee or expense must be refunded to the client. (Chapter 20, section 20.2.3)
+- id: "ch20-k11"
+  chapter: "22-ch20.md"
+  section: "20.3.1"
+  rule: "1.15"
+  kind: condition
+  front: >-
+    What connection must funds in a lawyer's hands have before Rule 1.15 governs them?
+  back: >-
+    The connection to a representation, not the identity of who owns the funds, triggers Rule 1.15.
+    Funds received outside any representation or prospective-client consultation are not governed
+    by the rule, even if the holder is a lawyer. (Chapter 20, section 20.3.1)
+- id: "ch20-k12"
+  chapter: "22-ch20.md"
+  section: "20.3.2"
+  rule: "1.15(e)"
+  kind: rule
+  front: >-
+    When two or more persons claim an interest in property a lawyer holds, which portions move
+    and which stay?
+  back: >-
+    Distribute promptly all portions as to which interests are not in dispute to the persons
+    entitled to receive them. Keep the disputed portion in the client trust account until the
+    dispute is resolved through negotiation, arbitration, or court order. (Chapter 20, section 20.3.2)
+- id: "ch20-k13"
+  chapter: "22-ch20.md"
+  section: "20.3.3"
+  rule: "1.15(e)"
+  kind: condition
+  front: >-
+    What must be true before a lawyer must refuse to surrender property to the client over a
+    third party's claim?
+  back: >-
+    A third party holds a lawful claim against specific funds or property in the lawyer's custody,
+    applicable law gives the lawyer a duty to protect that claim against wrongful interference
+    by the client, and the claim is not frivolous. (Chapter 20, section 20.3.3)

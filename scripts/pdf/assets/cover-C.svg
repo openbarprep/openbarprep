@@ -1,0 +1,45 @@
+<!--
+  Cover C: the compass rose.
+
+  Eight points about a centre at 200,150: four long ones at the cardinals and
+  four short ones between, each drawn as a kite with a spine so it reads the
+  way an engraved rose does. The tick ring is one circle with a thick dashed
+  stroke, which puts 24 radial ticks between the two plain rings without 24
+  separate paths.
+  Coordinates run at 100 units to the inch. The viewBox is cropped to
+  the ink, so the cover's 4x3in art box scales the drawing up to fill it.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 30 240 240" width="240" height="240" role="img">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- the two rings, and the tick ring between them -->
+    <circle cx="200" cy="150" r="114" stroke-width="3.2"/>
+    <circle cx="200" cy="150" r="102" stroke-width="1.8"/>
+    <circle cx="200" cy="150" r="108" stroke-width="12" stroke-linecap="butt" stroke-dasharray="2.6 25.7"/>
+
+    <!-- the four short points, north east round to north west. Every point
+         stops on the hub's own edge rather than the centre, so the hub stays
+         an open circle instead of a knot of eight converging lines. -->
+    <g stroke-width="2.2">
+      <path d="M243.8 106.2 L220.5 142.2 L209.2 140.8 L207.8 129.5 Z"/>
+      <path d="M243.8 193.8 L220.5 157.8 L209.2 159.2 L207.8 170.5 Z"/>
+      <path d="M156.2 193.8 L179.5 157.8 L190.8 159.2 L192.2 170.5 Z"/>
+      <path d="M156.2 106.2 L179.5 142.2 L190.8 140.8 L192.2 129.5 Z"/>
+    </g>
+
+    <!-- the four long points, each split by its own spine -->
+    <g stroke-width="3.2">
+      <path d="M200 60 L187 124 L200 137 L213 124 Z"/>
+      <path d="M200 60 L200 137"/>
+      <path d="M200 240 L187 176 L200 163 L213 176 Z"/>
+      <path d="M200 240 L200 163"/>
+      <path d="M290 150 L226 137 L213 150 L226 163 Z"/>
+      <path d="M290 150 L213 150"/>
+      <path d="M110 150 L174 137 L187 150 L174 163 Z"/>
+      <path d="M110 150 L187 150"/>
+    </g>
+
+    <!-- the hub -->
+    <circle cx="200" cy="150" r="13" stroke-width="3.2"/>
+  </g>
+</svg>

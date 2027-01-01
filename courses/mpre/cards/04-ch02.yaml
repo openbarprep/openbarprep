@@ -1,0 +1,111 @@
+cards:
+  - id: "ch02-k01"
+    chapter: "04-ch02.md"
+    section: "2.1.1"
+    rule: "5.5"
+    kind: rule
+    front: >-
+      As the states define it, which activities count as the practice of law?
+    back: >-
+      The Model Rules do not define the practice of law; each jurisdiction does (Rule 5.5, Comment
+      [2]). As the states define it, "practice of law" includes any activity that requires legal
+      knowledge and skill, is traditionally performed by lawyers, or involves giving legal advice.
+      Any single branch is sufficient. (Chapter 2, section 2.1.1)
+  - id: "ch02-k02"
+    chapter: "04-ch02.md"
+    section: "2.1.1"
+    rule: "5.5(a)"
+    kind: trap
+    front: >-
+      What does a corporation need to appear in court, whatever its ownership?
+    back: >-
+      Corporations may not appear pro se; the entity needs a licensed lawyer (some small
+      claims courts make an exception). A
+      corporation's sole owner can't appear in court for the entity. Ownership is irrelevant.
+      (Chapter 2, section 2.1.1)
+  - id: "ch02-k03"
+    chapter: "04-ch02.md"
+    section: "2.1.1"
+    rule: "5.3"
+    kind: condition
+    front: >-
+      What must a lawyer keep in place to delegate work to a nonlawyer, and who bears the exposure
+      if the nonlawyer runs the client relationship?
+    back: >-
+      Delegation is permitted with supervision and the lawyer's ultimate responsibility, and
+      the lawyer must maintain actual client contact (from older ABA guidance, not the text of
+      Rule 5.3). When a paralegal independently manages client
+      relationships, the supervising lawyer bears the disciplinary exposure; no responsibility
+      transfers to the nonlawyer. (Chapter 2, section 2.1.1)
+  - id: "ch02-k04"
+    chapter: "04-ch02.md"
+    section: "2.2.1"
+    rule: "5.5(c)"
+    kind: condition
+    front: >-
+      Before any PALS door opens, what must be true of the lawyer's admission and standing, and what
+      stays off limits either way?
+    back: >-
+      Both are required: admitted in at least one U.S. jurisdiction, and not disbarred or suspended
+      in any jurisdiction. The baseline prohibition holds either way, except under Rule
+      5.5(d): no office or other systematic and continuous presence in a jurisdiction where
+      not admitted, and no holding out to the
+      public, or otherwise representing, that the lawyer is admitted to practice there.
+      (Chapter 2, section 2.2.1)
+  - id: "ch02-k05"
+    chapter: "04-ch02.md"
+    section: "2.2.1"
+    rule: "5.5(c)(4)"
+    kind: rule
+    front: >-
+      Which temporary services does the S door of PALS reach?
+    back: >-
+      S is for the same practice: services reasonably related to the lawyer's home-state practice
+      that are not within paragraphs (c)(2) or (c)(3). (Chapter 2, section 2.2.1)
+  - id: "ch02-k06"
+    chapter: "04-ch02.md"
+    section: "2.2.1"
+    rule: "5.5(c)(1)"
+    kind: trap
+    front: >-
+      What must a local lawyer actually do for the L door of PALS to open?
+    back: >-
+      Association with a lawyer admitted in the jurisdiction, who actively participates in the
+      matter. A local attorney whose name appears on co-counsel letterhead doesn't open the L door;
+      passive name-lending alone fails. (Chapter 2, section 2.2.1)
+  - id: "ch02-k07"
+    chapter: "04-ch02.md"
+    section: "2.2.1"
+    rule: "5.5(c)(2)"
+    kind: exception
+    front: >-
+      How far does the P door of PALS reach while a pro hac vice application is still pending?
+    back: >-
+      The P door covers a pending or potential proceeding, so preparation in anticipation of pro hac
+      vice counts, as long as the lawyer, or a person the lawyer is assisting, reasonably expects to
+      be admitted. What it does not cover is appearing before the tribunal without the admission.
+      (Chapter 2, section 2.2.1)
+  - id: "ch02-k08"
+    chapter: "04-ch02.md"
+    section: "2.2.2"
+    rule: "5.5(d)"
+    kind: trap
+    front: >-
+      What must an in-house lawyer obtain before litigating in the state where the office sits?
+    back: >-
+      The in-house exception authorizes a standing advisory office, not litigation in local courts.
+      The in-house lawyer must obtain pro hac vice admission or local bar admission before stepping
+      into the courtroom. (Chapter 2, section 2.2.2)
+  - id: "ch02-k09"
+    chapter: "04-ch02.md"
+    section: "2.2.1"
+    rule: "5.5(b)(2)"
+    kind: trap
+    front: >-
+      When does advertising in a jurisdiction where the lawyer isn't admitted cross Rule 5.5(b)(2),
+      and who may discipline?
+    back: >-
+      Advertising in a jurisdiction where the lawyer isn't admitted crosses Rule 5.5(b)(2) once it
+      holds out, or otherwise represents, that the lawyer is admitted to practice there; Comment [4]
+      routes the same conduct to Rule 7.1 as well. Both the advertising state and the home state may
+      discipline. (Chapter 2, section 2.2.1)

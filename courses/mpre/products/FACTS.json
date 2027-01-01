@@ -1,0 +1,229 @@
+{
+ "course": "The MPRE, Complete",
+ "exam": {
+  "questions": 60,
+  "minutes": 120,
+  "scored": 50,
+  "pretest": 10,
+  "scale": "50–150",
+  "cutoffs": "75–86 by jurisdiction",
+  "subjects": [
+   [
+    "Regulation of the legal profession",
+    "6–12%"
+   ],
+   [
+    "The client-lawyer relationship",
+    "10–16%"
+   ],
+   [
+    "Client confidentiality",
+    "6–12%"
+   ],
+   [
+    "Conflicts of interest",
+    "12–18%"
+   ],
+   [
+    "Competence, legal malpractice, and other civil liability",
+    "6–12%"
+   ],
+   [
+    "Litigation and other forms of advocacy",
+    "10–16%"
+   ],
+   [
+    "Transactions and communications with persons other than clients",
+    "2–8%"
+   ],
+   [
+    "Different roles of the lawyer",
+    "4–10%"
+   ],
+   [
+    "Safekeeping funds and other property",
+    "2–8%"
+   ],
+   [
+    "Communications about legal services",
+    "4–10%"
+   ],
+   [
+    "Lawyers' duties to the public and the legal system",
+    "2–4%"
+   ],
+   [
+    "Judicial conduct",
+    "2–8%"
+   ]
+  ]
+ },
+ "products": [
+  {
+   "n": 1,
+   "name": "book",
+   "file": "01-BOOK.pdf",
+   "desc": "24 chapters"
+  },
+  {
+   "n": 2,
+   "name": "chapter-end questions",
+   "file": "02-CHAPTER-QUESTIONS.pdf",
+   "desc": "240 questions, 10 per chapter, with answers and explanations"
+  },
+  {
+   "n": 3,
+   "name": "practice bank",
+   "file": "03-PRACTICE-BANK.pdf",
+   "desc": "602 questions in 8 topic rounds and 2 mixed rounds, with answers and explanations",
+   "rounds": [
+    [
+     "1",
+     "Confidentiality and privilege",
+     61
+    ],
+    [
+     "2",
+     "Conflicts I",
+     50
+    ],
+    [
+     "3",
+     "Conflicts II, roles, neutrals",
+     49
+    ],
+    [
+     "4",
+     "The client relationship",
+     54
+    ],
+    [
+     "5",
+     "Fees, trust accounting, withdrawal, sale",
+     52
+    ],
+    [
+     "6",
+     "Litigation",
+     51
+    ],
+    [
+     "7",
+     "Third parties and regulation",
+     57
+    ],
+    [
+     "8",
+     "Advertising and judicial conduct",
+     26
+    ],
+    [
+     "9",
+     "Mixed round I (extra practice)",
+     100
+    ],
+    [
+     "10",
+     "Mixed round II (extra practice)",
+     102
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "name": "practice exams",
+   "file": "04-PRACTICE-EXAMS.pdf",
+   "desc": "4 timed exams, 60 questions and 120 minutes each"
+  },
+  {
+   "n": 5,
+   "name": "flashcards",
+   "file": "05-FLASHCARDS.pdf",
+   "desc": "the core deck: 342 cards, one fact each, weighted by how often practice exams test each rule"
+  },
+  {
+   "n": 6,
+   "name": "one-sheet",
+   "file": "06-ONE-SHEET.pdf",
+   "desc": "one sheet, two sides: the 28 rules that carry most of the marks on practice exams"
+  },
+  {
+   "n": 7,
+   "name": "exam strategy",
+   "file": "07-EXAM-STRATEGY.pdf",
+   "desc": "how the exam is scored and paced, the call decoder, the five steps, the eleven wrong answers"
+  },
+  {
+   "n": 8,
+   "name": "study schedules",
+   "file": "08-STUDY-SCHEDULES.pdf",
+   "desc": "7-day, 14-day and 1-month plans"
+  },
+  {
+   "n": 9,
+   "name": "review sheet",
+   "file": "09-REVIEW-SHEET.pdf",
+   "desc": "the 24 night-before checklists in one place"
+  },
+  {
+   "n": 10,
+   "name": "rule index",
+   "file": "10-RULE-INDEX.pdf",
+   "desc": "every rule and the chapter that teaches it"
+  }
+ ],
+ "rates": {
+  "reading_wpm": 180,
+  "minutes_per_question_with_explanation": 3.0,
+  "seconds_per_card": 25
+ },
+ "plans": {
+  "7": {
+   "hours": 49,
+   "per_day_h": 6,
+   "per_day_m": 57
+  },
+  "14": {
+   "hours": 52,
+   "per_day_h": 3,
+   "per_day_m": 42
+  },
+  "30": {
+   "hours": 55,
+   "per_day_h": 1,
+   "per_day_m": 49
+  }
+ },
+ "top28": [
+  "1.6",
+  "1.8",
+  "1.15",
+  "3.3",
+  "1.7",
+  "1.16",
+  "4.2",
+  "1.5",
+  "1.12",
+  "1.1",
+  "1.4",
+  "1.2",
+  "4.1",
+  "3.8",
+  "1.18",
+  "7.2",
+  "7.1",
+  "5.5",
+  "1.9",
+  "1.3",
+  "3.1",
+  "1.11",
+  "1.0",
+  "5.7",
+  "3.6",
+  "1.10",
+  "4.3",
+  "7.3"
+ ],
+ "house": "Open Bar Prep",
+ "url": "https://openbarprep.com"
+}

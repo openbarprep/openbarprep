@@ -1,0 +1,1342 @@
+questions:
+- id: bank-0035
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Seller, a maple-syrup bottler, had Attorney draft and negotiate its ten-year supply contract,
+    and that work ended three years ago. The distributor on the other side has now retained Attorney
+    to sue for rescission, calling the pricing clauses unconscionable. Attorney filed the complaint
+    on a Tuesday, and Seller learned of it when the summons arrived. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the suit attacks the very contract Attorney negotiated for Seller."
+    B: "Yes, if Seller refuses to give consent."
+    C: "No, because generally known information may be used against a former client."
+    D: "No, unless the rescission costs Seller money."
+  answer: A
+  why_right: >-
+    Rule 1.9(a) bars a lawyer who formerly represented a client from taking the same or a substantially
+    related matter in which another person's interests are materially adverse to that former client,
+    unless the former client gives informed consent confirmed in writing. Matters are substantially
+    related when they involve the same transaction or legal dispute. Attorney drafted and negotiated
+    the supply contract the distributor now asks a court to undo, so the two engagements are one
+    transaction, and rescission would strip Seller of the bargain Attorney built for it. Seller was
+    never approached, so no consent exists to lift the bar. Attorney is subject to discipline. (Chapter
+    8, section 8.2.1)
+  why_wrong:
+    B: >-
+      A refusal is not what the paragraph waits for. The representation becomes permissible only
+      when the former client gives informed consent confirmed in writing, and Seller was never asked
+      at all. Silence leaves the prohibition standing just as firmly as a refusal would.
+    C: >-
+      Generally known information may indeed be turned against a former client, and that permission
+      decides nothing on these facts. What is at issue is a change of sides on the same transaction,
+      not the use of any particular fact. Attorney would be barred from filing the rescission suit
+      while holding nothing at all about Seller.
+    D: >-
+      Financial loss is an element nowhere in this paragraph. What must be shown is a same or substantially
+      related matter and materially adverse interests. Seller could beat the rescission suit outright
+      and the change of sides would still violate the rule.
+- id: bank-0036
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    For four years Attorney served as outside counsel to Employer, a passenger ferry operator, reviewing
+    the crew-scheduling models the company ran each season and the internal safety audits behind
+    them. Attorney also handled Employer's trademark filings, sat on the panel that chose its insurance
+    broker, and drafted the standard release printed on every ticket. That work ended when Employer
+    built an in-house legal department and moved everything across. Attorney now represents the deckhands'
+    union in an arbitration over minimum staffing on the same vessels, a dispute that arose two years
+    after the last invoice and that rests entirely on a collective agreement signed after Attorney's
+    departure. Whether current staffing levels are adequate turns on findings in those safety audits,
+    which Employer keeps inside the company. Employer has moved to disqualify Attorney. Is Attorney
+    subject to disqualification?
+  options:
+    A: "Yes, because the withheld audit findings would materially advance the union's position."
+    B: "Yes, because information becomes protected only when the client labels it confidential."
+    C: "No, because this arbitration concerns no transaction that Attorney ever handled."
+    D: >-
+      No, because information a former client has already disclosed to the public or to adverse parties
+      ordinarily will not be disqualifying.
+  answer: A
+  why_right: >-
+    Two routes lead to substantial relation, and either alone is enough: the matters involve the
+    same transaction or legal dispute, or there is a substantial risk that confidential factual information
+    normally obtained in the prior representation would materially advance the new client's position.
+    The staffing arbitration is no transaction Attorney handled, so the first route closes. The second
+    carries it, because the unreleased safety audits Attorney read for Employer are what the adequacy
+    of current staffing turns on. The union's interests are materially adverse to Employer's and
+    Employer has consented to nothing, so Rule 1.9(a) disqualifies Attorney. (Chapter 8, section
+    8.2.1)
+  why_wrong:
+    B: >-
+      Protected status follows from the representation itself, and a client's instruction adds nothing
+      to it. What governs is substantial relation together with material adversity. Attorney would
+      be disqualified on these facts whether or not Employer ever asked for silence about the audits.
+    C: >-
+      Treating the transaction route as the only route reads a prong out of the test. Either prong
+      alone suffices, and a shared transaction is not required. With no transaction in common the
+      confidential-information prong stands by itself, and here the unreleased audit findings satisfy
+      it.
+    D: >-
+      Information a former client has already put before the public or before adverse parties ordinarily
+      will not be disqualifying, which is a genuine limit and not one these audits fall inside. The
+      findings went to nobody outside the company. Sound as the proposition is, it decides nothing
+      here.
+- id: bank-0037
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(b)"
+  rules:
+  - "1.9(b)"
+  - "1.9(a)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Firm's estate-planning group employed Attorney for six years. A different group two floors up
+    represented a propane distributor in a long-running fight over pipeline easements. Attorney's
+    access card opened the estate-planning file room alone, the easement team met behind its own
+    closed doors, and Attorney's knowledge of the distributor came from a photograph in the firm
+    newsletter. Attorney has since joined a firm that acts for the landowners opposing the distributor
+    in that same fight. The distributor has moved to disqualify Attorney, arguing that every lawyer
+    at Firm must be taken to know its secrets. Is Attorney subject to disqualification?
+  options:
+    A: "Yes, because the dispute is the same and the interests are opposed."
+    B: "Yes, unless the new firm screens Attorney and notifies the distributor."
+    C: "No, if the distributor's position is now generally known."
+    D: >-
+      No, unless Attorney actually acquired confidential information material to the easement fight
+      at Firm.
+  answer: D
+  why_right: >-
+    A lawyer who moves between firms is disqualified on the former firm's client only when three
+    requirements hold together: the matter is the same or substantially related, the new client's
+    interests are materially adverse to that client, and the lawyer actually acquired confidential
+    information material to the matter while at the former firm. Actual acquisition, not team assignment,
+    is the trigger, and absence of acquisition defeats disqualification under Rule 1.9(b). The easement
+    fight satisfies the first two requirements. Attorney worked in a different group, could open
+    only the estate-planning files, and knew the distributor from a newsletter photograph. Disqualification
+    does not follow. (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      Sameness of the dispute and opposed interests are two requirements of three, and stopping there
+      catches lawyers the rule does not reach. For a lawyer arriving from the firm that held the
+      client, the third requirement is actual acquisition of material confidential information. Attorney
+      acquired none.
+    B: >-
+      Screening answers a disqualification that already exists. Where the arriving lawyer carries
+      nothing material, none arises, and a screen and a notice have nothing to cure. Making the cure
+      a precondition would impose machinery on a firm that is free to take the case outright.
+    C: >-
+      Generally known information may be used adversely to a former client, which is an accurate
+      limit on Rule 1.9(c)(1) and has no work to do on a disqualification motion. What decides this
+      one is what Attorney knows, and Attorney knows nothing, however widely the distributor's position
+      has circulated.
+- id: bank-0038
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(c)(2)"
+  rules:
+  - "1.9(c)(2)"
+  - "1.9(c)(1)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Three years after the warranty case ended, a state regulator's annual report printed the failure
+    rate of Company's early inverter line, and installers across the region now quote the figure
+    freely. Attorney learned that rate while defending Company. A trade journal has commissioned
+    a signed column from Attorney. The draft prints the rate and adds: "I saw this number myself
+    when Company was my client." Company was asked and refused. Is it proper for Attorney to publish
+    the column?
+  options:
+    A: "Yes, because the failure rate is now generally known in the trade."
+    B: "Yes, if Attorney omits how the figure was learned."
+    C: "No, because the generally known carve-out frees use, not disclosure."
+    D: "No, unless publication would harm Company's business."
+  answer: C
+  why_right: >-
+    Rule 1.9(c) forbids a lawyer who formerly represented a client both from using information relating
+    to the representation to that client's disadvantage and from revealing it. The generally known
+    exception sits in Rule 1.9(c)(1) alone: even where information is generally known, only adverse
+    use is permitted, never disclosure, and Rule 1.6 carries no generally-known exception at all.
+    Installers may quote the failure rate all day. The column would print it as something Attorney
+    learned while acting for Company, and Company refused. That is revealing information relating
+    to the representation, so publishing would not be proper. (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      Currency across an industry is what makes information generally known, and the permission it
+      opens runs to adverse use only. A lawyer may turn such facts against a former client and may
+      still not print them. The proposition is sound and it reaches the wrong branch of Rule 1.9(c).
+    B: >-
+      Dropping the source would not cure a column that identifies Company outright. Nothing in the
+      draft is left anonymous, and attribution is what makes the piece attractive to the journal.
+      The duty not to reveal information relating to the representation is what stands in the way.
+    D: >-
+      Commercial harm appears nowhere in the bar on revealing information relating to a former representation.
+      Company's business might survive the column untouched. The piece would still put before every
+      reader what Attorney learned in the warranty defense, without Company's permission.
+- id: bank-0039
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(c)(1)"
+  rules:
+  - "1.9(c)(1)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney once represented Company, which held a municipal parking-meter concession, and learned
+    the internal collection-loss figures Company used to price its bids. Those figures were filed
+    as exhibits in an old rate proceeding and have sat in the public docket ever since, where anyone
+    may read them. Trade coverage of the industry skipped that proceeding entirely, and the bidders
+    who compete for these concessions follow the trade press alone. Attorney now acts for a rival
+    bidder and built the rival's winning renewal bid around those figures. Company lost the concession
+    and heard about Attorney's role afterward. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because publicly available information is not thereby generally known."
+    B: >-
+      Yes, because a lawyer must obtain consent before using anything learned in a representation.
+    C: "No, because anyone could have pulled the figures from the docket."
+    D: "No, because publicly disclosed information ordinarily will not be disqualifying."
+  answer: A
+  why_right: >-
+    Rule 1.9(c)(1) forbids using information relating to a former representation to that client's
+    disadvantage unless the information has become generally known. That exception is narrow. Information
+    is not generally known merely because it is publicly available, and material sitting in a filed
+    exhibit or an open docket is accessible without being generally known. The collection-loss figures
+    sit in a proceeding the trade press passed over, in a docket the competing bidders leave unread,
+    so they remain protected. Attorney built a competing bid on them and Company lost the concession,
+    which is exactly the adverse use the paragraph bars. (Chapter 8, section 8.2.1)
+  why_wrong:
+    B: >-
+      Consent is not the gate this paragraph sets. Generally known information may be turned against
+      a former client with no permission at all, which is why the exception matters. What keeps these
+      figures protected is that they never became generally known, and Company's silence changes
+      nothing.
+    C: >-
+      Ease of retrieval is not what the exception turns on. Information does not become generally
+      known simply because it is publicly available, and a filed exhibit or an open docket entry
+      is accessible without being generally known. The trade press passed the proceeding by, and
+      the rival bidders read the trade press.
+    D: >-
+      What a former client has already put before the public ordinarily will not be disqualifying,
+      and that limit governs the substantial-relationship inquiry in conflicts. Whether Attorney
+      may turn protected figures against Company is a separate prohibition, and it opens only where
+      the figures have become generally known.
+- id: bank-0040
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  - "1.0(b)"
+  - "1.0(e)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Client, a competitive swim club, retained Attorney two years ago to negotiate the lease of its
+    training pool, and that work ended when the lease was signed. The landlord under that lease now
+    wants Attorney to sue the club for unpaid rent, and the demand letter puts the arrears at $18,400.
+    At the club's March board meeting Attorney went through what a collection suit would do to the
+    club, what Attorney had picked up about its finances while negotiating the lease, and the club's
+    freedom to defend with other counsel and leave Attorney out of the case altogether. The board
+    voted eight to one to let Attorney take the landlord's side, and Attorney mailed the club a letter
+    the next morning setting out the vote and what the board had been told. The club's secretary
+    put the letter in the corporate book and telephoned to say the board stood by it. Attorney filed
+    the collection action a week later and asked the court for an expedited hearing date. Is Attorney's
+    conduct subject to discipline?
+  options:
+    A: "Yes, because it is the same lease."
+    B: "Yes, because the club never put its agreement in a signed writing."
+    C: "No, because a writing the lawyer promptly sends may confirm a client's spoken agreement."
+    D: "No, because the board voted before Attorney filed the complaint."
+  answer: C
+  why_right: >-
+    Rule 1.9(a) bars a lawyer who formerly represented a client from taking a matter that is the
+    same as or substantially related to that representation where another person's interests are
+    materially adverse to the former client, unless the former client gives informed consent, confirmed
+    in writing. Confirmation in writing does not call for the client's signature: under Rule 1.0(b)
+    a client may give informed consent orally so long as the lawyer promptly transmits a writing
+    confirming it, and informed consent under Rule 1.0(e) means agreement after the lawyer has communicated
+    the material risks and the reasonable alternatives. The board heard what the collection suit
+    would mean, what Attorney had learned about the club's finances, and that it could defend with
+    other counsel, and it voted; Attorney's letter recording that vote went out the next morning.
+    Attorney is not subject to discipline. (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      Overlap in the same transaction is what brings the paragraph into play, and bringing it into
+      play does not end the matter. The prohibition carries its own exception, and a former client
+      who is told what the new engagement means and agrees to it gives up the protection. The board
+      did that in March.
+    B: >-
+      A signature is not what Rule 1.9(a) asks for. Rules 1.8(a) and 1.8(g) require the client to
+      sign; this paragraph asks only that the consent be confirmed in writing, and a writing the
+      lawyer promptly transmits supplies that. The board's spoken decision and Attorney's letter
+      together do the work.
+    D: >-
+      A vote taken before the filing is real help to Attorney and it cannot carry the whole answer.
+      A board's spoken agreement standing alone leaves the writing requirement unmet, however early
+      it comes, and the paragraph releases the lawyer only once that agreement is confirmed in writing.
+      Attorney's letter is what completes the consent.
+- id: bank-0041
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(c)"
+  rules:
+  - "1.9(c)"
+  - "1.9(c)(1)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Firm defended a small cider mill in a distribution fight that ended four years ago. Attorney,
+    a partner in Firm's tax group, spent that whole year on other clients' returns, but while hunting
+    for a pleading form last spring Attorney opened the closed file and read the mill's per-bottle
+    production costs, figures the mill guards from buyers, lenders and reporters alike. Attorney
+    now acts for a rival cidery bidding against the mill for the same supermarket shelf space, and
+    wants to set the rival's bid just under the floor those cost figures reveal. The mill would learn
+    of the bid when the shelf was lost. May Attorney price the bid that way?
+  options:
+    A: "Yes, because Attorney billed the mill for no part of that defense."
+    B: "Yes, because a closed file loses its protection once the matter ends."
+    C: "No, because a lawyer may turn generally known facts against a former client."
+    D: "No, because Firm's former representation of the mill binds Attorney."
+  answer: D
+  why_right: >-
+    A lawyer may not use information relating to a representation to the disadvantage of a former
+    client, and that bar reaches a lawyer whose present or former firm represented the client as
+    surely as the lawyer who handled the file. Generally known information is the one opening, and
+    information is not generally known merely because it can be found somewhere. Firm defended the
+    mill, which puts Attorney inside Rule 1.9(c) despite billing no time to that case, and Attorney
+    actually holds the per-bottle costs, so no presumption about who knows what is needed. The mill
+    has released those costs to nobody, and undercutting its bid with them is use to its disadvantage.
+    Attorney may not price the bid that way. (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      Personal involvement is not what brings a lawyer within this paragraph. It reaches a lawyer
+      whose present or former firm formerly represented the client, which is why a partner who billed
+      no hour to the distribution fight is still bound by it. Attorney holds the mill's costs, and
+      the duty travels with the information.
+    B: >-
+      Closing a file releases a lawyer from nothing. The duty to a former client does not expire,
+      so what Attorney read stays out of bounds today exactly as it was during the distribution fight.
+      Nothing about the end of a matter opens its contents to that client's competitor.
+    C: >-
+      Facts widely recognized in a trade may indeed be turned against a former client, and that permission
+      has nothing to work on here. The mill guards its per-bottle costs from buyers, lenders and
+      reporters alike, so they are widely recognized nowhere. Being findable in one closed file is
+      a different thing entirely.
+- id: bank-0042
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Owner hired Attorney 11 years ago to litigate a preservation easement on a theater, and Attorney
+    learned Owner's appraisal figures along the way. A developer has now hired Attorney to attack
+    that same easement so the site can be cleared. The theater stands at the same permitted uses
+    and the same appraised value. Owner read about the filing in the paper. On these facts, is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because the developer hired Attorney knowing about the earlier easement case."
+    B: "Yes, because the duty over that easement dispute did not lapse when the file closed."
+    C: >-
+      No, because information can go stale enough over the years that two matters stop being substantially
+      related to each other.
+    D: "No, because the duty runs only while the client still owns the property at issue."
+  answer: B
+  why_right: >-
+    Rule 1.9(a) reaches a matter that is the same as or substantially related to a former representation
+    where the new client's interests are materially adverse, absent the former client's informed
+    consent confirmed in writing. Two matters are substantially related when they are one transaction
+    or legal dispute. The duty to a former client does not expire; information goes stale only when
+    the matters themselves drift apart. Here the theater carries the same permitted uses and the
+    same appraised value it had when Attorney litigated the easement, the developer wants that easement
+    undone, and Owner wants it kept. Owner agreed to nothing. Attorney is subject to discipline.
+    (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      The developer's awareness of Attorney's history bears on nothing. Rule 1.9(a) protects the
+      former client, and only that client's informed consent confirmed in writing permits the representation.
+      A new client cannot supply what the former client alone is able to give.
+    C: >-
+      Information does go obsolete, and two matters can drift far enough apart that they stop being
+      substantially related, which is a real qualification with nothing to work on here. The identical
+      easement is under attack, and the theater carries the permitted uses and the appraised value
+      it had all along.
+    D: >-
+      Ownership is not the measure of this duty. The protection belongs to the person who was the
+      client, and it holds whoever happens to hold title when the later matter arrives. Owner is
+      the client whose confidences Attorney holds and whose easement Attorney has been hired to attack.
+- id: bank-0043
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney once filed a single trademark renewal for Company, a bicycle-share operator, and the
+    registration file was the whole of what crossed Attorney's desk. Three years later a city agency
+    asked Attorney to defend it against Company in a fight over where Company may place its docking
+    stations. "That renewal makes us your client for good," Company's general counsel wrote when
+    the appearance was announced. The docking franchise was awarded under an ordinance passed last
+    winter and has its own record, its own hearings and its own witnesses. May Attorney appear for
+    the agency?
+  options:
+    A: "Yes, if the docking franchise postdates the trademark renewal."
+    B: "Yes, because the matters are unrelated and Attorney holds nothing useful."
+    C: "No, because a former client's objection blocks adverse work."
+    D: "No, because Company's written agreement is required before Attorney may appear."
+  answer: B
+  why_right: >-
+    Rule 1.9(a) reaches only a matter that is the same as or substantially related to the former
+    representation. Substantial relation runs on either of two routes: the same transaction or legal
+    dispute, or a substantial risk that confidential factual information normally obtained in the
+    prior work would materially advance the new client's position. Neither route opens. A trademark
+    renewal and a franchise fight over docking stations are different matters, and the registration
+    file was the whole of what Attorney saw, so nothing Attorney holds could advance the agency's
+    case. With no substantial relation the bar never engages, and Attorney may appear. (Chapter 8,
+    section 8.2.1)
+  why_wrong:
+    A: >-
+      Which matter came first settles nothing. Substantial relation is decided by whether the two
+      involve the same transaction or legal dispute, or whether confidential information normally
+      obtained in the earlier work would materially advance the client's position in the later one.
+      A franchise granted afterward could easily be caught; this one is not.
+    C: >-
+      A former client has no veto to exercise. The paragraph bars a same or substantially related
+      matter in which interests are materially adverse, and where neither route to substantial relation
+      opens, the former client has no claim on the lawyer's later work. Objecting is not the test.
+    D: >-
+      Written consent is the exception that rescues a representation the paragraph would otherwise
+      forbid, and it is genuinely required whenever that bar engages. Here it does not engage: the
+      matters are unrelated and Attorney carries nothing bearing on docking stations. There is no
+      prohibition for Company to lift.
+- id: bank-0044
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(b)"
+  rules:
+  - "1.9(b)"
+  - "1.10(a)(2)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Firm's energy group advised a geothermal drilling company on its lease portfolio for six years.
+    Attorney practiced in Firm's labor group, which billed the drilling company nothing, and the
+    energy partners answered every lease question themselves. Attorney also sat on Firm's technology
+    committee, which met monthly on document-management problems; for two of those years its standing
+    agenda item was the drilling company's lease database, and Attorney read the title opinions and
+    reserve estimates for every tract in it while testing how the files were indexed. What those
+    estimates show about a given tract fixes the royalty owed on it. Attorney has since moved to
+    a second firm, one that keeps its energy work in a separate office two states away. That second
+    firm has been asked to act for a landowner suing the drilling company over royalties on one of
+    the tracts in the database. May Attorney accept the royalty engagement?
+  options:
+    A: "Yes, because Attorney was never assigned to the drilling company's leases."
+    B: >-
+      Yes, because the duty a lawyer owes a former firm's client expires with the lawyer's employment
+      at that firm.
+    C: "No, because Attorney actually acquired the estimates for that tract."
+    D: "No, unless the second firm screens Attorney from the case."
+  answer: C
+  why_right: >-
+    A lawyer who moves firms is disqualified on a client of the old firm where three things hold
+    together: the matter is the same or substantially related, the new client's interests are materially
+    adverse to that client, and the lawyer actually acquired confidential information material to
+    the matter while at the former firm. Actual acquisition is the test, not assignment to the file,
+    so a lawyer kept off the team is caught once the information was in fact obtained. The royalty
+    fight runs on the same leases Firm papered, the landowner is suing the drilling company, and
+    Attorney read the reserve estimates that would settle the calculation. Attorney may not accept.
+    (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      Staffing is a red herring under this paragraph. What disqualifies a lawyer who has changed
+      firms is having actually acquired confidential information material to the matter, however
+      that came about, and Attorney read the tract files while testing the lease database. A lawyer
+      kept off the team who nonetheless reads the file is caught.
+    B: >-
+      That duty does not expire with a job change. A lawyer who leaves a firm carries away the confidences
+      of its clients, which is why the paragraph asks what the lawyer actually acquired rather than
+      where the lawyer now sits. Attorney holds the reserve estimates for that tract today.
+    D: >-
+      A screen answers the second firm's imputed disqualification where the bar came from a lawyer's
+      association with a prior firm. It does nothing for the lawyer personally disqualified, and
+      Attorney is that lawyer. No wall the new firm builds can put Attorney into a royalty fight
+      against the client whose estimates Attorney read.
+- id: bank-0045
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Attorney represented a timber owner at a mediation over a logging-road easement. Everything Attorney
+    picked up there, the owner's haul-cost figures and the range it would settle in, the owner laid
+    on the table in front of the adverse neighbor during the sessions, and that mediation settled
+    six years ago. A different landowner has now retained Attorney to sue the same timber owner over
+    a haul contract covering other tracts, a dispute that arises from a separate agreement signed
+    last year. The owner has moved to disqualify Attorney and concedes that everything Attorney knows
+    went across that mediation table. Is Attorney subject to disqualification?
+  options:
+    A: "Yes, because the haul-cost figures would materially advance the new landowner's position."
+    B: "Yes, because a former client's consent is required before a lawyer may sue it."
+    C: "No, because the owner itself put those figures before its opponent."
+    D: "No, because the disputes are different transactions."
+  answer: C
+  why_right: >-
+    Rule 1.9(a) bars a lawyer from a same or substantially related matter that is materially adverse
+    to a former client. The haul-contract suit covers different tracts and a different dispute, so
+    the only available route to substantial relation is a substantial risk that confidential information
+    Attorney holds would materially advance the new landowner's position. That route closes here:
+    information already disclosed to the public or to parties adverse to the former client ordinarily
+    will not be disqualifying. The owner spread its haul costs and settlement range in front of the
+    adverse neighbor, and Attorney learned nothing else. Disqualification does not follow. (Chapter
+    8, section 8.2.1)
+  why_wrong:
+    A: >-
+      Those figures would advance the new client only if they still counted as confidential, and
+      they do not. The owner laid them before the adverse neighbor during the mediation, and what
+      a client has handed its opponent ordinarily will not be disqualifying. No substantial relationship
+      can be built on them.
+    B: >-
+      Consent from a former client lifts a bar that exists, and Rule 1.9(a) genuinely requires it
+      whenever the bar engages. These matters are not substantially related, so nothing engages and
+      the owner has nothing to waive. Reading consent in as a standing precondition would hand a
+      former client a veto over every later case.
+    D: >-
+      Difference of transaction is accurate and settles only half of what must be shown. Either route
+      to substantial relation suffices, so the absence of a shared transaction leaves the confidential-information
+      route standing. That route fails for its own reason: the owner disclosed the figures to its
+      opponent.
+- id: bank-0046
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  - "1.9(b)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Firm represented a modular-classroom builder in a payment dispute with a school district, and
+    Attorney, then an associate there, read the file and learned the builder's confidential cost
+    breakdowns. Attorney has since joined another firm, which has been asked to press the steel supplier's
+    own payment claim against the same district on the same project. The supplier and the builder
+    both want the district to pay, and each is content to see the other collect in full. The builder
+    said by telephone that it welcomes Attorney's involvement. Which of the following best describes
+    Attorney's position?
+  options:
+    A: "Attorney may take the supplier's claim, because the two clients are not adverse."
+    B: "Attorney may take it only with the builder's written consent."
+    C: "Attorney is disqualified, because Attorney acquired the builder's material confidences."
+    D: "Attorney may take it if the school district raises no objection to it."
+  answer: A
+  why_right: >-
+    Material adversity is an element of the prohibition, not an afterthought: both the paragraph
+    governing a lawyer's own former client and the one governing a former firm's client apply only
+    where the new client's interests are materially adverse to that client. Attorney did acquire
+    the builder's confidential cost breakdowns at Firm, and the supplier's claim arises from the
+    same project. But the supplier and the builder both want the school district to pay, and neither
+    asserts anything against the other. Without material adversity nothing engages under Rule 1.9(a)
+    or Rule 1.9(b), and no written consent was required. (Chapter 8, section 8.2.1)
+  why_wrong:
+    B: >-
+      Written consent is the exception to a prohibition that has been triggered, and none has been
+      triggered here. The interests are aligned against the district, so the builder has nothing
+      to waive and the telephone call costs Attorney nothing. Its welcome was a courtesy.
+    C: >-
+      Actual acquisition of material confidential information is one requirement of three, and taken
+      alone it disqualifies nobody. The matter must also be the same or substantially related and
+      the interests materially adverse. The cost breakdowns are real; the adversity that would make
+      them matter is absent.
+    D: >-
+      The school district is the opposing party in the new claim, not the client whose confidences
+      are at stake. Protection under these paragraphs belongs to the former client, and only that
+      client's consent could lift a bar. A waiver from the other side of the case would accomplish
+      nothing.
+- id: bank-0047
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(b)"
+  rules:
+  - "1.18(b)"
+  - "1.9(c)(1)"
+  - "1.18(a)"
+  - "1.18(c)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    "We split every batch between two mixing rooms and log every drum by number," the owner of a
+    bookbindery told Attorney, describing how the bindery guards the adhesive formula a former workshop
+    manager had walked out with. The meeting ran 90 minutes. The owner set out the formula itself,
+    the losses the bindery expected, the clause every new hire signs, and the annual audit that checks
+    the logbooks against the drums. Attorney took four pages of notes and said the matter would need
+    thought; no fee was named. The two had discussed the case alone, and the file Attorney opened
+    held only those notes. Two days later Attorney wrote to decline the matter, explaining that the
+    trial date would clash with a long-booked absence. Eight months later a bookbinding-equipment
+    maker retained Attorney on corporate work and asked for help protecting its own designs. Attorney
+    built that client a trade-secret program on the pattern the bindery had described, split batches,
+    numbered logs, a signing clause and an annual audit, and left the bindery's name out of the file.
+    The equipment maker bids for the same publisher accounts as the bindery and now shows those safeguards
+    to buyers; the bindery has since lost two of those accounts to it. Was Attorney's conduct proper?
+  options:
+    A: >-
+      Yes, because duties to a person who consulted a lawyer end when the lawyer declines the matter.
+    B: "Yes, if Attorney repeats nothing the bindery said in that meeting."
+    C: "No, because the prospective-client duty bars use as well as disclosure."
+    D: >-
+      No, unless what the bindery described could be significantly harmful to it in some later matter
+      adverse to the bindery.
+  answer: C
+  why_right: >-
+    A person who consults a lawyer about the possibility of forming a client-lawyer relationship
+    is a prospective client even if no representation follows, and no fee and no engagement letter
+    are needed for that status. Rule 1.18(b) then forbids the lawyer to use or reveal what was learned,
+    on the terms Rule 1.9 sets for a former client: use is barred where it works to that person's
+    disadvantage, unless the information has become generally known. The bindery's owner spent 90
+    minutes describing the formula and the safeguards around it. Attorney built a rival bidder's
+    program out of those safeguards, and the bindery has lost accounts to that rival. Careful silence
+    about the source does not save it, and Attorney's conduct was not proper. (Chapter 8, section
+    8.2.2)
+  why_wrong:
+    A: >-
+      Declining the matter ends nothing. Duties to a prospective client attach because of the consultation
+      itself and survive the decision to turn the case down, so what the bindery described was as
+      protected eight months later as it was in the meeting. The bar on using that information runs
+      whatever the later engagement concerns.
+    B: >-
+      Never quoting the consultation leaves half the duty unmet. Rule 1.18(b) forbids using the information
+      as well as revealing it, so a lawyer who builds a program on what a prospective client supplied
+      has used it. Precision about wording changes nothing about the use.
+    D: >-
+      Significantly harmful information is a real threshold, and a higher one than mere relevance.
+      It decides whether a lawyer may take a matter that is the same as or substantially related
+      to the consultation and materially adverse in it. Corporate trade-secret work for an equipment
+      maker is neither that matter nor substantially related to the bindery's claim against its former
+      manager. What governs is the bar on adverse use.
+- id: bank-0048
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(c)"
+  rules:
+  - "1.18(c)"
+  - "1.18(a)"
+  call_family: disqualified
+  difficulty: 1
+  stem: >-
+    The owner of a dive-boat charter telephoned Attorney on a Monday morning. "A passenger says she
+    was hurt on our September outing, and I want to know whether your firm handles that sort of thing,"
+    the owner said. The owner gave the date of the outing and the passenger's name, both of which
+    had appeared in the passenger's complaint, filed in open court the week before, along with her
+    account of the injury and the boat's log for the day. Attorney answered that the firm takes no
+    marine work and ended the call after four minutes. The charter retained a maritime firm across
+    town that afternoon and has been defending the claim ever since. Attorney's firm now acts for
+    the passenger against the charter, and the charter has moved to disqualify it. Is the firm subject
+    to disqualification?
+  options:
+    A: "Yes, because the firm took the same matter without a screen."
+    B: "Yes, because any consultation about a claim disqualifies the firm from the other side."
+    C: "No, because the caller never became a prospective client."
+    D: "No, because nothing the caller said could significantly harm the charter."
+  answer: D
+  why_right: >-
+    Rule 1.18(c) bars a lawyer from representing a client with interests materially adverse to a
+    prospective client in the same or a substantially related matter only where the lawyer received
+    information from the prospective client that could be significantly harmful to that person in
+    the matter. That threshold sits higher than the substantially-related test used for former clients:
+    the information must be capable of causing significant harm, not merely of being relevant. Everything
+    the caller offered was already in the passenger's filed complaint, so it could harm the charter
+    not at all. The threshold is not crossed and the firm may act. (Chapter 8, section 8.2.2)
+  why_wrong:
+    A: >-
+      Imputation and screening operate on a disqualification that has arisen, and Rule 1.18(c) does
+      impute one to the firm whenever it arises. None arose here, because the caller supplied nothing
+      capable of significant harm. Below that threshold the firm may take the case with no screen,
+      no notice and no consent.
+    B: >-
+      Consultation by itself decides no disqualification motion. What the rule asks is whether the
+      lawyer received information capable of significantly harming the prospective client in the
+      matter, and a conversation that produced only what the court file already held leaves the firm
+      free to act. Length and formality sit outside that inquiry.
+    C: >-
+      Someone who telephones a lawyer about a claim and asks whether the firm handles such work has
+      consulted about the possibility of forming a relationship, which is all that prospective-client
+      status requires. No fee and no engagement letter are needed. What defeats disqualification
+      is the harmlessness of what was said.
+- id: bank-0049
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(d)(1)"
+  rules:
+  - "1.18(d)(1)"
+  - "1.18(c)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A blade-repair contractor consulted Attorney about a warranty fight with the turbine maker it
+    services, handing over its internal failure logs and the lowest figure it would take to settle.
+    Attorney heard all of it and turned the matter down. The turbine maker has now asked Attorney
+    to defend that same warranty claim, and the logs and the settlement figure could badly damage
+    the contractor if used against it. Attorney set the history out for the turbine maker, which
+    agreed in writing to go ahead. Attorney practices alone in a single-room office, employs no other
+    lawyer, and will keep the entire fee. The contractor is still with the counsel it hired that
+    week. May Attorney represent the turbine maker?
+  options:
+    A: "Yes, because the affected client agreed in writing after a full explanation."
+    B: >-
+      Yes, because a screen and a written notice lift this bar without the prospective client's agreement.
+    C: "No, if the failure logs actually changed the maker's defense."
+    D: "No, unless the repair contractor also gives informed consent confirmed in writing."
+  answer: D
+  why_right: >-
+    Rule 1.18(c) stops a lawyer who received information from a prospective client that could be
+    significantly harmful to that person from taking a materially adverse client in the same matter.
+    Two routes past it exist: informed consent, confirmed in writing, from both the affected client
+    and the prospective client, or a timely screen of the disqualified lawyer with no share of the
+    fee and prompt written notice. The contractor consulted Attorney and handed over failure logs
+    and a settlement floor. Only the turbine maker signed, and Attorney practices alone and keeps
+    the whole fee, so there is no screen to build and no colleague to carry the file. Neither route
+    is open. (Chapter 8, section 8.2.2)
+  why_wrong:
+    A: >-
+      One signature does not complete the consent route. That cure needs informed consent, confirmed
+      in writing, from the affected client and the prospective client alike, and the contractor was
+      never approached at all. A new client's own agreement cannot waive protection the rule gives
+      somebody else.
+    B: >-
+      Screening does work without the prospective client's agreement, which is what makes it useful
+      when that person will not sign. It cures a firm's imputed disqualification and demands a timely
+      screen of the disqualified lawyer plus no share of the fee for that lawyer. A sole practitioner
+      who keeps every dollar has nobody to wall the file off from.
+    C: >-
+      Proof that the logs changed the maker's defense is not required. What counts is whether the
+      lawyer received information capable of significantly harming the prospective client in the
+      matter, which asks what the information can do rather than what the lawyer made of it.
+- id: bank-0050
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(a)"
+  rules:
+  - "1.18(a)"
+  - "1.18(c)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Two weeks before the composer filed, the general counsel of a sheet-music publisher telephoned
+    Attorney, recited the publisher's weakest royalty calculations, and rang off. "That approach
+    was made to leave this lawyer unusable against us," the general counsel wrote in a memo to the
+    publisher's board that afternoon. Attorney listened for six minutes and said little. The composer
+    has since retained Attorney for the royalty claim, and the publisher now demands that Attorney
+    withdraw, pointing to the figures its general counsel disclosed. Is it proper for Attorney to
+    represent the composer?
+  options:
+    A: "Yes, if Attorney kept no notes of the call."
+    B: "Yes, because someone communicating to disqualify a lawyer is not a prospective client."
+    C: "No, because Attorney received information that could significantly harm the publisher."
+    D: "No, because the publisher has not agreed to the composer's representation."
+  answer: B
+  why_right: >-
+    Under Rule 1.18(a) a person who consults a lawyer about the possibility of forming a client-lawyer
+    relationship is a prospective client even if no representation results, and whether a consultation
+    occurred depends on the circumstances. Someone who communicates with a lawyer for the purpose
+    of disqualifying that lawyer is not a prospective client. The general counsel asked for nothing,
+    recited the publisher's weakest figures, and recorded in a memo that the approach was made to
+    put Attorney beyond the composer's reach. No prospective-client status arose, so nothing in the
+    prospective-client rule stands between Attorney and the composer. (Chapter 8, section 8.2.2)
+  why_wrong:
+    A: >-
+      Note-taking decides nothing. Prospective-client status turns on whether the person consulted
+      about the possibility of forming a client-lawyer relationship, and a lawyer who wrote every
+      word down would stand in the same place here. Attorney's restraint is not what frees the composer's
+      representation.
+    C: >-
+      That standard operates only once someone is a prospective client. The general counsel never
+      consulted about forming a relationship; the telephone approach was made to leave Attorney unavailable.
+      With no prospective-client status, the content of what was said disqualifies nobody.
+    D: >-
+      Agreement lifts a bar that exists. Protection runs to people who consult a lawyer about representing
+      them, and a caller who telephones in order to make the lawyer unusable falls outside it. The
+      publisher has no disqualification to waive, and its refusal cannot manufacture one.
+- id: bank-0051
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.1.1"
+  primary_rule: "1.18(b)"
+  rules:
+  - "1.18(b)"
+  - "1.18(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A land-trust board member met Attorney about a threatened boundary suit and described an old
+    survey the trust keeps in its own vault. Attorney declined the engagement and waived any fee.
+    Three weeks later, at a bar-association dinner, Attorney recounted the survey problem to the
+    lawyer for the neighbor pressing the claim, naming the trust. On these facts, is Attorney subject
+    to discipline?
+  options:
+    A: "Yes, because information learned from a prospective client may not be revealed."
+    B: "Yes, because Attorney could not oppose the trust in this dispute."
+    C: "No, because no client-lawyer relationship formed."
+    D: "No, because the survey was discoverable in the boundary litigation anyway."
+  answer: A
+  why_right: >-
+    Someone who consults a lawyer about the possibility of forming a client-lawyer relationship is a
+    prospective client under Rule 1.18(a) even where no representation follows; no engagement letter
+    and no fee are needed for that status. Rule 1.18(b) then forbids the lawyer to use or reveal
+    what was learned, except as Rule 1.9 would permit with respect to information of a former
+    client. The board member described a survey the trust had kept back and the threat hanging over
+    its title. Naming the trust to the neighbor's lawyer over dinner is the revelation the rule
+    shuts down, and nothing here would permit it for a former client either. (Chapter 4, section
+    4.1.1)
+  why_wrong:
+    B: >-
+      Attorney would indeed be barred from taking the neighbor's side against the trust, because
+      what Attorney heard could significantly harm the trust in that very boundary fight. Attorney
+      did no such thing. The conduct at issue is a disclosure at a dinner table, which the prohibition
+      on using or revealing catches on its own.
+    C: >-
+      No relationship is the premise of this rule rather than an answer to it. Duties to a prospective
+      client attach because of the consultation itself, and a meeting with no fee still generates
+      them. Attorney's obligation to protect what the board member described survived the decision
+      to turn the case down.
+    D: >-
+      Future discoverability licenses nothing now. The prohibition runs on using or revealing information
+      learned from a prospective client, and it does not ask whether an opponent might have obtained
+      the same material through litigation. Attorney handed it over at a dinner instead.
+- id: bank-0052
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(d)(2)"
+  rules:
+  - "1.18(d)(2)"
+  - "1.18(c)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    In the first minute of the meeting, a horse-boarding stable told Alpha its barn-income figures
+    and the terms it would accept to end a dispute with its feed supplier. "That is far enough; this
+    one is beyond us," Alpha said, closing the meeting. The stable hired other counsel that week.
+    Alpha's firm has since been engaged by the feed supplier in that same dispute, and what Alpha
+    heard could badly damage the stable. Alpha has been walled off from the file since the engagement
+    began, the fee from it goes entirely to colleagues, and the stable received written notice within
+    three days. The supplier now wants Alpha personally to argue the summary-judgment motion. Must
+    Alpha decline the assignment?
+  options:
+    A: "Yes, because screening cures the firm's imputed disqualification, not Alpha's own."
+    B: "Yes, if Alpha heard more than the intake decision actually required."
+    C: "No, because this screening cure needs no prospective-client consent."
+    D: "No, unless the stable objects in writing."
+  answer: A
+  why_right: >-
+    Screening under Rule 1.18(d)(2) is a cure for the firm's imputed disqualification, not for the
+    consulting lawyer's own. Alpha received information from the stable capable of significantly
+    harming it in this dispute, so Rule 1.18(c) disqualifies Alpha personally from the matter now
+    running the other way. The conditions the firm has satisfied — reasonable measures at intake,
+    a timely screen carrying no share of the fee, prompt written notice — let colleagues carry the
+    file. One of those conditions is that Alpha stay out of it, so the cure cannot put Alpha back
+    on the motion. (Chapter 8, section 8.2.2)
+  why_wrong:
+    B: >-
+      Hearing more than the intake decision required would defeat the screening route for the firm
+      as well, since limiting that exposure is one of its conditions. Alpha cut off an unsolicited
+      account rather than drawing it out, so the firm's cure stands. Alpha's own disqualification
+      does not turn on how much was said.
+    C: >-
+      Dispensing with the prospective client's agreement is precisely what this cure does, and that
+      is what makes it useful when the prospective client will not sign. It still does not return
+      the disqualified lawyer to the matter. Alpha's own bar survives every screen the firm builds
+      around it.
+    D: >-
+      An objection from the stable is not the trigger and silence from it is no license. Alpha's
+      disqualification came from what Alpha heard at the intake meeting, and it holds whatever the
+      stable now says. Writing is required for the notice the firm sends, not for a veto the stable
+      does not have.
+- id: bank-0053
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(c)"
+  rules:
+  - "1.18(c)"
+  - "1.18(d)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A children's dance academy consulted Attorney about a claim by a former instructor, laying out
+    the payroll records that would show the instructor had been misclassified and the sum it would
+    pay to end the matter. Attorney declined. Two months later Attorney agreed to represent the instructor
+    against the academy on that same claim. The academy heard of it when the demand letter arrived.
+    Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless the instructor's claim proves meritorious."
+    B: "Yes, because Attorney holds information that could significantly harm the academy."
+    C: "No, if the academy never asked Attorney to keep silent."
+    D: "No, because a substantial relationship between the matters is not enough."
+  answer: B
+  why_right: >-
+    Rule 1.18(c) forbids a lawyer who received information from a prospective client that could be
+    significantly harmful to that person in the matter to represent a client with materially adverse
+    interests in the same or a substantially related matter. That bar sits higher than the substantial-relation
+    test used for former clients: the information must be capable of causing significant harm, not
+    merely of being relevant. The academy disclosed payroll records proving misclassification and
+    the sum it would pay to settle, and Attorney then took the instructor's side in the very same
+    claim with nothing waived. (Chapter 8, section 8.2.2)
+  why_wrong:
+    A: >-
+      Merits sit outside this test. What matters is whether the lawyer received information capable
+      of significantly harming the prospective client in the matter and then took a materially adverse
+      representation in it. A strong claim on the other side answers neither half of that.
+    C: >-
+      A request for silence is not what creates the duty. Prospective-client protection follows from
+      the consultation itself, without any instruction from the person who consulted. The academy
+      earned it by describing its payroll exposure and its settlement ceiling to a lawyer it was
+      asking to take the case.
+    D: >-
+      Substantial relation alone is genuinely not the measure under this rule, because the information
+      must be capable of significant harm — a higher bar than the one used for former clients. That
+      accurate point rescues nobody here, since payroll records proving misclassification and a stated
+      settlement ceiling clear the higher bar comfortably.
+- id: bank-0054
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(d)(2)"
+  rules:
+  - "1.18(d)(2)"
+  - "1.18(c)"
+  - "1.10(a)(2)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Beta asked the oyster-farm lessee two questions only: what the fight over its water-column lease
+    was about, and how much rode on it. Answering the second, the lessee named the acreage it was
+    ready to give up, and Beta declined the matter there. Beta has practiced at Firm since admission
+    and took that consultation there. Firm has 22 lawyers across two offices; Beta sits in the smaller
+    one and has built a practice entirely in probate. Firm now wants to represent the state agency
+    on the other side of that same lease dispute. Beta has been walled off from the file since the
+    day the agency called, the fee from it runs to other lawyers, and the lessee received written
+    notice within a week. The lessee will not sign anything. A colleague argues that a wall is worthless
+    here because Beta has spent an entire career inside one firm. Is it proper for Firm to accept
+    the agency's engagement?
+  options:
+    A: "Yes, if the state agency also gives its written consent to the screen Firm has built."
+    B: >-
+      Yes, because this cure reaches a consultation taken inside the lawyer's own current firm as
+      well.
+    C: "No, because screening leaves Beta's own disqualification in place."
+    D: "No, because this screen works only for a conflict brought from a previous firm."
+  answer: B
+  why_right: >-
+    The two screening cures differ in reach. Rule 1.10(a)(2) removes imputation only where the prohibition
+    arises out of the disqualified lawyer's association with a prior firm. Rule 1.18(d)(2) screening
+    carries no such limit and works on a consultation taken inside the lawyer's own current firm.
+    Beta received information capable of significantly harming the lessee, so Rule 1.18(c) disqualifies
+    Beta and imputes that bar to Firm. Every condition of the prospective-client cure holds: Beta
+    asked no more than the decision to decline required, the screen went up at once and carries no
+    share of the fee, and written notice reached the lessee. It works without the lessee's agreement.
+    (Chapter 8, section 8.2.2)
+  why_wrong:
+    A: >-
+      The affected client's signature is not among the conditions. Those are reasonable measures
+      at intake to limit what the consulting lawyer hears, a timely screen carrying no share of the
+      fee for that lawyer, and prompt written notice to the prospective client. A consent from the
+      agency adds nothing the cure asks for.
+    C: >-
+      Beta's personal bar does survive the wall, because this cure runs to the firm's imputed disqualification
+      and not to the lawyer who took the consultation. The engagement on offer belongs to Firm, and
+      Beta will not touch it. Whether Beta stays out is a separate matter from whether colleagues
+      may proceed.
+    D: >-
+      The restriction to conflicts brought from a previous firm belongs to the imputation cure for
+      former-client conflicts. Prospective-client screening carries no such limit, which is why a
+      consultation taken inside the lawyer's present firm can still be walled off. Beta's unbroken
+      tenure at one firm changes nothing.
+- id: bank-0055
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.3.1"
+  primary_rule: "1.13(f)"
+  rules:
+  - "1.13(f)"
+  - "1.13(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney is outside counsel to a regional blood bank. Its donor-services officer, whose expense
+    reports are under internal review, agreed to sit for an interview. Attorney knew beforehand that
+    the review could end in a suit against the officer. Attorney opened with the reports, told the
+    officer only that the session would run an hour, and worked through them. "It is good the company
+    sent someone to sort this out," the officer said afterward. Is Attorney subject to discipline?
+  options:
+    A: "Yes, if the officer asked Attorney whom Attorney represented."
+    B: "Yes, because Attorney failed to explain that the organization is the client."
+    C: "No, because whether to warn a constituent turns on each case's facts."
+    D: >-
+      No, unless the blood bank decides to seek recovery from the officer once the expense review
+      closes.
+  answer: B
+  why_right: >-
+    Rule 1.13(a) makes the organization the client, acting through its duly authorized constituents.
+    Rule 1.13(f) then requires a lawyer dealing with an organization's directors, officers, employees,
+    members or other constituents to explain the identity of the client whenever the lawyer knows
+    or reasonably should know that the organization's interests are adverse to those of the constituent
+    being dealt with. Knowledge of that adversity is the trigger, and a lawsuit is not. Attorney
+    knew before the interview that the review could end in a recovery action against the officer,
+    yet the only thing the officer heard about the engagement was how long it would run. (Chapter
+    9, section 9.3.1)
+  why_wrong:
+    A: >-
+      Nothing puts the burden on the constituent to ask. Where the lawyer knows or reasonably should
+      know of the adversity, the explanation is owed whether or not the officer thinks to raise it.
+      An officer who assumes the lawyer is there to help is exactly who this requirement protects.
+    C: >-
+      Whether to give the fuller Comment [10] warning — that the lawyer cannot represent the constituent
+      and that separate counsel may be worth obtaining — can indeed turn on the facts of each case.
+      Explaining who the client is does not. Once the lawyer knows the organization's interests run
+      against the constituent's, that explanation is required.
+    D: >-
+      Waiting for the recovery action inverts the timing. The duty arrives when the lawyer knows
+      or reasonably should know that the organization's interests are adverse to the constituent's,
+      and Attorney held that knowledge before the interview began. An explanation delivered after
+      the officer has answered comes too late to do the work it exists for.
+- id: bank-0056
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.4.1"
+  primary_rule: "1.13(b)"
+  rules:
+  - "1.13(b)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    The municipal transit authority Attorney advises was to award a $40 million maintenance package
+    on a Thursday morning. Its contracts clerk had published the bid notice ten days earlier, the
+    period the repealed statute required; a statute passed that spring sets the period at twenty
+    days and lets a bidder who loses on a short notice have the award set aside for a year afterward.
+    Attorney took the new statute to the clerk on Wednesday. "I will pull it and reissue the notice
+    today," the clerk said, and the notice went out that afternoon for the full period. The award
+    slipped three weeks, drew a fourth bidder, and went out on the corrected notice. The authority's
+    board meets on the first Tuesday of every month. Must Attorney refer the matter to higher authority?
+  options:
+    A: >-
+      Yes, because the short notice was a violation of law that might be imputed to the authority.
+    B: "Yes, because a lawyer who corrects a constituent must still report the matter upward."
+    C: >-
+      No, if Attorney reasonably believes referral is not necessary in the authority's best interest.
+    D: "No, because the reissued notice cured the statutory defect."
+  answer: C
+  why_right: >-
+    Where a lawyer for an organization knows that a constituent's conduct in a matter related to
+    the representation violates a law that reasonably might be imputed to the organization and is
+    likely to cause it substantial injury, the lawyer must proceed as is reasonably necessary in
+    the best interest of the organization. Rule 1.13(b). A $40 million award about to issue on a
+    notice a losing bidder could undo for a year is that kind of injury, so the paragraph is engaged.
+    Referral to higher authority is the default step, and the default carries its own exception:
+    the lawyer shall refer the matter unless the lawyer reasonably believes it is not necessary in
+    the best interest of the organization to do so. What Attorney owes the authority turns on that
+    belief, and where it is held the exception controls. (Chapter 19, section 19.4.1)
+  why_wrong:
+    A: >-
+      An imputable violation of law opens the paragraph without settling the lawyer's next step.
+      What is required is proceeding as is reasonably necessary in the best interest of the organization,
+      and going upward is the default only where the lawyer does not reasonably believe it unnecessary.
+      Naming the trigger stops one move short of the answer.
+    B: >-
+      Correcting a constituent neither discharges the duty nor sets off a report upward, and no rule
+      ties the two together that way. Referral is the default step, and it gives way where the lawyer
+      reasonably believes referral is not necessary in the organization's best interest. Walking
+      the clerk through the new statute is a fact bearing on that judgment, not a rule that overrides
+      it.
+    D: >-
+      Fixing the paperwork is not the measure the paragraph sets. The duty engaged when Attorney
+      knew a $40 million award was about to issue on a notice a losing bidder could undo, and what
+      the lawyer must then do is judged by the organization's best interest rather than by whether
+      the defect was later repaired. Right outcome, wrong ground.
+- id: bank-0057
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.3.1"
+  primary_rule: "1.13(c)"
+  rules:
+  - "1.13(c)"
+  - "1.13(b)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney is general counsel to a ceramic-tile importer. Learning that the chief operating officer
+    was falsifying country-of-origin declarations, Attorney carried the matter to the board, the
+    highest authority that can act for the company. The board reviewed the evidence and voted to
+    continue the practice. Ruinous customs penalties now look certain. Attorney has kept the matter
+    inside the company. For staying silent, is Attorney subject to discipline?
+  options:
+    A: "Yes, because substantial injury to the importer is now reasonably certain."
+    B: "Yes, unless the falsified declarations fall short of a clear violation."
+    C: "No, because the board's vote binds Attorney."
+    D: "No, because this rule permits outside disclosure and never requires it."
+  answer: D
+  why_right: >-
+    Rule 1.13(c) permits, and never requires, disclosure outside the organization. Where the highest
+    authority that can act insists upon or fails to address in a timely and appropriate manner an
+    action that is clearly a violation of law, and the lawyer reasonably believes substantial injury
+    to the organization is reasonably certain to follow, the lawyer may reveal information to the
+    extent necessary to prevent that injury. The board's refusal to stop the false declarations opened
+    that option for Attorney. Leaving it unused breaks no rule, and nothing else on these facts obliges
+    Attorney to speak. (Chapter 9, section 9.3.1)
+  why_wrong:
+    A: >-
+      Reasonably certain substantial injury is one of the conditions that opens the option, not a
+      switch converting it into a duty. Both conditions are satisfied here and the choice still belongs
+      to the lawyer. Rule 1.13 never obliges a lawyer to carry an organization's misconduct outside
+      the entity.
+    B: >-
+      A clear violation of law is likewise part of what unlocks the permission rather than part of
+      any obligation. Falsified customs declarations qualify, so the option stands open. Attorney
+      remains free to leave it there.
+    C: >-
+      A board's decision does not command the lawyer's silence. Where the highest authority that
+      can act insists on a clear violation and substantial injury is reasonably certain, the paragraph
+      hands the lawyer a choice between revealing and keeping still. Attorney holds that choice,
+      and leaving it unexercised is one of the two things Attorney was free to do.
+- id: bank-0058
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.3.1"
+  primary_rule: "1.13(g)"
+  rules:
+  - "1.13(g)"
+  - "1.7(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A college athletic conference has used Attorney for a decade, mostly on broadcasting contracts
+    and trademark work. The conference and its commissioner have now been sued together by a former
+    officiating supervisor who says the commissioner ordered him fired and the conference ratified
+    it. The supervisor seeks reinstatement and four years of back pay. The commissioner has asked
+    Attorney to appear for him personally alongside the conference. Attorney has studied the case
+    and concluded that both defenses can be pressed fully, that no statute forbids the joint engagement,
+    and that each defendant blames the supervisor alone. Attorney set out for the commissioner every
+    way the two positions could later diverge, and the commissioner signed a consent letter that
+    afternoon. For the conference, that same letter carries one signature, the commissioner's, entered
+    as chief executive. The audit committee, the outside directors and the member institutions read
+    about the arrangement in the conference newsletter. Is it proper for Attorney to represent both?
+  options:
+    A: "Yes, because every waiver condition was satisfied before Attorney accepted."
+    B: "Yes, if the commissioner can bind the conference."
+    C: >-
+      No, because the conference's consent had to come from an official other than the commissioner
+      himself.
+    D: "No, unless the supervisor's claim puts the two defendants directly against each other."
+  answer: C
+  why_right: >-
+    Rule 1.13(g) lets an organization's lawyer also represent a constituent, subject to Rule 1.7,
+    and adds a requirement of its own: where the organization's consent to the dual representation
+    is required, that consent must be given by an appropriate official of the organization other
+    than the individual who is to be represented, or by the shareholders. The four Rule 1.7(b) conditions
+    hold here, and the commissioner has personally agreed after a full account of the risks. Standing
+    for the conference, though, is the commissioner's own signature and nothing else. The consent
+    that has to come from somebody else is missing. (Chapter 9, section 9.3.1)
+  why_wrong:
+    A: >-
+      Satisfying the waiver conditions is necessary without being sufficient. A reasonable belief
+      in competent and diligent representation, legality, the absence of a claim by one client against
+      another in the same proceeding, and informed consent confirmed in writing from each affected
+      client all have to hold — and on top of them the organization's agreement must come from someone
+      other than the individual being represented.
+    B: >-
+      Power to bind the conference is beside the point. A chief executive can normally sign for the
+      entity, and this situation is carved out anyway, with the organization's consent directed to
+      another appropriate official or to the shareholders, precisely because the executive's own
+      interests are in the case.
+    D: >-
+      Direct adversity is one route into a concurrent conflict, and consent would be needed without
+      it. Rule 1.7 also reaches a significant risk that duties owed to one client will materially
+      limit the representation of the other, which is what a shared defense between an entity and
+      the officer whose order is under attack presents.
+- id: bank-0059
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.4.2"
+  primary_rule: "1.13(d)"
+  rules:
+  - "1.13(d)"
+  - "1.13(c)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    The board of a hospice network retained Attorney for one purpose, to defend it against a regulator's
+    charge that it had billed for phantom visits. Working through the files, Attorney concluded the
+    charge was largely right and told the board so. The board resolved to fight rather than repay,
+    and instructed Attorney to keep the analysis inside the room. Attorney expects the litigation
+    to end in penalties heavy enough to close the network and put 400 nurses out of work. Attorney
+    then wrote to the regulator setting out what the billing records actually showed. For sending
+    the letter, is Attorney subject to discipline?
+  options:
+    A: "Yes, because a defense engagement closes off the outside-disclosure permission."
+    B: "Yes, unless the regulator already had the records."
+    C: "No, because a lawyer's duty to the entity outranks the board's instruction."
+    D: "No, if the board's refusal was clearly a violation of law."
+  answer: A
+  why_right: >-
+    Rule 1.13(c) lets an organization's lawyer reveal information outside the entity in narrow circumstances.
+    Rule 1.13(d) withdraws that permission where the lawyer's engagement was to investigate an alleged
+    violation of law, or to defend the organization or a constituent against a claim arising out
+    of an alleged violation. The network hired Attorney for the single purpose of defending the billing
+    charge, so the outside-disclosure option never opened at all. Writing to the regulator revealed
+    information relating to the representation with no authority behind it and no exception in reach,
+    so Attorney is subject to discipline. (Chapter 19, section 19.4.2)
+  why_wrong:
+    B: >-
+      What the regulator already held is beside the point. The prohibition runs on revealing information
+      relating to the representation without authority or an applicable exception, and Attorney set
+      out the billing picture for a client that had authorized nothing. Duplication elsewhere supplies
+      no authority.
+    C: >-
+      No duty to the entity overrides the entity's own decision about its information. The board
+      speaks for the network, and a lawyer who thinks it is choosing badly may argue, and may withdraw,
+      without carrying the analysis to the regulator. Rule 1.13(d) puts a defense engagement outside
+      the outside-disclosure paragraph altogether.
+    D: >-
+      A board decision plainly amounting to a violation of law is genuinely one of the triggers for
+      outside disclosure, and it would matter if that route were available. It is not. The engagement
+      was to defend the network against the alleged violation, and such engagements sit outside the
+      paragraph altogether.
+- id: bank-0060
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.4.2"
+  primary_rule: "1.13"
+  rules:
+  - "1.13"
+  - "1.13(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney prepares the securities filings of a publicly traded solar-panel installer and appears
+    before the regulator on its behalf. The company's shares fell 19% last quarter, and two institutional
+    holders have written to the board demanding change. Credible evidence reached Attorney that a
+    regional vice president had inflated installation counts in a quarterly filing, and Attorney
+    reported it to the chief legal officer the same week. The chief legal officer opened an investigation,
+    restated the quarter, dismissed the vice president, notified the exchange, and gave Attorney
+    a written account of every step. Attorney has always found the chief legal officer insufferable
+    and suspects the regulator would take a dimmer view of the episode than the company has. Attorney
+    wants to send the regulator the internal investigation file and to keep the company out of the
+    loop. Would it be proper for Attorney to send the file?
+  options:
+    A: >-
+      Yes, because a lawyer practicing before the regulator may share an issuer's confidential information
+      with it without the issuer's consent.
+    B: "Yes, if the regulator later asks Attorney for the file."
+    C: "No, unless Attorney first escalates to the audit committee of the board."
+    D: "No, because the response was appropriate and no disclosure ground fits."
+  answer: D
+  why_right: >-
+    A qualifying securities lawyer holding credible evidence of a material violation must report
+    it to the chief legal officer, who then answers either with a finding that no violation occurred
+    or with an account of the reasonable steps taken to secure an appropriate response. Escalation
+    to the board, the audit committee or a committee of outside directors becomes mandatory only
+    where the lawyer reasonably concludes that no appropriate response was obtained. Here the chief
+    legal officer investigated, restated the quarter, removed the vice president and reported back
+    in writing. With the filing corrected, no ground for discretionary disclosure to the regulator
+    is present. (Chapter 19, section 19.4.2)
+  why_wrong:
+    A: >-
+      That permission is purpose-limited. A securities lawyer may go to the regulator without the
+      client's consent only so far as reasonably necessary to prevent a material violation likely
+      to cause substantial injury to the issuer or its investors, to prevent perjury or fraud in
+      a Commission proceeding, or to rectify the consequences of a violation the lawyer's own services
+      furthered. None of the three fits a corrected filing.
+    B: >-
+      A request from the regulator is no ground for disclosure. The lawyer's reasonable belief has
+      to attach to one of the specified purposes, and a sense that the file would interest the regulator
+      is not among them. A formal demand would raise its own problems and still would not create
+      a ground the regime withholds.
+    C: >-
+      Carrying the report upward is required only where the lawyer reasonably concludes that the
+      chief legal officer failed to obtain an appropriate response. An investigation, a restatement,
+      a dismissal and a written account are an appropriate response, so that trigger never arrived.
+- id: bank-0061
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.4.1"
+  primary_rule: "1.13(a)"
+  rules:
+  - "1.13(a)"
+  - "1.13(f)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    The circulation numbers at a newspaper corporation looked padded, and the corporation asked Attorney
+    to find out who had inflated them, knowing it might sue whoever it turned out to be. Attorney
+    opened the interview with the advertising manager by naming the corporation as the client and
+    explaining on whose behalf the questions came. The manager listened, then admitted inventing
+    subscriber counts for three quarters running. "This has to stay between us, and I have two children
+    in college," the manager said. Attorney thanked the manager, closed the notebook, and reported
+    the admission to the board the following Tuesday. The board suspended the manager the same day
+    and referred the matter to its auditors, who began work within the week. On these facts, is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because Attorney questioned the manager after interests had diverged."
+    B: "Yes, because the manager asked Attorney to keep the admission quiet."
+    C: "No, because confidentiality covers what employees say in internal investigations."
+    D: "No, because the manager's interests cannot drive the representation."
+  answer: D
+  why_right: >-
+    Rule 1.13(a) makes the organization the client, acting through its duly authorized constituents;
+    no individual director, officer, employee or shareholder is the client. Confidentiality does
+    cover what employees share during an internal investigation, and that shield does not turn them
+    into clients or let their interests drive the representation. Because Attorney knew the corporation
+    might sue whoever padded the figures, Rule 1.13(f) required Attorney to explain the identity
+    of the client, and Attorney did so before the first question. Carrying the admission to the board
+    delivered the findings to the client, through the authority able to act on them. The manager's
+    request for silence commanded nothing, and Attorney is not subject to discipline. (Chapter 19,
+    section 19.4.1)
+  why_wrong:
+    A: >-
+      Adversity is no bar to the conversation; it is what triggers the duty to name the client. Where
+      the lawyer knows or reasonably should know that the organization's interests run against a
+      constituent's, what is prescribed is making the client's identity plain, not refusing to deal
+      with the constituent at all.
+    B: >-
+      The manager's wishes were never the measure. A constituent is not the client and cannot control
+      what the organization's lawyer reports to the organization, which is why the identity explanation
+      exists at all. Attorney had already given that explanation before the admission came.
+    C: >-
+      Employee statements in an internal investigation are indeed protected, and that protection
+      belongs to the corporation. It shields the information from outsiders; it does not shield it
+      from the client that commissioned the investigation. Reporting to the board keeps the information
+      inside the entity that owns it.

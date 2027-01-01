@@ -1,0 +1,414 @@
+/* Flashcards and the misses queue.
+
+   Both screens borrow the chapter map's grammar — a heading with its count
+   beside it, then hairline rows — and the question card's controls, so the
+   only new shapes here are the card itself and the four ratings. Amber is
+   the press and nothing else; the law on the back of a card is ink. */
+
+.cardswrap, .misswrap { max-width: var(--page); }
+
+/* The label over each block of rows. */
+.cards-lab { margin: 0 0 8px; }
+
+.cardslist {
+  list-style: none;
+  margin: 0 0 40px;
+  padding: 0;
+  border-top: 1px solid var(--ink);
+}
+.cardslist li { border-bottom: 1px solid var(--g150); }
+
+/* The row is the link: number, title, count, and the word that says what a
+   click does — the chapter map's five columns, less one. */
+.crow {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 172px 76px;
+  gap: 16px;
+  align-items: baseline;
+  padding: 14px 0;
+  transition: background .12s ease;
+}
+.crow:hover { background: var(--g50); }
+.crow-no {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--g600); /* was --g400: 2.5:1 at 13px; --g600 is 5.74:1 */
+}
+.crow-title {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -.018em;
+  line-height: 1.25;
+}
+.crow-m {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600);
+}
+/* What a click does. 11px in --g700 rather than 10px in --g400, which was
+   2.5:1 on paper; the arrow is the hover state. Same pair as the practice
+   hub's `.prac-go`. */
+.crow-go {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--g700);
+  text-align: right;
+  white-space: nowrap;
+}
+.crow-go-arw {
+  color: var(--ink);
+  margin-left: 6px;
+  opacity: 0;
+  transition: opacity .12s ease;
+}
+.crow:hover .crow-go { color: var(--ink); }
+.crow:hover .crow-go-arw, .crow:focus-visible .crow-go-arw { opacity: 1; }
+/* The day's queue is the one row on the page with an edge on it. */
+.crow-due { border-left: 3px solid var(--ink); padding-left: 13px; }
+.crow-due .crow-no { padding-left: 0; }
+
+.cards-note { margin-top: 32px; display: grid; gap: 6px; }
+
+/* ── the card ──────────────────────────────────────────────────────────── */
+
+/* The player sits on the reading column, not the map's: a card front is a
+   sentence to read, and a back is two or three of them. */
+.cpwrap { max-width: 760px; }
+.cphead {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 12px;
+  margin-bottom: 28px;
+}
+.cphead-back {
+  margin-left: auto;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .06em;
+  color: var(--g600); /* was --g500: 3.95:1 at 11px; --g600 is 5.74:1 */
+}
+.cphead-back:hover { color: var(--ink); }
+
+.cp-none {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .05em;
+  color: var(--g600); /* was --g500: 3.95:1 at 12px; --g600 is 5.74:1 */
+  margin: 0;
+}
+
+/* Where the reader is, under which rule. Mono and small like every other
+   label, and NOT uppercased: 1.6(a) is not 1.6(A). */
+.cp-lab {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .06em;
+  color: var(--g600); /* was --g500: 3.95:1 at 11px; --g600 is 5.74:1 */
+  margin: 0 0 18px;
+}
+
+/* The front is the question the reader answers in their head, so it is body
+   type at the size the stem takes, not a label. */
+.cp-front { font-size: 21px; line-height: 1.45; color: var(--g900); }
+.cp-front p { margin: 0 0 12px; }
+.cp-front > :last-child { margin-bottom: 0; }
+
+/* The deck edge.
+
+   A card face down was a sentence in the air: no edge, no object, nothing on
+   the screen to say this is one of five. So the unturned front gets a rule
+   under it and a second rule 4px below that, inset a few pixels at each end —
+   the way the card behind shows past the one on top of it. Two hairlines, no
+   box: the site is made of rules, and a bordered card would be the only
+   drawn object on it.
+
+   It is drawn only while the card is face down. Turned over, the object on
+   the screen is the law on the back, and a stack edge between the question
+   and its answer would be a line saying nothing. */
+.cp-front:not(.cp-front-asked) {
+  position: relative;
+  padding-bottom: 22px;
+}
+.cp-front:not(.cp-front-asked)::before,
+.cp-front:not(.cp-front-asked)::after {
+  content: "";
+  position: absolute;
+  border-top: 1px solid var(--g200);
+}
+.cp-front:not(.cp-front-asked)::before { left: 0; right: 0; bottom: 0; }
+.cp-front:not(.cp-front-asked)::after {
+  left: 7px;
+  right: 7px;
+  bottom: -4px;
+  border-top-color: var(--g150);
+}
+/* Asked and answered: the prompt has done its job, and the thing on the
+   screen is now the law on the back of the card. So the prompt steps down to
+   the reading size and into grey, and the back below it is the larger of the
+   two. A flipped card whose question still shouted over its answer was the
+   wrong object being biggest. */
+.cp-front-asked { font-size: 17px; line-height: 1.55; color: var(--g600); }
+
+/* The back is the law: ink, on the reading measure, under a hairline. */
+.cp-back {
+  margin-top: 26px;
+  border-top: 1px solid var(--g200);
+  padding-top: 20px;
+}
+.cp-back-body { font-size: 19px; line-height: 1.5; color: var(--g900); }
+.cp-back-body p { margin: 0 0 12px; }
+.cp-back-body > :last-child { margin-bottom: 0; }
+/* Where in the book this card comes from. */
+.cp-ptr {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .06em;
+  color: var(--g600); /* was --g500: 3.95:1 at 11px; --g600 is 5.74:1 */
+  margin: 14px 0 0;
+}
+/* The pointer opens the section (F2-21): underlined, so it reads as a way
+   there and not only as a label. */
+.cp-ptr a { text-decoration: underline; text-underline-offset: 3px; }
+.cp-ptr a:hover { color: var(--ink); }
+
+.cp-bar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-top: 24px;
+}
+
+/* ── the four ratings ──────────────────────────────────────────────────── */
+
+/* Four hairline rows, not four boxes. A rating is a judgement on one scale —
+   forgot it, hard, knew it, easy — and four equal boxes in a row said they
+   were four unrelated choices. Stacked, each row carries its key, the word the
+   scheduler uses, and the words a reader would use; the weight of the rating
+   is the thickness of the bar at its left edge, 4px of ink for Again down to a
+   hairline for Easy, so the scale is visible before any of it is read. */
+.cp-rates {
+  margin-top: 26px;
+  border-top: 1px solid var(--g200);
+}
+.cp-rate {
+  display: grid;
+  grid-template-columns: 26px 92px minmax(0, 1fr);
+  gap: 14px;
+  align-items: baseline;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--g200);
+  border-left: 1px solid var(--ink);
+  padding: 13px 8px 13px 13px;
+  cursor: pointer;
+  transition: background .12s ease, border-color .12s ease;
+}
+.cp-rate[data-weight="1"] { border-left-width: 4px; padding-left: 10px; }
+.cp-rate[data-weight="2"] { border-left-width: 3px; padding-left: 11px; }
+.cp-rate[data-weight="3"] { border-left-width: 2px; padding-left: 12px; }
+.cp-rate:hover { background: var(--g50); }
+.cp-key {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--g600);
+}
+.cp-word {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+/* What the word means, in the words a reader would have used. */
+.cp-hint {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .04em;
+  color: var(--g700);
+}
+/* Pressed — the one thing on this screen amber is for. The bar is a mark, so
+   it takes --sig at whatever thickness that row's weight gave it; the digit
+   is 13px type, so it takes the deep value. `:active` covers the mouse,
+   `.cp-rate-on` the keystroke and the moment a rating is in flight. */
+.cp-rate:active,
+.cp-rate-on {
+  background: var(--sig-tint);
+  border-left-color: var(--sig);
+}
+.cp-rate:active .cp-key,
+.cp-rate-on .cp-key { color: var(--sig-deep); }
+.cp-rate:active .cp-hint,
+.cp-rate-on .cp-hint { color: var(--sig-deep); }
+
+.cp-done { padding-top: 4px; }
+.cp-donehead {
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 0 0 24px;
+}
+.cp-again {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  border: 1px solid var(--ink);
+  /* The only way on from the end of a queue, so it is the filled one. */
+  background: var(--ink);
+  color: var(--paper);
+  padding: 10px 20px;
+  display: inline-block;
+}
+.cp-again:hover { background: var(--paper); color: var(--ink); }
+
+/* ── the misses queue ──────────────────────────────────────────────────── */
+
+/* The sentence that defines a miss, at the size it is read at — the same
+   sentence and the same size the practice hub uses. */
+.miss-lead {
+  font-size: 17px;
+  line-height: 1.55;
+  margin: 0 0 14px;
+  color: var(--g700);
+  max-width: var(--read);
+}
+/* What a row of this list will hold, printed when there are no rows to show
+   it: an empty screen that says only "nothing here" leaves the reader to
+   guess what would have been. */
+.miss-shape {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  line-height: 1.7;
+  color: var(--g600);
+  border-top: 1px solid var(--g200);
+  border-bottom: 1px solid var(--g200);
+  padding: 12px 0;
+  margin: 0 0 20px;
+  /* Wide enough for the row's four parts to stay on one line at a desktop
+     width; it wraps like any other line below that. */
+  max-width: 720px;
+}
+.miss-empty { max-width: var(--read); }
+.miss-rounds {
+  display: inline-block;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border: 1px solid var(--g300);
+  padding: 10px 20px;
+}
+.miss-rounds:hover { border-color: var(--ink); background: var(--g50); }
+
+.misslist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--ink);
+}
+/* A row of the queue reads like a row of the hub: a ghost number at the
+   margin, then where it came from in mono, then the question, then when. The
+   number is the reader's position in their own queue — grey, because it is a
+   place in a list and not a fact about the law. */
+.missrow {
+  display: grid;
+  /* 208px and not 190: "answered wrong 2026-09-17" is 192px of mono at this
+     size, so every row in the queue broke its own date across two lines. */
+  grid-template-columns: 44px 108px minmax(0, 1fr) 208px;
+  gap: 16px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--g150);
+  padding: 14px 0;
+}
+.missrow-no {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .04em;
+  color: var(--g600); /* was --g400: 2.5:1 at 13px; --g600 is 5.74:1 */
+}
+.missrow-where, .missrow-when {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600); /* was --g500: 3.95:1 at 12px; --g600 is 5.74:1 */
+}
+.missrow-when { text-align: right; }
+.missrow-stem { font-size: 15px; line-height: 1.55; color: var(--g900); }
+
+/* The row that starts the run: the one primary control on the screen, so it
+   is the row with the ink edge rather than a button floating under a list. */
+.miss-go {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid var(--ink);
+  padding: 16px 0;
+  cursor: pointer;
+}
+.miss-go:hover { background: var(--g50); }
+.miss-go-word {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.miss-go-n {
+  margin-left: auto;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .06em;
+  color: var(--g600); /* was --g500: 3.95:1 at 11px; --g600 is 5.74:1 */
+}
+
+.miss-back { padding-top: 28px; }
+.miss-back-btn {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .06em;
+  color: var(--g600); /* was --g500: 3.95:1 at 11px; --g600 is 5.74:1 */
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.miss-back-btn:hover { color: var(--ink); }
+
+/* On a phone every row stacks: a three-column line of facts is a three-word
+   column at 390px. The four ratings go two by two, which keeps each one a
+   thumb wide. */
+@media (max-width: 640px) {
+  .crow {
+    grid-template-columns: 32px minmax(0, 1fr) auto;
+    row-gap: 4px;
+  }
+  .crow-go { display: none; }
+  .crow-go-arw { display: none; }
+  /* On a phone the number keeps the margin the hub's numbers keep, and the
+     three lines of the row stack beside it. */
+  .missrow { grid-template-columns: 30px minmax(0, 1fr); row-gap: 6px; }
+  .missrow-no { grid-row: 1 / span 3; }
+  .missrow-when { text-align: left; }
+  /* The rows keep their shape on a phone — they are already full width, and
+     each one is a 48px target. Only the middle cell gives ground. */
+  .cp-rate { grid-template-columns: 22px 74px minmax(0, 1fr); gap: 10px; }
+  .cp-front { font-size: 19px; }
+  .cp-front-asked { font-size: 16px; }
+  .cp-back-body { font-size: 18px; }
+  .cp-again { display: block; text-align: center; }
+}

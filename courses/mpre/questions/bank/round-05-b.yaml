@@ -1,0 +1,1306 @@
+questions:
+- id: bank-0241
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  primary_rule: "1.15(a)"
+  rules:
+  - "1.15(a)"
+  - "1.15(b)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney runs a two-lawyer immigration practice. The trust account held money for nine clients
+    that month and every ledger card was current. On a Tuesday the firm's operating account ran dry
+    and the office rent was due. Attorney moved money out of the client trust account, telling the
+    bookkeeper, "I will wire it back Friday when the settlement lands." The settlement landed Thursday
+    and Attorney restored every dollar that afternoon. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the transfer completed the violation."
+    B: "Yes, because the operating account lacked funds to cover the rent."
+    C: "No, unless the borrowed money had stayed out past the settlement."
+    D: "No, because firm money may be placed in trust for bank charges."
+  answer: A
+  why_right: >-
+    A lawyer holds client property separate from the lawyer's own, and client money received in connection
+    with a representation goes into a client trust account. Rule 1.15(b) opens the wall for one purpose
+    only: firm funds deposited to pay bank service charges, only in the amount necessary. Rent
+    is not that purpose. Commingling and misappropriation are complete at the moment of transfer,
+    so the intent to restore, the brevity of the borrowing, and the perfect repayment change nothing.
+    Attorney moved client money to meet a firm obligation on Tuesday. Attorney is subject to discipline.
+    (Chapter 20, section 20.1.1)
+  why_wrong:
+    B: >-
+      The state of the operating account explains why Attorney reached for the trust money; it does
+      not decide whether reaching was permitted. Rule 1.15(a) turns on whose money moved, not on
+      how short the firm was that morning. A firm with a comfortable balance making the same transfer
+      would stand in exactly the same place.
+    C: >-
+      There is no harmless-borrowing exception. Nothing in Rule 1.15 forgives a transfer because
+      it was repaid, and a Thursday wire restores the balance while leaving the violation where it
+      happened. The duty is measured at the moment client funds left the account, and repayment is
+      a separate later event.
+    D: >-
+      Firm funds may indeed enter a client trust account, for one purpose: paying bank service charges,
+      in the amount necessary, with records showing which part of the funds is the lawyer's. That
+      permission runs into the account. Here the money traveled the other way, to pay rent, and Rule
+      1.15(b) has nothing to say about it.
+- id: bank-0242
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.2"
+  primary_rule: "1.16(c)"
+  rules:
+  - "1.16(c)"
+  - "1.16(a)(1)"
+  - "1.16"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney is counsel of record for Client, a modular-cabin builder, in a fraud suit set for trial
+    in six weeks. Under the court's rules a lawyer of record leaves a case on the trial calendar
+    only by motion, and only with the judge's permission. Three days into document review Client
+    directed Attorney to produce a set of backdated delivery receipts and to rely on them at trial.
+    The next morning Client repeated the instruction in writing. Attorney concluded that continuing
+    would require breaking the rules governing candor to a court, mailed Client a termination letter
+    that afternoon, and filed a one-line notice with the clerk stating that professional considerations
+    required termination. Attorney boxed the file for successor counsel, refunded the unearned part
+    of the advance, and stopped appearing. Must Attorney take any further step in the matter?
+  options:
+    A: "Yes, because withdrawal before trial obliges Attorney to refund every fee Client has paid."
+    B: "Yes, because leave of court governs the exit even on a mandatory ground."
+    C: >-
+      No, because a lawyer who would otherwise have to offer invented records must leave the case
+      at once, and nothing further can be required of that exit.
+    D: "No, because the client, and not the lawyer, decides whether the representation goes on."
+  answer: B
+  why_right: >-
+    A lawyer must comply with applicable law requiring notice to or permission of a tribunal when
+    terminating a representation, and a lawyer ordered to continue must continue notwithstanding
+    good cause. Rule 1.16(a) settles that a lawyer may not go on as things stand; Rule 1.16(c) settles
+    how a lawyer gets out of a matter already before a court. Those are different questions, and
+    the second one governs the exit. This fraud suit is pending, Attorney is counsel of record, and
+    the court's own rules release a lawyer from the trial calendar only on motion and with the judge's
+    permission. Filing a notice with the clerk and ceasing to appear treated a mandatory ground as
+    self-executing. A further step is required of Attorney. (Chapter 5, section 5.2.2)
+  why_wrong:
+    A: >-
+      Refunds on termination are narrower than this. Rule 1.16(d) requires the return of any advance
+      payment of fee or expense that has not been earned or incurred, and fees already earned stay
+      earned. A blanket duty to give back everything a client paid appears nowhere in the rules,
+      and in any event the money is a side issue next to the tribunal's leave.
+    C: >-
+      This makes the mandatory ground do work it cannot do. A ground that compels withdrawal answers
+      whether the lawyer may continue, and Rule 1.16(c) still answers how the lawyer leaves. Court
+      permission is not suspended by the strength of the reason for going; if leave is denied the
+      lawyer must carry on.
+    D: >-
+      A client's right to discharge a lawyer at any time, with or without cause, is real and stated
+      in Comment [4]. Client discharged nobody here. Attorney decided to leave, which puts the matter
+      on the withdrawal side of the rule, where the tribunal's permission requirement sits.
+- id: bank-0243
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.2"
+  primary_rule: "1.15(d)"
+  rules:
+  - "1.15(d)"
+  - "1.15"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Three unpaid service contracts brought a wind-turbine blade repair cooperative to Attorney to
+    collect. The buyer's insurer sent a check to Attorney's office on a Monday, drawn on an out-of-state
+    bank. Attorney's assistant logged the check and deposited it in the client trust account the
+    same day. Attorney decided to wait for the bank's ten-day hold to clear before saying anything,
+    reasoning that a figure quoted early might have to be corrected later. The cooperative had been
+    watching the docket weekly and expected news at some point that month. On the eleventh day Attorney
+    telephoned the cooperative's manager and reported the deposit, then sent the cooperative's share
+    the following afternoon, after subtracting the agreed contingent percentage and the filing costs.
+    Was it proper for Attorney to proceed in this way?
+  options:
+    A: "Yes, because the cooperative's share went out promptly once the net figure was fixed."
+    B: "Yes, because a bank hold suspends the lawyer's duties over the deposit."
+    C: >-
+      No, because a lawyer receiving client funds must render a full accounting at once, whether
+      or not the client has asked for one.
+    D: "No, because the duty to notify attached when the check arrived."
+  answer: D
+  why_right: >-
+    On receiving funds in which a client has an interest, a lawyer must promptly notify the client.
+    That duty arises automatically at receipt: no request from the client starts it and no processing
+    step postpones it. Prompt delivery of what the client is entitled to receive runs alongside it,
+    and an accounting follows only when asked for. The check reached the office on Monday and the
+    cooperative heard about it eleven days later, after a hold Attorney chose to wait out. Wanting
+    an accurate figure is a reason, and Rule 1.15(d) supplies no exception for it. Attorney's conduct
+    was improper. (Chapter 20, section 20.2.2)
+  why_wrong:
+    A: >-
+      Delivery of the net share the day after Attorney telephoned was indeed prompt, and that limb
+      of Rule 1.15(d) is satisfied. Notification is a separate duty with its own trigger, and it
+      ran from Monday. Doing one of two automatic duties well leaves the other one undone.
+    B: >-
+      A bank hold governs when the depositor may draw against a check. It has no effect on the duties
+      Rule 1.15(d) imposes, which attach on receipt of the funds and take no account of clearance,
+      processing or convenience. This choice invents a suspension the rule does not contain.
+    C: >-
+      The accounting duty is the one Rule 1.15(d) makes conditional: it arises upon request by the
+      client or third person, and the cooperative made none. Turning it into an automatic obligation
+      reverses the contrast the rule draws between notification and delivery, which come without
+      asking, and accounting, which does not.
+- id: bank-0244
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.3.2"
+  primary_rule: "1.15(e)"
+  rules:
+  - "1.15(e)"
+  - "1.15"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Client recovered $240,000 in a grain-elevator collapse claim, under a signed contingent-fee agreement
+    with Attorney setting the fee at one-quarter of any recovery. The whole recovery reached Attorney's
+    client trust account early last month. Client accepts the arithmetic but contests $8,000 of the
+    fee, writing to Attorney that day, "I will pay for one deposition, and that is where I stop."
+    Client says the second deposition repeated work a paralegal had already finished. Attorney's
+    disbursement sheet is ready and the bank has confirmed the cleared balance. Which of the following
+    is the correct handling of the funds?
+  options:
+    A: >-
+      Move $60,000 to the operating account, send Client $180,000, and leave Client to sue for the
+      $8,000.
+    B: >-
+      Hold all $240,000 in trust until the fee dispute is settled by agreement, by arbitration, or
+      by a court order.
+    C: "Send Client $180,000, move $52,000 to the operating account, and keep $8,000 in trust."
+    D: "Send Client $180,000 and keep the whole $60,000 fee in trust until the dispute ends."
+  answer: C
+  why_right: >-
+    Where two or more persons claim interests in property a lawyer holds, the disputed portion stays
+    in the client trust account until the dispute is resolved, and every portion whose ownership
+    is not in dispute goes promptly to whoever is entitled to it. Rule 1.15(e) therefore produces
+    three amounts rather than one. Client accepts the quarter, so $180,000 is undisputed client money
+    and $52,000 is undisputed fee. Only the $8,000 Client contests is genuinely in question. Sending
+    $180,000 to Client, moving $52,000 out, and freezing $8,000 is the distribution the rule requires.
+    (Chapter 20, section 20.3.2)
+  why_wrong:
+    A: >-
+      Paying the full fee out treats Attorney as the judge of the argument. Comment [3] says the
+      opposite: the disputed portion must be kept in trust and the lawyer should suggest a means
+      of prompt resolution such as arbitration. Taking the $8,000 first and inviting Client to sue
+      for it puts the burden of the dispute on the wrong side.
+    B: >-
+      Freezing everything looks careful and is a separate violation. Withholding portions nobody
+      contests is exactly what Rule 1.15(e) forbids, because a lawyer who can hold the whole fund
+      holds leverage over the argument. The $180,000 and the $52,000 were payable the moment the
+      money cleared.
+    D: >-
+      Half of this is right and the fee half is not. Client contests $8,000 of the $60,000, which
+      leaves $52,000 as to which no interest is in dispute at all. Money the client agrees the lawyer
+      has earned is not made disputed by an argument about a different slice of the same fee.
+- id: bank-0245
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.2"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  - "1.16(d)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    In a trade-dress claim a regional bakery chain hired Attorney to defend. The engagement letter
+    described the opening $45,000 payment as an engagement fee that was nonrefundable and earned
+    on receipt, and the chain's general counsel initialed the line. The $45,000 went into the firm's
+    operating account that week. Attorney logged 60 hours over the next two months, worth $21,000
+    at the agreed rate, then withdrew when a conflict surfaced with a supplier the firm already represented.
+    Attorney kept the balance. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because money paid to fund future services belongs in the client trust account."
+    B: "Yes, because Attorney withdrew before the defense was complete."
+    C: "No, if a written agreement that the fee is earned on receipt controls the category."
+    D: "No, because a payment made solely to secure a lawyer's availability is earned when paid."
+  answer: A
+  why_right: >-
+    Legal fees and expenses paid in advance go into a client trust account and may be withdrawn only
+    as fees are earned or expenses are incurred. The $45,000 funded a defense still to be performed,
+    so it belonged to the chain until Attorney earned it, whatever the engagement letter called it.
+    Substance governs the category, and a label such as nonrefundable or earned on receipt does not
+    move a payment out of trust. Depositing the whole sum in the operating account on day one broke
+    Rule 1.15(c), and $24,000 of it was never earned. Attorney is subject to discipline. (Chapter
+    20, section 20.1.2)
+  why_wrong:
+    B: >-
+      The exit's timing is beside the point. The violation was complete in the first week, when money
+      belonging to the chain went into the firm's own account, and it would stand even if Attorney
+      had tried the case to verdict. A conflict-driven withdrawal creates a refund duty; it does
+      not create this one.
+    C: >-
+      Agreement cannot reclassify the payment. A fee agreement calling money nonrefundable or earned
+      on receipt does not make it so when the money funds services still to come, and the client's
+      signature adds nothing to a characterization the facts contradict. The unearned portion remains
+      refundable.
+    D: >-
+      A payment for availability alone is earned when paid and properly goes to the operating account.
+      That describes a fee that buys nothing but the lawyer's calendar. This $45,000 bought the defense
+      of a trade-dress claim, which is future work, so the availability carve-out never comes into
+      play.
+- id: bank-0246
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(b)(5)"
+  rules:
+  - "1.16(b)(5)"
+  - "1.16(b)"
+  - "1.16(b)(6)"
+  - "1.16(c)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney has represented a community theater company for two years in a landlord dispute now
+    in discovery. The company paid the first three invoices and has let five months of billing go
+    unpaid. Attorney has raised the arrears twice in passing and each time accepted the treasurer's
+    assurance. At the last board meeting the treasurer said, "We will clear it when the season ticket
+    money comes in." Attorney drafted a motion to withdraw the same evening, planning to file it
+    on Monday. Discovery closes in nine weeks and the company has begun looking for a smaller space.
+    May Attorney withdraw from the representation?
+  options:
+    A: "Yes, because substantial failure to pay is a ground for withdrawal."
+    B: "Yes, unless the tribunal has ordered Attorney to continue the representation."
+    C: >-
+      Yes, because the company's own conduct has rendered the representation unreasonably difficult
+      over the past five months.
+    D: >-
+      No, because Attorney owes a warning that withdrawal will follow before leaving over unpaid
+      fees.
+  answer: D
+  why_right: >-
+    Rule 1.16(b)(5) carries two elements, and both must be present. The client must fail substantially
+    to fulfill an obligation to the lawyer regarding the lawyer's services, fees included, and the
+    client must have been given reasonable warning that the lawyer will withdraw unless the obligation
+    is met. Five months of unpaid billing satisfy the first element. Raising the arrears in passing
+    and accepting an assurance is a conversation about money, not a warning that departure will follow.
+    The second element is missing, so this ground is not yet available to Attorney. (Chapter 5, section
+    5.2.1)
+  why_wrong:
+    A: >-
+      This states half of the ground and stops. Nonpayment alone has never been enough under Rule
+      1.16(b)(5); the warning sits in the same subparagraph and gives the client a chance to cure
+      the arrears before the lawyer goes. Both elements must be present before the ground opens,
+      and the second one is missing on these facts.
+    B: >-
+      Withdrawal does not become available because a tribunal has kept silent. Rule 1.16(c) adds
+      an obstacle where applicable law requires notice to or permission of the court, and it supplies
+      no ground of its own. Permission to go is found on the Rule 1.16(b) list first, and the warning
+      subparagraph (5) requires has still to be given.
+    C: >-
+      Rule 1.16(b)(6) does reach a representation the client's own conduct has rendered unreasonably
+      difficult, and the ground is a real one. It looks to conduct that makes the work itself hard
+      to carry on. Discovery is moving, the treasurer answers when the arrears come up, and the obligation
+      the company has left unmet is the fee. That failure belongs to subparagraph (5), which brings
+      its warning element with it.
+- id: bank-0247
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.3.1"
+  primary_rule: "1.15"
+  rules:
+  - "1.15"
+  - "1.15(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Beta's cousin is selling a vintage motorcycle to a collector two counties away. The two drew
+    up the bill of sale themselves and asked Beta to hold the collector's deposit for three weeks
+    while a title certificate came through. Beta agreed as a family courtesy and took a flat fee
+    of a few hundred dollars for the trouble. The deposit went into the firm's general business account
+    and sat there alongside operating funds. The county clerk issued the title certificate on the
+    twentieth day, and Beta wired the deposit to the cousin that afternoon. Is Beta subject to discipline?
+  options:
+    A: "Yes, because client and third-party funds require a separate trust account."
+    B: "Yes, because Beta charged a fee."
+    C: "No, because the safekeeping rule reaches money held in connection with a representation."
+    D: "No, because the collector and the cousin each agreed to the arrangement."
+  answer: C
+  why_right: >-
+    What triggers Rule 1.15 is the nexus to a representation, not the fact that a lawyer is holding
+    the money. Funds received outside any representation or prospective-client consultation, such
+    as a casual escrow favor or a personal loan, fall outside the rule even though the holder is
+    a lawyer, and a lawyer may put them in a business account. Nobody in this sale is Beta's client
+    or prospective client. Comment [5] adds the qualification that matters: a lawyer serving only
+    as an escrow agent answers to the law governing fiduciaries. Rule 1.15 was not broken. (Chapter
+    20, section 20.3.1)
+  why_wrong:
+    A: >-
+      The proposition is accurate as far as it goes: property of clients and third persons held in
+      connection with a representation goes into a separate account. Every word of it depends on
+      the connection this deposit lacks. Read as a standalone command that any money in a lawyer's
+      hands belongs in trust, it overstates a rule with a gatekeeping condition.
+    B: >-
+      The fee makes Beta a paid stakeholder rather than an unpaid one. Compensation appears nowhere
+      in Rule 1.15 as a trigger, and charging for the errand does not manufacture the representation
+      the rule requires. A free favor and a paid favor sit on the same side of the line.
+    D: >-
+      Agreement of the parties would matter if the rule applied, since an account outside the state
+      of the lawyer's office is permissible with the consent of the client or third person. Here
+      consent is irrelevant for a simpler reason: with no representation in the picture, there is
+      no duty for the parties to waive.
+- id: bank-0248
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.3"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Alpha agreed to handle a trademark opposition for a shoe-repair chain for a flat fee, paid in
+    advance and deposited in the client trust account. Alpha drew the whole fee on the first morning,
+    expecting six weeks of work. The opposition ran seven weeks and every hour was billed as promised.
+    Is Alpha subject to discipline?
+  options:
+    A: "Yes, because Alpha misjudged how long the opposition would take."
+    B: "Yes, because the draw preceded the work."
+    C: "No, unless the flat fee was unreasonable for the work eventually performed."
+    D: "No, because a flat fee is the lawyer's once the engagement begins."
+  answer: B
+  why_right: >-
+    Money in a client trust account may be withdrawn only as fees are earned or expenses are incurred.
+    Rule 1.15(c) fixes the sequence: work performed, then draw. Alpha reversed it, taking the entire
+    fee on a morning when the opposition had produced nothing at all. Premature withdrawal is a violation
+    even where the lawyer goes on to earn every cent, because the protection the trust account gives
+    is the timing itself. The seven weeks Alpha actually worked answer a question about the fee,
+    not about the draw. Alpha is subject to discipline. (Chapter 20, section 20.2.3)
+  why_wrong:
+    A: >-
+      Estimating six weeks and taking seven is ordinary practice and no part of the analysis. The
+      violation would stand if Alpha had predicted the length to the day, because what Rule 1.15(c)
+      measures is work performed at the moment of the draw. A forecast, accurate or not, is not performed
+      work.
+    C: >-
+      Reasonableness of the fee is a real requirement and it lives in Rule 1.5(a). It answers how
+      much a lawyer may charge, and Rule 1.15(c) answers when a lawyer may take it out of trust.
+      A perfectly reasonable flat fee drawn on day one is still drawn on day one.
+    D: >-
+      This invents a category. A flat fee paid before the work is legal fees paid in advance, and
+      it belongs to the client until earned; nothing in Rule 1.15(c) makes the form of the fee decide
+      the ownership of the money. Only a payment for availability alone is earned on receipt.
+- id: bank-0249
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(a)(3)"
+  rules:
+  - "1.16(a)(3)"
+  - "1.16(a)"
+  - "1.16"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Client, a retired shipwright, engaged Attorney four years ago to press a boundary claim against
+    a marina. Over the last eighteen months Client's memory has narrowed. A neurologist's report
+    in the file records that Client can no longer hold the sequence of the dispute in mind, that
+    plain-language summaries and a support person at meetings were tried over a year, and that the
+    limitation is progressive. Client's daughter drives Client to every appointment and waits outside.
+    In March Client telephoned Attorney and said, "I am finished with you, I will run this myself,
+    and I want my papers by Friday." The following week Client telephoned again to ask how the survey
+    was coming along and spoke of the marina's lawyers as allies. A hearing on the marina's motion
+    is set for June. Attorney has stayed in the matter, arranged a further assessment, and told Client's
+    daughter what has happened. Is it proper for Attorney to continue acting for Client?
+  options:
+    A: >-
+      Yes, because Client's limitations may leave Client without the legal capacity to discharge
+      a lawyer.
+    B: >-
+      Yes, unless a court has entered a formal finding that Client cannot manage the boundary claim.
+    C: "No, because a client may discharge a lawyer at any time, with or without cause."
+    D: >-
+      No, because discharge is one of the four grounds that compel withdrawal and it admits no exception.
+  answer: A
+  why_right: >-
+    A client may discharge a lawyer at any time, with or without cause, and discharge is one of the
+    four grounds on which Rule 1.16(a) makes withdrawal compulsory. Comment [6] qualifies that right:
+    a client with severely diminished capacity may lack the legal capacity to discharge the lawyer.
+    The neurologist's report records limitations that simpler explanations and a support person
+    failed to relieve, and the following week Client telephoned about the survey
+    as though the March conversation had never happened. On those facts the March instruction may
+    carry no legal effect, the representation continues, and Attorney's work in the matter is proper.
+    (Chapter 5, section 5.2.1)
+  why_wrong:
+    B: >-
+      A judicial finding is not what the capacity qualification asks for. It turns on whether the
+      client's capacity is severely diminished, an issue the lawyer must face when the instruction
+      arrives and long before a court is asked to rule on anything. Waiting
+      for an adjudication would leave the lawyer bound by an instruction the client may have had
+      no capacity to give.
+    C: >-
+      The right of discharge is genuine and it belongs to the client at any time, with or without
+      cause. Comments [5] and [6] carry its two qualifications: whether appointed counsel may be
+      discharged can depend on applicable law, and a client with severely diminished capacity may lack
+      the legal capacity to discharge. Taking the general rule without its second qualification decides
+      these facts the wrong way.
+    D: >-
+      Discharge does sit among the four grounds that compel withdrawal, and as an absolute the proposition
+      still fails. Rule 1.16(a)(3) operates on a discharge the client had the legal capacity to make,
+      and Comment [6] belongs to the ground rather than sitting outside it as an exception. A lawyer
+      who treats every instruction to stop as self-executing abandons the client the qualification
+      exists to protect.
+- id: bank-0250
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.3.3"
+  primary_rule: "1.15(e)"
+  rules:
+  - "1.15(e)"
+  - "1.15(d)"
+  - "1.15"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney settled a claim for Client, a stunt rider injured when a ramp collapsed at a county
+    fair. The gross settlement is $180,000 and it cleared into Attorney's client trust account on
+    the first of the month. Attorney's contingent share, calculated and agreed under the signed fee
+    agreement, is $60,000, and Client accepts that figure. During the case Client was treated at
+    a rehabilitation clinic that took an assignment of proceeds signed by Client and recorded under
+    the state's health-care lien statute. The clinic's billing office wrote to Attorney a week after
+    the settlement asserting $23,400 in unpaid charges and enclosing the recorded assignment. Attorney's
+    own review suggests the statute reaches this settlement and that the clinic's paperwork is regular
+    on its face. Client telephoned Attorney and said, "The clinic wrote off my last two visits, so
+    pay me the whole thing and let them come after me." The disbursement sheet is finished and Attorney
+    can release funds this afternoon. May Attorney pay Client the entire balance after deducting
+    the fee?
+  options:
+    A: "Yes, because portions of a fund that are undisputed must be distributed promptly."
+    B: "No, unless Client indemnifies Attorney in writing against any claim the clinic may bring."
+    C: >-
+      No, because a lawyer holding contested money must file an action and let a court decide who
+      is entitled to it.
+    D: >-
+      No, because a lawful claim to specific funds Attorney holds, one that is not frivolous, must
+      be protected until it is resolved.
+  answer: D
+  why_right: >-
+    Third parties may have lawful claims against specific funds in a lawyer's custody, and Comment
+    [4] gives a client's creditor with a lien on a personal-injury recovery as its own example. Where
+    applicable law gives the lawyer a duty to protect such a claim against wrongful interference
+    by the client and the claim is not frivolous, the lawyer must refuse to surrender that property
+    to the client until the claims are resolved. A recorded statutory assignment, regular on its
+    face, is such a claim, and Client's view of the clinic's write-offs does not control it. The
+    $23,400 stays in trust; the $96,600 no one has claimed goes to Client this afternoon. (Chapter
+    20, section 20.3.3)
+  why_wrong:
+    A: >-
+      Prompt distribution of undisputed portions is exactly what Rule 1.15(e) commands, and it does
+      reach most of this money. What it does not reach is the slice the clinic has asserted a lien
+      over, and that slice is what Client wants paid over. Releasing the rest while holding back
+      $23,400 satisfies both halves of the paragraph at once.
+    B: >-
+      An indemnity would give Attorney a contract claim against Client and would leave the clinic
+      exactly where it started. The duty Comment [4] describes runs to the third party's claim on
+      the specific funds, so it cannot be bought out by a promise from the person whose interference
+      the duty guards against.
+    C: >-
+      Filing an interpleader-style action is permitted, not required. Where there are substantial
+      grounds for dispute as to who is entitled to the funds, the lawyer may ask a court to resolve
+      it, and the negotiated or arbitrated resolutions in Comment [3] remain open. Freezing the whole
+      fund in the meantime compounds the error, since the undisputed part is payable now.
+- id: bank-0251
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.1"
+  primary_rule: "1.15(a)"
+  rules:
+  - "1.15(a)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Three years ago Alpha closed a decedent's estate for the executor. During the administration
+    the executor delivered four bearer bond certificates to Alpha, who kept them in the firm's safe
+    deposit box and handed them back at closing. The firm gave up half of its storage suite in the
+    spring. Last month Alpha shredded the estate's ledger cards, canceled checks and bank statements
+    to clear filing space, keeping a one-page summary of the final distribution. Is Alpha subject
+    to discipline?
+  options:
+    A: "Yes, because the executor gave no authority for the destruction."
+    B: "Yes, because the records were destroyed before five years had run."
+    C: "No, because the certificates were kept in a safe deposit box."
+    D: "No, if the record-keeping period is measured from the day the property was received."
+  answer: B
+  why_right: >-
+    Complete records of client account funds and other property must be kept and preserved for the
+    period the jurisdiction sets after the representation terminates; the Model Rule suggests five
+    years. Rule 1.15(a) puts the clock at termination, and Comment [1] tells the lawyer to keep books
+    on a current basis and comply with any recordkeeping rules established by law or court order.
+    The estate closed three years ago. Shredding the ledger cards, canceled checks and statements
+    last month cut the period short, and a one-page summary is not the underlying record. Alpha is
+    subject to discipline. (Chapter 20, section 20.2.1)
+  why_wrong:
+    A: >-
+      Permission is not what Rule 1.15(a) measures. The paragraph requires complete records of the
+      account funds and other property to be kept, and to be preserved for the set period after the
+      representation terminates; authority to destroy them early is not one of its terms. Whatever
+      the executor said about the filing cabinet, the ledger cards, canceled checks and statements
+      went into the shredder three years after the estate closed, well inside the period. The date
+      of the shredding, not anyone's silence, is the ground that carries it.
+    C: >-
+      Comment [1] does say that securities should be kept in a safe deposit box except where special
+      circumstances warrant another form of safekeeping, and Alpha met that standard while holding
+      the bonds. Custody of the property and preservation of the records are separate duties in the
+      same paragraph, and only one of them was honored.
+    D: >-
+      The period runs from termination of the representation, not from receipt of the property. Reading
+      it from the day the bonds arrived would start the clock during the administration and let a
+      lawyer destroy the file while the matter was still live, which is the opposite of what the
+      paragraph provides.
+- id: bank-0252
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.2"
+  primary_rule: "1.15(d)"
+  rules:
+  - "1.15(d)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    A rooftop-solar installer's claim settled for $88,000, which cleared into Attorney's client trust
+    account on the third. Attorney telephoned the installer that morning. The engagement letter the
+    installer signed lets Attorney hold recovered funds for 30 days to meet the appraiser's and surveyor's
+    charges as they come in. Attorney sent the installer's share on the thirty-first day. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because a client's share is due the day it can be calculated."
+    B: "Yes, unless the installer renewed the authority after the money arrived."
+    C: "No, because an agreement with the client may permit the lawyer to hold funds."
+    D: "No, because notice went out that morning."
+  answer: C
+  why_right: >-
+    Upon receiving funds in which a client has an interest, a lawyer must promptly notify the client.
+    Prompt delivery follows, and Rule 1.15(d) qualifies it: except as stated in the rule or otherwise
+    permitted by law or by agreement with the client, the lawyer must promptly deliver what the client
+    is entitled to receive. The qualification is part of the duty, so a hold the client authorized
+    is not a delay the paragraph condemns. The installer's engagement letter lets Attorney keep recovered
+    funds for 30 days against the appraiser's and surveyor's charges, and the share went out at the
+    end of that period. The telephone call on the third answered the notification duty. Attorney
+    is not subject to discipline. (Chapter 20, section 20.2.2)
+  why_wrong:
+    A: >-
+      Delivery is measured by promptness, not by a calendar day. Nothing in Rule 1.15 fixes payment
+      to the date a client's portion first becomes calculable, and as a deadline the proposition
+      is simply wrong. What the paragraph asks is whether a hold has a warrant, and the installer's
+      own agreement supplied one.
+    B: >-
+      Renewal after receipt is an invention. An authority given when the engagement began governs
+      the funds it describes when they arrive, and no part of Rule 1.15(d) asks a client to confirm
+      a standing arrangement a second time. A gate that appears in no paragraph cannot make a permitted
+      hold improper.
+    D: >-
+      Attorney did telephone the installer on the day the money cleared, and that is what the automatic
+      notification duty requires. It answers the first of the paragraph's three duties. Delivery
+      is a separate duty with its own trigger and its own qualification, and the 30-day hold is what
+      puts that duty in issue.
+- id: bank-0253
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  primary_rule: "1.15(a)"
+  rules:
+  - "1.15(a)"
+  - "1.15"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    The firm is a solo practice occupying one office in the state where Attorney is licensed. The
+    nearest branch of the bank Attorney has used for twenty years sits eleven miles away, across
+    the state line, and offers free wire transfers and same-day posting. Attorney opened the firm's
+    client trust account at that branch and has kept it there for six years. Every client ledger
+    is reconciled monthly, each client's balance is tracked to the cent, and the account has carried
+    client money alone. Engagement letters set out the fee arrangement and the billing cycle in detail
+    and say that funds are held in an insured trust account at a commercial bank. When a client asked
+    at signing where the money would sit, Attorney answered, "It goes straight into trust and it
+    stays there until we earn it." A complaint in an unrelated matter brought the arrangement to
+    the disciplinary authority. Is it proper for Attorney to keep the trust account at that branch?
+  options:
+    A: "Yes, because each client's balance was tracked and reconciled every month."
+    B: >-
+      Yes, because a lawyer may keep the trust account at any insured bank, provided client funds
+      stay separate from the lawyer's own.
+    C: "No, because the account sits outside the state and consent was never sought."
+    D: "No, because interest on a pooled trust account belongs to the clients."
+  answer: C
+  why_right: >-
+    Rule 1.15(a) places the account as well as the money. Funds must be kept in a separate account
+    maintained in the state where the lawyer's office is situated, or elsewhere with the consent
+    of the client or third person whose funds are held. Attorney's office is in one state and the
+    account is in another, so the location limb needs consent to be satisfied. An engagement letter
+    promising an insured account at a commercial bank tells the client nothing about which state
+    it sits in, and Attorney's answer at signing said the same. Attorney's conduct was improper.
+    (Chapter 20, section 20.1.1)
+  why_wrong:
+    A: >-
+      Meticulous bookkeeping answers a different requirement. A pooled trust account is permissible
+      provided each client's balance is accurately and separately tracked, and Attorney's monthly
+      reconciliation meets that condition. Tracking cures a commingling risk; it says nothing about
+      where the account is allowed to be.
+    B: >-
+      Insurance and separation are conditions the rule mentions, and they are not the whole of it.
+      The same sentence fixes the location: the state of the lawyer's office, or elsewhere with consent.
+      Free choice among insured banks anywhere is a rule this paragraph declines to state.
+    D: >-
+      Interest on client funds does belong to the client when the balance is large enough or held
+      long enough to earn net interest, and nominal or short-term funds go into the pooled account
+      that funds legal aid. All of that is state law rather than Rule 1.15, and none of it turns
+      on which side of a state line the branch is on.
+- id: bank-0254
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  primary_rule: "1.15(b)"
+  rules:
+  - "1.15(b)"
+  - "1.15(a)"
+  - "1.15"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Alpha's client trust account is charged $18 a month in service fees and $30 for each returned
+    item. To keep the charges away from client balances, Alpha deposited $5,000 of firm money into
+    the account in January and left it there as a cushion. The firm's ledger shows the $5,000 as
+    Alpha's own. Is it proper for Alpha to keep the $5,000 in the trust account?
+  options:
+    A: "Yes, because the ledger identified the $5,000 as Alpha's own money."
+    B: "Yes, because bank charges may be paid with the lawyer's own funds."
+    C: "No, because firm money in a trust account is misappropriation regardless of amount."
+    D: "No, because the deposit exceeded what the charges required."
+  answer: D
+  why_right: >-
+    Rule 1.15(b) is an exception with a measure built into it. A lawyer may deposit the lawyer's
+    own funds in a client trust account for the sole purpose of paying bank service charges on that
+    account, but only in an amount necessary for that purpose. Charges of $18 a month and $30 an
+    item put the necessary amount in the low hundreds. A $5,000 cushion left in place for a year
+    is firm money parked in trust, which is the commingling the paragraph otherwise forbids. Keeping
+    the $5,000 there is improper. (Chapter 20, section 20.1.1)
+  why_wrong:
+    A: >-
+      Comment [2] does require accurate records showing which part of the funds is the lawyer's,
+      and Alpha's ledger does that. The record-keeping condition sits alongside the amount condition
+      rather than in place of it. Labeling $5,000 correctly documents a deposit that was too large
+      to make.
+    B: >-
+      Paying bank charges from the lawyer's own pocket is the very thing Rule 1.15(b) permits, which
+      is why the answer cannot rest here. What the paragraph adds is a ceiling: only the amount necessary
+      for that purpose. The permission and its limit arrive in the same sentence.
+    C: >-
+      Stated that broadly the proposition is wrong. Rule 1.15(b) creates one lawful route for firm
+      money into a client trust account, so the presence of the lawyer's own funds there is not automatically
+      misappropriation. What condemns this deposit is its size, not its existence.
+- id: bank-0255
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.2"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Each January a container shipping line pays Partner a fixed annual sum. The written agreement
+    states that the payment secures Partner's availability for the year, and that any legal work
+    Partner performs is billed separately at Partner's hourly rate. The line's general counsel drafted
+    the agreement and had it reviewed by outside counsel before signing. In the first year the line
+    sent Partner three matters and paid each hourly invoice as it came. Partner deposits the January
+    payment in the firm's operating account on the day it arrives and treats it as revenue for that
+    year. The line's board minutes describe the arrangement as insurance against a bad quarter. Is
+    Partner subject to discipline?
+  options:
+    A: "Yes, because money received from a client before work belongs in trust."
+    B: "Yes, unless the line agreed in writing that the payment was nonrefundable."
+    C: "No, if the payment secures availability alone and funds no future services."
+    D: "No, because the agreement calls the payment a retainer."
+  answer: C
+  why_right: >-
+    Rule 1.15(c) reaches legal fees and expenses that have been paid in advance, which is money paid
+    to fund services still to come. A payment made solely for availability, reserving the lawyer
+    and keeping the lawyer from adversaries, is a different animal: it is earned upon receipt and
+    goes to the operating account, a carve-out case law and ABA Formal Opinion 505 supply rather than
+    Rule 1.5 or Rule 1.15. This agreement reserves the year and bills each matter separately at an hourly
+    rate, and the line pays those invoices as they come. On a payment structured that way Partner's
+    deposits are proper. (Chapter 20, section 20.1.2)
+  why_wrong:
+    A: >-
+      Advance payments do belong in the client trust account until earned, and any unearned portion
+      must be refunded at the end. That describes money handed over to fund particular future services.
+      It does not describe a payment that buys nothing but the lawyer's readiness, which is why the
+      two categories are kept apart.
+    B: >-
+      A writing calling a payment nonrefundable settles nothing in either direction. Substance governs,
+      so a nonrefundable label on money funding future work leaves that money in trust, and its absence
+      here would not turn an availability payment into an advance. Making the label the gate reverses
+      the test.
+    D: >-
+      The word retainer is the least reliable thing in a fee agreement. Courts look past labels such
+      as retainer, nonrefundable or earned on receipt to what the money actually buys. If this payment
+      funded future services it would sit in trust however the document described it.
+- id: bank-0256
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(b)(3)"
+  rules:
+  - "1.16(b)(3)"
+  - "1.16(a)(1)"
+  - "1.16(b)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Client, a scrap-metal broker, used purchase agreements Attorney drafted last year to move stolen
+    catalytic converters through two auction houses. The scheme surfaced when a buyer's insurer opened
+    an investigation, and Client admitted the history to Attorney over lunch, adding, "That is finished,
+    and the new yard is clean." Attorney now handles an unrelated zoning appeal for Client and a
+    routine equipment lease. The zoning appeal turns on a setback line and the lease renews a forklift
+    contract. A colleague told Attorney that the earlier fraud compels immediate withdrawal from
+    everything. Must Attorney withdraw from the current matters?
+  options:
+    A: "Yes, because Client used Attorney's work to carry out a fraud."
+    B: "Yes, because a lawyer whose services were misused must leave every matter for that client."
+    C: "No, because the current matters have nothing to do with the converters."
+    D: >-
+      No, unless the current work will result in a violation of the Rules or other law.
+  answer: D
+  why_right: >-
+    Mandatory withdrawal is narrower than the facts feel. Rule 1.16(a) compels a lawyer to go in
+    four situations: the representation will result in a violation of the Rules or other law, the
+    lawyer's condition materially impairs the representation, the lawyer is discharged, or the
+    client seeks to use or persists in using the lawyer's services to commit or further a crime or
+    fraud after the lawyer has explained the limits. A client who has already used the services to
+    perpetrate a fraud appears at Rule 1.16(b)(3), on the permissive list. Whether Attorney must go
+    turns on the first ground. (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      Past misuse is a ground, and it is the permissive one. Rule 1.16(b)(3) lets a lawyer withdraw
+      where the client has used the lawyer's services to perpetrate a crime or fraud, even at cost
+      to the client. Compelling facts do not lift a ground off the permissive list onto the mandatory
+      one.
+    B: >-
+      No rule sweeps a lawyer out of every file a client holds, and as a general proposition this
+      is false. Rule 1.16(a) names four situations that compel departure, and each is asked of the
+      representation in front of the lawyer. A zoning appeal and an equipment lease are answered
+      one at a time, on what continuing each would require.
+    C: >-
+      Subject matter is not the test. Rule 1.16(a)(1) asks whether the representation will result in
+      a violation of the Rules or other law, so a matter closely tied to the converters could be
+      continued if nothing about it demanded a violation. This reaches the right answer along a
+      route the rule does not take.
+- id: bank-0257
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.2"
+  primary_rule: "1.15(d)"
+  rules:
+  - "1.15(d)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A beekeeping supply company retained Beta to pursue a freight-damage claim after a carrier crushed
+    a pallet of hive frames. The carrier's insurer paid the claim into Beta's client trust account
+    on a Thursday, and Beta telephoned the company's owner that afternoon with the figure. The engagement
+    letter sets a flat fee, already paid, and lets Beta recover the expert charges it advanced. Beta
+    wired the company its share the next morning, filed the costs sheet and the expert's invoice
+    in the client folder, and turned to the next matter. Eleven weeks later the owner wrote, "I want
+    a line-by-line account of every dollar you took." Beta answered within three days with a full
+    statement of receipts, disbursements and charges. Is Beta subject to discipline?
+  options:
+    A: >-
+      Yes, because an accounting is owed the moment a lawyer receives funds in which a client has
+      an interest.
+    B: "Yes, unless the company had approved the costs sheet beforehand."
+    C: "No, because the accounting duty arose only when the owner asked for it."
+    D: "No, because Beta was entitled to deduct the advanced expert charges."
+  answer: C
+  why_right: >-
+    Upon receiving funds in which a client has an interest, a lawyer must promptly notify the client
+    and promptly deliver whatever the client is entitled to receive. The third duty in Rule 1.15(d)
+    runs differently: a full accounting must be rendered promptly upon request by the client or third
+    person, and until the request is made there is nothing to render. Beta telephoned the owner on
+    the day the money arrived and wired the company's share the next morning. The demand for a line-by-line
+    account came eleven weeks later and Beta answered it in three days. Beta is not subject to discipline.
+    (Chapter 20, section 20.2.2)
+  why_wrong:
+    A: >-
+      Of the three duties in Rule 1.15(d) the accounting is the one that waits. Notification and
+      delivery arise automatically upon receipt, with no request needed; the accounting arises upon
+      request only. Making it spontaneous on the day the money lands erases the contrast the paragraph
+      draws between the duties that come without asking and the one that does not.
+    B: >-
+      Approval of the costs sheet would settle whether the expert charges were properly taken, which
+      is a separate matter from when an account of the money must be given. The accounting duty runs
+      from the request, agreed charges or not, and a client who signed off on every figure may still
+      ask for the numbers months afterward.
+    D: >-
+      Recovering an advance the engagement letter covers is proper, and the expert charges were Beta's
+      to take. Entitlement to the money fixes what the company was owed; it fixes nothing about when
+      an account of the money must be rendered. Whether Beta owed a statement, and by when, turns
+      on the owner's letter.
+- id: bank-0258
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.2"
+  primary_rule: "1.15(d)"
+  rules:
+  - "1.15(d)"
+  - "1.15(c)"
+  - "1.15"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Alpha represents a youth orchestra association in a claim against a bus company whose driver
+    damaged a truckload of instruments. The association's board meets quarterly, keeps minutes, and
+    had authorized Alpha to settle within a stated range. The bus company's insurer transmitted $58,000
+    to Alpha's client trust account on the second of the month, and Alpha telephoned the board chair
+    the same afternoon. Under the engagement letter Alpha's fee is 20 percent of any recovery, and
+    the association had already reimbursed the two filing fees Alpha advanced. Alpha wanted the disbursement
+    sheet to be exact. Over the next five weeks Alpha reconstructed the mileage log for four trips
+    to the depot, queried a courier charge that appeared twice, waited on a corrected receipt from
+    a copying service, and asked the association's treasurer for the instrument valuations used in
+    the demand letter. The items still under review came to $340 in all. The bus company's insurer
+    asked Alpha for a copy of the repair estimate in the second week, and Alpha sent it. The board
+    chair telephoned twice in the fourth week to ask when the money would arrive, and the association's
+    spring concert was canceled for want of instruments. Alpha wired the association $46,060 in the
+    sixth week and enclosed a statement. Was Alpha's conduct proper?
+  options:
+    A: "Yes, because the association was told about the money on the day it arrived."
+    B: "Yes, because a lawyer may hold funds until the disbursement sheet is final."
+    C: "No, because the ascertainable share was payable promptly rather than five weeks later."
+    D: "No, because the fee exceeded a reasonable percentage of the recovery."
+  answer: C
+  why_right: >-
+    Rule 1.15(d) requires prompt delivery of funds the client is entitled to receive, and the duty
+    arises as soon as the client's portion can be identified. Delay is a violation even where the
+    full amount is eventually delivered correctly. The fee percentage was fixed by the engagement
+    letter, the advanced costs had already been repaid, and everything still under review came to
+    $340, so the association's share was ascertainable within the first week. Five weeks of reconstructing
+    mileage logs and chasing receipts kept the association out of its own money. Alpha's conduct
+    was improper. (Chapter 20, section 20.2.2)
+  why_wrong:
+    A: >-
+      Alpha's telephone call to the board chair on the second discharged the notification duty, which
+      is why that limb of the paragraph drops out of the analysis. Delivery is the duty in issue
+      and it runs on its own clock. Doing the first thing on time is not a defense to the second.
+    B: >-
+      This turns a lawyer's bookkeeping into a stopping condition, and Rule 1.15(d) recognizes no
+      such thing. There is no processing-delay excuse for delivery any more than for notification.
+      A disbursement sheet that remains unfinished for five weeks over $340 measures the lawyer's
+      diligence, not the client's entitlement.
+    D: >-
+      A fee of 20 percent on a settled property-damage claim is unremarkable, and the association
+      agreed to it in the engagement letter before the work began. Reasonableness under Rule 1.5(a)
+      is a live question in other cases; nothing in these facts puts it in play, and it would not
+      explain the delay if it did.
+- id: bank-0259
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.3.1"
+  primary_rule: "1.15"
+  rules:
+  - "1.15"
+  - "1.15(a)"
+  - "1.18"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A film-location scout met Alpha for an hour to discuss suing a property owner over a canceled
+    shoot. At the end of the meeting the scout said, "I will leave this with you while I decide,"
+    and handed Alpha a deposit toward costs. Two weeks later the scout retained a different firm.
+    Alpha had put the money in the firm's operating account. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because the deposit was trust property when handed over."
+    B: "Yes, because every payment a lawyer receives belongs in trust."
+    C: "No, because the scout retained another firm."
+    D: "No, because the safekeeping rule reaches property held for a client."
+  answer: A
+  why_right: >-
+    Comment [1] reaches all property of clients or third persons, including prospective clients,
+    and requires it to be kept separate from the lawyer's business and personal property. A deposit
+    taken from a person who is still deciding whether to retain the lawyer is trust property from
+    the moment it changes hands, and it stays trust property when no representation follows. The
+    scout's money arrived out of a consultation about a possible suit, which is the connection Rule
+    1.15 requires. Putting it in the operating account broke the segregation duty that day. Alpha
+    is subject to discipline. (Chapter 20, section 20.3.1)
+  why_wrong:
+    B: >-
+      Stated that widely the proposition is false. Rule 1.15 reaches property held in connection
+      with a representation or a prospective client's consultation, so a referral payment unrelated
+      to any client matter or a personal loan is not trust property at all. What puts the scout's
+      money inside the rule is the consultation it came out of, not the fact that a lawyer received
+      it.
+    C: >-
+      Retaining someone else does not reach back and take the money out of the rule. Comment [1]
+      includes prospective clients precisely so that a consultation which goes nowhere still protects
+      the money handed over during it. On this reading the protection would evaporate whenever it
+      was most needed.
+    D: >-
+      Property held for a client is covered, and the sentence is true so far as it runs. It is also
+      shorter than the rule, which extends to third persons and, through Comment [1], to prospective
+      clients. Reading the coverage down to existing clients is how this distractor gets the wrong
+      answer from an accurate half.
+- id: bank-0260
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(a)(2)"
+  rules:
+  - "1.16(a)(2)"
+  - "1.16(a)"
+  - "1.16(b)(6)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney is lead counsel on a municipal bond offering for a water district, with the closing
+    set for the end of the quarter. In April Attorney began a course of treatment that leaves Attorney
+    sleeping most of the day and able to read for perhaps twenty minutes at a stretch. Attorney's
+    neurologist expects that schedule to hold for at least four months. Attorney has missed two drafting
+    sessions and returned a disclosure memorandum with a page of comments an associate found unusable.
+    The district wants Attorney and has said so twice. Must Attorney withdraw from the offering?
+  options:
+    A: >-
+      Yes, because the district's confidence in Attorney rests on a schedule Attorney cannot keep.
+    B: >-
+      Yes, because Attorney's condition materially impairs the ability to represent the district.
+    C: "No, because the district insists on Attorney."
+    D: >-
+      No, unless the treatment makes the representation an unreasonable financial burden on the firm.
+  answer: B
+  why_right: >-
+    Rule 1.16(a)(2) requires a lawyer to decline or withdraw where the lawyer's physical or mental
+    condition materially impairs the lawyer's ability to represent the client. That is one of the
+    four grounds that compel departure rather than permit it. Sleeping most of the day, twenty minutes
+    of reading at a stretch, and a four-month prognosis describe a lawyer who cannot run a bond closing,
+    and the missed sessions and unusable comments show the impairment operating. Attorney must withdraw.
+    (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      Confidence and expectations do not appear in Rule 1.16(a)(2), which asks about the lawyer's
+      condition and its effect on the lawyer's ability to represent. This choice reaches the right
+      result along a route the rule does not take, and it would leave a lawyer free to continue whenever
+      the client's expectations had been managed.
+    C: >-
+      A client's wish keeps a lawyer in a matter until the ground for leaving is mandatory, and then
+      it stops mattering. Rule 1.16(a) says the lawyer shall withdraw, without an exception for the
+      client who would rather the lawyer stayed. The insistence here makes the departure harder to
+      deliver, not optional.
+    D: >-
+      An unreasonable financial burden on the lawyer is a real ground and it sits at Rule 1.16(b)(6),
+      among the seven permissive ones. It answers whether a lawyer may go. Attaching it as a condition
+      on a mandatory ground borrows a true rule to gate the wrong question.
+- id: bank-0261
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  primary_rule: "1.15(a)"
+  rules:
+  - "1.15(a)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Partner keeps a single pooled trust account for a small estates and elder-law practice, with
+    a ledger card for every client and a monthly three-way reconciliation. Partner's engagement letters
+    for estate work quote a flat fee and say that court costs are advanced by the firm and billed
+    at closing. In August a probate court ordered a $19,000 bond premium paid within five days for
+    one estate. That estate's ledger showed $6,400. Partner paid the premium in full out of the pooled
+    account, drawing the difference against balances held for four other clients, and entered the
+    transfer on each of the five ledger cards the same day. The estate holds a certificate of deposit
+    maturing in October worth more than the sum drawn. The other four clients were between filings
+    during the period, and none of their matters required a payment that autumn. The bookkeeper's
+    year-end review of the pooled account picked up the entry. Is Partner subject to discipline?
+  options:
+    A: "Yes, because one client's funds paid another client's obligation."
+    B: "Yes, because the probate court's five-day deadline could have been extended on motion."
+    C: "No, if a pooled account with every ledger card reconciled satisfies the separation duty."
+    D: >-
+      No, because the estate's certificate of deposit was worth more than the sum drawn from the
+      other ledgers.
+  answer: A
+  why_right: >-
+    A pooled trust account is permissible only because each client's balance is tracked and belongs
+    to that client alone. Rule 1.15(a) obliges the lawyer to hold the property of each client separate
+    from the lawyer's own property, and the separate ledger is what makes a shared account honest.
+    Paying one estate's $19,000 premium out of $12,600 belonging to four other clients spent money
+    that was theirs. Recording the transfer on five ledger cards documented the payment without making
+    it lawful. Partner is subject to discipline. (Chapter 20, section 20.1.1)
+  why_wrong:
+    B: >-
+      An extension might have spared Partner the choice and it has nothing to do with the duty. Rule
+      1.15(a) is not softened by the pressure that produced the transfer, and a lawyer who exhausted
+      every procedural avenue first would still owe the four clients their balances. Convenience
+      is not an element of the rule.
+    C: >-
+      Pooling is indeed permitted, provided each client's balance is accurately and separately tracked,
+      and Partner's reconciliation is the practice the comment asks for. Tracking is a means to the
+      separation the rule requires, and here the ledgers recorded the very transfer that broke it.
+      Accurate books can document a violation as easily as prevent one.
+    D: >-
+      Collateral is not a substitute for the money itself. Nothing in Rule 1.15(a) lets a lawyer
+      spend one client's balance because a different client owns an asset expected to cover it later,
+      and the four clients' funds were theirs on the day the premium cleared. A certificate maturing
+      in October is the estate's property, not theirs.
+- id: bank-0262
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.3"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  - "1.16(d)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    In February a cider mill paid Beta a $30,000 advance for a trademark portfolio review and three
+    filings. Beta deposited the money in the client trust account and drew $9,000 over the spring
+    as the review progressed, matching each draw to hours already recorded. In June the mill's owner
+    sent a two-line email ending the engagement and asking for the file. Beta returned the file within
+    a week and sent a closing letter. Beta kept the remaining $21,000 in trust, writing that the
+    balance would be applied against future work if the mill came back. The mill has asked twice
+    for the money. Beta's engagement letter says advances are applied to work in the order it is
+    performed. Is Beta subject to discipline?
+  options:
+    A: "Yes, because Beta returned the file before the fee question was resolved."
+    B: "Yes, because the unearned $21,000 had to be refunded at termination."
+    C: "No, because the money stayed in trust."
+    D: "No, because a client who discharges a lawyer midstream forfeits the unearned advance."
+  answer: B
+  why_right: >-
+    Upon termination of the representation, however it comes about, any unearned advance payment of
+    fee or expense must be refunded to the client. Rule 1.15(c) permits withdrawal from trust only
+    as fees are earned or expenses incurred, and Rule 1.16(d) makes the refund one of the steps a
+    lawyer takes to protect the client on the way out. The mill ended the engagement in June with
+    $21,000 still unearned. Holding it against work that may never come keeps the client's own money
+    on a condition the rules do not allow. Beta is subject to discipline. (Chapter 20, section
+    20.2.3)
+  why_wrong:
+    A: >-
+      Returning the file promptly is one of Rule 1.16(d)'s own examples of protecting a client on
+      termination, so Beta did that part well. A lawyer may retain papers as security for a fee only
+      to the extent other law permits, which makes the return a safe course rather than a premature
+      one. The money is the problem.
+    C: >-
+      Keeping the money in trust is where the analysis starts, not where it ends. The account was
+      correct for an advance while the work was live; when the engagement ended, the unearned balance
+      stopped being money Beta could hold at all. The right account does not answer the wrong retention.
+    D: >-
+      Forfeiture states a rule the opposite of the one in force. A client may discharge a lawyer
+      at any time, with or without cause, and the refund duty attaches however the representation
+      ends. An engagement letter cannot supply a forfeiture the rules deny, and no such term appears
+      here in any event.
+- id: bank-0263
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.2"
+  primary_rule: "1.16(d)"
+  rules:
+  - "1.16(d)"
+  - "1.16(b)(5)"
+  - "1.16"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney was engaged to renegotiate the ground lease on a regional food cooperative's distribution
+    depot and took an advance against fees. The cooperative stopped paying invoices in the spring,
+    and in June Attorney wrote that the work would stop unless the arrears cleared. Nothing came.
+    The lease carries an option to renew that lapses unless written notice reaches the landlord by
+    the last week of August, a date Attorney had docketed and the cooperative's board had never been
+    told. On the first of August Attorney emailed that the representation had ended that morning,
+    shipped the complete file that week, and refunded the unearned part of the advance. The cooperative
+    employs no lawyer of its own. Its general manager was on leave through the summer, the depot's
+    rent had been paid punctually each month, and the arrears were then five months old. Is it proper
+    for Attorney to end the representation on these terms?
+  options:
+    A: "Yes, because the cooperative was warned that nonpayment would end the work."
+    B: >-
+      Yes, unless the unearned part of the advance had been kept rather than returned to the cooperative.
+    C: "No, because a lawyer may not withdraw with a client's deadline approaching."
+    D: "No, because Attorney left the cooperative no time to find new counsel."
+  answer: D
+  why_right: >-
+    Upon termination of a representation, however it comes about, a lawyer must take steps to the
+    extent reasonably practicable to protect the client's interests. Rule 1.16(d) supplies its own
+    examples: reasonable notice to the client, refund of any advance payment of fee or expense not
+    earned or incurred, and return of papers and property the client is entitled to, with time allowed
+    to obtain other counsel. Nonpayment after a warning opened the door out, and Attorney refunded
+    the balance and shipped the file. Reasonable notice is the duty that failed. An email announcing
+    a representation already over, weeks before a docketed deadline the cooperative knew nothing
+    about, allowed no time to engage anyone else. Ending the representation on these terms was improper.
+    (Chapter 5, section 5.2.2)
+  why_wrong:
+    A: >-
+      Nonpayment after a warning is a genuine ground for going. Rule 1.16(b)(5) opens once the client
+      has failed substantially to fulfill an obligation and has been warned that the lawyer will
+      withdraw unless it is met, and five months of arrears after a June letter is that failure.
+      Whether Attorney could leave and how Attorney had to leave are different obligations, and Rule
+      1.16(d) governs the second on every termination.
+    B: >-
+      Refunding the unearned advance is one of the duties Rule 1.16(d) names, and Attorney performed
+      it. Making the refund the measure of a proper exit drops the notice duty that runs beside it.
+      Money returned and papers delivered still leave a client who had no chance to line up a successor
+      before the renewal date arrived.
+    C: >-
+      No rule freezes a lawyer in a matter because a deadline is near, and stated that way the proposition
+      is false. A permissive ground remains available, and the cooperative's arrears after warning
+      supply one. An approaching deadline changes the notice and the time a departing lawyer owes;
+      it does not close the exit.
+- id: bank-0264
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.1"
+  primary_rule: "1.15(a)"
+  rules:
+  - "1.15(a)"
+  - "1.15"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    A luthier retained Attorney to defend a claim that a repaired cello was damaged in the shop.
+    The luthier delivered to Attorney the disputed instrument, a folder of original purchase receipts,
+    and a packet of bearer certificates posted as security for costs. Attorney's office has a fire
+    safe, a filing cabinet holding firm records, and an account at the bank across the street. Which
+    of the following describes how Attorney must handle the luthier's property?
+  options:
+    A: >-
+      Put the certificates in the firm's trust account and file the instrument and receipts with
+      the firm's own records until trial.
+    B: >-
+      Keep the instrument and receipts in the cabinet with the firm's records and hold the certificates
+      in the fire safe under the firm's inventory.
+    C: >-
+      Return the instrument and receipts to the luthier and place the certificates in the operating
+      account, crediting the luthier's ledger card.
+    D: >-
+      Identify each item as the luthier's, keep it apart from firm property, and put the certificates
+      in a safe deposit box.
+  answer: D
+  why_right: >-
+    Rule 1.15(a) splits property in two. Funds go into a separate trust account; other property must
+    be identified as belonging to the client and appropriately safeguarded, at the standard of a
+    professional fiduciary. Comment [1] adds that securities should be kept in a safe deposit box
+    unless special circumstances warrant another form of safekeeping, and that all client property
+    must be kept separate from the lawyer's business and personal property. Labeling the cello and
+    the receipts as the luthier's, storing them away from firm property, and putting the bearer certificates
+    in a safe deposit box meets all of that. (Chapter 20, section 20.2.1)
+  why_wrong:
+    A: >-
+      Bearer certificates are securities, and Comment [1] sends securities to a safe deposit box
+      rather than into a bank account. Filing the cello and the receipts among the firm's own records
+      is the second error: client property must be identified as the client's and segregated, which
+      is exactly what mixing it into the firm's files defeats.
+    B: >-
+      A fire safe is not where securities belong. Comment [1] sends them to a safe deposit box except
+      where some other form of safekeeping is warranted by special circumstances, and nothing here
+      supplies such a circumstance; marking the packet as the luthier's would not change that. Keeping
+      the cello and the receipts in a cabinet of firm records repeats the failure to segregate.
+    C: >-
+      Handing the instrument and receipts back would leave the defense without its evidence and answers
+      no duty in the rule; delivery is owed for property the client is entitled to receive, and these
+      items were placed with Attorney for the case. Routing the certificates through the operating
+      account commingles them whatever the ledger card says.
+- id: bank-0265
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(a)(1)"
+  rules:
+  - "1.16(a)(1)"
+  - "1.16(a)"
+  - "1.16(b)(4)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Client, a wedding-venue operator, asked Attorney over the phone whether a competitor's guest
+    list could be pulled from a former employee's laptop, adding, "I am just thinking out loud here."
+    Attorney explained that taking the data would be a crime and would end Attorney's involvement.
+    Client said the venue would let it go and turned to the lease renewal Attorney is drafting. Must
+    Attorney withdraw from the lease work?
+  options:
+    A: "Yes, because Client proposed a course of conduct that would be criminal."
+    B: "Yes, unless Client puts the abandonment of the plan in writing."
+    C: "No, unless Client turns the idea into an instruction."
+    D: "No, because a lawyer may withdraw when a client insists on repugnant action."
+  answer: C
+  why_right: >-
+    Comment [2] draws the line at the client's word. A lawyer ordinarily must decline or withdraw
+    when the client demands that the lawyer engage in conduct that is illegal or violates the rules
+    or other law, and is not obliged to decline or withdraw merely because the client suggests such
+    a course; a client may float the idea hoping the lawyer is unconstrained. Client asked a
+    question, heard that the answer was criminal, and dropped it. Rule 1.16(a)(1) bites when the
+    representation will result in a violation, which pressure from Client would supply. (Chapter 5,
+    section 5.2.1)
+  why_wrong:
+    A: >-
+      A proposal is not a demand, and Rule 1.16(a)(1) turns on what continuing the representation
+      would require of the lawyer. Nothing about drafting a lease renewal requires Attorney to break
+      a law because Client once wondered aloud about a laptop. Treating every improper suggestion
+      as a disqualifying event states a rule Comment [2] rejects in terms.
+    B: >-
+      A written recantation is an invention. No paragraph of Rule 1.16 conditions a lawyer's continued
+      service on the client memorializing a change of heart, and requiring one would make the lawyer's
+      obligations turn on paperwork rather than on what the representation demands.
+    D: >-
+      Repugnant action and fundamental disagreement do give a lawyer a way out, at Rule 1.16(b)(4),
+      and the proposition is stated correctly. It answers whether Attorney may leave. What is in
+      issue is whether Attorney must, and a permissive ground never compels anything.
+- id: bank-0266
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.2"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  - "1.15(a)"
+  - "1.15"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    The jury returned $210,000 for Partner's client in a claim over a collapsed silo. Partner's signed
+    agreement provides for one-third of any recovery. The defendant's carrier sent a single check
+    for the full $210,000, payable to the firm. Partner deposited the check in the firm's operating
+    account, cut a firm check to the client for $140,000 four days later, and left the $70,000 fee
+    where it was. The firm's operating account carried a healthy balance throughout, and the arithmetic
+    on the disbursement sheet was correct to the cent. The client cashed the check and thanked Partner
+    by email. Is Partner subject to discipline?
+  options:
+    A: "Yes, because the whole recovery had to enter trust first."
+    B: "Yes, because the client waited four days."
+    C: "No, because the client received the correct amount and raised no objection."
+    D: "No, because a lawyer may withdraw an earned fee from the client trust account."
+  answer: A
+  why_right: >-
+    A full verdict or settlement enters the client trust account first, and the lawyer's cut may
+    move to the operating account only after the fee has been calculated and separated from the client's
+    portion. Rule 1.15(a) puts client money in trust on receipt, and the carrier's check was two-thirds
+    the client's from the moment it arrived. Depositing all $210,000 into the firm's own account
+    put $140,000 of the client's money alongside firm funds for four days. Correct arithmetic afterward
+    does not undo the deposit. Partner is subject to discipline. (Chapter 20, section 20.1.2)
+  why_wrong:
+    B: >-
+      Four days to cut a check on a jury verdict is prompt enough, and delivery is not the failing
+      here. The problem arose the moment the undivided check went into the operating account, before
+      any question of timing could come up. A same-day payment out of the wrong account leaves the
+      violation untouched.
+    C: >-
+      Outcome is the excuse the commingling rule refuses. Once the two pools touch, no one can prove
+      afterward whose dollar paid for what, which is why a single instance is a violation even where
+      every client ends the week whole. The client's thanks measure the service, not the segregation.
+    D: >-
+      A lawyer may indeed take an earned fee out of trust, and after the recovery had been deposited
+      and the one-third calculated that is precisely what Partner could have done. The permission
+      runs from the trust account outward. It says nothing about a recovery that never went into
+      trust at all.

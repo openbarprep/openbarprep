@@ -1,0 +1,431 @@
+questions:
+- id: ch06-e01
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.1.1"
+  primary_rule: "1.6"
+  rules:
+  - "1.6"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney was retained to advise Corporation about its compliance with federal safety standards.
+    The chief executive of Corporation met Attorney alone in a closed conference room and described,
+    for the purpose of getting legal advice, a manufacturing defect in a product line that had already
+    injured several purchasers. No one else attended the meeting, and neither the chief executive
+    nor Attorney repeated a word of it afterward. A grand jury investigating the injuries later served
+    Attorney with a subpoena demanding testimony about everything said at that meeting. Attorney
+    declined to answer, and the prosecutor moved to compel. May the court compel Attorney to testify
+    about that conversation?
+  options:
+    A: "Yes, because a grand jury subpoena overrides any confidentiality a lawyer owes."
+    B: "Yes, because the product injuries were already known to several purchasers."
+    C: "No, because the chief executive sought legal advice from Attorney in confidence."
+    D: "No, because the ethics duty of confidentiality bars disclosure even under a court order."
+  answer: C
+  why_right: >-
+    Privilege stops a court from compelling disclosure of confidential attorney-client
+    communications made for the purpose of legal assistance. Rule 1.6 bars only voluntary
+    disclosure, and a court order overrides it. Here a chief executive, one of the people who run
+    the company, described the defect to Attorney in a closed room to get legal advice. Privilege
+    attached, so the court may not compel the testimony. (Chapter 6, section 6.1.1)
+  why_wrong:
+    A: >-
+      A court order overrides the Rule 1.6 duty, which is why the two shields must be kept apart.
+      It does not overcome privilege. Privilege exists to defeat compelled disclosure through court
+      process, and the subpoena never reaches this conversation.
+    B: >-
+      Who else was hurt is not one of the four elements. Privilege asks whether an attorney acting
+      as an attorney received a confidential communication from a client seeking legal assistance.
+      This choice invents a harm-based limit the elements do not contain.
+    D: >-
+      The right result on the wrong reason. The ethics duty stops the lawyer from talking of her
+      own accord, and a valid court order overrides it. What defeats this subpoena is privilege,
+      not the ethics duty.
+- id: ch06-e02
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.1.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  - "1.6(b)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Client, a family bakery, in a wage dispute that ended three years ago in
+    a published appellate decision, and Attorney still handles Client's ordinary contract work. The
+    decision names Client, recites the disputed payroll practices, and sits on the court's public
+    docket, but it drew no press coverage and Client has never mentioned the matter to anyone. At
+    a continuing-education panel attended by fifty lawyers, Attorney identified Client by name, walked
+    the audience through the payroll practices, and added that the decision was public anyway. Client
+    did not know Attorney planned to speak about the matter and never agreed to it. Is Attorney subject
+    to discipline?
+  options:
+    A: "Yes, because naming a client publicly is always forbidden."
+    B: >-
+      Yes, because the duty covers information relating to the representation whatever its source.
+    C: "No, because the decision sits on a public docket and is freely available."
+    D: "No, because everyone in the audience was a lawyer bound by the same duties."
+  answer: B
+  why_right: >-
+    Rule 1.6(a) bars revealing information relating to the representation, and the duty covers that
+    information whatever its source, including information technically on the public record. The
+    payroll practices and Client's identity relate to a representation Attorney still handles, the
+    panel talk was voluntary, and Client never agreed. Attorney is subject to discipline. (Chapter 6, section 6.1.1)
+  why_wrong:
+    A: >-
+      This states the duty too broadly. Rule 1.6(b) supplies exceptions, and each one is "may," not
+      "must," so the Rule is no unconditional ban on naming a client. Attorney loses because this
+      disclosure was voluntary and unconsented.
+    C: >-
+      The instinct is that a case in open court is no longer confidential. Nothing in Rule 1.6 lifts
+      the duty because the matter became public. This choice reads in an exception that is not there.
+    D: >-
+      The Rule turns on the lawyer's revealing, not on the listeners' occupation. Fifty lawyers with
+      no connection to this representation are outsiders to it. This choice offers a shelter the
+      Rule does not recognize.
+- id: ch06-e03
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.1.2"
+  primary_rule: "1.6"
+  rules:
+  - "1.6"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Employee worked as a shift supervisor at a warehouse owned by Corporation. While sorting paperwork
+    one morning, Employee noticed on her own that a batch of outgoing shipments had been labeled
+    with the wrong hazard class, a subject squarely within her job duties. No supervisor asked her
+    to look into the labels or to report anything about them. On her own initiative Employee emailed
+    Counsel, the company's in-house lawyer, describing what she had found and asking whether the
+    mislabeling exposed Corporation to liability; she understood that she was seeking legal advice
+    for the company. In later litigation Plaintiff sought a copy of the email, and Corporation withheld
+    it as privileged. Was the claim of privilege proper?
+  options:
+    A: "Yes, because the subject fell within Employee's duties and sought legal advice."
+    B: "Yes, because every message to in-house counsel about company business is privileged."
+    C: "No, because Employee wrote without any direction from a superior."
+    D: "No, because an employee can never claim privilege for her own emails."
+  answer: C
+  why_right: >-
+    On the usual exam test, a lower-level corporate employee must satisfy three conditions on top of
+    the four elements: direction from a superior; knowledge that the communication was made so the
+    corporation could receive legal advice; and subject matter within the employee's duties.
+    Employee understood the purpose and hazard labeling was her job, but nobody directed her to
+    write. Privilege never attached, so the claim was not proper. (Chapter 6, section 6.1.2)
+  why_wrong:
+    A: >-
+      This names two of the three conditions and stops. Knowing the purpose was legal advice for
+      the corporation, and writing within one's duties, are the second and third. The first, direction
+      from a superior, is missing.
+    B: >-
+      Nothing becomes privileged automatically. The attorney must be acting as an attorney, the communication
+      must be made to obtain legal assistance, and a lower-level employee must clear the three added
+      conditions. An in-house title substitutes for none of that.
+    D: >-
+      This sweeps wider than the law does. A high-ranking official's communications with counsel are
+      covered when the four elements are met, and a lower-level employee's are covered once the
+      three added conditions are met. The email fails for a specific reason, not a categorical bar.
+- id: ch06-e04
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.1.2"
+  primary_rule: "1.6"
+  rules:
+  - "1.6"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney and Client rode a crowded commuter train together to a settlement conference. Seated
+    shoulder to shoulder with other passengers, they spent twenty minutes going over Client's pending
+    contract suit at ordinary conversational volume. Riders in the seats on either side could hear
+    every word without effort, and one of them followed the entire exchange. At a deposition some
+    weeks later, opposing counsel asked Attorney to repeat what Client had said during the ride.
+    Attorney refused, asserting the attorney-client privilege, and the court was asked to rule on
+    the refusal. Must Attorney answer the question?
+  options:
+    A: >-
+      Yes, because speaking where strangers can easily listen defeats any expectation of privacy.
+    B: "Yes, because privilege attaches only to conversations held inside a lawyer's office."
+    C: "No, because both of them intended the conversation to remain private."
+    D: "No, because an eavesdropper's presence does not by itself destroy privilege."
+  answer: A
+  why_right: >-
+    The fourth element is confidentiality: the communicating person must reasonably have believed
+    the communication would stay private. A client who tells the story in front of strangers has no
+    such belief to rely on. Attorney and Client talked for twenty minutes at ordinary volume on a
+    packed train, with riders on both sides hearing every word. That element fails, so privilege
+    never attached and Attorney must answer. (Chapter 6, section 6.1.2)
+  why_wrong:
+    B: >-
+      No location requirement exists. The element asks for a reasonable belief that the communication
+      would stay private, and a setting outside an office can supply it. Here the packed train made
+      that belief unreasonable.
+    C: >-
+      Intent alone does not carry the element. What is required is a reasonable belief that the communication
+      would stay private, measured by where the two of them chose to talk. Wanting privacy on a packed
+      train does not create it.
+    D: >-
+      Someone who listens in secret does not end the privilege, and a court may keep that person off
+      the stand, but that rule assumes a communication that was confidential to begin with. Here the
+      setting defeated confidentiality before anyone listened.
+- id: ch06-e05
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.1.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney represented Client in a dispute over a drainage easement between two farms. Much of
+    what Attorney learned came not from Client but from a retired surveyor living nearby, who described
+    in a recorded interview how the ditch had been rerouted years earlier. From that same interview
+    Attorney also learned that Client had known about the rerouting all along. At an alumni dinner
+    two months later, Attorney entertained a table of guests with the story, naming Client and repeating
+    what the surveyor had said. Attorney reasoned that because none of it came from Client, none
+    of it was privileged. Nobody had asked Client whether the tale could be told over dinner. Is
+    Attorney subject to discipline?
+  options:
+    A: "Yes, because third-party information escapes privilege but not the confidentiality duty."
+    B: "Yes, because Attorney should have obtained the surveyor's permission first."
+    C: "No, because nothing Attorney repeated came from Client."
+    D: "No, because the surveyor could tell anyone the same story."
+  answer: A
+  why_right: >-
+    Information a lawyer learns from a witness is not privileged, because no attorney-client communication
+    occurred. Rule 1.6(a) still bars voluntary disclosure, reaching information relating to the representation
+    however the lawyer came by it. The surveyor's account and what it showed about Client's knowledge
+    related to the representation, and the dinner story was voluntary and unconsented. Attorney is
+    subject to discipline. (Chapter 6, section 6.1.1)
+  why_wrong:
+    B: >-
+      The duty runs to the client, not to the witness. Nothing conditions disclosure of representation
+      information on permission from the person who supplied it. Client is the one whose consent
+      was missing.
+    C: >-
+      Source is what separates the two shields. Privilege needs an attorney-client communication,
+      so information from a third party falls outside it, but the ethics duty follows the information
+      whatever its origin. Attorney has proved the wrong half.
+    D: >-
+      What a witness is free to do says nothing about what the lawyer is free to do. The surveyor
+      owes Client nothing; Attorney owes Client the duty not to reveal information relating to the
+      representation.
+- id: ch06-e06
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.2.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Client in an application to renew a liquor license. During a meeting about
+    the application, Client mentioned that six years earlier he had set fire to a failing shop of
+    his own and collected on the policy. The building had been empty, no one was hurt, the insurer
+    closed its file long ago, and Client described nothing at all that he planned to do in the future.
+    Attorney, believing that a confession to a crime can never be shielded, telephoned a fire investigator
+    the next morning and repeated what Client had said. Client was not asked for permission and gave
+    none. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney should have warned Client that the statement was unprotected."
+    B: >-
+      Yes, because communications about a completed crime remain protected from voluntary disclosure.
+    C: "No, because a confession to a crime is never protected."
+    D: "No, because the exception for crime and fraud removed any protection here."
+  answer: B
+  why_right: >-
+    Rule 1.6(a) bars revealing information relating to the representation. The future-crime
+    exception strips privilege from communications made to further a crime or fraud that is planned
+    or still going on; what a client says about a crime already committed stays fully privileged.
+    The fire was six years old, and Client sought help renewing a license. Attorney telephoned the
+    investigator of his own accord and is subject to discipline. (Chapter 6, section 6.2.1)
+  why_wrong:
+    A: >-
+      Attorney's problem was the telephone call, not the absence of a warning. A warning would not
+      have made the disclosure permissible, because the statement was protected against voluntary
+      revelation whether or not Client understood that.
+    C: >-
+      This inverts the rule. What a client says about a crime already committed stays fully
+      privileged, and the ethics duty covers them as well. If a confession stripped away protection,
+      the candor the two shields were built to buy would vanish.
+    D: >-
+      The exception is about timing. It strips protection from communications made to enable or
+      assist a crime or fraud that is planned or still going on. Client's arson was finished six
+      years before he spoke, and he sought help renewing a license.
+- id: ch06-e07
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.2.1"
+  primary_rule: "1.6"
+  rules:
+  - "1.6"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney represented Client, a demolition contractor, in an enforcement proceeding brought by
+    a state environmental agency. Early in the representation Client arrived at Attorney's office
+    carrying a folder of disposal-site tickets and vendor ledgers, every one of them written years
+    before Client ever consulted a lawyer and kept in the ordinary course of the business. Client
+    handed the folder across the desk and said he would rather the agency never saw any of it. The
+    agency then served a valid subpoena for those records. Attorney refused to produce them, arguing
+    that the folder became privileged the moment it passed into a lawyer's hands. Was Attorney's
+    refusal to produce the ledgers proper?
+  options:
+    A: "Yes, because handing the folder over was itself a communication with counsel."
+    B: "Yes, because the records now sit in the file of Client's lawyer."
+    C: "No, because preexisting records stay as discoverable as they were before."
+    D: "No, because Client wanted the records hidden from the agency."
+  answer: C
+  why_right: >-
+    Privilege protects words, not objects. Handing a paper to a lawyer changes who holds it, not
+    what it is. Ask why it was written: only one made to get legal help can be privileged. These
+    tickets and ledgers were written years before Client consulted anyone and kept to run a
+    business, so they stay as discoverable as they were. The refusal was not proper. (Chapter 6,
+    section 6.2.1)
+  why_wrong:
+    A: >-
+      The act of handing something over is separate from the thing handed over. Client's statements
+      about the folder are protected; the folder is not. Delivery does not convert a business record
+      into a privileged communication.
+    B: >-
+      Location is what does not matter. Moving records from a filing cabinet to a lawyer's office
+      changes where they sit, not what they are. They were discoverable before the folder crossed
+      the desk and they remain so afterward.
+    D: >-
+      The right result on a reason the facts do not need. The records are producible because they
+      are preexisting business documents, not because of what Client hoped would happen to them.
+      A client's wish shields nothing.
+- id: ch06-e08
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.2.1"
+  primary_rule: "1.6"
+  rules:
+  - "1.6"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Plaintiff and Defendant opened a bicycle repair shop together and hired Attorney to represent
+    both of them in a lease dispute with their landlord. In several joint meetings each of them spoke
+    freely in front of the other about the shop's finances and about who had promised to contribute
+    what. The lease dispute settled and Attorney's work for the two of them ended. Two years later
+    the partnership collapsed, and Plaintiff sued Defendant over the division of the shop's assets,
+    relying on statements Defendant had made in those joint meetings. Defendant objected that everything
+    said in front of Attorney was privileged. May Defendant invoke the privilege to keep those statements
+    out?
+  options:
+    A: "Yes, because privilege survives the end of a representation indefinitely."
+    B: "Yes, because Defendant never agreed that Plaintiff could use those statements later."
+    C: "No, because parties who become adversaries lose every privilege they once held."
+    D: "No, because neither former joint client may claim privilege against the other."
+  answer: D
+  why_right: >-
+    One of the four circumstances that void privilege is a civil suit between two clients who shared
+    the lawyer: neither can use the privilege to keep out what was said in the shared matter.
+    Attorney represented Plaintiff and Defendant jointly, the statements were made in joint meetings
+    during that representation, and their later suit is civil litigation between them. Defendant may
+    not invoke the privilege. (Chapter 6, section 6.2.1)
+  why_wrong:
+    A: >-
+      The premise is true and the conclusion still fails. Privilege is perpetual and survives the
+      client's death, but duration answers how long protection lasts, not who may assert it and against
+      whom. A circumstance voids it between these two.
+    B: >-
+      Consent is not what unlocks these statements. The circumstance operates once two people who
+      were jointly represented sue each other over matters from that representation, and it does
+      not wait for the objecting co-client's blessing.
+    C: >-
+      Becoming adversaries dissolves nothing by itself. The circumstance is narrower: it applies
+      between former joint clients, and it reaches only matters from the joint representation. Two
+      strangers who fall out have no such history.
+- id: ch06-e09
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.3.1"
+  primary_rule: "1.6"
+  rules:
+  - "1.6"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney defended Client in a suit over a scaffolding collapse. Weeks after the collapse, with
+    trial plainly coming, Attorney hired Investigator to find and question the crew members who had
+    been on the site that morning. Investigator wrote up a plain factual account of what each worker
+    described, adding no comment of his own about the case. One of those workers has since moved
+    overseas, cannot be located for a deposition, and is the only person who looked at the tie-in
+    bolts before the fall. Plaintiff sought the account, showing both a real need for it and no other
+    way to obtain equivalent material. Must the court order production of the account?
+  options:
+    A: "Yes, because work product covers only what an attorney personally prepares."
+    B: "Yes, because Plaintiff showed both a substantial need and no equivalent source."
+    C: "Yes, because showing either substantial need or hardship alone compels production."
+    D: "No, because material prepared for litigation is protected against any showing."
+  answer: B
+  why_right: >-
+    Ordinary work product is protected unless the opposing party demonstrates both substantial need
+    for the material and no way to get its substantial equivalent without undue hardship.
+    Investigator's account is a plain factual record carrying none of Attorney's mental impressions,
+    so it sits in the ordinary tier. Plaintiff showed both: the only witness to the bolts is beyond
+    reach. The court must order production. (Chapter 6, section 6.3.1)
+  why_wrong:
+    A: >-
+      The premise is false, so the right result rests on nothing. Material created by an investigator,
+      paralegal, consultant, or other agent working on the client's behalf is protected on the same
+      terms. The account turns over on Plaintiff's showing alone.
+    C: >-
+      This states half of the test. Both substantial need and no way to get its substantial
+      equivalent without undue hardship are required. Plaintiff happens to have shown both, so the
+      result is right, but the standard announced here drops one showing.
+    D: >-
+      Only one tier is that strong. The lawyer's mental impressions, opinions, conclusions, and
+      theories are not opened by substantial need and undue hardship, but ordinary work product
+      yields to the combined showing. Investigator's account records what the workers said, not what
+      Attorney thinks.
+- id: ch06-e10
+  tier: chapter-end
+  chapter: "08-ch06.md"
+  section: "6.3.1"
+  primary_rule: "1.6"
+  rules:
+  - "1.6"
+  call_family: which
+  difficulty: 3
+  stem: >-
+    Attorney represented Plaintiff in a suit claiming that a household heater caused a fire. Preparing
+    for trial, Attorney read the deposition transcripts of the manufacturer's three experts and wrote
+    notes in the margins, rating how believable each expert would seem to a jury and mapping the
+    soft spots in the defense theory of what started the blaze. The court later found that the manufacturer
+    had shown substantial need for Plaintiff's investigative file and no other way to obtain equivalent
+    material, and ordered that file produced. The manufacturer now demands the annotated transcripts
+    as part of that production. Which of the following best describes how the court should treat
+    the annotations?
+  options:
+    A: "The annotations must be produced, because the order covers the whole file."
+    B: "The annotations must be redacted, because they carry Attorney's impressions and theories."
+    C: "The annotations must be produced, because Plaintiff never objected to their disclosure."
+    D: "The annotations must be produced on a further showing of exceptional need."
+  answer: B
+  why_right: >-
+    Work product comes in two tiers. The manufacturer's showing of substantial need and undue
+    hardship opened the ordinary tier only. The lawyer's mental impressions, opinions, legal
+    conclusions, and theories are opinion work product, which that showing does not open, and must
+    be redacted from any court-ordered production. Attorney's ratings of the experts and her map of
+    the defense theory's soft spots are exactly that. The annotations must be redacted. (Chapter 6,
+    section 6.3.1)
+  why_wrong:
+    A: >-
+      A successful showing does not sweep up the whole file. It reaches the ordinary tier and stops
+      there, which is why opinion work product must be redacted from a court-ordered production rather
+      than traveling with it.
+    C: >-
+      Whether Plaintiff objected is beside the point. Work product is usually raised and waived by
+      the attorney (the client can waive it too), unlike privilege, which belongs to the client.
+      Waiving ordinary work product would not have surrendered her mental impressions in any event.
+    D: >-
+      The rule offers no such route. Substantial need and undue hardship do not open opinion work
+      product, and it must be redacted from any court-ordered production.

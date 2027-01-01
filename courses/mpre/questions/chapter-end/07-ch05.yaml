@@ -1,0 +1,437 @@
+questions:
+- id: ch05-e01
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(b)"
+  rules:
+  - "1.5(b)"
+  - "1.5(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney agreed to prepare a family trust for Client for a flat fee of nine thousand dollars,
+    and the engagement letter stated that figure as the entire charge for the work. Three weeks into
+    drafting, Client's holdings turned out to include a closely held business that added roughly
+    forty hours of tax analysis. Attorney did not telephone or write to Client about the extra work.
+    Instead Attorney finished the trust and mailed a supplemental invoice for eleven thousand dollars,
+    describing the added hours in detail. Client, who had already signed the deeds, paid the invoice
+    in full without objecting. The total charge was within the range other lawyers in the area charge
+    for trust work of that complexity. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Client never accepted the change before Attorney altered the agreed fee."
+    B: "Yes, unless the added tax analysis was genuinely unforeseeable when the work began."
+    C: "No, because the total charge fell within the customary local range for such work."
+    D: "No, because Client paid the supplemental invoice in full without any objection."
+  answer: A
+  why_right: >-
+    Rule 1.5(b) requires the basis or rate of the fee, and any change in it, to be communicated to
+    the client. Modifying an existing fee agreement is permissible, but the modification has to be
+    communicated to and accepted by the client, and a rate increase the lawyer imposes mid-matter
+    is not one the client has accepted. Attorney doubled a stated flat fee and said so only in the
+    bill. Attorney is subject to discipline. (Chapter 5, section 5.1.1)
+  why_wrong:
+    B: >-
+      Unforeseen difficulty does not excuse a unilateral increase. Added complexity may make a larger
+      fee reasonable, but the lawyer must obtain the client's acceptance of the new figure before
+      charging it.
+    C: >-
+      A fee matching what other lawyers in the area charge speaks to one of the eight reasonableness
+      factors. Size is not the defect here. A customary total supplies neither the communication
+      nor the acceptance the change required.
+    D: >-
+      Payment after the fact is not acceptance beforehand. Client first saw the new figure in the
+      invoice, after the drafting was finished. What counts is whether the change was communicated
+      to and accepted by the client.
+- id: ch05-e02
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(a)"
+  rules:
+  - "1.5(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Client asked Attorney to stand by for five hours while auditors counted the stock in Client's
+    warehouse, at the full hourly rate. During the count Attorney sat at a folding table and drafted
+    a discovery response for a second client, Corporation, and that also took the whole five hours.
+    Attorney billed Client five hours for the count and billed Corporation five hours for the
+    drafting. Each entry was accurate, and each rate was the one agreed. Is Attorney subject to
+    discipline?
+  options:
+    A: "Yes, because charging two clients for the same block of time is unreasonable."
+    B: "No, because each client received work of real value during those hours."
+    C: "No, because both invoices accurately described work that Attorney actually performed."
+    D: "No, unless one of the two clients objected to the bill."
+  answer: A
+  why_right: >-
+    Rule 1.5(a) forbids a lawyer to make an agreement for, charge, or collect an unreasonable fee.
+    Double-billing, charging two clients for the same block of time, is independently a basis for
+    discipline. The five hours at the count were sold twice, once to Client as standing by and once
+    to Corporation as drafting. Attorney is subject to discipline. (Chapter 5, section 5.1.1)
+  why_wrong:
+    B: >-
+      Value received does not answer it. Both clients did get usable work, but the fee standard looks
+      at what the lawyer charged for one unit of time. Selling the same five hours twice is unreasonable.
+    C: >-
+      Accuracy of the descriptions is not the problem. Each line truthfully named work Attorney performed.
+      The unreasonableness lies in collecting full compensation from two clients for a single passing
+      hour.
+    D: >-
+      A client objection is not what makes a fee unreasonable. The reasonableness standard operates
+      independently of what the client says or agrees to, so silence from both clients neither cures
+      nor creates the violation.
+- id: ch05-e03
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.5(d)(2)"
+  rules:
+  - "1.5(d)(2)"
+  - "1.5(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney was retained to defend Client against felony charges of insurance fraud. Before any
+    work began, the two signed an agreement stating that Attorney would be paid fifty thousand dollars
+    if the charges were dismissed or Client was acquitted, and nothing at all otherwise. The agreement
+    set out the percentage that would accrue at each stage, listed the expenses to be deducted, stated
+    that expenses would come out before the fee was figured, and named the costs Client would owe
+    whatever the outcome. Client signed it after reading it overnight. The case went to trial and
+    Client was acquitted. Attorney now wishes to send the bill. Is it proper for Attorney to collect
+    the fee?
+  options:
+    A: >-
+      Yes, because the signed agreement disclosed every term the contingent-fee writing must contain.
+    B: "Yes, because Client understood the arrangement and consented to it in writing."
+    C: "No, if the fee is unreasonably large measured against the work performed."
+    D: "No, because a contingent fee is barred when representing a criminal defendant."
+  answer: D
+  why_right: >-
+    Rule 1.5(d)(2) prohibits a contingent fee for representing a defendant in a criminal case, and
+    no writing validates an absolute prohibition. Attorney's payment turned entirely on dismissal
+    or acquittal in a felony prosecution. The careful writing meets the form requirements for contingent
+    fees where they are allowed at all. It is not proper for Attorney to collect the fee. (Chapter
+    5, section 5.1.2)
+  why_wrong:
+    A: >-
+      The writing is flawless and beside the point. The percentages, the expenses deducted, and the
+      costs the client owes either way set the form for contingent fees where they are permitted.
+      They do not create permission.
+    B: >-
+      Client's agreement cannot unlock a fee the rule forbids. The prohibition on a contingent fee
+      for a criminal defendant is categorical, and it is not among the conditions a client may waive
+      by signing.
+    C: >-
+      Size is not the test. Rule 1.5(d)(2) bars a contingent fee for representing a defendant in
+      a criminal case outright, however modest the percentage. An unreasonable amount is a separate
+      Rule 1.5(a) problem.
+- id: ch05-e04
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.1.3"
+  primary_rule: "1.5(e)"
+  rules:
+  - "1.5(e)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Alpha handles wind-farm leasing work and was consulted by Client about a royalty dispute with
+    a turbine supplier. Alpha referred the matter to Beta, a trial lawyer at an unrelated firm, and
+    the two agreed that Alpha would take fifteen percent of any fee and Beta eighty-five percent.
+    Alpha stayed involved, reviewed every filing, and accepted joint responsibility for the representation
+    in a letter to Beta. Client signed a short document stating that two lawyers at different firms
+    would share the fee earned in the matter. The document said nothing about how much either lawyer
+    would receive. The total fee ultimately charged was reasonable. Is the fee division proper?
+  options:
+    A: "Yes, because Alpha assumed joint responsibility and the total fee was reasonable."
+    B: "Yes, because Client agreed in writing that the two firms would share."
+    C: "No, unless the division tracks the services each of the lawyers performed."
+    D: "No, because the writing never states the share each lawyer will receive."
+  answer: D
+  why_right: >-
+    Rule 1.5(e) allows a fee division between lawyers who are not in the same firm only if all three
+    conditions hold: proportional division or joint responsibility; the client's agreement to the
+    arrangement, including each lawyer's share, confirmed in writing; and a reasonable total fee.
+    Alpha assumed joint responsibility and the total was reasonable, but the document Client signed
+    names neither percentage. The division is not proper. (Chapter 5, section 5.1.3)
+  why_wrong:
+    A: >-
+      Joint responsibility and a reasonable total are two of the three conditions, and both are satisfied.
+      The third is not. The client's agreement must cover the share each lawyer will receive, and
+      this one is silent on the numbers.
+    B: >-
+      A writing exists, but its contents fall short. Confirming that a split will happen tells Client
+      nothing about what each lawyer takes, which is the very disclosure the condition is written
+      to secure.
+    C: >-
+      Proportionality is an alternative, not a requirement. The first condition is satisfied either
+      by dividing in proportion to the services each lawyer performed or by each lawyer assuming
+      joint responsibility, and Alpha took the second route.
+- id: ch05-e05
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  - "1.16(d)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney was engaged to shepherd a work-visa petition through the immigration agency for Client,
+    an engineer recruited by a software firm. The engagement letter called for six thousand dollars
+    payable at signing and described the sum as a nonrefundable retainer for the legal services to
+    be rendered. Attorney deposited the money in the firm's operating account and began assembling
+    the petition. After Attorney had spent about two hours on the file, Client accepted a position
+    abroad, discharged Attorney, and asked for the money back. Attorney refused, pointing to the
+    word nonrefundable in the signed letter and noting that Client had read and initialed that paragraph.
+    Must Attorney refund any part of the payment?
+  options:
+    A: "Yes, if Client can show that the two hours were poorly spent."
+    B: "Yes, because the money paid for services still to come remains the client's."
+    C: "No, because the signed letter labeled the payment nonrefundable at the outset."
+    D: "No, because Attorney had already begun assembling the petition before the discharge."
+  answer: B
+  why_right: >-
+    Money paid in advance for future services is an advance payment under Rule 1.15(c). It goes in
+    the client trust account, is withdrawn only as fees are earned or expenses incurred, and any
+    unearned portion must be refunded if the representation ends. Client paid for the visa work, and
+    Attorney had earned two hours of it. The unearned balance must go back. (Chapter 5, section
+    5.1.2)
+  why_wrong:
+    A: >-
+      The quality of the two hours is not what triggers the refund. An advance payment stays the
+      client's money until it is earned, so the unearned balance goes back whether the work done
+      was excellent or indifferent.
+    C: >-
+      The label does not control. A payment made for services the lawyer has not yet performed is
+      an advance whatever the engagement letter calls it, and courts look past the word nonrefundable
+      to the substance.
+    D: >-
+      Starting the work explains what Attorney may keep, not what Attorney may retain in full. Two
+      hours of earned time may be withdrawn from the advance. The rest remains the client's money
+      on termination.
+- id: ch05-e06
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(b)(4)"
+  rules:
+  - "1.16(b)(4)"
+  - "1.16(a)"
+  - "1.16(b)(6)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney represents Manufacturer, a maker of industrial fasteners, in a wrongful-death suit brought
+    by the family of a warehouse worker. After reviewing the internal engineering files, Manufacturer
+    instructs Attorney to build the defense around the argument that the dead worker ignored a posted
+    warning and was therefore the sole cause of his own death. Nothing in the files contradicts that
+    theory and the argument is entirely lawful. Attorney finds the strategy morally distasteful,
+    has said so, and the two now have a fundamental disagreement about how the case should be tried.
+    Attorney would prefer to hand the file to another firm. Must Attorney withdraw from the representation?
+  options:
+    A: "Yes, because a client's insistence on a repugnant course compels the lawyer's exit."
+    B: "Yes, if Manufacturer's own conduct has rendered the representation unreasonably difficult."
+    C: "No, because a fundamental disagreement permits withdrawal but does not require it."
+    D: "No, unless Manufacturer consents to the substitution of another firm."
+  answer: C
+  why_right: >-
+    Rule 1.16(b)(4) puts on the permissive list the client who insists on taking action the lawyer
+    considers repugnant or with which the lawyer has a fundamental disagreement. The mandatory list
+    in Rule 1.16(a) reaches four grounds, and a lawful strategy the lawyer finds distasteful is not
+    among them. Attorney may withdraw but need not. (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      Repugnance and fundamental disagreement do appear in the rule, but on its permissive side.
+      The lawyer may withdraw on that ground, and compelling facts do not move a permissive ground
+      onto the mandatory list.
+    B: >-
+      A client whose own conduct has rendered the representation unreasonably difficult gives the
+      lawyer a further ground, also on the permissive list. Even if the condition were met it would
+      let Attorney go, not make Attorney go.
+    D: >-
+      Client consent is not a condition of permissive withdrawal. A lawyer with a permitted ground
+      does not need the client's blessing to invoke it, though a matter before a tribunal brings
+      its own notice-or-permission requirement.
+- id: ch05-e07
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(b)(5)"
+  rules:
+  - "1.16(b)(5)"
+  - "1.16(b)(1)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney agreed to negotiate a series of grain-supply contracts for Client, a co-operative of
+    family farms, billing monthly at an hourly rate set out in the engagement letter. No litigation
+    was ever filed and no tribunal is involved. Client paid the first two invoices and then stopped
+    paying, and by the fifth month owed Attorney more than thirty thousand dollars. The firm sent
+    the usual monthly statements, each showing the growing balance, but never told Client that the
+    work would stop or that the matter would be dropped if the account was not brought current. Two
+    of the supply contracts sit half-negotiated, and closing the file now would leave Client without
+    counsel at the bargaining table. Attorney, out of patience, now wants to close the file and return
+    it. May Attorney withdraw now?
+  options:
+    A: "Yes, because a client who stops paying forfeits any claim to continued service."
+    B: "Yes, because the monthly statements put Client on notice of the unpaid balance."
+    C: "No, because unpaid fees alone can never justify abandoning a client's matter."
+    D: "No, because Client was never warned that withdrawal would follow the nonpayment."
+  answer: D
+  why_right: >-
+    Rule 1.16(b)(5) permits withdrawal when the client fails substantially to fulfill an obligation
+    to the lawyer regarding the lawyer's services, fees included, and has been given a reasonable
+    warning that withdrawal will follow. Both elements are required. Five months of nonpayment supplies
+    the first; the statements never warned that the matter would be dropped. Leaving the contracts
+    half-negotiated forecloses withdrawal without material adverse effect. Attorney may not withdraw
+    now. (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      Nonpayment does not strip a client of the lawyer's services automatically. The ground these
+      facts point to is permissive and comes with a second element, a reasonable warning that withdrawal
+      will follow.
+    B: >-
+      An invoice is not a warning. The monthly statements told Client how much was owed, which Client
+      already knew. What the ground requires is notice that the lawyer will withdraw unless the obligation
+      is met.
+    C: >-
+      The conclusion is right and the reason too broad. Unpaid fees can justify withdrawal, because
+      the ground covers a client who fails substantially to fulfill an obligation regarding the lawyer's
+      services. The warning is what is missing.
+- id: ch05-e08
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.2.2"
+  primary_rule: "1.16(c)"
+  rules:
+  - "1.16(c)"
+  - "1.16(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney was defending Corporation in a trade-secret case set for trial in six weeks. During
+    a document review, Attorney learned that Corporation meant to keep using the firm's work to conceal
+    an ongoing scheme to strip a rival of its engineering designs, and Corporation refused to stop
+    after Attorney explained the limits on the assistance a lawyer may give. Satisfied that the ground
+    for leaving was a mandatory one, Attorney wrote to Corporation the same afternoon, terminated
+    the representation, and shipped the file to Corporation's general counsel. The local rules of
+    the court require leave before counsel of record may withdraw from a pending case. Attorney never
+    asked for leave. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the ground Attorney relied on was permissive rather than mandatory here."
+    B: >-
+      Yes, because Attorney terminated the representation without seeking the court's permission
+      first.
+    C: "No, because a mandatory ground displaces the need for the court's leave."
+    D: "No, if the file reached new counsel with time to prepare for trial."
+  answer: B
+  why_right: >-
+    Rule 1.16(c) requires a lawyer to comply with applicable law requiring notice to or permission
+    of a tribunal when terminating a representation. A valid mandatory ground does not excuse that
+    step. Attorney's ground was genuine, but the case was pending, the local rules required leave,
+    and Attorney walked out without asking. Attorney is subject to discipline. (Chapter 5, section
+    5.2.2)
+  why_wrong:
+    A: >-
+      The ground was mandatory, not permissive. A client who persists in using the lawyer's services
+      to further a crime or fraud, after the lawyer has explained the limits on assisting, sits on
+      the list that requires withdrawal.
+    C: >-
+      A mandatory ground says the lawyer must leave, not how the lawyer may leave. Where applicable
+      law requires notice to or permission of the tribunal, the lawyer complies before terminating,
+      and a lawyer ordered to continue must continue.
+    D: >-
+      A smooth handover does not supply the missing step. Whether successor counsel had time to prepare
+      goes to the harm the abrupt exit caused, not to whether Attorney could exit without leave of
+      court.
+- id: ch05-e09
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.2.2"
+  primary_rule: "1.16(d)"
+  rules:
+  - "1.16(d)"
+  - "1.5(c)"
+  call_family: which
+  difficulty: 3
+  stem: >-
+    Attorney took on Client's claim against a freight broker under an agreement giving Attorney thirty
+    percent of any recovery. Attorney completed the pleadings, took six depositions, and defeated
+    a motion to dismiss. Client then discharged Attorney without cause and hired another firm. Two
+    years later the successor firm settled the claim for four hundred thousand dollars. Attorney's
+    time records show that the work performed before the discharge would come to ninety thousand
+    dollars at Attorney's standard hourly rate. Attorney has now sued Client for that sum. Which
+    of the following best describes what Attorney may recover?
+  options:
+    A: "Nothing, because Client's right to discharge Attorney without cause defeats any fee claim."
+    B: "Nothing yet, because the claim ripens only when the contingency actually occurs."
+    C: "The fair value of the work, capped at thirty percent of the settlement."
+    D: "Thirty percent of the settlement, payable in full as the agreement provided."
+  answer: C
+  why_right: >-
+    These fee consequences come from case law, not from Rule 1.16 itself. A quantum meruit claim
+    survives for the fair value of the work already performed, capped by whatever ceiling the
+    original agreement set. Where the fee was contingent, nothing is due until the case pays. It
+    has, so Attorney recovers that value up to thirty percent of the settlement. (Chapter 5, section
+    5.2.2)
+  why_wrong:
+    A: >-
+      The right to discharge is real but works no forfeiture. A client may dismiss a lawyer at any
+      time, with or without cause, and remains liable for the fair value of the services already
+      rendered.
+    B: >-
+      The contingency has already occurred. A lawyer discharged from a contingent-fee matter must
+      indeed wait, because nothing is due until the case pays. But the successor firm settled, and
+      the case has paid.
+    D: >-
+      The percentage is a ceiling, not an entitlement. Attorney did not carry the matter to its conclusion,
+      and the surviving claim is for the fair value of the work actually done, measured up to the
+      agreed share.
+- id: ch05-e10
+  tier: chapter-end
+  chapter: "07-ch05.md"
+  section: "5.2.3"
+  primary_rule: "5.6(a)"
+  rules:
+  - "5.6(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Partner sits on the management committee of a firm that handles municipal bond work. Concerned
+    that departing lawyers were taking bond issuers with them, the committee drafted a new partnership
+    agreement for every partner to sign. One clause provides that a partner who leaves the firm may
+    not represent any municipal issuer anywhere in the state for three years, and that a departing
+    partner who does so forfeits the accumulated capital account. A separate clause conditions the
+    ordinary retirement payments on the retiring partner ceasing to practice law altogether. Partner
+    circulated the agreement to the whole partnership with a recommendation that everyone sign it.
+    Is Partner subject to discipline?
+  options:
+    A: "Yes, because a firm may not condition retirement benefits on any conduct."
+    B: "Yes, because the three-year clause restricts a departing lawyer's right to practice."
+    C: "No, because the retirement clause brings the whole agreement within the rule's exception."
+    D: "No, unless a departing partner actually loses clients because of the restriction."
+  answer: B
+  why_right: >-
+    Rule 5.6(a) provides that a lawyer shall not participate in offering or making a partnership,
+    shareholders, operating, employment, or other similar type of agreement that restricts the right
+    of a lawyer to practice after termination of the relationship, except an agreement concerning
+    benefits upon retirement. The three-year bar on representing municipal issuers restricts practice
+    after departure, and Partner circulated the agreement recommending signature. Partner is subject
+    to discipline. (Chapter 5, section 5.2.3)
+  why_wrong:
+    A: >-
+      The verdict is right and the reason overshoots. Conditions attached to retirement benefits
+      are exactly what the rule's exception permits, so the retirement payments clause is not itself
+      the problem.
+    C: >-
+      The retirement clause is a separate provision and does not launder the other one. The exception
+      covers an agreement concerning benefits upon retirement. It says nothing about the three-year
+      bar on representing municipal issuers.
+    D: >-
+      Actual loss is not the trigger. The rule aims at offering or making the agreement, so the violation
+      is complete when the restrictive clause is put on the table, whatever any departing lawyer
+      later suffers.

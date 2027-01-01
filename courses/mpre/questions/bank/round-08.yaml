@@ -1,0 +1,1287 @@
+questions:
+- id: bank-0375
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.3.1"
+  primary_rule: "7.3(b)"
+  rules:
+  - "7.3(b)"
+  - "7.3(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Three days after a mezzanine walkway gave way at a bulk-spice repacking plant, Attorney obtained
+    the county inspector's list of the six injured workers and their telephone numbers. From her
+    office Attorney placed a live video call to each of them. On the calls she introduced herself,
+    described her record in workplace-injury cases, and offered to take any claim on a one-third
+    contingency. Two of the workers hung up within a minute. One asked her to send papers. All six
+    were strangers to Attorney before that afternoon. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because a live video call offering to take a stranger's claim is solicitation for gain.
+    B: "Yes, unless the workers had been warned that lawyers might call about the collapse."
+    C: "No, because a video call is not a face-to-face encounter."
+    D: "No, because a lawyer may choose any medium for her services."
+  answer: A
+  why_right: >-
+    Solicitation is a communication the lawyer starts, aimed at a specific person the lawyer knows
+    or reasonably should know needs legal services in a particular matter, that offers to provide
+    those services. Rule 7.3(b) forbids it by live person-to-person contact when a significant motive
+    is the lawyer's or the firm's pecuniary gain. Live person-to-person contact covers face-to-face
+    encounters, live telephone calls, and real-time video. The six names came off an inspector's
+    list of people hurt three days earlier, the offer was contingency representation, and none of
+    the six is a lawyer, a person with a family, close personal, or prior business or professional
+    relationship with Attorney, or a routine business user. (Chapter 21, section 21.3.1)
+  why_wrong:
+    B: >-
+      Advance warning is an element the rule does not carry. The live-contact prohibition turns on
+      the target's status, the lawyer's motive, and the medium, never on whether the person expected
+      the approach. Warned or unwarned, six injured workers reached by video for contingency work
+      sit outside every permitted category.
+    C: >-
+      Face-to-face encounters are one form of live person-to-person contact rather than the whole
+      of it. Live telephone calls and real-time video and audio sit inside the same prohibition,
+      which is why placing the calls from an office changes nothing. Written outreach a recipient
+      can set aside is the category that escapes.
+    D: >-
+      Any medium is indeed open to a lawyer for communicating information about the lawyer's services,
+      and advertising aimed at the public at large enjoys constitutional protection. That permission
+      runs to communications directed to the general public; a targeted live approach to six named
+      people hurt three days earlier is a different act.
+- id: bank-0376
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney's bus-shelter poster reads: "I recovered $780,000 for a roofer who fell through a skylight."
+    The recovery happened and the figure is exact. The remaining space holds a photograph of a skylight,
+    the firm name, and a telephone number. A prospective client with a similar fall would face a
+    different insurer and a different policy limit. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because the sum stated is accurate and the recovery actually occurred."
+    B: >-
+      Yes, because a lawyer may publish the kinds of services offered and the basis on which fees
+      are set.
+    C: >-
+      No, because a specific past recovery published without qualifying language invites an unjustified
+      expectation of similar results.
+    D: "No, because publishing a past result requires the former client's written consent."
+  answer: C
+  why_right: >-
+    A communication about a lawyer's services is misleading when it reports achievements for past
+    clients in a way that leads a reasonable person to expect the same result without reference to
+    the facts and law of each case. Rule 7.1 and its third comment. Harm and reliance are beside
+    the point; the violation is complete when the communication goes out. An exact dollar figure
+    for one roofer's fall, standing alone on a poster, is the unjustified expectation in its plainest
+    form, and a line such as "prior results do not guarantee a similar outcome" could have cured it.
+    (Chapter 21, section 21.1.1)
+  why_wrong:
+    A: >-
+      A statement can be true in every word and still mislead. The misleading branch reaches a communication
+      that leads a reasonable person to form an expectation with no reasonable factual foundation,
+      and one skylight verdict tells a reader nothing about a different insurer and a different policy
+      limit.
+    B: >-
+      Permitted content does include the kinds of services offered and the basis on which fees are
+      determined, and a poster may carry all of it. Publishing a past recovery is a separate act
+      governed by the unjustified-expectation branch, so a list of permitted subject matter licenses
+      no claim that misleads.
+    D: >-
+      No such permission is needed. Publication of a past result rests on no former client's written
+      approval; confidentiality may require agreement before a matter is revealed, and the defect
+      in this poster is the missing qualifier, which a client's blessing would leave untouched.
+- id: bank-0377
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  primary_rule: "7.2(b)"
+  rules:
+  - "7.2(b)"
+  - "7.2(b)(1)"
+  - "7.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    For fourteen months Attorney has paid a website $3,200 each month to appear in its construction-defect
+    listings. The site charges every participating lawyer the same flat sum and keeps it whatever
+    a case turns out to be worth. Attorney's own listing gives her name, her office address, and
+    the counties she serves. Visitors fill in a form describing water intrusion, foundation movement,
+    or roof failure; the site's staff read each form, decide which listed lawyer fits the description,
+    and send the visitor a page headed "The lawyer we recommend for you," carrying one name and a
+    paragraph praising that lawyer's record. Last spring the site added a banner reading "We are
+    paid nothing by the lawyers we match you with." Attorney has read both the banner and the recommendation
+    pages. She may turn away any visitor the site sends her, and has turned away two whose houses
+    lay outside the counties she serves. Two visitors sent to her this year retained her; a third
+    went elsewhere. Is it proper for Attorney to continue the arrangement?
+  options:
+    A: >-
+      Yes, because a lawyer answers for what her own listing says and not for the site's other pages.
+    B: "Yes, unless the charge exceeds the reasonable cost of the advertising supplied."
+    C: "No, because advertising space must be bought from a state-approved organization."
+    D: >-
+      No, because the site vouches for the lawyer it names and tells readers that lawyers pay it
+      nothing.
+  answer: D
+  why_right: >-
+    Paying a lead generator is permitted because a generator that does not recommend the lawyer is
+    not being paid for recommending, and Rule 7.2(b)'s bar on giving anything of value for a recommendation
+    therefore does not reach it. Comment [5] marks where the permission ends: a lawyer must not pay
+    a generator that states, implies, or creates a reasonable impression that it is recommending
+    the lawyer, that it makes the referral without payment from the lawyer, or that it has analyzed
+    a person's legal problems in choosing who gets the referral. This site does all three. (Chapter
+    21, section 21.2.2)
+  why_wrong:
+    A: >-
+      Responsibility does not stop at the lawyer's own paragraph. A lawyer must not pay a lead generator
+      whose communications with prospective clients would breach the truthfulness rule, so what the
+      site writes on the pages it builds around a paying lawyer's name is that lawyer's concern for
+      as long as the money keeps moving.
+    B: >-
+      Reasonable cost of permitted advertising is a genuine exception, and $3,200 a month for listings
+      may well sit inside it. Price is not what disqualifies this arrangement. A payment for communications
+      that endorse a named lawyer and deny being paid falls outside the advertising exception at
+      any size.
+    C: >-
+      Advertising space may be bought from anyone. The not-for-profit and approved-service conditions
+      belong to lawyer referral services and legal service plans, whose usual charges a lawyer may
+      pay. A magazine, a billboard company, and a commercial listing site are ordinary vendors, and
+      buying from them requires no organizational credential.
+- id: bank-0378
+  tier: bank
+  chapter: "25-ch23.md"
+  section: "23.4.1"
+  primary_rule: "CJC 2.9(A)(2)"
+  rules:
+  - "CJC 2.9(A)(2)"
+  - "CJC 2.9(A)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Judge presides over a bench trial about the collapse of a grain-elevator lease. A question arises
+    about how a state statute on stored-crop liens applies to the parties' agreement. Over the lunch
+    recess Judge telephones a law teacher who writes on secured transactions, reads out the parties'
+    clause word for word, and asks how the statute should be read. The teacher gives an oral answer
+    that afternoon. The next morning Judge tells both lawyers that someone who knows the area has
+    answered the lien question and that the point is settled. Both lawyers move on to closing argument.
+    Judge decides the lien issue for the plaintiff. Is Judge subject to discipline?
+  options:
+    A: >-
+      Yes, because the advice came by telephone rather than in writing and the lawyers had no advance
+      notice of the consultation.
+    B: "Yes, unless the teacher was paid from court funds rather than personally."
+    C: "No, because Judge disclosed the consultation to both lawyers before ruling."
+    D: >-
+      No, because a judge may consult court staff and other judges whose functions are to aid the
+      judge's adjudicative responsibilities.
+  answer: A
+  why_right: >-
+    A judge may obtain the written advice of a disinterested expert on the law applicable to a proceeding,
+    but only after giving the parties advance notice of the person to be consulted and the subject
+    of the advice, and a reasonable chance to object and to respond to what comes back. CJC Rule
+    2.9(A)(2). Outside that narrow permission the ban on ex parte communication reaches lawyers,
+    law teachers, and everyone else who is not a participant. Judge telephoned an outsider, took
+    an oral answer on the disputed statute, and told the lawyers the following morning. (Chapter
+    23, section 23.4.1)
+  why_wrong:
+    B: >-
+      Who paid the teacher decides nothing. The expert-advice permission turns on form and on notice:
+      written advice, the expert identified in advance, the parties free to object and to respond.
+      A consultation satisfying neither condition is improper whether it was free, billed to the
+      court, or paid personally.
+    C: >-
+      Telling the lawyers afterward is the wrong half of the sequence. Notice has to precede the
+      consultation so that the parties can object to the expert and to the subject matter. Once the
+      answer is in hand and the judge is satisfied, an objection has nothing left to reach.
+    D: >-
+      Consultation with court staff and with other judges is permitted where it aids the judge's
+      adjudicative work, subject to limits on off-record facts. A law teacher outside the courthouse
+      belongs to neither group, so the permission covering a law clerk down the hall does not stretch
+      to a lunchtime telephone call.
+- id: bank-0379
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha's radio spot runs twice an hour on a talk station: "$900, start to finish, for an uncontested
+    guardianship." The figure is Alpha's actual charge for preparing the petition, filing it, and
+    appearing at the hearing. Every such case in that county also requires a home study, a guardian-ad-litem
+    fee, and a court filing fee, together about $1,400, and the client pays all three. The spot gives
+    the firm name and a telephone number and repeats "start to finish" three times. A rival firm's
+    spot on the same station quotes a higher figure and names the three extra charges. Callers regularly
+    ask Alpha about the extra charges after they have signed the engagement letter. Is Alpha subject
+    to discipline?
+  options:
+    A: "Yes, because a fee must be advertised as an hourly rate or a stated range."
+    B: >-
+      Yes, because the spot omits a fact needed to keep the price claim from misleading listeners
+      taken as a whole.
+    C: "No, because $900 is exactly what Alpha charges for her own work."
+    D: >-
+      No, because a lawyer may state the basis on which fees are determined, including prices for
+      specific services.
+  answer: B
+  why_right: >-
+    A communication about a lawyer's services is false or misleading if it omits a fact necessary
+    to make the statement, considered as a whole, not materially misleading. Rule 7.1. Price advertising
+    is permitted, and $900 is what Alpha charges for Alpha's own work. Left out is that every uncontested
+    guardianship in that county also carries a home study, a guardian-ad-litem fee, and a filing
+    fee of roughly $1,400 payable by the client. "Start to finish," repeated three times over a true
+    number, tells a listener that $900 ends the matter. (Chapter 21, section 21.1.1)
+  why_wrong:
+    A: >-
+      Nothing confines fee advertising to an hourly rate or a range, and neither format is required
+      of anyone. What went wrong in this spot is the impression a flat price was made to create about
+      the total cost of getting a guardianship, which is a question of truthfulness rather than a
+      question of format.
+    C: >-
+      Accuracy about Alpha's own charge is what makes the spot dangerous rather than what rescues
+      it. The omission branch exists for communications that survive a line-by-line audit and still
+      leave a listener with a false picture of what getting the guardianship done will cost.
+    D: >-
+      Stating the basis on which fees are determined, prices for specific services included, is expressly
+      permitted content, so Alpha may broadcast a number. Permission to name a price carries no permission
+      to frame it as the whole cost while three mandatory charges of about $1,400 sit outside it.
+- id: bank-0380
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.3"
+  primary_rule: "7.2(c)"
+  rules:
+  - "7.2(c)"
+  - "7.2(c)(2)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney holds a certificate in elder law from an organization accredited for that purpose by
+    the national bar association. She renewed it in April after an examination and a review of thirty
+    matters. Her office window carries gold letters announcing that she is board certified in elder
+    law. The window's remaining lines give her name, her telephone number, and her office hours.
+    Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because certification may be claimed only where the communication names the certifying
+      body.
+    B: "Yes, because a lawyer must hold a certificate before naming a field of practice."
+    C: "No, because Attorney truly holds the certificate."
+    D: "No, because words describing a lawyer's field of practice need no certification."
+  answer: A
+  why_right: >-
+    A lawyer may not state or imply certification as a specialist unless two things are true together:
+    the lawyer has been certified by an organization approved by an appropriate state authority or
+    accredited by the national bar association, and the name of that certifying organization is clearly
+    identified in the communication. Rule 7.2(c). Attorney satisfies the first condition and the
+    certificate is genuine. The window announces "Board Certified in Elder Law" and then gives her
+    name, her number, and her hours, so a reader learns that someone certified her and never learns
+    who. (Chapter 21, section 21.2.3)
+  why_wrong:
+    B: >-
+      Describing a field of practice needs no certifying body at all. A lawyer may say she practices
+      elder law, concentrates in it, or limits her work to it, subject only to the requirement that
+      the description not mislead. Certification is the narrow claim that carries conditions.
+    C: >-
+      Holding the certificate satisfies half of what is required. Both conditions operate together,
+      and the naming condition exists so that a reader can look up the body that vouched for the
+      lawyer and judge what its standards are worth. A genuine certificate announced anonymously
+      still breaks the rule.
+    D: >-
+      Words that only describe what a lawyer does — an elder-law practice, a concentration in guardianships
+      — imply no certification and name no certifying organization, so they sit outside this requirement
+      entirely. "Board Certified" is not such a phrase; it asserts that an outside body granted a
+      credential.
+- id: bank-0381
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.3.2"
+  primary_rule: "7.3(b)"
+  rules:
+  - "7.3(b)"
+  - "7.2(d)"
+  - "7.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A hailstorm flattened roofs across two counties, and an adjusters' bulletin lists forty-six homeowners
+    whose claims the insurer denied. Beta, who takes such cases on a one-third contingency, drafts
+    a text message to each, telling the homeowner that the insurer denied her hail claim, that Beta
+    handles these appeals and would like to talk, and that a reply will stop the messages. The message
+    carries Beta's name, her firm, and her office address. All forty-six are strangers to her. Is
+    Beta subject to discipline?
+  options:
+    A: >-
+      Yes, because Beta started the contact with people she knows have a particular legal need and
+      stands to gain financially.
+    B: "Yes, because targeted written outreach must be labeled advertising material."
+    C: "No, unless one of the homeowners had already told Beta to stop."
+    D: >-
+      No, because a text message is not live person-to-person contact and it identifies a responsible
+      lawyer.
+  answer: D
+  why_right: >-
+    Live person-to-person contact means in-person, face-to-face, live telephone, and real-time visual
+    or auditory communication, where the recipient meets the lawyer without time for reflection.
+    Text messages and emails are written communications a recipient may easily disregard, so they
+    fall outside the live-contact prohibition in Rule 7.3(b) even when aimed at people known to need
+    legal help. Such a message must still be truthful and must carry the name and contact information
+    of a responsible lawyer, and this one gives Beta's name, her firm, and her address. (Chapter
+    21, section 21.3.2)
+  why_wrong:
+    A: >-
+      Each element listed is present: Beta began the communication, aimed it at people whose claims
+      she knew had been denied, and offered to act for a share of any recovery. That combination
+      is the definition of solicitation, and solicitation in writing is permitted. What the prohibition
+      reaches is the live encounter a recipient cannot set aside.
+    B: >-
+      No labeling requirement survives in the current rule; the "advertising material" stamp was
+      removed from it, and many states keep the label only in their own versions. A message that
+      identifies the lawyer and states the truth needs no additional marking.
+    C: >-
+      A recorded request to be left alone would end the matter, and it operates whatever the medium.
+      Nobody on this list has made such a request; the bar applies once a target has made a wish
+      known, and forty-six strangers who have said nothing at all are in a different position.
+- id: bank-0382
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Beta's firm website opens with a line in large type: "No firm in this county closes a wrongful-termination
+    case faster than we do, and the docket sheets are public, so check them." Beta counted the firm's
+    own cases and left the comparison there. The page also lists the firm's address and its office
+    hours. Was Beta's conduct proper?
+  options:
+    A: "Yes, because readers are invited to verify."
+    B: "Yes, because a lawyer may publish comparisons with other lawyers."
+    C: "No, because a firm website must carry a disclaimer on every page."
+    D: "No, because the comparison is specific enough to imply it can be substantiated."
+  answer: D
+  why_right: >-
+    An unsubstantiated comparison of a lawyer's or a firm's services with those of other lawyers
+    is misleading when presented with such specificity that a reasonable person would conclude the
+    comparison can be substantiated. Rule 7.1, Comment [3]. Speed against every other firm in a named
+    county is exactly that kind of claim, and the invitation to check the docket sheets sharpens
+    it rather than softening it, because it tells the reader the work has already been done. Beta
+    compared the firm only with itself. (Chapter 21, section 21.1.1)
+  why_wrong:
+    A: >-
+      Pointing a reader at the records is the opposite of a disclaimer. Qualifying language works
+      by lowering what a reader may conclude, as a line saying that prior results do not guarantee
+      a similar outcome does. An invitation to verify raises it, promising that figures exist and
+      that they support the boast.
+    B: >-
+      Comparisons are not barred as a class, and a firm that has actually measured its closing times
+      against its competitors' may say so. Substantiation separates the permitted comparison from
+      the misleading one, and the only docket Beta opened was the firm's own.
+    C: >-
+      No blanket disclaimer is required of a website. Qualifying language cures a claim that would
+      otherwise create an expectation nothing supports, and it is written to fit the claim rather
+      than stamped across a page. This line needs a measurement the firm never took, which no disclaimer
+      supplies.
+- id: bank-0383
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  primary_rule: "7.2(b)(4)"
+  rules:
+  - "7.2(b)(4)"
+  - "7.2(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney drafts farm-succession plans. Accountant, who keeps the books for a dozen orchards in
+    the same valley, proposes an arrangement, and the two sign a one-page agreement. For three years
+    each will send clients who need the other's services to the other, and each promises to send
+    them to that person alone. The agreement is silent about payment, and each keeps whatever its
+    own client pays. Attorney's engagement letter now carries a paragraph describing the arrangement,
+    naming Accountant, and explaining that work travels both ways. Every client arriving from Accountant
+    signs that letter. In the first month Accountant sent Attorney four orchard families and Attorney
+    sent Accountant two. Is it proper for Attorney to accept referrals under the agreement?
+  options:
+    A: >-
+      Yes, because no money changes hands and each referred client is told of the existence and nature
+      of the arrangement.
+    B: "Yes, unless the accountant sends Attorney more clients than she sends back."
+    C: >-
+      No, because both sides must stay free to refer elsewhere, and this agreement closes that door
+      for three years.
+    D: >-
+      No, because referrals may be traded with lawyers but not with members of other professions.
+  answer: C
+  why_right: >-
+    A lawyer may refer clients to another lawyer or a nonlawyer professional under an agreement for
+    that person to refer clients or customers back, on two conditions that operate together: the
+    reciprocal referral agreement is not exclusive, and the client is informed of its existence and
+    nature. Rule 7.2(b)(4). Attorney's engagement letter satisfies the second. The promise to send
+    every such client to that one person and to nobody else defeats the first, and an agreement running
+    three years is the kind Comment [8] says should be reviewed rather than fixed in advance. (Chapter
+    21, section 21.2.2)
+  why_wrong:
+    A: >-
+      The absence of money is what makes this arrangement eligible for the exception at all, since
+      what the exception permits is the trade of referrals rather than payment for them. Disclosure
+      is one condition of two. The promise of exclusivity fails the other, and both have to hold
+      at the same time.
+    B: >-
+      Traffic in each direction is nobody's measure. The exception asks whether each side remains
+      free to refer elsewhere and whether the client knows about the arrangement; it counts no names.
+      An even flow would leave the exclusivity promise exactly where it is, and a lopsided one would
+      be equally beside the point.
+    D: >-
+      Confining reciprocal referrals to fellow lawyers is not the law. Accountants, real estate agents,
+      and doctors are named in the commentary as eligible partners in a reciprocal arrangement. What
+      the exception refuses is a partner outside the professions, exclusivity, and payment for the
+      referral itself.
+- id: bank-0384
+  tier: bank
+  chapter: "26-ch24.md"
+  section: "24.1.1"
+  primary_rule: "CJC 2.11(A)(3)"
+  rules:
+  - "CJC 2.11(A)(3)"
+  - "CJC 2.11(A)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Judge owns two hundred shares of a regional freight railroad, worth about $14,000, bought years ago and held in a
+    brokerage account in her own name. The railroad is the defendant in a wrongful-death action assigned
+    to Judge this week. Judge also holds a broad stock-index fund whose portfolio carries the railroad
+    among some five hundred companies, and she leaves the management of both to a broker. The plaintiff
+    has yet to raise the point. Is Judge subject to disqualification?
+  options:
+    A: >-
+      Yes, because a judge must step aside from any case involving a company held inside a fund the
+      judge owns.
+    B: >-
+      Yes, because the railroad shares she holds directly are an economic interest in a party to
+      the proceeding.
+    C: >-
+      No, because an individual holding within a common investment fund is not an economic interest.
+    D: "No, unless the plaintiff moves before trial to disqualify Judge."
+  answer: B
+  why_right: >-
+    A judge must disqualify herself where she knows that she has an economic interest in the subject
+    matter in controversy or in a party to the proceeding. CJC Rule 2.11(A)(3). An economic interest
+    is ownership of more than a de minimis legal or equitable interest, and $14,000 of stock in
+    the defendant railroad, held outright in the judge's own brokerage account, is that: a stake a
+    reasonable person could ask about. Disqualification is self-executing and operates on any
+    qualifying ground whether or not a party asks for it. The index fund raises a separate question
+    that answers itself the other way. (Chapter 24, section 24.1.1)
+  why_wrong:
+    A: >-
+      An individual holding inside a mutual or common investment fund is carved out of economic interest
+      unless the judge helps manage the interest or the outcome could substantially affect it. A
+      judge holding a broad index fund is therefore free to hear cases involving those companies,
+      and Judge leaves that fund to a broker.
+    C: >-
+      That carve-out is correctly stated and it disposes of the index fund. It reaches no further.
+      The railroad shares sit outside any fund, in Judge's own account, and stock owned directly
+      in a party is the paradigm economic interest the ground was written for.
+    D: >-
+      Disqualification waits for no motion. The obligation arises whenever a ground exists and the
+      judge must act on it herself; a party's silence, or a late filing, shifts nothing about when
+      the duty begins.
+- id: bank-0399
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.1"
+  primary_rule: "7.2(a)"
+  rules:
+  - "7.2(a)"
+  - "7.2"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney's firm rebuilt its website last winter. One page sets out the kinds of work the firm
+    takes on, the basis on which it sets its fees, and the credit arrangements it offers; the foot
+    of every page gives the firm's name, its street address, and a telephone number. Another page
+    names two lawyers at other firms and a retired judge as references, each of whom agreed in advance
+    to be listed and to answer questions about the firm. The last page names Manufacturer and Hospital
+    as businesses the firm represents year after year, and describes the kinds of matters it has
+    handled for each. Attorney asked neither of them before that page went up. Both have paid the
+    firm's bills for a decade, and the managing partner read every page before it went live. May
+    the firm keep the last page as it stands?
+  options:
+    A: "Yes, because a lawyer may publish names of references who agreed to be listed."
+    B: "Yes, unless one of the two businesses objects to the page."
+    C: "No, because a lawyer may not name any client in an advertisement."
+    D: "No, because neither business gave its consent."
+  answer: D
+  why_right: >-
+    A lawyer may communicate information about the lawyer's and the law firm's services through any
+    media, and the permitted content is wide: the firm's name, address, email address, website, and
+    telephone number; the kinds of services undertaken; the basis on which fees are determined, including
+    prices for specific services and payment and credit arrangements; foreign language ability; and
+    the names of references. Rule 7.2(a). Names of clients the firm regularly represents sit on that
+    list as well, with one condition attached to them alone: the client consents. Manufacturer and
+    Hospital were named without being asked. (Chapter 21, section 21.2.1)
+  why_wrong:
+    A: >-
+      References carry no such condition once the person named has agreed, and the two lawyers and
+      the retired judge all agreed in advance, so that page stands as it is. The consent condition
+      that decides the last page attaches to the names of clients, whose dealings with a firm are
+      theirs to disclose or to keep.
+    B: >-
+      Waiting for a complaint reverses the condition. Agreement has to be in hand before the names
+      go up, because the point of the condition is to leave the choice with the client rather than
+      with the advertiser. A client who never learns of the page can object to nothing.
+    C: >-
+      Client names are not barred from advertising. They sit on the list of information a lawyer
+      may publish, alongside the kinds of services offered and the basis on which fees are set. What
+      the rule adds is the client's agreement, and a flat prohibition would leave a firm unable to
+      name a client who asked to be named.
+- id: bank-0385
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.1.2"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Alpha, Beta, and a third lawyer opened a practice fifteen years ago under a name carrying all
+    three of their names, and the door, the letterhead, and the website have read that way ever since.
+    In March the governor appointed Alpha to a four-year term on the state utility commission. Alpha
+    closed her files, handed her matters to Beta, and moved out of the office; her portrait still
+    hangs in the reception room and her name still appears first on the letterhead. Alpha means to
+    come back to the firm when the term ends, and Beta has told the two associates so. The firm's
+    clients are mostly rural telephone cooperatives, and two of them have matters pending before
+    the commission, which Beta has sent to other counsel. Must the firm change its name?
+  options:
+    A: >-
+      Yes, because the name of a lawyer in public office must come off while she is away from practice.
+    B: "Yes, unless the letterhead notes that Alpha now serves on the commission."
+    C: "No, because Alpha remains a partner and means to return."
+    D: >-
+      No, because a firm may keep the name of a deceased member where there has been a succession
+      in the firm's identity.
+  answer: A
+  why_right: >-
+    A firm name is a communication about a lawyer's services and must meet the same non-misleading
+    standard as an advertisement. Rule 7.1, Comment [8], makes one application specific: it is misleading
+    to use the name of a lawyer holding public office in the name of a law firm, or in communications
+    on the firm's behalf, during any substantial period in which that lawyer is not actively and
+    regularly practicing with the firm. Alpha holds a four-year appointment, has closed her files,
+    and has left the office. What she is doing governs, rather than what she means to do later. (Chapter
+    21, section 21.1.2)
+  why_wrong:
+    B: >-
+      A footnote explaining where Alpha has gone leaves the objection standing. The name itself is
+      the communication, read first and often alone on a door, a letterhead, or a website, and the
+      remedy is removal of the name for the duration of the absence rather than an annotation beneath
+      it.
+    C: >-
+      Intent to return is the answer the rule declines to take. The test is whether the lawyer is
+      actively and regularly practicing with the firm, and Alpha has handed off her matters, left
+      the office, and taken a four-year appointment. Continued partnership and future plans leave
+      that test failed.
+    D: >-
+      A deceased member's name may indeed stay where there has been a succession in the firm's identity,
+      and a retired partner's name is judged by the ordinary non-misleading standard. Public office
+      is the situation singled out for removal, and it is the situation this firm is in.
+- id: bank-0386
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.1"
+  primary_rule: "7.2(d)"
+  rules:
+  - "7.2(d)"
+  - "7.2(a)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney buys the back panel of every bus on a city route for six months. The panel carries a
+    photograph of a courthouse staircase, a line asking readers with a work injury to call today,
+    and a telephone number that reaches Attorney's office. Everything on the panel is accurate. May
+    Attorney let the panel run as it is?
+  options:
+    A: "Yes, because the panel gives its contact information."
+    B: >-
+      Yes, because the identification duty attaches to targeted mail rather than public advertising.
+    C: "No, because a lawyer must answer an advertised telephone number personally."
+    D: "No, because the panel names no responsible lawyer or firm."
+  answer: D
+  why_right: >-
+    Any communication made under Rule 7.2 must include the name and contact information of at least
+    one lawyer or law firm responsible for its content. Rule 7.2(d). The requirement covers advertisements
+    and targeted letters alike, and it exists so that a reader has someone to hold answerable for
+    what the communication says. Attorney's panel supplies a working telephone number, which is contact
+    information, and it identifies no lawyer and no firm. Accuracy in every word does not supply
+    the missing name, and the panel may not run as it stands. (Chapter 21, section 21.2.1)
+  why_wrong:
+    A: >-
+      Contact information is exactly what the number supplies: a website address, a telephone number,
+      an email address, or a physical office location each counts as one. Two things are required
+      together, and the name of a responsible lawyer or firm is the half the panel omits.
+    B: >-
+      Targeted mail and public advertising carry the same identification duty. Any communication
+      made under the advertising rule has to say who stands behind it, and a bus panel running a
+      whole city route for six months is the plainest example of one.
+    C: >-
+      No rule requires the lawyer herself to pick up, and who does is beside the identification duty.
+      A caller learns who Attorney is after dialing, while the requirement runs to the communication
+      itself, so that a reader can see who is answerable for what it says before deciding whether
+      to call at all.
+- id: bank-0387
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.3.1"
+  primary_rule: "7.3(b)"
+  rules:
+  - "7.3(b)"
+  - "7.3(b)(3)"
+  - "7.3(c)(1)"
+  call_family: which
+  difficulty: 3
+  stem: >-
+    Attorney handles commercial leases and wants to fill next quarter's calendar. Working from a
+    list she assembled herself, she plans to spend Thursday afternoon on the telephone, introducing
+    herself and offering, at her hourly rate, to review or negotiate a lease or to take on a dispute
+    arising out of one. About each person on the list she has learned something that shows a legal
+    problem exists. Which of the following persons may Attorney telephone to offer representation?
+  options:
+    A: "A retired teacher served with an eviction notice on Monday."
+    B: "A cyclist injured in a weekend collision."
+    C: "A restaurant owner who signs and renegotiates commercial leases several times a year."
+    D: >-
+      A hardware wholesaler who renews commercial leases yearly and asked Attorney to stop calling
+      her.
+  answer: C
+  why_right: >-
+    Live telephone contact is solicitation where the lawyer starts it, aims it at a specific person
+    she knows needs legal services in a particular matter, and offers to act, and it is prohibited
+    when a significant motive is the lawyer's pecuniary gain. Rule 7.3(b) excepts three categories:
+    another lawyer; a person with a family, close personal, or prior business or professional relationship
+    with the lawyer or law firm; and a person who routinely uses for business purposes the type of
+    legal services offered. A restaurant owner who signs and renegotiates leases several times a
+    year is the third. (Chapter 21, section 21.3.1)
+  why_wrong:
+    A: >-
+      An eviction notice served on Monday makes this the person the live-contact prohibition was
+      written to protect: a specific individual with a fresh legal problem, approached by a stranger
+      for a fee. Renting a home is a long way from routinely buying commercial-lease services for
+      business purposes, and Attorney has met her never.
+    B: >-
+      Injury in a weekend collision produces a known legal need and nothing more. The cyclist is
+      neither a lawyer, nor a person with a family, close personal, or prior business or professional
+      relationship with Attorney, nor a routine business buyer of what she sells.
+    D: >-
+      A request to be left alone ends the matter however the person would otherwise be classified.
+      Solicitation is barred where the target has made known a desire not to be solicited by the
+      lawyer, and a wholesaler who renews commercial leases year after year is exactly where that
+      bar does its work.
+- id: bank-0388
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Partner's firm mails a card to every household within a mile of a shuttered plating works where
+    cadmium turned up in the soil. The card is headed "NOTICE - RESPONSE REQUIRED WITHIN 21 DAYS"
+    and reads: "The enclosed form protects your claim; sign it and send it back." Claims of this
+    kind run for three years, and returning the form does one thing: it opens a file at the firm.
+    May the firm continue mailing the card?
+  options:
+    A: "Yes, because written outreach to people known to have a potential claim is permitted."
+    B: >-
+      Yes, because the deadline described is the firm's own intake deadline rather than a legal one.
+    C: "No, because discipline requires a recipient who acted on the card and lost a claim."
+    D: "No, because the card is built to make a reader believe action is required when none is."
+  answer: D
+  why_right: >-
+    A truthful statement is misleading if it is presented in a way that creates a substantial likelihood
+    that a reasonable person would believe the communication requires that person to take further
+    action when in fact no action is required. Rule 7.1, Comment [2]. A card headed as a notice,
+    demanding a response inside 21 days and telling the reader to sign and return a form to protect
+    a claim, does precisely that to a household with three years to sue and no obligation to the
+    firm at all. (Chapter 21, section 21.1.1)
+  why_wrong:
+    A: >-
+      Written outreach to people with a potential claim is permitted, and a plain letter offering
+      to look at their situation would have raised no question. Permission to write to them settles
+      nothing about what the writing may claim, because the truthfulness rule governs every communication
+      in every medium.
+    B: >-
+      Calling it an intake deadline describes the firm's filing system, and the card says nothing
+      of the kind. A householder holding a card headed as a notice, with 21 days on its face and
+      a form to sign, has been told something about her own rights, and that impression is what the
+      rule measures.
+    C: >-
+      Proof that somebody lost a claim belongs to a malpractice suit. Discipline for a misleading
+      communication turns on what the communication is likely to make a reasonable reader believe,
+      and the violation is complete when the card goes into the mail, whether or not a single recipient
+      acted on it.
+- id: bank-0389
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  primary_rule: "7.2(b)(5)"
+  rules:
+  - "7.2(b)(5)"
+  - "7.2(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A veterinarian with a large-animal practice twice mentioned Attorney's name this year to farm
+    clients facing boundary disputes, and both farms became Attorney's clients. Attorney and the
+    veterinarian met at a county fair four years ago and have spoken since about horses and weather.
+    In December Attorney sent the veterinarian a crate of pears worth about $45 with a card thanking
+    him for thinking of the office that year. Attorney sent the same crate to her accountant, to
+    her landlord, and to a former law-school roommate. In February the veterinarian mentioned Attorney's
+    name to a third farm. Was it proper for Attorney to send the crate?
+  options:
+    A: >-
+      Yes, because a gift of modest value sits outside the bar on giving anything of value for a
+      recommendation.
+    B: >-
+      Yes, unless the crate went to the veterinarian under an understanding that more names would
+      follow.
+    C: "No, because a gift to someone who recommended the lawyer is compensation."
+    D: "No, because a thank-you gift must be disclosed to the referred clients."
+  answer: B
+  why_right: >-
+    A lawyer may not give anything of value to a person for recommending the lawyer's services, with
+    an exception for nominal gifts as an expression of appreciation that are neither intended nor
+    reasonably expected to be a form of compensation for the recommendation. Rule 7.2(b)(5). A gift
+    is prohibited where it is offered or given in consideration of a promise, agreement, or understanding
+    that it would be forthcoming or that referrals would keep coming. A $45 crate that also goes
+    to an accountant, a landlord, and an old roommate reads as holiday hospitality, and a prior understanding
+    is what would change that. (Chapter 21, section 21.2.2)
+  why_wrong:
+    A: >-
+      Modest value satisfies half of what the exception asks, and the pears clear it. The rest of
+      the test looks behind the gift: a token given in consideration of a promise or an understanding
+      that names will keep arriving is compensation whatever its price, so the arrangement rather
+      than the receipt is what decides.
+    C: >-
+      That sweeps five exceptions off the page. Cash for each referral or a slice of the fee fails
+      the bar outright, and nominal gifts as token appreciation sit outside it by name, so the general
+      prohibition decides nothing until the exceptions have been read.
+    D: >-
+      The referred clients play no part in this. A thank-you rests on no duty of disclosure to the
+      people who arrived because of it; disclosure belongs to reciprocal referral arrangements, where
+      the client must be told of the existence and nature of the agreement, and a one-way December
+      crate is not one.
+- id: bank-0390
+  tier: bank
+  chapter: "26-ch24.md"
+  section: "24.2"
+  primary_rule: "CJC 3.10"
+  rules:
+  - "CJC 3.10"
+  - "CJC 3.9"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Judge sits full time on a state trial court. Judge came to the bench from a small-town general
+    practice and still keeps up with the shellfish trade press. Her brother is buying a half-share
+    in a shellfish hatchery and has asked her to look over the purchase papers; a hearing on the
+    sale is set before a different judge in a neighboring county. A cousin who runs a bakery wants
+    a commercial lease drafted and has offered to pay whatever Judge thinks fair. A neighborhood
+    association, having heard that Judge is patient with boundary quarrels, has offered her a fee
+    to arbitrate a fence dispute between two households on her own street. Which one of these may
+    Judge properly do?
+  options:
+    A: "Appearing for her brother at the hearing on the hatchery sale."
+    B: "Charging her cousin a reduced hourly rate to draft the bakery lease."
+    C: "Arbitrating the fence dispute for a fee."
+    D: "Reviewing the hatchery purchase papers for her brother without charge."
+  answer: D
+  why_right: >-
+    A judge shall not practice law. The exception is narrow and stated precisely: a judge may act
+    pro se, and may, without compensation, give legal advice to and draft or review documents for
+    a member of the judge's family, but is prohibited from serving as that family member's lawyer
+    in any forum. CJC Rule 3.10. Reading her brother's purchase papers and telling him what they
+    say is the uncompensated advice and document review the rule preserves, and it stops there. (Chapter
+    24, section 24.2)
+  why_wrong:
+    A: >-
+      The family carve-out stops at the courtroom door. A judge may read her brother's contract and
+      explain it to him, and may not stand up as his lawyer in any forum, which is the limit the
+      rule states in terms rather than by implication.
+    B: >-
+      Payment defeats the family exception, which runs to advice and drafting given without compensation.
+      A reduced rate is compensation at a discount, and drafting a commercial lease for a fee is
+      the practice of law whoever is paying for it.
+    C: >-
+      Outside their official duties, full-time judges may serve as arbitrators or mediators only
+      where the law expressly authorizes it, and a private engagement from a neighborhood association
+      is not such an authorization. Payment sharpens the point without being necessary to it.
+- id: bank-0391
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Beta's firm website carries a biography page for each lawyer. Beta's reads, in part: "I have
+    taken forty jury trials to verdict, in seven counties." Beta has tried four cases to verdict.
+    She sat second chair in thirty-six others, taking one witness in a few of them and arguing an
+    evidentiary motion in one. The page also gives her admission year, the law school she attended,
+    and the two bar committees she serves on, all accurate. Beta drafted the page herself in April
+    and looked at it again in August when the firm changed its logo. The managing partner reads every
+    biography before it goes up and read this one. A client praised the page in an online review,
+    and the page now ranks first when the firm's name is searched. Is Beta subject to discipline?
+  options:
+    A: "Yes, because trial experience must be stated in figures a court record will confirm."
+    B: "Yes, because the trial count is a material misrepresentation of fact about her services."
+    C: "No, because second chair is trial experience."
+    D: "No, because a firm website is protected commercial speech."
+  answer: B
+  why_right: >-
+    A lawyer shall not make a false or misleading communication about the lawyer or the lawyer's
+    services, and a communication is false or misleading where it contains a material misrepresentation
+    of fact. Rule 7.1. Forty jury trials to verdict is a statement of fact, and Beta has tried four.
+    Sitting second chair, taking a witness, and arguing a motion are real courtroom experience and
+    a different thing, which is why the page could have described them and stayed accurate. A client
+    choosing a trial lawyer chooses on that number. (Chapter 21, section 21.1.1)
+  why_wrong:
+    A: >-
+      Court records are not the yardstick and no rule confines a lawyer to figures a clerk can verify.
+      Experience may be described in ordinary words, and the single requirement is that the description
+      be true and not misleading, which a count of forty standing on four fails outright.
+    C: >-
+      Second chair is genuine courtroom work and Beta is free to describe what she did there. What
+      the page claims is trials to verdict, a phrase with a settled meaning, and an accurate admission
+      year and committee list do nothing for the sentence that misstates the central figure.
+    D: >-
+      Lawyer advertising is protected commercial speech and a state may not ban it, so the firm may
+      publish biographies at all. That protection has never covered false statements of fact; states
+      may regulate to prevent them, and discipline for a misstated trial count is that regulation
+      working as intended.
+- id: bank-0392
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  primary_rule: "7.2(b)(2)"
+  rules:
+  - "7.2(b)(2)"
+  - "7.2(b)"
+  - "7.2(b)(1)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney handles veterans' disability appeals. A company calling itself a lawyer referral network
+    invites her to join. It is a for-profit corporation owned by two former claims adjusters, it
+    charges each participating lawyer $600 a month, and it screens callers by asking about the claim
+    and then sends each caller to one lawyer chosen from its panel. Its brochure says the company
+    has served veterans since 2011 and that every lawyer on its panel meets the company's standards.
+    Attorney already belongs to a county bar association's service that the state's authority has
+    approved, and pays its yearly charge without difficulty. She checked with the state's authority
+    about the network and learned that it has never applied to be listed. The company also mails
+    a newsletter to 9,000 veterans listing benefit offices and clinic hours, and Attorney has written
+    two articles for it as a volunteer. Is it proper for Attorney to pay the network's monthly charge?
+  options:
+    A: "Yes, because the reasonable cost of permitted advertising is a charge a lawyer may pay."
+    B: >-
+      Yes, unless the company keeps a share of whatever fees the referred veterans eventually pay
+      Attorney.
+    C: "No, because only a plan, a not-for-profit, or an approved service may be paid."
+    D: "No, because paying for a client's name requires that person's advance consent."
+  answer: C
+  why_right: >-
+    A lawyer shall not give anything of value to a person for recommending the lawyer's services.
+    The second exception is narrow: a lawyer may pay the usual charges of a legal service plan or
+    a not-for-profit or qualified lawyer referral service. Rule 7.2(b)(2). A qualified service is
+    one approved by an appropriate regulatory authority as affording adequate protection for the
+    public. This company is a for-profit corporation that has never applied for approval, and it
+    does more than list lawyers by practice area: it screens each caller and sends her to one lawyer
+    it says meets its standards. (Chapter 21, section 21.2.2)
+  why_wrong:
+    A: >-
+      Reasonable costs of permitted advertising are payable, and a bought directory listing or a
+      newspaper page sits comfortably inside that exception. Money paid to a service that picks a
+      lawyer for a screened caller and vouches for him is money paid for a recommendation, which
+      the advertising exception was never written to cover.
+    B: >-
+      A share of the fee would add a second problem, since legal fees may not be divided with a nonlawyer
+      outside four narrow exceptions. Its absence rescues nothing here. A flat monthly charge to
+      an unapproved for-profit referral company already falls outside the only exception capable
+      of covering it.
+    D: >-
+      Consent is not the currency of this rule. A prospective client's blessing cannot turn a payment
+      for a recommendation into a permitted one, and the anything-of-value bar has never turned on
+      what the person referred agrees to.
+- id: bank-0393
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.3.1"
+  primary_rule: "7.3(b)(2)"
+  rules:
+  - "7.3(b)(2)"
+  - "7.3(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    The firm where Attorney is now a partner defended the owner of a boat-repair yard at a licensing
+    hearing seven years ago, and the yard has bought no work from it since. A lawyer who has since
+    retired handled it, and the file sits in the firm's storage room; his notes describe the owner
+    as difficult about bills. Attorney read in the weekend paper about a fire at that yard, and about
+    the insurer's refusal to pay for the burned racks. On Monday she pulls the old file, sees the
+    owner's mobile number on the intake sheet, and considers telephoning him to offer to take the
+    coverage fight at her hourly rate. Attorney has met the owner once, at the firm's holiday party
+    in the year of the hearing. The yard employs eleven people and has bought legal work three times
+    in a decade, each time from a different firm. May Attorney call the owner?
+  options:
+    A: "Yes, unless a significant motive for the call is Attorney's own pecuniary gain."
+    B: "Yes, because the owner had a prior professional relationship with Attorney's firm."
+    C: "No, because Attorney never acted for him."
+    D: "No, because the fire is a new matter, not the old one."
+  answer: B
+  why_right: >-
+    The live-contact prohibition lifts where the person contacted has a family, close personal, or
+    prior business or professional relationship with the lawyer or the law firm. Rule 7.3(b)(2).
+    The relationship is measured against the firm as well as the individual lawyer, which is why
+    a licensing hearing handled seven years ago by a partner who has since retired still counts.
+    The owner was the firm's client, and the file in the storage room is the firm's file. Attorney
+    may telephone him and offer to take the coverage dispute. (Chapter 21, section 21.3.1)
+  why_wrong:
+    A: >-
+      Pecuniary gain is present and admitted, since Attorney wants the hourly work. That motive is
+      what triggers the prohibition rather than a condition on the exceptions to it; once the person
+      contacted falls into one of the three categories, the lawyer's financial interest stops deciding
+      anything.
+    C: >-
+      Personal acquaintance is not the measure. The exception names a relationship with the lawyer
+      or the law firm, so a former client of the firm stays inside it after the lawyer who handled
+      the matter has gone. One holiday party neither creates the exception nor takes it away.
+    D: >-
+      Former clients are not confined to their old matters. The exception turns on the existence
+      of the prior professional relationship, and it opens the way to a live approach about something
+      new, which is the position a lawyer with an old client and a fresh fire is generally in.
+- id: bank-0394
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.1.2"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  - "1.0(c)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Alpha and Beta rent adjoining rooms above a bakery, split the rent and the cost of a shared printer,
+    and employ one receptionist between them. Alpha handles immigration matters and Beta handles
+    municipal-bond work; each keeps separate files, separate billing, and separate malpractice cover,
+    and their practices have stayed apart for six years. The street door reads "Alpha & Beta - Attorneys."
+    The receptionist answers the shared line, "Alpha and Beta, good morning." A client of Alpha's
+    assumed Beta could take over her file while Alpha was on leave, and said so in an email. Are
+    Alpha and Beta subject to discipline?
+  options:
+    A: "Yes, because lawyers sharing premises must file a statement with the bar."
+    B: >-
+      Yes, because the door and the greeting hold the two out as practicing together when they do
+      not.
+    C: "No, because both names are true and each lawyer is admitted."
+    D: "No, because a firm may take its name from all or some of the lawyers currently in it."
+  answer: B
+  why_right: >-
+    Firm names, letterhead, and signage are communications about a lawyer's services and must satisfy
+    the non-misleading standard of Rule 7.1. Comment [7] draws the line: lawyers may not imply or
+    hold themselves out as practicing together in one firm when they are not a firm. A single door
+    reading "Alpha & Beta - Attorneys," answered by one receptionist as one office, tells the street
+    that these two practice together, while their files, their billing, and their cover stay apart.
+    Separate signs, or wording showing two practices sharing a space, would cure it. (Chapter 21,
+    section 21.1.2)
+  why_wrong:
+    A: >-
+      Registration of a shared office is not among a lawyer's obligations. Splitting rent, a printer,
+      and a receptionist calls for no filing anywhere, and what the door says about the relationship
+      between the two practices is the whole of the difficulty here.
+    C: >-
+      Two true names can make a false statement together. A conjunction on a door is read as a partnership,
+      which is exactly the impression Alpha's client acted on when she assumed her file could pass
+      to Beta during the leave.
+    D: >-
+      A firm may indeed take its name from the lawyers who are currently its members, which is why
+      an actual partnership between these two could use this very sign. The permission runs to lawyers
+      who are a firm, and holding out as one while practicing separately is the conduct that is barred.
+- id: bank-0395
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.3.2"
+  primary_rule: "7.6"
+  rules:
+  - "7.6"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Three partners of a forty-lawyer firm attended a fundraising dinner for the county comptroller
+    last spring, and the firm's political action committee, which those partners control, gave $25,000
+    to the campaign that week. Until then the committee's largest gift in any year had been $2,000,
+    and its giving had gone to school-board candidates and a hospital levy.
+
+
+    The comptroller appoints two of the five members of the county water authority's board. The firm
+    had sat on the authority's bond panel for a decade before the dinner, and its work on two earlier
+    issues drew no complaint. In August the board named the firm as bond counsel for a $180 million
+    reservoir project, a matter the board awards at its own discretion rather than through a request
+    for proposals. A second firm, which gave nothing to any campaign that year, was engaged the same
+    month for the authority's refunding issue. The comptroller stayed away from the August vote,
+    and the minutes name him once as the appointing officer. The board's chair had recommended both
+    firms to her colleagues before the dinner took place. The engagement letter is drafted and awaits
+    signature, and the first bond sale is set for November. May the firm accept the engagement?
+  options:
+    A: "Yes, because a lawyer may take part in the political process."
+    B: "Yes, unless the comptroller personally selected the firm for the reservoir work."
+    C: >-
+      No, because a firm may accept government legal work only where it is chosen from a rotational
+      list.
+    D: >-
+      No, because contributions made to be considered for this kind of engagement bar the firm from
+      accepting it.
+  answer: D
+  why_right: >-
+    A lawyer or law firm shall not accept a government legal engagement if the lawyer or firm makes
+    or solicits political contributions for the purpose of obtaining, or being considered for, that
+    type of engagement. Rule 7.6. A political action committee controlled by the firm counts as the
+    firm. Purpose is read off the circumstances: a $25,000 gift more than ten times any earlier year's
+    giving, made in the week of a dinner for the official who appoints two of the five board members,
+    and followed within months by an award the board hands out at its own discretion. (Chapter 22,
+    section 22.3.2)
+  why_wrong:
+    A: >-
+      Full participation in the political process is a lawyer's right, and making and soliciting
+      contributions is part of it. What the rule reaches is the acceptance of the work afterward
+      where the money was given to get it. The donation stands; the engagement is what has to be
+      declined.
+    B: >-
+      The comptroller's own hand on the selection is not required. What counts is the purpose behind
+      the contributions and the type of engagement they were aimed at, and money given for an official
+      who appoints two of five board members is aimed at the award whoever finally signs the letter.
+    C: >-
+      Rotation from a list built without reference to contributions is one of three situations left
+      alone. Selection on experience, expertise, qualifications and cost through a request for proposals
+      or another process free of political influence is another, and substantially uncompensated
+      work is the third. Government work is otherwise open to any firm.
+- id: bank-0396
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  primary_rule: "7.2(b)(3)"
+  rules:
+  - "7.2(b)(3)"
+  - "7.2(b)"
+  - "1.17"
+  - "5.4(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    After 31 years of solo elder-law practice, Seller is retiring from the practice of law and has
+    agreed to sell everything to Attorney. The price is $210,000, payable over three years, and it
+    is measured by the average annual receipts of the firm. The agreement transfers the office lease,
+    the client list, and the goodwill, and it obliges Seller to write to each current client describing
+    Attorney's experience and recommending that the client stay with the practice. Seller has written
+    to every client about the sale, about each client's freedom to take the file to any lawyer, and
+    about the ninety days after which silence will be treated as agreement. Attorney will bill every
+    transferred matter at the rates in Seller's existing agreements. The landlord has agreed to the
+    transfer of the lease. Is it proper for Attorney to make the payments?
+  options:
+    A: >-
+      Yes, because a seller's letter recommending the buyer is ordinary goodwill and may be paid
+      for.
+    B: >-
+      Yes, because the money buys the practice itself, which the rules except from the anything-of-value
+      bar.
+    C: "No, because a lawyer may never pay for a recommendation."
+    D: "No, if the letter names Attorney and urges clients to stay."
+  answer: B
+  why_right: >-
+    A lawyer shall not give anything of value to a person for recommending the lawyer's services.
+    Rule 7.2(b). Five exceptions sit outside that bar, and the third is payment for a law practice
+    in accordance with Rule 1.17. That sale needs all four of its conditions: the seller ceases private
+    practice in the area sold, the entire practice goes to one or more lawyers or firms, each client
+    receives written notice with a ninety-day consent window, and no fee increase results from the
+    sale. Seller is retiring, the office lease, the client list, and the goodwill go across together,
+    the notice carries all three of its points, and Attorney holds the existing rates. The money
+    buys a law practice, and the payments are proper. (Chapter 21, section 21.2.2)
+  why_wrong:
+    A: >-
+      Goodwill is what a departing lawyer sells, and a letter to clients is part of what makes it
+      worth buying. Standing alone that is not a permission. The payment escapes the anything-of-value
+      bar because it is made for a law practice under the sale rule, so a transfer that is not such
+      a sale carries the letter down with it.
+    C: >-
+      Five exceptions sit outside the anything-of-value bar, so a flat prohibition states the rule
+      with its exceptions torn off. Reasonable advertising costs, the usual charges of a qualified
+      referral service, payment for a law practice, a nonexclusive disclosed reciprocal arrangement,
+      and nominal gifts are each permitted, and the third of them covers this purchase.
+    D: >-
+      The warmth of the seller's letter decides nothing. What the money buys is what matters, and
+      it buys a law practice; a letter describing the buyer travels across with the practice rather
+      than being bought on its own.
+- id: bank-0397
+  tier: bank
+  chapter: "25-ch23.md"
+  section: "23.2.1"
+  primary_rule: "CJC 2.2"
+  rules:
+  - "CJC 2.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Judge presides over a docket of about three hundred consumer-debt cases a year. A statute passed
+    last year requires a creditor to produce the original signed agreement before judgment, and Judge
+    told a county bar lunch that the legislature had turned these files into a paperwork museum.
+    He applies the statute as written in every case and has dismissed nine creditor claims under
+    it this year. When a defendant appears unrepresented, Judge explains what the statute requires,
+    tells her she may ask the creditor for the document, and grants a two-week continuance so that
+    she can read whatever arrives. In a written ruling in March, Judge cited the version of a related
+    interest-rate statute that the legislature amended in January and applied the older rate; both
+    lawyers missed it, and the appellate court corrected the figure. Is Judge subject to discipline?
+  options:
+    A: >-
+      Yes, because a judge must apply the law without letting others hear that he disapproves of
+      what the legislature did.
+    B: "Yes, because the misapplied interest statute is a failure to apply the law."
+    C: >-
+      No, because he applied the statute as written and a good-faith error of law is not a disciplinary
+      matter.
+    D: "No, because judicial discipline requires proof of loss to a party."
+  answer: C
+  why_right: >-
+    A judge shall uphold and apply the law and shall perform all duties of judicial office fairly
+    and impartially. CJC Rule 2.2. Every judge arrives with a background and a personal philosophy,
+    and what is required is that the law be interpreted and applied without regard to whether the
+    judge approves of it. Judge applied the production requirement in every case, nine dismissals
+    included. Good-faith errors of fact or law do not violate the rule, and reasonable accommodations
+    giving an unrepresented litigant a fair chance to be heard are expressly outside it. (Chapter
+    23, section 23.2.1)
+  why_wrong:
+    A: >-
+      Disapproval kept out of the ruling is a different thing from disapproval carried into it. The
+      requirement is that the law be applied whatever the judge thinks of it, and a remark at a bar
+      lunch followed by nine dismissals under the same statute shows the requirement being honored
+      rather than broken.
+    B: >-
+      Upholding and applying the law is the duty, and a judge who refused to follow a statute he
+      disliked would breach it. Honest mistakes are carved out: a good-faith error of fact or law
+      violates nothing, and this one was caught and corrected in the ordinary way on appeal.
+    D: >-
+      Loss to a party is not the currency of judicial discipline, which asks how the judge behaved
+      rather than what a ruling cost. A threshold of proven damage would leave bias, delay, and off-record
+      contacts untouchable whenever the losing side would have lost anyway.
+- id: bank-0398
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.3"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  - "7.2(c)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney has handled nothing but water-rights disputes for eleven years and has argued fourteen
+    of them to judgment. Her online profile reads: "I specialize in water rights." The profile gives
+    her name, her office address, and the year she was admitted. A rival lawyer wrote to the bar
+    saying that the word belongs to lawyers holding a certificate. Must Attorney remove the phrase
+    from her profile?
+  options:
+    A: "Yes, because a lawyer may not call herself a specialist."
+    B: "Yes, unless her profile names a body that recognized her water-rights work."
+    C: "No, unless a reasonable reader would read the phrase as claiming certification."
+    D: "No, because one standard governs all communications."
+  answer: C
+  why_right: >-
+    A lawyer may communicate that she practices in particular fields of law, and may say that she
+    concentrates in, specializes in, or limits her practice to a field on the strength of her experience,
+    specialized training, or education. Comment [9] to Rule 7.2. Such a statement still has to satisfy
+    Rule 7.1, so it fails if it misleads. Eleven years confined to water rights and fourteen arguments
+    give this claim its factual foundation, and the certification requirement is triggered by a claim
+    of certification, which the profile makes nowhere. (Chapter 21, section 21.2.3)
+  why_wrong:
+    A: >-
+      Language of that kind belongs to any lawyer whose experience supports it. A certifying body
+      is needed for a claim of certification, and words that merely describe a field of practice
+      imply no certification and name no certifying organization, so they sit outside the requirement
+      altogether.
+    B: >-
+      Recognition by an outside body is not what a description of a practice rests on. Experience,
+      specialized training, or education will do, and eleven years of nothing but water-rights work
+      is experience. Naming a body is required of communications that assert certification, where
+      a reader needs to know who did the certifying.
+    D: >-
+      Every communication about a lawyer's services does run through the non-misleading standard,
+      a personal profile page as much as a billboard. Saying so restates the test rather than applying
+      it, and applying it to a lawyer with eleven years in one field leaves the phrase standing.
+- id: bank-0400
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.3.2"
+  primary_rule: "7.3(c)(1)"
+  rules:
+  - "7.3(c)(1)"
+  - "7.3(c)"
+  - "5.3"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Alpha's practice is wrongful-death work. In April a scaffold collapsed at a grain terminal and
+    killed two riggers. Alpha wrote to the family of one of them, a letter naming her firm, giving
+    its address, describing her experience, and offering to discuss a claim. The widow telephoned
+    Alpha's office in May and told the receptionist: "We would like to be taken off your list." The
+    receptionist wrote the message on a card and put the card in the file.
+
+
+    In June Alpha sent the widow an email attaching an article about scaffold anchorage and a line
+    offering to meet. In July Alpha's paralegal, who had heard about the family from a cousin, drove
+    to the widow's house, left a business card in the screen door, and told a neighbor that the firm
+    was handling the other rigger's claim. Alpha learned of the visit that week and thanked the paralegal
+    for the initiative.
+
+
+    The second rigger's family telephoned Alpha's office in May after reading about the collapse,
+    and retained her the same week. The terminal's insurer has offered that family a figure Alpha
+    calls low, a hearing on the scaffold contractor's license is set for October, and a neighbor
+    of the widow has telephoned Alpha's office twice to ask about the claim. Is Alpha subject to
+    discipline?
+  options:
+    A: >-
+      Yes, because solicitation is barred once the target has asked to be left alone, whatever the
+      method used.
+    B: "Yes, unless the paralegal drove to the house on her own initiative."
+    C: "No, because an email is written outreach and a paralegal is not a lawyer."
+    D: "No, because the widow's request reached a receptionist rather than Alpha herself."
+  answer: A
+  why_right: >-
+    A lawyer shall not solicit professional employment, even where the live-contact paragraph would
+    otherwise permit it, if the target has made known to the lawyer a desire not to be solicited
+    by the lawyer. Rule 7.3(c)(1). That bar runs to every method, so an email's status as written
+    outreach is beside it. A lawyer also may not use an agent to make contact the lawyer is prohibited
+    from making directly, and responsibility runs to the directing lawyer; Alpha learned of the house
+    call and thanked the paralegal for making it. (Chapter 21, section 21.3.2)
+  why_wrong:
+    B: >-
+      Initiative on a nonlawyer's part shifts nothing. A supervising lawyer must make reasonable
+      efforts to see that everyone in the office knows and follows these limits, and Alpha's response
+      on hearing about the visit was to thank the paralegal for it rather than to stop the practice.
+    C: >-
+      Both observations are accurate and neither is decisive. Written outreach escapes the live-contact
+      prohibition, and a paralegal is indeed a nonlawyer. Once the widow made her wish known, the
+      method stopped mattering, and the agent rule carries the prohibition to whoever knocks at the
+      door.
+    D: >-
+      A message left with the office is a message to the lawyer. The bar operates once the desire
+      not to be solicited has been made known, and a firm that takes its calls through a receptionist
+      cannot treat the front desk as a place where such a request comes to rest.

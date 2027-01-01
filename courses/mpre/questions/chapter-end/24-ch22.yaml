@@ -1,0 +1,437 @@
+questions:
+- id: ch22-e01
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.1.1"
+  primary_rule: "6.1"
+  rules:
+  - "6.1"
+  - "6.1(a)"
+  - "6.1(b)(3)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney practices patent law and bills every matter at standard rates. Over the past year Attorney
+    spent sixty hours on a bar association working group revising proposed court rules, served on
+    no legal aid panel, and took no unpaid client matters. No person of limited means received services
+    from Attorney, and no fee was waived or reduced for anyone. Attorney's jurisdiction has adopted
+    the professional conduct rules without change. A colleague tells Attorney that the year's record
+    falls well short of the profession's stated pro bono target. Attorney agrees with the arithmetic
+    but answers that nothing in the rules compels the hours. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer who renders no service to the poor violates the rule."
+    B: "Yes, unless the working group hours were approved in advance by the bar."
+    C: "No, because the fifty-hour pro bono standard is aspirational and carries no discipline."
+    D: "No, because the working group hours satisfy the preferred tier of the standard."
+  answer: C
+  why_right: >-
+    Rule 6.1 sets a target: fifty hours of pro bono work a year, a substantial majority of it without
+    fee to persons of limited means. Efforts to improve the law are secondary qualifying work. Attorney's
+    sixty drafting hours sit there, so the preferred tier goes unmet. The benchmark is aspirational
+    only, and a lawyer who falls short is not subject to discipline. (Chapter 22, section 22.1.1)
+  why_wrong:
+    A: >-
+      Rule 6.1 sets no enforceable floor. The benchmark is aspirational only, and a lawyer who falls
+      short is not subject to discipline, so even a year with no service at all is not a disciplinary
+      matter.
+    B: >-
+      Qualifying hours turn on what the work is, not on anyone's advance approval. Participation
+      in efforts to improve the law, the legal system or the profession is a secondary route, and
+      Attorney's drafting hours fit it without any sign-off.
+    D: >-
+      The drafting hours are secondary qualifying work, not preferred-tier work. The preferred tier
+      takes a substantial majority of the fifty hours and requires service without fee or expectation
+      of fee to persons of limited means. No client was served and no fee waived.
+- id: ch22-e02
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.1.3"
+  primary_rule: "6.2(c)"
+  rules:
+  - "6.2(c)"
+  - "6.2"
+  - "6.2(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A trial court appointed Attorney, a commercial litigator, to represent Defendant on charges of
+    setting fire to an occupied building. Attorney has handled criminal matters before and has open
+    time on the calendar. Reading the charging papers left Attorney disgusted, and Attorney privately
+    believes Defendant did what the state alleges. Attorney can point to nothing suggesting that
+    this reaction would weaken the defense or the working relationship with Defendant, and Attorney
+    has mounted vigorous defenses for unpopular clients in the past. Attorney nevertheless drafts
+    a motion asking the court to appoint someone else, resting the request on personal distaste alone.
+    May Attorney seek to be relieved of the appointment?
+  options:
+    A: "Yes, because moral revulsion at the charged conduct is good cause to decline."
+    B: "Yes, if Attorney promptly notifies the court and proposes replacement counsel."
+    C: "No, unless a crowded calendar prevents Attorney from taking on the matter."
+    D: "No, because the reaction is not likely to impair the relationship or the representation."
+  answer: D
+  why_right: >-
+    Rule 6.2 bars a lawyer from maneuvering to duck an appointment by a tribunal absent good cause.
+    The repugnance ground requires a reaction likely to impair the client-lawyer relationship or the
+    representation,
+    and believing a criminal defendant almost certainly did the act is not good cause. Attorney is
+    disgusted but identifies nothing that would impair the defense, so no ground is established.
+    (Chapter 22, section 22.1.3)
+  why_wrong:
+    A: >-
+      Moral revulsion by itself is not the repugnance ground. The feeling must be strong enough that
+      the client-lawyer relationship or the effectiveness of representation would likely suffer,
+      and Attorney can point to no impairment.
+    B: >-
+      Telling the court and naming a substitute does not create good cause. What matters is whether
+      a recognized ground exists: a likely breach of the Rules or other law, an unreasonable financial
+      burden, or repugnance that would likely impair the representation.
+    C: >-
+      A crowded calendar is not good cause. The financial-burden ground asks whether accepting would
+      place an unreasonable financial burden on the lawyer, a different question from whether the
+      lawyer's hours are already promised elsewhere. Attorney has open time anyway.
+- id: ch22-e03
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.1.2"
+  primary_rule: "6.5"
+  rules:
+  - "6.5"
+  - "6.5(a)(2)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney volunteered for a two-hour shift on a telephone advice line run by a nonprofit and sponsored
+    by the local court. Callers receive brief guidance, and neither side expects the volunteer to
+    take the matter any further. A caller described a fight with a landlord over a withheld deposit,
+    and Attorney explained the caller's options and the filing deadline accurately. Attorney secured
+    the caller's agreement to the narrow scope of the help and pointed the caller toward further
+    assistance. Attorney ran no search of the firm's client list before speaking and did not know
+    that a partner in the firm represents that landlord in unrelated leasing matters. Was it proper
+    for Attorney to advise the caller?
+  options:
+    A: "Yes, if the caller signed a written waiver of all firm conflicts."
+    B: "Yes, because the relaxed standard applies unless Attorney actually knows of the conflict."
+    C: "No, because the partner's representation of the landlord is imputed to Attorney."
+    D: "No, unless the nonprofit ran a conflict check before the shift began."
+  answer: B
+  why_right: >-
+    Rule 6.5 governs brief, one-off legal help under the sponsorship of a nonprofit organization
+    or a court, where neither side expects ongoing representation. There the conflict rules bite
+    only where the lawyer actually knows of the conflict; presumed knowledge does not count. Attorney
+    secured the caller's informed consent to the narrow scope, pointed the caller onward, and did
+    not know of the partner's file. (Chapter 22, section 22.1.2)
+  why_wrong:
+    A: >-
+      A signed waiver is not what saves Attorney; the absence of actual knowledge of the conflict
+      does. The consent Rule 6.5 requires is consent to the narrow scope of the short-term help,
+      not a waiver of conflicts nobody knew about.
+    C: >-
+      Imputation is what Rule 6.5 relaxes. Under a nonprofit or court program with no expectation
+      of continuing representation, the firm-wide rule bites only where the lawyer actually knows
+      a firm colleague is disqualified, and Attorney did not know.
+    D: >-
+      No conflict check by the program is required. The relaxed standard exists because a volunteer
+      taking a short shift cannot run a firm-wide search for each caller. What controls is what the
+      lawyer actually knows when the advice is given.
+- id: ch22-e04
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.2.1"
+  primary_rule: "6.3"
+  rules:
+  - "6.3"
+  - "6.3(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney is a partner at a real estate firm and also serves as a director of a nonprofit legal
+    services organization outside the firm. The organization regularly sues building owners on behalf
+    of tenants who cannot pay for counsel. At a board meeting the directors vote on whether to bring
+    a habitability suit against a particular building owner. Attorney recognizes the owner as a current
+    client of the firm in a separate zoning matter and so knows the two sides are adverse. Attorney
+    abstains from that vote, says nothing to the other directors about the zoning file, and takes
+    part in the rest of the meeting. May Attorney remain a director of the organization?
+  options:
+    A: "Yes, because stepping aside from that single decision is the remedy the rule sets."
+    B: "Yes, if the organization first obtains the owner's informed consent in writing."
+    C: "No, because serving an organization adverse to a firm client is forbidden."
+    D: "No, unless Attorney resigns before the organization files the habitability suit."
+  answer: A
+  why_right: >-
+    Rule 6.3 permits a lawyer to hold a directorship, officer position, or membership in a legal
+    services organization outside the lawyer's own firm, even where it takes on people adverse to
+    the lawyer's clients. The lawyer must not knowingly take part in a decision that would clash
+    with duties to a client. The remedy is narrow: step aside from that decision. Attorney abstained
+    and keeps the seat. (Chapter 22, section 22.2.1)
+  why_wrong:
+    B: >-
+      Rule 6.3 does not condition the seat on consent from anyone. The trigger is the lawyer's actual
+      awareness that a particular decision would clash with duties to a client, and the response
+      is recusal from that decision.
+    C: >-
+      Service is permitted precisely because the organization takes on people adverse to the lawyer's
+      clients. Treating an outside seat as a conflict whenever a client's interests might be touched
+      would push out the people best equipped to serve.
+    D: >-
+      Resignation is more than the rule asks. The remedy is to step aside from the specific decision,
+      keep the seat, and take part in every other organizational decision. Attorney abstained from
+      the habitability vote and stayed for the rest.
+- id: ch22-e05
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.2.1"
+  primary_rule: "6.4"
+  rules:
+  - "6.4"
+  - "6.3"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney litigates environmental cases and sits on a bar committee drafting revised procedural
+    rules for citizen suits. One proposal would shorten the notice period a plaintiff must satisfy
+    before filing. Attorney represents a client whose pending suit would move forward far sooner
+    if the shorter period is adopted, and Attorney knows the client stands to gain materially from
+    the change. Attorney tells the committee that a current client's interests would be materially
+    advanced by the proposal, without naming the client, and then votes with the rest of the members.
+    Another member later argues that Attorney should have left the committee the moment the benefit
+    became apparent. Must Attorney withdraw from the committee?
+  options:
+    A: "Yes, because a known material benefit to a client requires stepping aside."
+    B: "Yes, unless Attorney identifies the client to the other committee members."
+    C: "No, because disclosing the benefit without naming the client is enough."
+    D: "No, if the committee votes to excuse Attorney from the proposal."
+  answer: C
+  why_right: >-
+    Rule 6.4 leaves a lawyer free to hold a role in an organization pursuing reform of the law or
+    its administration, even where the reform may help or hurt a client's interests. Where the
+    lawyer actually knows that a client may be materially benefited by a decision, that fact must be
+    disclosed,
+    though the client's identity need not be revealed. Attorney disclosed and was free to vote. (Chapter
+    22, section 22.2.1)
+  why_wrong:
+    A: >-
+      Stepping aside is the Rule 6.3 remedy, not this one. Known adversity in a legal services organization
+      decision means recusal from that decision; a known material benefit to a client in law reform
+      work means disclosure.
+    B: >-
+      Rule 6.4 says the opposite. The lawyer must disclose that a client's interests may be
+      materially benefited, but the client's identity need not be revealed. Attorney's anonymous
+      disclosure
+      is precisely the step the rule asks for.
+    D: >-
+      No vote of the committee is needed to keep Attorney in the room. Disclosure is the lawyer's
+      own obligation, and once it is made participation continues. Permission from the body is part
+      of neither remedy.
+- id: ch22-e06
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.3.1"
+  primary_rule: "8.2(a)"
+  rules:
+  - "8.2(a)"
+  - "8.2"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney lost a contested custody hearing before Judge. Before saying anything publicly, Attorney
+    read every written ruling Judge had issued in similar matters over four years and found that
+    Judge had denied relief to every unrepresented parent who appeared. Attorney also reviewed the
+    docket sheets and the court's own published statistics, which matched. Attorney then wrote a
+    signed column in a legal newspaper stating that the record shows a settled hostility to unrepresented
+    parents and that Judge is unfit to hear family matters. The column reported the figures accurately
+    and drew its conclusion from them. A disciplinary complaint followed. Is Attorney subject to
+    discipline?
+  options:
+    A: "Yes, because a public claim that a judge is unfit is prohibited."
+    B: "Yes, unless Attorney first raised the concern with the disciplinary authorities."
+    C: "No, if the column caused no harm to any pending proceeding."
+    D: "No, because the statement rests on good faith and a reasonable factual basis."
+  answer: D
+  why_right: >-
+    Rule 8.2 bars a statement about the fitness or character of a judge, adjudicatory officer, public
+    legal officer, or person seeking such an office that the lawyer knows is false or makes with
+    reckless indifference to its truth. Sharp critique resting on good faith and reasonable factual
+    footing does not trip the rule. Attorney checked four years of rulings and the published statistics
+    and reported the figures accurately. (Chapter 22, section 22.3.1)
+  why_wrong:
+    A: >-
+      Lawyers may criticize judges sharply. Rule 8.2 reaches only a statement the lawyer knows to
+      be false or makes with reckless indifference to its truth; it does not bar public comment on
+      a judge's fitness as such.
+    B: >-
+      Nothing requires a complaint to the disciplinary authorities before a lawyer speaks publicly.
+      What matters is the state of mind behind the statement, not the forum or the sequence. Attorney's
+      homework is what keeps the column safe.
+    C: >-
+      Harm is not an element. No pending case and no harm to a proceeding is required, because the
+      knowingly false or reckless statement is itself the violation. Attorney had a reasonable factual
+      basis for what the column said.
+- id: ch22-e07
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.3.2"
+  primary_rule: "7.6"
+  rules:
+  - "7.6"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A county executive picks the outside law firm that buys land for the county's roads. Attorney's
+    firm had never given money to a county campaign. This spring it gave a large sum to her
+    re-election fund. An email between two partners called the gift "our ticket into the room." Two
+    months later she picked the firm directly, with no request-for-proposal process and no rotating
+    list. The work will be billed at the firm's ordinary hourly rates. Is it proper for the firm to
+    accept the engagement?
+  options:
+    A: "Yes, because the gift preceded the selection by more than one month."
+    B: "Yes, if the firm bills the work at its ordinary hourly rates."
+    C: "No, because the contribution was made to be considered for that engagement."
+    D: "No, unless the firm returns the contribution before starting the work."
+  answer: C
+  why_right: >-
+    Rule 7.6 bars a lawyer or firm from taking on a government legal engagement, or an appointment
+    by a judge, where the lawyer or firm made or solicited political contributions to be put in the
+    running for that type of engagement. The test is intent, and purpose is read off the
+    circumstances; the partners' own email states it outright. No carve-out applies: ordinary rates,
+    no merit-based process, no rotation list. (Chapter 22, section 22.3.2)
+  why_wrong:
+    A: >-
+      The gap in the calendar does not decide it. Purpose is read off the circumstances, and a
+      substantial contribution made for the benefit of an official positioned to influence the
+      award, followed by the award, supports the inference. The partners' email removes any doubt.
+    B: >-
+      Ordinary billing rates cut against the firm rather than for it. The carve-out covers services
+      rendered on a substantially uncompensated basis, and work paid at the firm's normal rates is
+      the opposite of that. Charging the usual fee severs nothing.
+    D: >-
+      A refund is not one of the answers Rule 7.6 offers. The bar is on accepting the engagement
+      where the contribution was made for that purpose, and returning money is not among the categories
+      the rule leaves untouched.
+- id: ch22-e08
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.3.3"
+  primary_rule: "8.4(e)"
+  rules:
+  - "8.4(e)"
+  - "8.4"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney handles licensing disputes before a state agency. At a dinner, Attorney met a business
+    owner whose permit application was under review by that agency and pitched for the work. Attorney
+    said that a long private arrangement with the officers who decide these applications lets Attorney
+    produce a result no other firm in the region can produce. Attorney meant the listener to understand
+    that the outcome would come from that access rather than from the strength of the application.
+    In fact Attorney has no relationship of any kind with anyone at the agency, and the business
+    owner hired a different firm the next week. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because claiming an ability to sway officials improperly is itself the violation."
+    B: "Yes, if the agency officers were in fact willing to be influenced."
+    C: "No, because the claimed arrangement did not exist and no harm followed."
+    D: "No, because sales talk at a social dinner is not professional conduct."
+  answer: A
+  why_right: >-
+    Rule 8.4(e) bars a lawyer from claiming, outright or by implication, the ability to improperly
+    sway a government body or official. Whether the lawyer actually possesses that influence is beside
+    the point; the claim of corrupt access is itself the disciplinable act. Attorney told a prospective
+    client that a private arrangement with the deciding officers would produce a result no other
+    firm could match. (Chapter 22, section 22.3.3)
+  why_wrong:
+    B: >-
+      The officials' willingness is not an element. Whether the lawyer actually possesses any such
+      influence is beside the point, and no corrupt outcome need occur. The statement completes the
+      violation on its own.
+    C: >-
+      A false claim of access is still a claim of access. The violation is complete at the statement,
+      whether or not the lawyer has the influence and whether or not any corrupt result follows.
+    D: >-
+      The setting is no defense. A marketing or conversational context does not excuse the statement,
+      and the substance of what was said controls. A pitch over dinner to a prospective client is
+      exactly the audience the rule worries about.
+- id: ch22-e09
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.3.4"
+  primary_rule: "8.4(f)"
+  rules:
+  - "8.4(f)"
+  - "8.4"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A judicial conduct board opened an investigation into Judge over allegations of undisclosed gifts.
+    Judge told the court's Clerk to delete a folder of internal messages about those gifts before
+    investigators could ask for it. Uncertain what to do, the Clerk brought the instruction to Attorney,
+    the lawyer who supervises administration for the court. Attorney read the file, understood that
+    the messages fell squarely within the scope of the pending inquiry, and told the Clerk to carry
+    out the deletion anyway. Attorney knew the deletion would help Judge escape the code that governs
+    judges. Judge has not yet been disciplined by the board. Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless the judicial board first finds that Judge violated its code."
+    B: "Yes, because Attorney knowingly helped a judge violate the judicial conduct code."
+    C: "No, because the deletion was carried out by the clerk, not by Attorney."
+    D: "No, because supervising court administration is a clerical rather than legal function."
+  answer: B
+  why_right: >-
+    Rule 8.4(f) reaches any lawyer who knowingly helps a judge or judicial officer engage in conduct
+    that transgresses the code of judicial conduct or other law. The knowing element demands actual
+    awareness that the act advances a judicial ethics violation. Attorney read the file, understood
+    that the messages fell within the pending inquiry, and directed their destruction anyway. The
+    lawyer's liability is independent of the judge's. (Chapter 22, section 22.3.4)
+  why_wrong:
+    A: >-
+      The lawyer's liability does not wait on the judge's. The primary violation belongs to Judge,
+      but a lawyer who knowingly helps commits a separate disciplinary offense. A finding by the
+      judicial board is no precondition.
+    C: >-
+      Who pressed the delete key is not the issue. Attorney directed the destruction knowing what
+      it would accomplish, and Rule 8.4(f) reaches the lawyer who knowingly helps a judge engage
+      in conduct that violates the judicial code.
+    D: >-
+      A ministerial or clerical act is no defense where the lawyer knows what the act assists. Attorney
+      reviewed the situation, knew the messages were within the scope of the disciplinary investigation,
+      and gave the instruction anyway.
+- id: ch22-e10
+  tier: chapter-end
+  chapter: "24-ch22.md"
+  section: "22.3.4"
+  primary_rule: "8.4(g)"
+  rules:
+  - "8.4(g)"
+  - "8.4"
+  - "1.16"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney deposed Witness, a native of another country, in a contract case. Across two days of
+    questioning Attorney repeatedly mocked the way Witness spoke, imitated the accent for the benefit
+    of the reporter, and asked whether people from that country understand written promises. Opposing
+    counsel objected on the record and Attorney carried on. Attorney later explained that the remarks
+    were a tactic to unsettle Witness and had nothing to do with the merits of the case. A prosecutor
+    reviewed the transcript and declined to bring any civil rights charge. Attorney argues that no
+    statute was broken and that the deposition was ordinary advocacy. Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless Witness shows that the remarks caused measurable emotional harm."
+    B: "Yes, because harassment on national origin during a deposition relates to practice."
+    C: "No, because no civil rights statute was violated by Attorney's questions."
+    D: "No, because vigorous questioning of an opposing witness is legitimate advocacy."
+  answer: B
+  why_right: >-
+    Rule 8.4(g) bars behavior the lawyer knows, or reasonably should recognize, as harassment or
+    discrimination tied to an enumerated characteristic, national origin among them, provided the
+    behavior has a connection to the practice of law. The reach includes dealings with witnesses,
+    and a civil rights statute violation is not required. Attorney mocked how Witness speaks and
+    questioned the honesty of people from that country. (Chapter 22, section 22.3.4)
+  why_wrong:
+    A: >-
+      Measurable emotional harm is not one of the three elements. What matters is whether the behavior
+      is harassment or discrimination on an enumerated ground, whether the lawyer knows or reasonably
+      should know it, and whether it bears a connection to the practice of law.
+    C: >-
+      Rule 8.4(g) sets its own standard independently of civil rights law. A civil rights statute
+      violation is not required, and even winning a civil rights case over the same conduct does not
+      defeat the rule.
+    D: >-
+      The black letter leaves untouched legitimate advice or advocacy consistent with the Rules,
+      and does not limit accepting, declining or withdrawing from a representation under Rule 1.16.
+      Neither safe harbor covers mocking a witness's accent and origin.

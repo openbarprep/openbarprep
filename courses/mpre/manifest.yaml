@@ -1,0 +1,22 @@
+id: mpre
+name: The MPRE, Complete
+house: Open Bar Prep
+edition: First edition, 2027
+contact: hello@openbarprep.com
+subjects:
+  - { name: Regulation of the legal profession, band: 6–12%, chapters: [1, 2, 3] }
+  - { name: The client-lawyer relationship, band: 10–16%, chapters: [4, 5] }
+  - { name: Client confidentiality, band: 6–12%, chapters: [6, 7] }
+  - { name: Conflicts of interest, band: 12–18%, chapters: [8, 9, 10] }
+  - { name: "Competence, legal malpractice, and other civil liability", band: 6–12%, chapters: [11, 12] }
+  - { name: Litigation and other forms of advocacy, band: 10–16%, chapters: [13, 14, 15] }
+  - { name: Transactions and communications with persons other than clients, band: 2–8%, chapters: [16, 17] }
+  - { name: Different roles of the lawyer, band: 4–10%, chapters: [18, 19] }
+  - { name: Safekeeping funds and other property, band: 2–8%, chapters: [20] }
+  - { name: Communications about legal services, band: 4–10%, chapters: [21] }
+  - { name: Lawyers' duties to the public and the legal system, band: 2–4%, chapters: [22] }
+  - { name: Judicial conduct, band: 2–8%, chapters: [23, 24] }
+plans: [7-day, 14-day, 1-month, self-paced]
+features:
+  audio: false
+  locales: [en]

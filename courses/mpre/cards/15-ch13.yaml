@@ -1,0 +1,252 @@
+cards:
+- id: "ch13-k01"
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  rule: "3.1"
+  kind: rule
+  front: >-
+    What must exist before a lawyer brings or defends a proceeding, or asserts or controverts an issue?
+  back: >-
+    A lawyer shall not bring or defend a proceeding, or assert or controvert an issue,
+    unless there is a basis in law and fact for a non-frivolous position.
+    (Chapter 13, section 13.1.1)
+- id: "ch13-k02"
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  rule: "3.1"
+  kind: condition
+  front: >-
+    Which two kinds of argument satisfy the non-frivolous standard of Rule 3.1?
+  back: >-
+    The standard accepts two argument types: one that fits within existing law, and one
+    seeking the extension, modification, or reversal of existing law. Each must rest on
+    good faith. (Chapter 13, section 13.1.1)
+- id: "ch13-k03"
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  rule: "3.1"
+  kind: condition
+  front: >-
+    What must a lawyer do before filing when the supporting facts are not yet all confirmed?
+  back: >-
+    Filing before all facts are confirmed is permissible; vital evidence may be developed
+    through discovery after filing. Comment [2] requires that lawyers inform themselves about
+    the facts of the client's case and the applicable law and determine that they can make a
+    good-faith argument for the client's position. (Chapter 13, section 13.1.1)
+- id: "ch13-k04"
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  rule: "3.1"
+  kind: consequence
+  front: >-
+    What happens to a position when facts developed after filing eliminate any colorable basis for it?
+  back: >-
+    If post-filing facts eliminate any colorable basis, the position becomes frivolous and the
+    lawyer must reassess, including potentially withdrawing. (Chapter 13, section 13.1.1)
+- id: "ch13-k05"
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  rule: "3.1"
+  kind: exception
+  front: >-
+    What may a lawyer do when defending a criminal charge after the client has privately admitted guilt?
+  back: >-
+    When defending a criminal charge, or any matter whose potential outcome includes
+    incarceration, the lawyer may put the prosecution to its proof on each element, even when
+    the client has privately admitted guilt. (Chapter 13, section 13.1.1)
+- id: "ch13-k06"
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  rule: "3.1"
+  kind: trap
+  front: >-
+    What does the criminal-defendant exception under Rule 3.1 never authorize a lawyer to do?
+  back: >-
+    The exception covers defense only; it never authorizes affirmatively asserting facts the lawyer
+    knows to be false. That limit is imposed by Rules 3.3(a)(1) and 4.1(a), not by Rule 3.1.
+    (Chapter 13, section 13.1.1)
+- id: "ch13-k07"
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  rule: "3.1"
+  kind: trap
+  front: >-
+    Where does Rule 3.1 draw the line between a weak position and a frivolous one?
+  back: >-
+    Only where no good-faith argument exists at all does a claim become frivolous; probable
+    loss on the merits, standing alone, never crosses the line. (Chapter 13, section 13.1.1)
+- id: "ch13-k08"
+  chapter: "15-ch13.md"
+  section: "13.1.2"
+  rule: "3.2"
+  kind: rule
+  front: >-
+    Which client gain does Rule 3.2 refuse to treat as a legitimate interest of the client?
+  back: >-
+    A lawyer shall make reasonable efforts to expedite litigation consistent with the interests
+    of the client. Realizing financial or other benefit from otherwise improper delay in
+    litigation is not a legitimate interest of the client (Comment [1]).
+    (Chapter 13, section 13.1.2)
+- id: "ch13-k09"
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  rule: "3.3(a)(1)"
+  kind: rule
+  front: >-
+    What does Rule 3.3(a)(1) forbid a lawyer to do with statements of fact or law to a tribunal?
+  back: >-
+    A lawyer shall not knowingly make a false statement of fact or law to a tribunal, and shall
+    not fail to correct a false statement of material fact or law previously made to the
+    tribunal by the lawyer. (Chapter 13, section 13.2.1)
+- id: "ch13-k10"
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  rule: "3.3(a)(1)"
+  kind: condition
+  front: >-
+    Which mental state triggers the duties of Rule 3.3(a)(1)?
+  back: >-
+    "Knowingly" means actual knowledge; suspicion does not trigger the duty. That knowledge can
+    be inferred from the circumstances, though, and a lawyer cannot ignore an obvious falsehood
+    (Comment [8]). (Chapter 13, section 13.2.1)
+- id: "ch13-k11"
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  rule: "3.3(a)(1)"
+  kind: trap
+  front: >-
+    What effect do the lawyer's original good faith and the court's reliance have on the duty to correct?
+  back: >-
+    The correction duty applies even where the original statement was made in good faith, and
+    court reliance is not a precondition. Neither reliance nor harm is required before the
+    correction is due. (Chapter 13, section 13.2.1)
+- id: "ch13-k12"
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  rule: "3.3(a)(1)"
+  kind: exception
+  front: >-
+    When must a lawyer correct a judge's own mistaken factual premise?
+  back: >-
+    A judge's mistaken factual premise does not require correction unless the lawyer or the client
+    caused the mistake. But the lawyer may not repeat or confirm the mistake. (Chapter 13, section
+    13.2.1)
+- id: "ch13-k13"
+  chapter: "15-ch13.md"
+  section: "13.2.2"
+  rule: "3.3(a)(2)"
+  kind: rule
+  front: >-
+    Which authority must a lawyer disclose to the tribunal under Rule 3.3(a)(2)?
+  back: >-
+    A lawyer shall not fail to disclose to the tribunal legal authority in the controlling
+    jurisdiction known to the lawyer to be directly adverse to the client's position and not
+    disclosed by opposing counsel. (Chapter 13, section 13.2.2)
+- id: "ch13-k14"
+  chapter: "15-ch13.md"
+  section: "13.2.2"
+  rule: "3.3(a)(2)"
+  kind: condition
+  front: >-
+    Which jurisdiction's adverse authority does the disclosure duty reach in a state-law matter?
+  back: >-
+    "Controlling jurisdiction" is the jurisdiction whose law governs the dispute; the test is
+    whether the authority comes from that jurisdiction, not the level of the court that issued
+    it. Adverse out-of-state cases in a state-law matter need not be disclosed.
+    (Chapter 13, section 13.2.2)
+- id: "ch13-k15"
+  chapter: "15-ch13.md"
+  section: "13.2.2"
+  rule: "3.3(a)(2)"
+  kind: trap
+  front: >-
+    What does a lawyer's ability to distinguish an adverse controlling case do to the disclosure duty?
+  back: >-
+    The disclosure duty applies even when the lawyer can reasonably distinguish the adverse
+    case; disclose first, then distinguish. Artful distinction of adverse authority is
+    permissible; concealment is not. (Chapter 13, section 13.2.2)
+- id: "ch13-k16"
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  rule: "3.3(a)(3)"
+  kind: rule
+  front: >-
+    Which evidence does Rule 3.3(a)(3) bar a lawyer from offering?
+  back: >-
+    A lawyer shall not offer evidence the lawyer knows to be false, though a lawyer does not
+    violate the rule by offering evidence for the purpose of establishing its falsity
+    (Comment [5]). (Chapter 13, section 13.2.3)
+- id: "ch13-k17"
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  rule: "3.3(a)(3)"
+  kind: exception
+  front: >-
+    What may a lawyer do about evidence reasonably believed, but not known, to be false?
+  back: >-
+    Reasonable belief that evidence might be false does not preclude offering it. A lawyer may,
+    but is not required to, refuse to offer such evidence, other than the testimony of a
+    defendant in a criminal matter, who must be allowed to testify.
+    (Chapter 13, section 13.2.3)
+- id: "ch13-k18"
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  rule: "3.3(a)(3)"
+  kind: number
+  front: >-
+    What are the three remedial steps once a lawyer comes to know that material evidence offered
+    was false, and what does the client's refusal to cooperate do?
+  back: >-
+    Step 1: counsel the client confidentially; urge cooperation in withdrawing or correcting the
+    false evidence. Step 2: consider withdrawal, which Rule 3.3 does not itself require; the false
+    evidence often remains in the record. Step 3: if the client refuses, and withdrawal is not
+    permitted or would not undo the false evidence, disclose to the tribunal even if that requires
+    revealing Rule 1.6-protected information. Client refusal to cooperate does not end the
+    obligation; it moves the analysis to Step 2. (Chapter 13, section 13.2.3)
+- id: "ch13-k19"
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  rule: "3.3(c)"
+  kind: number
+  front: >-
+    When does the Rule 3.3(a)(3) remedial obligation finally run out?
+  back: >-
+    The obligation continues until the proceedings are fully concluded, not merely until trial
+    closes: final judgment affirmed on appeal, the appeal period expired, or in a criminal case,
+    an acquittal (Double Jeopardy closes the proceeding). (Chapter 13, section 13.2.3)
+- id: "ch13-k20"
+  chapter: "15-ch13.md"
+  section: "13.2.4"
+  rule: "3.3"
+  kind: trap
+  front: >-
+    What do the ABA Model Rules require when a criminal defendant insists on testifying falsely?
+  back: >-
+    Run the same three-step protocol: dissuade, consider withdrawal, then disclose to the tribunal
+    if those fail. The narrative approach is not the Model Rule answer (where a court requires it,
+    the court controls), and disclosure is not ineffective assistance; there is no constitutional
+    right to commit perjury (Nix v. Whiteside). (Chapter 13, section 13.2.4)
+- id: "ch13-k21"
+  chapter: "15-ch13.md"
+  section: "13.2.5"
+  rule: "3.3(b)"
+  kind: rule
+  front: >-
+    Whose criminal or fraudulent conduct related to a proceeding triggers a lawyer's duty under Rule 3.3(b)?
+  back: >-
+    A lawyer who represents a client in an adjudicative proceeding and who knows that a person
+    intends to engage, is engaging, or has engaged in criminal or fraudulent conduct related to
+    the proceeding shall take reasonable remedial measures, including, if necessary, disclosure
+    to the tribunal. "A person" is not limited to the client. (Chapter 13, section 13.2.5)
+- id: "ch13-k22"
+  chapter: "15-ch13.md"
+  section: "13.2.5"
+  rule: "3.3(d)"
+  kind: rule
+  front: >-
+    What must a lawyer tell the tribunal in a proper ex parte proceeding?
+  back: >-
+    In an ex parte proceeding, a lawyer shall inform the tribunal of all material facts known to
+    the lawyer that will enable an informed decision, whether or not those facts are adverse.
+    The duty is affirmative: volunteer adverse material facts, not merely refrain from lying.
+    (Chapter 13, section 13.2.5)

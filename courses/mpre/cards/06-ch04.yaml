@@ -1,0 +1,284 @@
+cards:
+  - id: "ch04-k01"
+    chapter: "06-ch04.md"
+    section: "4.1.3"
+    rule: "1.14(b)"
+    kind: condition
+    front: >-
+      What three things must a lawyer reasonably believe before Rule 1.14(b) lets the lawyer take
+      protective action?
+    back: >-
+      The client has decision-making limitations (the older text: diminished capacity); is at risk of
+      substantial physical, financial or other harm unless action is taken; and cannot adequately act
+      in the client's own interest.
+      (Chapter 4, section 4.1.3)
+
+  - id: "ch04-k02"
+    chapter: "06-ch04.md"
+    section: "4.1.3"
+    rule: "1.14(b)"
+    kind: trap
+    front: >-
+      Once all three Rule 1.14(b) conditions are present, what must the lawyer do?
+    back: >-
+      Nothing. Protective action is permissive, not mandatory, even when all three conditions are
+      present; what the lawyer may take is reasonably necessary protective action.
+      (Chapter 4, section 4.1.3)
+
+  - id: "ch04-k03"
+    chapter: "06-ch04.md"
+    section: "4.2.1"
+    rule: "1.2(a)"
+    kind: rule
+    front: >-
+      Who decides whether to accept a settlement offer in a civil matter?
+    back: >-
+      The client. Whether to accept a settlement offer is the client's decision under Rule 1.2(a).
+      (Chapter 4, section 4.2.1)
+
+  - id: "ch04-k04"
+    chapter: "06-ch04.md"
+    section: "4.2.1"
+    rule: "1.2(a)"
+    kind: rule
+    front: >-
+      Which decisions in a criminal case does Rule 1.2(a) commit to the client?
+    back: >-
+      What plea to enter; whether to waive a jury trial; whether to testify — each of the three after
+      consultation with the lawyer. (Chapter 4, section 4.2.1)
+
+  - id: "ch04-k05"
+    chapter: "06-ch04.md"
+    section: "4.2.1"
+    rule: "1.2(a)"
+    kind: rule
+    front: >-
+      Which decisions in a matter belong to the lawyer as technical, legal, or tactical?
+    back: >-
+      Which arguments to make, which witnesses to call, how to conduct cross-examination, and whether a
+      civil client testifies. The client owns the destination; the lawyer owns the route.
+      (Chapter 4, section 4.2.1)
+
+  - id: "ch04-k06"
+    chapter: "06-ch04.md"
+    section: "4.2.1"
+    rule: "1.2(c)"
+    kind: condition
+    front: >-
+      What two conditions make a limitation on the scope of representation permissible?
+    back: >-
+      Both of them: the limitation is reasonable under the circumstances, and the client gives informed
+      consent. (Chapter 4, section 4.2.1)
+
+  - id: "ch04-k07"
+    chapter: "06-ch04.md"
+    section: "4.2.1"
+    rule: "1.2(c)"
+    kind: trap
+    front: >-
+      What does a client's informed consent do for a scope limitation that is objectively unreasonable?
+    back: >-
+      Nothing. A limitation that is objectively unreasonable is impermissible even with consent.
+      (Chapter 4, section 4.2.1)
+
+  - id: "ch04-k08"
+    chapter: "06-ch04.md"
+    section: "4.2.1"
+    rule: "1.2(b)"
+    kind: rule
+    front: >-
+      What does representing a client say about the lawyer's approval of that client?
+    back: >-
+      Nothing. A lawyer's representation does not constitute approval of the client's views or
+      activities. (Chapter 4, section 4.2.1)
+
+  - id: "ch04-k09"
+    chapter: "06-ch04.md"
+    section: "4.2.2"
+    rule: "1.2 cmt."
+    kind: rule
+    front: >-
+      Which decisions fall outside the apparent authority that retaining a lawyer creates?
+    back: >-
+      The four that Rule 1.2(a) gives the client by name: whether to accept a settlement, what
+      plea to enter,
+      whether to waive a jury trial, and whether to testify in a criminal case. Hiring a lawyer
+      signals authority for most other acts, not for these. (Chapter 4, section 4.2.2)
+
+  - id: "ch04-k10"
+    chapter: "06-ch04.md"
+    section: "4.2.2"
+    rule: "1.2 cmt."
+    kind: consequence
+    front: >-
+      What follows when a lawyer acts with apparent authority but no actual authority?
+    back: >-
+      The client is still bound by what the lawyer did, and is left to recover from the lawyer in a
+      malpractice claim. Nothing unwinds automatically. (Chapter 4, section 4.2.2)
+
+  - id: "ch04-k11"
+    chapter: "06-ch04.md"
+    section: "4.2.2"
+    rule: "1.2 cmt."
+    kind: rule
+    front: >-
+      When does a lawyer's apparent authority end as against a third party who dealt with that lawyer?
+    back: >-
+      It lasts until that person knows, or should know, that the lawyer's authority stopped. Until
+      then the outsider may hold the client to what the lawyer did. (Chapter 4, section 4.2.2)
+
+  - id: "ch04-k12"
+    chapter: "06-ch04.md"
+    section: "4.2.3"
+    rule: "1.2(d)"
+    kind: condition
+    front: >-
+      What mental state does Rule 1.2(d) require before the prohibition bites?
+    back: >-
+      A lawyer shall not counsel a client to engage in, or assist a client in, conduct the lawyer knows
+      is criminal or fraudulent. Recklessness and negligence don't trigger it.
+      (Chapter 4, section 4.2.3)
+
+  - id: "ch04-k13"
+    chapter: "06-ch04.md"
+    section: "4.2.3"
+    rule: "1.2(d)"
+    kind: exception
+    front: >-
+      What may a lawyer still discuss about a proposed course of criminal or fraudulent conduct?
+    back: >-
+      The legal consequences of any proposed course of conduct, including noting a statute is rarely
+      enforced, but not advising violation. Explaining consequences of illegal conduct, including
+      detection risk, isn't the same as assisting the conduct. (Chapter 4, section 4.2.3)
+
+  - id: "ch04-k14"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4(a)(1)"
+    kind: rule
+    front: >-
+      What must a lawyer promptly inform the client of under Rule 1.4(a)(1)?
+    back: >-
+      Any decision or circumstance requiring the client's informed consent.
+      (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k15"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4 cmt. [2]"
+    kind: rule
+    front: >-
+      How many settlement offers and proffered plea bargains must reach the client?
+    back: >-
+      Every one, unless the client already ruled on that kind of offer or gave the lawyer
+      authority to decide. The lawyer must promptly notify the client of every settlement
+      offer and every proffered plea
+      bargain. (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k16"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4 cmt. [2]"
+    kind: exception
+    front: >-
+      What relieves a lawyer of the duty to notify the client of a settlement proposal?
+    back: >-
+      The client previously indicated the proposal would be acceptable or unacceptable, or has
+      authorized the lawyer to accept or reject. (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k17"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4"
+    kind: trap
+    front: >-
+      What does a lawyer's certainty that the client would reject a settlement offer do to the duty
+      to convey it?
+    back: >-
+      Nothing. The lawyer's certainty that the client would reject an offer doesn't excuse
+      failing to communicate it. (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k18"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4(a)(2), 1.4(a)(3)"
+    kind: rule
+    front: >-
+      What does Rule 1.4 require of a lawyer about the means of a representation and its status?
+    back: >-
+      Reasonably consult with the client about the means by which the client's objectives are to be
+      accomplished, and keep the client reasonably informed about the status of the matter —
+      significant developments included. (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k20"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4(a)(4)"
+    kind: rule
+    front: >-
+      What does Rule 1.4(a)(4) require of a lawyer?
+    back: >-
+      Promptly comply with reasonable requests for information.
+      (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k21"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4(b)"
+    kind: rule
+    front: >-
+      How far must a lawyer explain a matter to the client?
+    back: >-
+      To the extent reasonably necessary to permit the client to make informed decisions.
+      (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k22"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4(a)(5)"
+    kind: rule
+    front: >-
+      What must a lawyer do when the client expects assistance the rules do not permit?
+    back: >-
+      Consult with the client about any relevant limitation on the lawyer's conduct when the lawyer
+      knows the client expects assistance the Rules of Professional Conduct or other law does not
+      permit. (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k23"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4"
+    kind: distinction
+    front: >-
+      On what terms may a lawyer hold information back from a client?
+    back: >-
+      A lawyer may delay, not permanently withhold, information when immediate communication would
+      likely cause the client to react imprudently, as when a psychiatrist advises delay. A
+      lawyer may not withhold information to serve the lawyer's own interest or convenience,
+      or another person's (Comment [7]). A court
+      order forbidding disclosure must be followed. (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k24"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4"
+    kind: distinction
+    front: >-
+      Which clients must a lawyer promptly inform of a material error in their representation?
+    back: >-
+      A lawyer must promptly inform a current client of a material error in that client's
+      representation. Rule 1.4 does not require informing a former client of an error discovered only
+      after the relationship has ended (ABA Formal Opinion 481 (2018)). (Chapter 4, section 4.2.4)
+
+  - id: "ch04-k25"
+    chapter: "06-ch04.md"
+    section: "4.2.4"
+    rule: "1.4"
+    kind: trap
+    front: >-
+      Must a client's informed consent be in writing?
+    back: >-
+      Not as a general rule. Oral consent generally suffices; writing is required where a specific
+      rule says so — conflict waivers, contingent fee agreements, business transactions between
+      lawyer and client, fee-splitting arrangements, and the aggregate settlement under Rule 1.8(g).
+      (Chapter 4, section 4.2.4)

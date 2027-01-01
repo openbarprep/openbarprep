@@ -1,0 +1,529 @@
+questions:
+- id: sim1-51
+  tier: sim
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(4)"
+  rules:
+  - "1.7(b)(4)"
+  - "1.7(b)"
+  - "1.7(a)(1)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A logistics company retained a firm for all of its future commercial litigation. Before any
+    dispute existed, in house counsel for the company signed a written advance waiver permitting the
+    firm to represent parties adverse to the company in later, unrelated matters, after the firm's
+    conflicts partner walked in house counsel through concrete examples of the adverse work the
+    waiver would cover. Two years later a regional trucking cooperative asked the firm to negotiate
+    a fuel surcharge contract for it directly opposite the company, a deal unrelated to any matter
+    the firm had handled for the company and not before any court or arbitrator. The firm took the
+    cooperative's work without contacting the company again. The cooperative, told of the firm's
+    work for the company, consented in writing. Is it proper for the firm to represent the
+    cooperative?
+  options:
+    A: "Yes, because an advance waiver signed by any client covers whatever the waiver's own words say."
+    B: "Yes, if the company understood the material risks the waiver carried when it signed."
+    C: "No, because a company cannot waive a conflict that has not yet arisen."
+    D: "No, unless the company consents again once the fuel surcharge negotiation begins."
+  answer: B
+  why_right: >-
+    An advance waiver is tested the same way as any other consent: what matters is how well the
+    client understood the material risks at the time of signing. A general, open ended consent
+    from an unsophisticated client is ordinarily ineffective, but consent from an experienced user
+    of legal services who was walked through concrete examples of the adverse work being
+    authorized is the strong case the rule contemplates. In house counsel here received exactly
+    that kind of explanation before signing, so the waiver reaches the unrelated fuel surcharge
+    negotiation and the firm needed no further consent. (Chapter 8, section 8.1.1)
+  why_wrong:
+    A: >-
+      A waiver is not honored merely because its text is broad. A general, open ended consent is
+      ordinarily ineffective precisely because a client cannot be expected to have understood what
+      was being given up; what saves this waiver is the concrete explanation the company received,
+      not the breadth of the language alone.
+    C: >-
+      Waiving a conflict before it exists is exactly what an advance waiver does, and nothing bars
+      that practice. A client can consent in advance to a conflict that has not yet arisen, so long
+      as the consent meets the same informed consent standard the rule always requires.
+    D: >-
+      Requiring the company to consent all over again ignores that a properly informed advance
+      waiver already covers future, unrelated adverse matters of this kind. Nothing in the
+      framework conditions the waiver's effect on a second round of consent once the very risk
+      explained in advance comes to pass.
+- id: sim1-52
+  tier: sim
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(4)"
+  - "1.6(a)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Two co-owners of a food truck business hired one attorney to negotiate the sale of the business
+    to a regional chain. At the outset attorney told both co-owners that if a dispute ever arose
+    between them, the attorney could not shield their joint communications from one another, and
+    both agreed in writing to proceed together. Midway through the negotiation, one co-owner
+    privately told attorney about a side arrangement to become a regional manager for the chain
+    after the sale closes, an arrangement that would affect the price the other co-owner should be
+    willing to accept, and asked attorney to keep it from the other co-owner. Which of the
+    following best describes what attorney must do?
+  options:
+    A: >-
+      Withdraw from representing both co-owners, because one wants a fact material to the sale
+      kept secret.
+    B: >-
+      Continue representing both, since the co-owners already waived the privilege issue in
+      writing at the outset.
+    C: "Disclose the side arrangement to the other co-owner without telling the first co-owner first."
+    D: >-
+      Continue representing only the co-owner with the side arrangement, since it concerns that
+      co-owner alone.
+  answer: A
+  why_right: >-
+    In a joint representation the lawyer owes an equal duty of loyalty to each co-client, and where
+    one client decides that a matter material to the representation should be kept from the other,
+    continued common representation is almost certainly inadequate and the lawyer will have to
+    withdraw. The side arrangement bears directly on the price the other co-owner should accept, so
+    it is material to the very negotiation attorney was hired to run, and attorney cannot honor one
+    co-owner's request for secrecy while owing the other full candor. Withdrawal is required.
+    (Chapter 8, section 8.1.3)
+  why_wrong:
+    B: >-
+      The privilege warning given at the outset addressed what happens if the co-owners later sue
+      each other, not whether one of them may withhold something material from the other during
+      the very negotiation attorney is running. That earlier warning does nothing to cure the
+      present problem.
+    C: >-
+      Handing the other co-owner information attorney received in confidence, without more,
+      breaches the duty attorney owes to the co-owner who shared it and ignores the narrow
+      exception under which a co-client's trade secrets may sometimes be kept back only with both
+      clients' informed consent, which nobody gave here.
+    D: >-
+      Continuing for only one co-owner abandons the other mid-negotiation without the notice, time
+      to find new counsel, or other protective steps a termination requires, and it does nothing to
+      solve the underlying secrecy problem that made joint representation unworkable in the first
+      place.
+- id: sim1-53
+  tier: sim
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(d)"
+  rules:
+  - "1.12(d)"
+  - "1.12(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A brother and sister who inherited a string of horses sent their quarrel over breeding fees to a
+    three-member arbitration panel. Under their agreement the brother chose one arbitrator to press
+    his side, the sister chose an attorney to press hers, and a retired judge sat as chair. The
+    panel divided the fees. A year later the brother sues over the same fees, and the sister asks
+    the attorney who sat for her to defend her. Is it proper for the attorney to accept?
+  options:
+    A: >-
+      No, because a lawyer who has served on any arbitration panel may never later represent a
+      party to that arbitration.
+    B: "No, unless the brother and the chair both consent in writing."
+    C: "Yes, if the brother does not object within a reasonable time."
+    D: >-
+      Yes, because an arbitrator selected as one side's partisan on a multimember panel may later
+      represent that side.
+  answer: D
+  why_right: >-
+    The general bar on a former neutral later representing anyone connected to the matter is built
+    for a neutral who stood outside both sides. A partisan arbitrator on a multimember panel, chosen
+    by one party to press that party's side, was never neutral in that sense, and the exception says
+    as much: an arbitrator selected as a partisan of one party is not barred from later representing
+    that party. Rule 1.12(d). The sister may be represented by her own former partisan arbitrator in
+    the new suit. (Chapter 9, section 9.2.2)
+  why_wrong:
+    A: >-
+      The bar reaches a lawyer who served as a true neutral, such as the chair, a mediator, or a
+      sole arbitrator, and it is not so broad as to reach every lawyer who ever sat on any panel; a
+      party appointed arbitrator on a multimember panel falls outside it by the rule's own terms.
+    B: >-
+      All parties' consent is the route past the bar for a former neutral, and it is unnecessary
+      here because the partisan arbitrator exception means the bar never applied to the sister's own
+      appointee in the first place.
+    C: >-
+      The brother's silence has no bearing on whether the bar applies. The exception for a partisan
+      arbitrator turns on the role the attorney played on the panel, not on whether anyone objects
+      afterward.
+- id: sim1-54
+  tier: sim
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  primary_rule: "1.8(a)(3)"
+  rules:
+  - "1.8(a)(3)"
+  - "1.8(a)(1)"
+  - "1.8(a)(2)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents a client in a trademark dispute. During the case the client mentions she
+    wants to sell surplus kiln equipment from her ceramics studio, and attorney offers to buy it at
+    a price attorney sets. The client already has her own separate business lawyer, who reviews the
+    deal and confirms the price is fair. Attorney sends the client a plain letter listing the price
+    and delivery terms. On her own lawyer's advice, the client signs a one page purchase agreement
+    listing the equipment, the price, and the delivery date, and nothing else. Is it proper for
+    attorney to complete the purchase?
+  options:
+    A: "Yes, because the client's own lawyer reviewed the price and found it fair."
+    B: "Yes, if the purchase agreement was fair to the client and her independent lawyer approved it."
+    C: >-
+      No, unless the signed writing also records the client's consent to attorney's role as
+      buyer.
+    D: "No, because a lawyer may never purchase property from a current client."
+  answer: C
+  why_right: >-
+    Where a client is already independently represented in the transaction, the lawyer no longer
+    has to separately advise the client in writing to seek outside counsel or give a reasonable
+    opportunity to find one, and the independent lawyer's own review can supply the required
+    disclosure. What remains is the client's informed consent, in a writing signed by the client,
+    to the essential terms of the deal and to the lawyer's own role in it. A one page agreement
+    that lists only the equipment, price, and delivery date records the deal's terms but says
+    nothing about the client's consent to attorney standing on the other side of the sale as buyer,
+    so the purchase cannot go forward unless that consent appears in the writing. (Chapter 10,
+    section 10.1.1)
+  why_wrong:
+    A: >-
+      A fair price confirmed by independent counsel answers only the fairness and disclosure piece
+      of the analysis. It says nothing about whether the client separately consented, in a signed
+      writing, to attorney's role as the buyer, which is a distinct requirement the independent
+      review does not automatically satisfy.
+    B: >-
+      Fairness and independent approval are necessary but not sufficient. The signed writing must
+      still reflect the client's informed consent to the essential terms and to the lawyer's role
+      in the transaction, and a document that records only price and delivery terms does not do
+      that.
+    D: >-
+      Business transactions between a lawyer and a current client are not categorically forbidden.
+      They are permitted once every required condition is met, and the independent representation
+      exception here removes two of those conditions rather than the whole rule.
+- id: sim1-55
+  tier: sim
+  chapter: "06-ch04.md"
+  section: "4.2.2"
+  primary_rule: "apparent authority"
+  rules:
+  - "apparent authority"
+  - "1.2(a)"
+  call_family: which
+  difficulty: 3
+  stem: >-
+    Attorney was retained to defend a shopkeeper in a slip and fall suit. The shopkeeper never
+    discussed settlement authority with attorney one way or the other, and never spoke or wrote to
+    opposing counsel about the case at any point. At a settlement conference,
+    without contacting the shopkeeper, attorney told opposing counsel "my client accepts the forty
+    thousand dollar offer." Opposing counsel had no reason to doubt attorney's authority and
+    promptly drafted a release. The shopkeeper never authorized the settlement and refuses to sign
+    the release. Which of the following best describes the shopkeeper's position?
+  options:
+    A: "The shopkeeper is bound, because retaining attorney gave attorney apparent authority to settle the case."
+    B: "The shopkeeper is bound, unless opposing counsel knew attorney lacked authority to settle."
+    C: >-
+      The shopkeeper is not bound, unless his own conduct signalled settlement authority to
+      opposing counsel.
+    D: "The shopkeeper is not bound, unless attorney's malpractice carrier declines to cover the settlement."
+  answer: C
+  why_right: >-
+    Retaining a lawyer creates apparent authority for most of what the lawyer does, but the
+    decisions always reserved to the client, including whether to accept a settlement, do not arise
+    from the retainer itself. Apparent authority to settle can still arise from some other signal
+    the client separately gives the outsider. The shopkeeper never spoke or wrote to opposing
+    counsel at all, so nothing the shopkeeper did could have been understood as authorizing attorney
+    to settle. No such separate signal exists here, and the shopkeeper is not bound. (Chapter 4,
+    section 4.2.2)
+  why_wrong:
+    A: >-
+      Apparent authority from a retainer alone stops at the decisions the client controls, and
+      settlement acceptance is one of them, so the retainer cannot be the source of authority to
+      settle no matter how convincing attorney sounded to opposing counsel.
+    B: >-
+      This reverses the framework. Notice of a lack of authority matters once apparent authority
+      actually exists and the question is whether it has ended; no apparent authority to settle
+      arose here in the first place, so opposing counsel's own knowledge or lack of it does not
+      create one.
+    D: >-
+      Insurance coverage for attorney's own malpractice exposure has no bearing on whether the
+      shopkeeper is bound to a settlement the shopkeeper never authorized. Those are two separate
+      questions entirely.
+- id: sim1-56
+  tier: sim
+  chapter: "07-ch05.md"
+  section: "5.2.3"
+  primary_rule: "5.6(b)"
+  rules:
+  - "5.6(b)"
+  - "5.6(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    A firm represents a bakery equipment manufacturer being sued by a former distributor. The
+    manufacturer offers to pay the distributor's full claimed damages on one condition: the
+    distributor's own attorney must agree, as part of the settlement, never again to represent
+    anyone with a claim against the manufacturer. The distributor's attorney thinks the settlement
+    is an excellent result for the client and is willing to sign the condition. Is it proper for
+    the distributor's attorney to accept the settlement on this condition?
+  options:
+    A: >-
+      Yes, because the distributor's attorney is free to give up future business in exchange for a
+      client's own benefit.
+    B: >-
+      No, because a restriction on a lawyer's right to practice may not be part of a settlement.
+    C: "Yes, if the distributor consents in writing to her own attorney accepting the restriction."
+    D: >-
+      No, unless the manufacturer's attorney alone proposed the restriction, since only the
+      proposing lawyer answers for it.
+  answer: B
+  why_right: >-
+    A lawyer may not participate in an agreement in which a restriction on a lawyer's right to
+    practice is made part of the settlement of a client's controversy, and this prohibition has no
+    consent exception. Both the lawyer who proposes such a restriction and the lawyer who accepts
+    it are subject to discipline, whatever benefit the settlement brings the client. The
+    distributor's attorney may not sign. (Chapter 5, section 5.2.3)
+  why_wrong:
+    A: >-
+      A good result for the client does not open a route around the rule. The restriction is
+      barred because of what it does to the pool of counsel available to future clients, not
+      because of any harm to the distributor, so the client's benefit cannot cure it.
+    C: >-
+      The rule contains no consent exception. A client's agreement to her own lawyer accepting the
+      restriction does not make the arrangement permissible, because the harm the rule addresses
+      runs to future clients who are not party to any consent given here.
+    D: >-
+      The rule reaches both lawyers who go through with the restriction, not only the one who first
+      proposed it. An attorney who accepts a settlement conditioned this way is subject to
+      discipline alongside the lawyer who inserted the term.
+- id: sim1-57
+  tier: sim
+  chapter: "05-ch03.md"
+  section: "3.3.2"
+  primary_rule: "1.17(2)"
+  rules:
+  - "1.17(2)"
+  - "1.17(1)"
+  - "1.17(3)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    An attorney retiring from an estate planning practice agrees to sell the entire estate planning
+    practice area to a buyer, and tells the buyer in good faith that she is ceasing private
+    practice in that area. She sends every affected client the required written notice of the sale,
+    of the right to other counsel or to the file, and that ninety days of silence will count as
+    consent. Before the transfer is complete, she quietly decides to keep handling the estate plans
+    of two longtime clients herself, without telling the buyer, while otherwise going through with
+    the sale. Is the sale proper?
+  options:
+    A: >-
+      No, unless the two retained clients' matters fall outside the estate planning practice area
+      sold to the buyer.
+    B: "Yes, unless the two retained clients specifically wanted to remain with the original attorney."
+    C: "No, because a sole practitioner may never sell an estate planning practice to another lawyer."
+    D: "Yes, because every affected client received the written notice the sale requires and could choose other counsel."
+  answer: A
+  why_right: >-
+    A sale of a practice area requires that the entire practice area be offered to the buyer in
+    good faith, with no cherry picking of matters that belong to it. If the two matters the
+    attorney kept for herself did not actually belong to the estate planning area she agreed to
+    sell, retaining them would not defeat the sale at all, because they were never part of what she
+    offered. Here the two retained clients are estate planning clients, squarely inside the area
+    sold, so that condition is not met and the sale fails. (Chapter 3, section 3.3.2)
+  why_wrong:
+    B: >-
+      What the two retained clients wanted does not answer the question. The condition that fails
+      here is the seller's own conduct in holding back matters that belong to the area sold,
+      regardless of those clients' preferences.
+    C: >-
+      Selling an estate planning practice area is exactly what the rule permits when its conditions
+      are met. Nothing bars a sole practitioner from doing so; the problem is the attorney's own
+      decision to keep part of what she agreed to sell.
+    D: >-
+      Proper notice satisfies the separate condition requiring that clients learn of the sale and
+      their options. It does not answer whether the attorney actually offered the whole practice
+      area to the buyer, which is the condition her own retained clients defeat.
+- id: sim1-58
+  tier: sim
+  chapter: "08-ch06.md"
+  section: "6.2.1"
+  primary_rule: "privilege scope"
+  rules:
+  - "privilege scope"
+  - "1.6(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Attorney represents a client under investigation for tax irregularities. Before the
+    investigation began, the client had kept a personal ledger recording cash side payments to
+    contractors, a ledger that existed long before anyone suspected wrongdoing. The client hands
+    attorney the ledger and, in the same meeting, writes attorney a short note explaining what
+    several of the ledger's entries mean. The government later subpoenas attorney for both the
+    ledger and the note. Which of the following best states attorney's obligation?
+  options:
+    A: >-
+      Neither item must be produced, because anything a client gives a lawyer in confidence is
+      privileged.
+    B: >-
+      Both items must be produced, because privilege never protects material a client hands over
+      to counsel.
+    C: >-
+      Both items must be produced, unless the government's request seeks information beyond the
+      scope of the investigation.
+    D: "The ledger must be produced, but the note explaining its entries may be withheld as privileged."
+  answer: D
+  why_right: >-
+    A preexisting document does not become privileged merely because the client transfers it to
+    the lawyer, so a ledger kept long before any investigation began stays exactly as discoverable
+    in attorney's hands as it was in the client's. The note is different: it was created during the
+    meeting to communicate with counsel about the ledger's meaning, which is a communication made
+    for the purpose of obtaining legal assistance and stays privileged. Attorney must produce the
+    ledger and may withhold the note. (Chapter 6, section 6.2.1)
+  why_wrong:
+    A: >-
+      Confidentiality of a physical item is not the test. A document created for some purpose other
+      than obtaining legal advice does not gain privilege by being handed to a lawyer, and the
+      ledger was created for record keeping, not to communicate with counsel.
+    B: >-
+      This overshoots in the other direction. The note was created during the meeting specifically
+      to communicate with attorney about the ledger and is a privileged communication, so it is not
+      true that nothing survives simply because it passed to counsel.
+    C: >-
+      The scope of the government's request has nothing to do with which of the two items is
+      privileged. What controls is whether each item was created to obtain legal assistance, and
+      that question does not depend on how broadly the subpoena reaches.
+- id: sim1-59
+  tier: sim
+  chapter: "13-ch11.md"
+  section: "11.1.2"
+  primary_rule: "1.1 cmt. [8]"
+  rules:
+  - "1.1 cmt. [8]"
+  - "1.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney agreed to handle the document review in a contract case and ran the client's email
+    archive through an electronic discovery platform she had never used before, accepting every
+    default setting without reading them. The platform's default excludes attachments from keyword
+    searches, a limit the setup screen states plainly and the platform's own training materials
+    repeat. Attorney certified her production complete, and roughly two hundred responsive
+    attachments were never produced. Is attorney subject to discipline?
+  options:
+    A: "Yes, because an incomplete document production is by itself a competence violation, whatever caused it."
+    B: "Yes, unless a reasonably careful lawyer using this platform would not have caught its limit."
+    C: "No, because a lawyer may rely on a commercial platform's default settings without checking them."
+    D: "No, unless the client suffers a concrete setback traceable to the missing attachments."
+  answer: B
+  why_right: >-
+    Maintaining competence includes keeping abreast of the benefits and risks of the technology
+    actually used in the representation, and the black letter's thoroughness and preparation
+    requirement reaches the tools the lawyer chose to use. A lawyer who runs a review on a platform
+    without learning a documented default that silently drops attachments has used a tool without
+    understanding its known risks. That is a competence gap unless the limit was one reasonable
+    care with this platform would not have surfaced. (Chapter 11, section 11.1.2)
+  why_wrong:
+    A: >-
+      A production can come up short for reasons that involve no competence failure at all, such as
+      a defect no careful user of the tool could have detected. The standard asks what the lawyer
+      understood about the technology actually used, not whether the output turned out incomplete.
+    C: >-
+      Defaults are a starting configuration, not a substitute for understanding the tool. A lawyer
+      who uses technology in practice cannot disclaim awareness of that technology's documented
+      limits, and this one was stated on the setup screen she accepted.
+    D: >-
+      Harm is not an element of a competence violation. The duty to understand the risks of the
+      technology used runs from the moment the tool is deployed, and a clean outcome would not have
+      answered the question any more than a bad one creates it.
+- id: sim1-60
+  tier: sim
+  chapter: "23-ch21.md"
+  section: "21.3.3"
+  primary_rule: "7.3(e)"
+  rules:
+  - "7.3(e)"
+  - "7.3(b)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    A trade association contracts with a law firm to offer its members a prepaid contract review
+    plan. Employees of the association, not any lawyer who would provide services under the plan,
+    call members during the annual renewal period to describe the plan's general benefits, without
+    knowing whether any particular member currently needs a contract reviewed. A member who later
+    wants to enroll calls the firm directly, and a firm lawyer takes that call. Is the arrangement
+    proper?
+  options:
+    A: "Yes, if the plan is not owned or directed by any lawyer who provides services through it."
+    B: "Yes, because a trade association may always solicit its own members on a lawyer's behalf."
+    C: "No, because live telephone calls to recruit members are never permitted under a group legal plan."
+    D: "No, unless every member contacted already has a matter the plan would cover."
+  answer: A
+  why_right: >-
+    A lawyer may take part in a prepaid or group legal service plan whose own personnel recruit
+    members by live contact, provided the organization operating the plan is not owned or directed
+    by the lawyer and the people it reaches are not, at the time of contact, known to need a covered
+    service. The association's employees, not any providing lawyer, made the calls, and they
+    described the plan generally rather than targeting members known to need a contract reviewed.
+    The firm's later response to a member initiated inquiry is not solicitation at all. The
+    arrangement is proper so long as the plan itself is independent of the providing lawyers.
+    (Chapter 21, section 21.3.3)
+  why_wrong:
+    B: >-
+      The permission is not unlimited. It depends on the plan being independent of any providing
+      lawyer and on the outreach being general rather than aimed at members already known to need
+      the covered service, conditions this option ignores entirely.
+    C: >-
+      Live calls to recruit members generally are exactly what the plan exception allows, so long
+      as the calls are not directed at people already known to need a specific covered service and
+      no providing lawyer makes the calls personally.
+    D: >-
+      The opposite is closer to true. The plan's outreach is permitted precisely because it does
+      not target members already known to need a covered service; requiring that every contact
+      already have such a need would turn general enrollment into the kind of individual
+      solicitation the rule is written to keep separate.
+- id: sim1-61
+  tier: sim
+  chapter: "15-ch13.md"
+  section: "13.2.5"
+  primary_rule: "3.3(b)"
+  rules:
+  - "3.3(b)"
+  - "3.3(c)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney represents a party in a contested civil trial. During a recess, a juror mentions to
+    attorney's paralegal, unprompted, that another spectator in the gallery offered the juror cash
+    to vote a certain way. The paralegal reports this to attorney immediately and hands over the
+    spectator's written offer, which the juror had kept. The spectator has no connection to
+    attorney's client and no one has asked attorney to do anything about it. What must attorney do?
+  options:
+    A: "Nothing, unless the spectator turns out to have some connection to attorney's own client."
+    B: >-
+      Report the matter to the juror's employer, since the juror is the one who was approached.
+    C: "Take reasonable remedial measures, including disclosure to the tribunal if necessary."
+    D: "Wait to see whether the juror actually changes the vote before taking any action."
+  answer: C
+  why_right: >-
+    A lawyer representing a client in an adjudicative proceeding who knows that any person, not
+    only the client, intends to engage in, is engaging in, or has engaged in criminal or fraudulent
+    conduct related to the proceeding must take reasonable remedial measures, including disclosure
+    to the tribunal if necessary. Jury bribery attempted by a spectator is exactly that kind of
+    conduct, and the duty attaches whether or not the spectator has any tie to attorney's own
+    client. Attorney must act. (Chapter 13, section 13.2.5)
+  why_wrong:
+    A: >-
+      The duty does not depend on any tie between the wrongdoer and the lawyer's own client. It
+      reaches any person, and a stranger's attempt to bribe a juror in that same proceeding
+      triggers the obligation to take remedial measures exactly as a client's would.
+    B: >-
+      The juror's employer has no role in protecting the integrity of the proceeding. The remedial
+      measures the duty calls for run toward the tribunal itself, which is positioned to address
+      the bribery attempt, not toward an employer with no connection to the case.
+    D: >-
+      Waiting to see whether the bribery attempt succeeds defeats the purpose of a remedial duty
+      meant to protect the proceeding before it is corrupted. The obligation arises on learning of
+      the attempt itself, not on confirming that it worked.

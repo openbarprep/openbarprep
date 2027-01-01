@@ -1,0 +1,452 @@
+/* The practice exams: the hub row, the timed runner, the results.
+
+   Everything here is the practice grammar with one thing taken away and one
+   thing added. Taken away: the marking. A sitting shows no verdict, so the
+   choice rows are the player's rows with only the picked state on them.
+   Added: state, where the reader is in a sixty-question paper, and what they
+   missed in it. That is the only thing on these screens that takes amber. */
+
+/* ── the hub row ───────────────────────────────────────────────────────── */
+
+/* Four cells, not five. A round's row ends in a `Run` word because the whole
+   row is one link; a sat paper has two places to go — the paper again, or the
+   results — so the row is not a link and the state cell IS the control. A
+   `Sit` word on the end beside a `resume` link was the same door twice. */
+.exam-row { grid-template-columns: 44px minmax(0, 1fr) 150px minmax(0, 268px); }
+/* `2 of 60 · results · sit again` on one line: three facts that wrap into
+   two lines read as two rows of a list that has only one. */
+.exam-state { white-space: nowrap; }
+/* The row is not itself a link (a sat paper has two places to go), so the
+   hover that a `.prac-row` link gets has to be asked for by hand. */
+.exam-row:hover { background: var(--g50); }
+.exam-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* `2 of 60` and `in progress`: what happened to a paper, which is a fact and
+   so is ink. It was amber, and three amber phrases down a four-row list is a
+   page pointing at everything and therefore at nothing. See the amber rule in
+   tokens.css. Weight is what separates the state from the row's other facts
+   now. */
+.exam-mark { color: var(--ink); font-weight: 600; }
+.exam-link {
+  color: var(--g700);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--g300);
+}
+.exam-link:hover { color: var(--ink); text-decoration-color: var(--sig); }
+/* The one instruction the schedules give about these four papers. Body type,
+   like the sentence that defines a miss on the practice hub. */
+.exam-standing { margin: -24px 0 32px; }
+/* A visitor's one line about the account and the PDF (F3-20), tucked under
+   the standing line it follows so the two read as the page's lead. */
+.exam-visitor { margin: -18px 0 32px; }
+.exam-visitor-go a { white-space: nowrap; }
+
+@media (max-width: 780px) {
+  /* The row folds the way a practice row does: title with its facts under it,
+     the number hanging beside the title's first line. */
+  .exam-row { display: flex; flex-wrap: wrap; align-items: start; gap: 6px 14px; }
+}
+
+/* ── before the clock, and after it ran out ────────────────────────────── */
+
+/* The two screens a paper's page shows instead of the runner (F3-10 in the
+   October audit): the start screen, which says what pressing the button
+   commits the reader to, and the screen for a sitting whose time ran out
+   while nobody was watching. Body type, like the hub's standing line: these
+   are sentences to be read before a choice, not labels. The first fact is
+   ink because it is the one the rest hang off (the paper's size, or what the
+   saved draft holds); the others are a step behind it. */
+.exam-gate-lead {
+  margin: 18px 0 0;
+  max-width: var(--read);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.exam-gate-facts {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  max-width: var(--read);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--g700);
+}
+.exam-gate-facts li + li { margin-top: 4px; }
+.exam-gate-facts li:first-child { color: var(--ink); font-weight: 600; }
+/* A button that did not do its job: one quiet line, like the runner's own
+   failure line. Nothing was lost in any of the three cases it covers, so it
+   is not dressed as an error. */
+.exam-gate-note {
+  margin: 18px 0 0;
+  max-width: var(--read);
+  font-size: 15px;
+  color: var(--g700);
+}
+/* The form is there for the post, not for the layout: its buttons are laid
+   out by `.run-outs` as if the form were not there, so a button in a form and
+   a link beside it line up, and on a phone both go full width. */
+.exam-gate-form { display: contents; }
+
+/* ── the runner ────────────────────────────────────────────────────────── */
+
+/* One width for the head, the strip and the card, the way the practice
+   runner gives its card 760: a strip that ran wider than the choice rows
+   under it left the screen with a ragged right edge and no reason for it.
+   This is the reading column itself, not a page wrapper — the exam runner has
+   no rail beside the card for `--page` to make room for — so it overrides
+   `.runwrap` rather than taking the page measure. */
+.exam-wrap { max-width: 760px; }
+.exam { display: block; }
+
+.exam-head {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--g200);
+}
+/* Which paper, where the reader is, what is left. One line, mono, ink — on a
+   screen whose whole job is a two-hour paper this is the line that
+   says how it is going. Tabular figures so the clock does not shuffle the
+   line sideways every second. */
+.exam-pos {
+  margin: 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .04em;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+/* The paper's name (P15 in the pre-beta audit: it is the page's h1 now).
+   Same declarations as `.exam-pos` beside it, minus `font-variant-numeric`
+   (a name carries no digits to space evenly) and plus `font-weight: normal`
+   to cancel a heading's own bold — the two are meant to read as one line.
+   Scoped to the runner: the hub's paper names carry `exam-name` too, and
+   took this mono line instead of their own `.prac-title` type. */
+.exam .exam-name {
+  margin: 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  font-weight: normal;
+  letter-spacing: .04em;
+  color: var(--ink);
+}
+.exam-leave { margin-left: auto; }
+
+/* The strip: sixty cells, the paper at a glance and the way around it.
+   Answered is ink on a tint of the page; the one in hand takes the amber
+   edge, which is a mark and so takes `--sig`. */
+.exam-strip {
+  display: grid;
+  grid-template-columns: repeat(25, minmax(0, 1fr));
+  gap: 3px;
+  margin: 14px 0 30px;
+}
+.exam-cell {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  /* 10px, the floor of the type scale: 9px was the one size on the site that
+     had no token behind it, and sixty numerals is the worst place to invent
+     one. The grid is 25 columns of a 760px card, so a two-digit numeral at
+     10px still has room. */
+  font-size: 10px;
+  line-height: 1;
+  /* 10px numerals on `--g100`: `--g500` came to 3.6:1 in the light theme,
+     under the bar for text this size. `--g600` is 5.2:1 and still reads as
+     the quiet state beside an ink-filled answered cell. */
+  color: var(--g600);
+  background: var(--g100);
+  border: 1px solid var(--g200);
+  border-bottom: 2px solid var(--g200);
+  padding: 6px 0 5px;
+  cursor: pointer;
+  transition: background .12s ease, color .12s ease;
+}
+.exam-cell:hover { background: var(--g150); color: var(--ink); }
+.exam-cell-done {
+  background: var(--ink);
+  border-color: var(--ink);
+  border-bottom-color: var(--ink);
+  color: var(--paper);
+}
+.exam-cell-done:hover { background: var(--g900); color: var(--paper); }
+.exam-cell-now { border-bottom-color: var(--sig); border-bottom-width: 2px; }
+.exam-cell-now:not(.exam-cell-done) { color: var(--ink); }
+
+/* The way past the strip, for a reader on the keyboard. Sixty cells is sixty
+   tab stops between the head and the question, which on a two-hour
+   paper is sixty presses the reader makes sixty times. Hidden until it is
+   focused, and then a plain mono word where the strip begins. */
+.exam-skip {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.exam-skip:focus-visible {
+  position: static;
+  width: auto; height: auto;
+  margin: 0;
+  overflow: visible;
+  clip-path: none;
+  display: inline-block;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 8px 14px;
+  margin-top: 12px;
+}
+/* The stem takes the focus when the skip link lands on it; it is a
+   destination, not a control, so it shows nothing for it. */
+.exam-stem:focus { outline: none; }
+
+/* The strip's wrapper is a `details` at every width, and a disclosure only on
+   a phone: the summary is what opens it, so hiding the summary is what keeps
+   it open. The runner holds it open itself above 640px — see `compact` there
+   — and this makes sure there is no way to close it. */
+.exam-jump { margin: 0; }
+.exam-jump > summary { display: none; }
+
+.exam-card { min-width: 0; }
+
+/* The controls. Moving is quiet, it is what a reader does fifty-nine times,
+   and Submit is the filled one, held at the end of the bar, because it is the
+   only thing on this screen that cannot be undone. */
+.exam-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 22px;
+}
+.exam-move {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  background: none;
+  color: var(--ink);
+  border: 1px solid var(--g300);
+  padding: 9px 16px;
+  cursor: pointer;
+  transition: border-color .12s ease, background .12s ease;
+}
+.exam-move:hover:not(:disabled) { border-color: var(--ink); background: var(--g50); }
+.exam-move:disabled { color: var(--g400); border-color: var(--g200); cursor: default; }
+.exam-hint { margin-left: 4px; }
+.exam-submit {
+  margin-left: auto;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  background: var(--ink);
+  color: var(--paper);
+  border: 1px solid var(--ink);
+  padding: 10px 22px;
+  cursor: pointer;
+  transition: background .12s ease, color .12s ease;
+}
+.exam-submit:hover:not(:disabled) { background: var(--paper); color: var(--ink); }
+.exam-submit:disabled { background: var(--g150); border-color: var(--g300); color: var(--g400); cursor: default; }
+
+@media (max-width: 640px) {
+  /* Rows of twenty-five are unreadable at 390px; rows of ten are a block
+     the thumb can hit. */
+  .exam-strip { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; }
+  /* The size is the same as the desktop grid's; only the cell grows, because
+     ten columns of a phone screen give it the room. */
+  .exam-cell { padding: 8px 0 7px; }
+  .exam-hint { display: none; }
+  /* The map folds away and the question is the first thing on the screen.
+     Six rows of ten cells is over a third of a phone screen, and it sat between
+     the head and the stem — so a reader opening an exam on a phone met the
+     furniture before the paper. The head stays; the map is one tap away. */
+  .exam-jump > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 44px;
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--g700);
+    border-bottom: 1px solid var(--g200);
+    padding: 12px 2px;
+    cursor: pointer;
+    list-style: none;
+    font-variant-numeric: tabular-nums;
+  }
+  /* Safari draws its own triangle through a `::-webkit-details-marker`. */
+  .exam-jump > summary::-webkit-details-marker { display: none; }
+  .exam-jump > summary::after { content: "+"; font-size: 14px; color: var(--g500); }
+  .exam-jump[open] > summary::after { content: "−"; }
+  .exam-jump[open] > summary { color: var(--ink); }
+  /* Closed, the summary's own rule is all there is between the head and the
+     stem, and the stem's first line sat on it. */
+  .exam-jump { margin-bottom: 22px; }
+  .exam-jump[open] { margin-bottom: 0; }
+  .exam-jump .exam-strip { margin: 12px 0 22px; }
+  /* Nothing the thumb picks an answer with goes under 44px. The choice rows
+     clear it on their own padding today; this is the floor, written down. */
+  .exam .qp-row { min-height: 44px; align-items: center; }
+  .exam-bar { gap: 10px; }
+  .exam-submit { margin-left: 0; width: 100%; }
+  .exam-move { flex: 1 1 0; text-align: center; }
+  .exam-leave { margin-left: 0; }
+}
+
+/* ── the results ───────────────────────────────────────────────────────── */
+
+.exres { max-width: 760px; }
+.exres-h {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: 1.05;
+  margin: 10px 0 0;
+}
+/* The score's numeral, the one big number on the screen — and ink, not
+   amber. A score is what happened, not something to act on, and the amber on
+   this page is spoken for: it runs down the questions that were missed. See
+   the amber rule in tokens.css. */
+.exres-n { color: var(--ink); font-weight: 800; }
+.exres-time {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600);
+  margin: 14px 0 0;
+  font-variant-numeric: tabular-nums;
+}
+/* 12px is text, so the deep amber. */
+.exres-over { color: var(--sig-deep); font-weight: 600; }
+
+.exres-blk { margin-top: 44px; }
+.exres-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px 128px;
+  gap: 16px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--g150);
+  padding: 12px 0;
+}
+.exres-subj {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -.015em;
+}
+.exres-score { text-align: right; color: var(--g900); }
+/* The count/noun device, same ruling as `.chrow-m i` in map.css. The span
+   carries `prac-m` beside `exres-score`, so this is 12px mono and not body
+   size: under 14px the noun's floor is `--g600` (5.74:1). It was `--g400`
+   (2.52:1). `--g500` (3.95:1) is only allowed from 15px up. */
+.exres-score i { color: var(--g600); font-style: normal; }
+
+/* The grid at the top of the results: the runner's strip read back, every
+   cell an anchor into the block it names. Ink is a question got right, the
+   amber edge is one that was not, and a cell on the paper's own ground with
+   no ink in it was never answered. The grid never reorders — "Missed first"
+   moves the blocks under it and nothing here — so the numbers stay where a
+   reader who has just sat the paper left them. */
+.exres-jump { margin-top: 26px; }
+.exres-jump .exam-strip { margin: 12px 0 8px; }
+/* The cells are links here, not buttons. */
+.exres-jump .exam-cell { display: block; text-align: center; }
+/* Answered, and got wrong: the one amber on this page, the same mark the
+   block below carries. A bar, so `--sig`. */
+.exam-cell-miss {
+  border-bottom-color: var(--sig);
+  border-bottom-width: 2px;
+  color: var(--ink);
+}
+/* Never answered — and grey, not amber. A hole in the paper is not a thing to
+   go and read, and a half-finished sitting has forty of them; an amber wall
+   points at everything and so at nothing. The page's own ground rather than
+   the cells' tint, so the holes are still visible from across the room, and
+   `--g600` because 9px numerals need it. */
+.exam-cell-blank { background: var(--paper); color: var(--g600); }
+.exam-cell-blank:hover { background: var(--g50); }
+.exres-jump-l {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g500: 3.95:1 at 10px; --g600 is 5.74:1 */
+  margin: 0;
+}
+/* The other way through the page. A word, underlined the way every quiet
+   link on this site is. */
+.exres-order {
+  color: var(--ink);
+  border-bottom: 1px solid var(--g300);
+  padding-bottom: 1px;
+}
+.exres-order:hover { border-bottom-color: var(--sig); }
+
+/* One question, with its explanation already open. The ones that were
+   ANSWERED and got wrong carry the amber edge, so a reader can go down the
+   paper reading only those; a question never reached takes the grey band
+   below. A bar, so `--sig`. */
+.exres-q {
+  border-top: 1px solid var(--g200);
+  padding: 26px 0 8px;
+  /* A cell in the grid jumps here. The shell's header is sticky at 64px, and
+     without this the block's own first line arrives underneath it. */
+  scroll-margin-top: 80px;
+}
+.exres-q-missed {
+  border-left: 3px solid var(--sig);
+  padding-left: 18px;
+}
+/* Never reached, and grey for the reason the grid's blank cell is grey: a
+   hole in the paper is not a thing to go and read, and a half-finished
+   sitting has forty of them. The band still exists, because a reader
+   scanning the left edge wants to see where the paper stopped; it is just
+   not the colour that means "study this". */
+.exres-q-blank {
+  border-left: 3px solid var(--g300);
+  padding-left: 18px;
+}
+.exres-outs { margin-top: 40px; }
+
+/* The grid is the instrument for this page, and this page runs long: sixty
+   questions with their explanations open. Below 1180 it is the thing at
+   the top of the screen, which is how the runner's own strip works; from 1180
+   up there is room to keep it under the shell's sticky 64px header, so it
+   stays with the reader the whole way down. Paper behind it, because the
+   question blocks scroll underneath, and a hairline under it so the page does
+   not look like it ends there.
+
+   The anchors have to clear the grid as well as the header once it sticks:
+   64px of header, ~93px of grid, and a little air. */
+@media (min-width: 1180px) {
+  .exres-jump {
+    position: sticky;
+    top: 64px;
+    z-index: 2;
+    background: var(--paper);
+    border-bottom: 1px solid var(--g200);
+    padding: 10px 0;
+    margin-top: 16px;
+  }
+  .exres-jump .exam-strip { margin: 0 0 8px; }
+  .exres-q { scroll-margin-top: 176px; }
+}
+
+@media (max-width: 640px) {
+  .exres-h { font-size: 33px; }
+  .exres-row { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 14px; }
+  .exres-row .prac-m:first-of-type { grid-column: 1; }
+  .exres-score { grid-column: 2; grid-row: 1; }
+  .exres-q-missed, .exres-q-blank { padding-left: 12px; }
+}

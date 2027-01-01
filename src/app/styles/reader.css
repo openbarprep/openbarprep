@@ -1,0 +1,641 @@
+/* The reading column and the house callouts: prose, rule boxes, worked
+   examples, traps, tips, mnemonics, tables. */
+
+/* The reading column: one measure, one size, for every block inside it. */
+.reader {
+  max-width: var(--read);
+  font-size: 17px;
+  line-height: 1.6;
+  font-variant-ligatures: none;
+}
+.reader p { margin: 0 0 16px; }
+.reader > :last-child, .reader p:last-child { margin-bottom: 0; }
+.reader ul, .reader ol { margin: 0 0 16px; padding-left: 22px; }
+.reader ul { list-style: disc; }
+.reader ol { list-style: decimal; }
+.reader li { margin-bottom: 8px; }
+.reader li::marker { color: var(--g400); }
+.reader em { font-style: italic; }
+.reader strong { font-weight: 600; }
+.reader .rule, .reader .example, .reader .trap, .reader .tip,
+.reader .mnem, .reader .tbl { margin: 28px 0; }
+
+/* P1 (pre-beta audit): a wide table scrolls sideways inside its own box
+   instead of forcing the whole page wider or squeezing its columns until the
+   words in them slice in two. `ScrollTable` (src/components/ui/ScrollTable.tsx)
+   supplies the two divs below; `:where(table)` keeps this rule's specificity
+   at the wrapper's own so a table with its own min-width (the schedule
+   tables' `.plan-table`) can still set a different one. */
+.tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+/* Only on phones: on a wide screen the reading column fits a table's own
+   width. A fixed floor rather than `max-content` (F2-03, October audit):
+   max-content stopped the words wrapping, so a sentence in a cell became one
+   line hundreds of pixels long and 13.2.5's table ran about 16 screens wide.
+   560px keeps columns wide enough to read and lets the box scroll for the
+   rest; a cell whose longest word needs more still gets it. */
+@media (max-width: 640px) {
+  .tbl-scroll :where(table) { min-width: 560px; }
+}
+.tbl-hint {
+  margin: 0 0 6px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--g600);
+}
+/* Worded for the device, as the diagrams' hint is (below): "Swipe" where the
+   main pointer is a finger, "Scroll" where it is a mouse. The hint sits ABOVE
+   the table (fix round 1 of Stage 7 part 1): below a 6,000px table a phone
+   reader never reached it. */
+.tbl-hint-mouse { display: none; }
+@media (pointer: fine) {
+  .tbl-hint-touch { display: none; }
+  .tbl-hint-mouse { display: inline; }
+}
+/* A long table in the reading column scrolls down inside its own box, with
+   its column headings held at the top of the box (fix round 1 of Stage 7
+   part 1: 7.3.3's table was about 6,600px tall, and once the reader scrolled
+   past its first row nothing said which column was which). The box was
+   already a scroll box sideways, and a sticky cell sticks to the nearest
+   scroll box, so the headings can only stay put if the box scrolls down too.
+   A short table never reaches the limit and looks as before. The heading
+   row needs a solid background to hide the rows passing under it, and its
+   rule is drawn as an inset shadow because a collapsed table's border stays
+   behind with the table when the cell sticks.
+   Chapter reading screens only (fix round 2): `.sec-read` is set on the
+   section page's reading column and nowhere else. Product pages also use
+   `.reader`, and there the box cut off the reader's own 7-day plan on
+   /mpre/schedules, so they keep the plain sideways-scrolling table. The
+   shadow replaces the header's border rather than sitting on top of it, and
+   the first row drops its top hairline, which would otherwise show under
+   the shadow: one 1px rule, as on every other table. No extra padding: the
+   heading row sits where it always did. */
+.sec-read .tbl-scroll { max-height: 80vh; overflow-y: auto; }
+.sec-read .tbl-scroll thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--paper);
+  border-bottom: 0;
+  box-shadow: inset 0 -1px 0 var(--ink);
+}
+.sec-read .tbl-scroll tbody tr:first-child td { border-top: 0; }
+
+/* The table box hint (17 Oct 2026): a long table's box scrolls down, but on a
+   laptop nothing said so (macOS hides scroll bars; 8.3.1 showed two rows of
+   a table about 8,600px tall). The hint line above says so in words, and a
+   soft fade over the bottom of the box says so where the eye is, while rows
+   lie below. `ScrollTable` draws the fade only on a box that scrolls down,
+   as the box's sibling, placed by script clear of the box's scroll bars, and
+   switches it off at the end of the table. It must never take a click or a
+   tap, so it passes them through to the rows under it. While anything inside
+   the box shows a focus ring, the fade stands aside so it hides none. The
+   wrapper `.tbl` is the frame the fade is placed in. Clear to page colour,
+   in light and dark alike through `--paper`. */
+.tbl { position: relative; }
+.tbl-fade {
+  position: absolute;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent, var(--paper));
+  opacity: 0;
+  transition: opacity .15s ease-out;
+}
+.tbl-fade-on { opacity: 1; }
+.tbl:has(> .tbl-scroll :focus-visible) > .tbl-fade { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .tbl-fade { transition: none; }
+}
+
+/* Tappable rows (Stage 7 part 2). A table followed by a ROW EXAMPLES list
+   opens each row's example under the row; `RowExamples.tsx` draws it, and
+   only on a reading screen, so every other table on the site is untouched
+   by these rules (they all sit under `.rowx`).
+   The first cell is a real button once the script has run. It looks like
+   the cell it replaces (same words, same size) with a small mono "Example"
+   cue and a chevron under it, so the reader can see it opens. */
+.rowx-btn {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.rowx-btn:hover .rowx-key { text-decoration: underline; text-underline-offset: 3px; }
+/* The table's box clips anything outside it, so the site's focus ring (drawn
+   2px outside) lost its sides on the row button: on a phone, where the button
+   runs the full width of the box, and on a laptop, where the first column
+   touches the box's left edge. Drawn just inside the button instead, at every
+   width: same ring, same colour, all four sides (fix round 1; moved out of the
+   phone block after check round 2). */
+.rowx-btn:focus-visible { outline-offset: -2px; }
+.rowx-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--g600);
+}
+.rowx-key { display: block; }
+/* A small chevron drawn with two borders: points down when closed, up when
+   open. Drawn, not typed, so a screen reader has nothing to read out. */
+.rowx-chev {
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  margin-right: 2px; /* the turned square is wider than its box */
+  transform: translateY(-2px) rotate(45deg);
+}
+.rowx-btn[aria-expanded="true"] .rowx-chev { transform: translateY(1px) rotate(-135deg); }
+.rowx-btn[aria-expanded="true"] .rowx-cue { color: var(--ink); }
+/* The open row and its panel read as one unit on a faint ground, with a
+   grey bar down the panel's edge. Grey, not amber: the amber rule in
+   tokens.css keeps amber to the few places its allow-list names. A shadow,
+   not a border: a border on one cell of a collapsed table can widen its
+   column and shift every row. */
+.rowx-open > td { background: var(--g50); }
+.reader .rowx-panel > td {
+  border-top: 0;
+  background: var(--g50);
+  box-shadow: inset 2px 0 0 var(--g300);
+  padding: 2px 16px 14px 14px;
+}
+.rowx-ex p { margin: 0 0 8px; }
+.rowx .rowx-go { margin: 0; font-size: 14px; }
+.reader .rowx tr[hidden], .reader .rowx td[hidden] { display: none; }
+/* The phone card's own copy of the example (`RowExampleRow`): never drawn
+   on a wider screen, where the panel row shows it. */
+.reader .rowx td.rowx-card { display: none; }
+
+/* On a phone each row is a card: the first cell is the card's title (and
+   its button), and every other cell is a line under it, led by its column's
+   heading from `data-label`. Nothing is wider than the screen, so there is
+   no sideways swipe, and the card list scrolls with the page rather than
+   inside an 80%-tall box (one scroll, not two). The heading row stays in
+   the markup for screen readers but is not drawn. */
+@media (max-width: 640px) {
+  .sec-read .rowx .tbl-scroll { max-height: none; }
+  .rowx .tbl-scroll table { min-width: 0; }
+  .rowx table, .rowx tbody, .rowx tr, .rowx td { display: block; width: auto; }
+  .rowx thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .rowx tbody tr { padding: 12px 0; border-top: 1px solid var(--g200); }
+  .rowx tbody tr:first-child { border-top: 0; }
+  .rowx tbody tr.rowx-panel { border-top: 0; padding: 0; }
+  .reader .rowx td { border-top: 0; padding: 4px 0; overflow-wrap: anywhere; }
+  .rowx td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--g600);
+  }
+  .rowx td:first-child::before { content: none; }
+  .rowx td:first-child { font-size: 16px; font-weight: 600; }
+  .rowx-btn { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .rowx-cue { margin-top: 0; flex: none; font-weight: 400; }
+  .rowx-open > td { background: none; }
+  /* The example sits in the card, right under the title that opened it;
+     the panel row under the whole card is not drawn on a phone. */
+  .reader .rowx tr.rowx-panel { display: none; }
+  .reader .rowx td.rowx-card:not([hidden]) {
+    display: block;
+    margin: 4px 0 8px;
+    padding: 10px 12px 12px 14px;
+    background: var(--g50);
+    box-shadow: inset 2px 0 0 var(--g300);
+    font-size: 15px;
+    font-weight: 400;
+  }
+}
+
+/* A diagram. The chapter files carry one as a bare markdown image line, which
+   react-markdown draws as an img inside its own paragraph. The drawings are
+   SVGs about 600 units wide, so they are wider than the reading column on a
+   narrow screen and have to come back down to it; height auto keeps their
+   shape while they do. Centred, because a figure that is narrower than the
+   measure looks like a mistake when it is flush left under ragged text.
+   Kept as a fallback for the rare img that reaches the reader outside
+   `ImageLightbox` (inline markdown does not carry the override — see
+   markdown.tsx). */
+.reader img { max-width: 100%; height: auto; display: block; margin: 18px auto; }
+
+/* P2 (pre-beta audit): the diagram is a tap target now (ImageLightbox.tsx),
+   so the button that wraps it takes the margin the image used to carry, and
+   the image inside it fills the button rather than adding a second margin
+   on top. `zoom-in` is the one cursor on the page that promises something
+   happens on click; nothing else here does. */
+.reader-img-btn {
+  display: block;
+  width: 100%;
+  margin: 18px auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+.reader-img-btn img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+/* F2-02 (October audit): the drawings have a see-through background and
+   black and navy ink, so on the dark page their labels vanish. A white card
+   behind them keeps them as drawn. On the light page the card is the page's
+   own white, so it shows only in dark mode, where it gets a little padding
+   to read as a card rather than a hole. */
+.reader img, .reader-img-btn img, .img-overlay-img { background: #fff; }
+.img-overlay-img { padding: 12px; }
+:root[data-theme="dark"] .reader-img-btn img { padding: 12px; border-radius: 4px; }
+/* Old B4: nothing said the diagram could be enlarged. One hint, worded for
+   the device: "Tap" where the main pointer is a finger, "Click" where it is
+   a mouse. The hidden one is display: none, so a screen reader hears only
+   the one shown, after the image's own description. */
+.reader-img-hint {
+  display: block;
+  margin: 6px 0 0;
+  text-align: center;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--g600);
+}
+.reader-img-hint-mouse { display: none; }
+@media (pointer: fine) {
+  .reader-img-hint-touch { display: none; }
+  .reader-img-hint-mouse { display: block; }
+}
+/* Below 640px the drawing gets the full width of the phone rather than the
+   20px gutter the study shell's `<main>` pads every screen with (`px-5` in
+   the course layout) — a diagram is the one thing on the page worth the
+   full 390px. */
+@media (max-width: 640px) {
+  .reader-img-btn { margin-inline: -20px; width: calc(100% + 40px); }
+}
+/* Under 340 that gutter is 16px (`max-[340px]:px-4` on `<main>`, to match
+   the header), so the drawing reaches out 16px, not 20px: 20 made the page
+   scroll sideways on a 320 phone. */
+@media (width < 340px) {
+  .reader-img-btn { margin-inline: -16px; width: calc(100% + 32px); }
+}
+
+/* The full-size overlay. Fixed over everything, dark enough that the
+   drawing (mostly white background, black ink) is the only thing left to
+   read. The browser's own pinch zoom works on it — nothing here sets
+   `touch-action` or a restrictive viewport meta to stop that. */
+.img-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 20px 20px;
+  background: rgba(0, 0, 0, .92);
+}
+.img-overlay-img {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  margin: auto;
+}
+/* Old B4: on a phone the overlay above capped the drawing at the screen's
+   width, so the "big" view was the same size as the inline one and its
+   labels read at about six pixels. Here it is drawn 720px wide (the files
+   are 600 units, so labels come out a little larger than designed) inside a
+   pane that scrolls both ways, and the reader drags to see the rest. Block
+   layout, not flex: a centred flex child wider than its box overflows to the
+   left as well, where it cannot be scrolled to. The overlay sits inside
+   `.reader`, so `.img-overlay .img-overlay-img` is needed to outrank the
+   column's own `.reader img { max-width: 100% }`. */
+@media (max-width: 640px) {
+  .img-overlay { display: block; overflow: auto; overscroll-behavior: contain; padding: 64px 0 24px; }
+  .img-overlay .img-overlay-img { width: 720px; max-width: none; max-height: none; margin: 0; }
+}
+/* Wider than a phone: the drawing fills about 90% of the window, the width
+   or the height, whichever it meets first, keeping its shape. `--ar` is its
+   width over its height, set by `ImageLightbox` when the overlay opens. The
+   height is also held 80px short of the window, so the overlay's own
+   padding (56px top, 20px bottom) still fits on a short screen. The 24px is
+   the white card's 12px padding each side (border-box). */
+@media (min-width: 641px) {
+  .img-overlay .img-overlay-img[style] {
+    width: min(90vw, calc((min(90vh, 100vh - 80px) - 24px) * var(--ar) + 24px));
+    height: auto;
+    max-width: none;
+    max-height: none;
+  }
+}
+.img-overlay-close {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 61;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 8px 14px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* Headings inside a block's own markdown — the course page's two prose
+   sections, and any chapter file that carries them. */
+.reader h2 { font: 600 26px/1.3 var(--font-display), system-ui, sans-serif; margin: 32px 0 8px; }
+.reader h3 { font: 600 21px/1.3 var(--font-display), system-ui, sans-serif; margin: 32px 0 8px; }
+.reader > h2:first-child, .reader > h3:first-child { margin-top: 0; }
+
+/* The editorial grid: a mono label in the margin, the block beside it. Below
+   1180px the grid folds to one column and the label sits inline above its
+   block — which is why the label carries the words stripped out of the prose
+   rather than dropping them. */
+.reader .blk { margin-bottom: 32px; }
+.reader .blk:last-child { margin-bottom: 0; }
+/* A block that carries on the sentence above it (a list after a lead-in
+   ending in a colon, or the lower-case end of the sentence after the list)
+   sits 8px under it, not 32px (40px on a wide screen; F2-24,
+   `continuesSentence` in Blocks.tsx). */
+.reader .blk.blk-tight { margin-top: -24px; }
+.reader .mlabel {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  line-height: 1.7;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g500: 3.95:1 at 10px; --g600 is 5.74:1 */
+  margin: 0 0 8px;
+}
+.reader .mlabel-trap { color: var(--sig-deep); }
+.reader .mlabel:empty { display: none; }
+.reader .blk .bcol { min-width: 0; }
+/* The margin already says "Example 2"; the box need not say "Ex. 2" beside it.
+   A trap and a tip drop their own label the same way, in Blocks.tsx. */
+.reader .blk .example .ex-no { display: none; }
+.reader .blk .example { padding-top: 14px; }
+.reader .blk .bcol > :first-child { margin-top: 0; }
+.reader .blk .bcol > :last-child { margin-bottom: 0; }
+@media (min-width: 1180px) {
+  .reader .blk {
+    display: grid;
+    grid-template-columns: 104px minmax(0, var(--read));
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+  .reader .mlabel { margin: 0; padding-top: 6px; text-align: right; }
+  .reader .mlabel:empty { display: block; }
+  .reader .blk.blk-tight { margin-top: -32px; } /* 40 - 32: the same 8px */
+}
+
+/* Rule box: one grammar, all hairlines. A mono title line under a 2px ink
+   rule, the rows on hairlines under it, and a hairline to close. No fill and
+   no left bar — the page already says this is a rule box, twice (the margin
+   label and the title), and a grey panel behind it was a third voice. */
+.rule {
+  border-top: 2px solid var(--ink);
+  padding-top: 12px;
+}
+.rule .label { margin-bottom: 4px; font-size: 11px; }
+.rule ul { list-style: none; margin: 0; padding: 0; }
+/* A rule box is a stack of rules, not a paragraph with dashes: one row per
+   bullet, on a hairline, with the bullet's bold lead lifted into its own mono
+   cell. Every row of a box is the same two cells — a bullet with no lead gets
+   an EMPTY lead cell rather than the full width, so the body's left edge is
+   one line down the box and never jumps. A box where NO row carries a lead has
+   no edge to hold and drops the cell, rather than gutter a quarter of the
+   measure behind nothing. */
+.rule .rb-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--g200);
+}
+.rule .rb-list > li {
+  display: grid;
+  grid-template-columns: minmax(96px, 28%) 1fr;
+  gap: 4px 20px;
+  border-top: 1px solid var(--g200);
+  padding: 12px 0;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.58;
+  color: var(--g900);
+}
+/* A box with no lead on any row drops the cell rather than gutter a quarter
+   of the measure behind nothing. */
+.rule .rb-list-plain > li { grid-template-columns: minmax(0, 1fr); }
+.rule .rb-list-plain .lead { display: none; }
+
+/* The lead cell, wherever the row grammar is used. */
+.rule .rb-list .lead, .deflist .lead {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  line-height: 1.45;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g500: 3.95:1 at 11px; --g600 is 5.74:1 */
+  padding-top: 3px;
+}
+.rule .rb-body, .deflist .rb-body { min-width: 0; }
+.rule .rb-body > :last-child, .deflist .rb-body > :last-child { margin-bottom: 0; }
+
+/* The same rows outside a rule box: a bullet list that is really a list of
+   definitions — a label, and what the label does. `dl`, because that is what
+   it is; the cells are the rule box's. */
+.deflist {
+  display: grid;
+  grid-template-columns: minmax(96px, 28%) 1fr;
+  /* No column gap: the two cells carry the row's hairline between them, and a
+     gap would break that one line into two. The lead pads its own right edge
+     instead. */
+  gap: 0;
+  margin: 0 0 16px;
+  border-bottom: 1px solid var(--g200);
+  font-size: 15px;
+  line-height: 1.58;
+  color: var(--g900);
+}
+/* Each row is a `.deflist-row` div (a valid `dl` grouping around its dt/dd —
+   see DefList in Blocks.tsx). `display: contents` takes the div itself out of
+   the box tree, so its `.lead`/`.rb-body` children still land as the grid's
+   own direct items, exactly as if the div were not there. */
+.deflist-row { display: contents; }
+.deflist .lead, .deflist .rb-body {
+  border-top: 1px solid var(--g200);
+  padding-top: 12px;
+  padding-bottom: 12px;
+  margin: 0;
+}
+.deflist .lead { padding-top: 15px; padding-right: 20px; }
+/* A lead-less bullet beside others that have one: no `dt` for this row (see
+   DefList in Blocks.tsx), so the lone `dd` spans both cells rather than
+   sitting in the body column with a gutter of nothing beside it. */
+.deflist .deflist-row-plain { grid-column: 1 / -1; }
+/* Two columns need room for two. Below 780 the lead sits over its row instead,
+   which is the same reading order with the measure back; an empty lead prints
+   nothing at all, so an unlabelled row still starts at the same left edge. */
+@media (max-width: 780px) {
+  .rule .rb-list > li, .deflist { display: block; }
+  .rule .rb-list .lead, .deflist .lead {
+    display: block;
+    margin-bottom: 5px;
+    padding-top: 0;
+  }
+  .rule .rb-list .lead:empty { display: none; }
+  .deflist .lead { border-top: 1px solid var(--g200); padding-top: 12px; padding-right: 0; }
+  .deflist .rb-body { border-top: 0; padding-top: 0; }
+}
+.rule li ul, .rule li ol { margin: 8px 0 0; padding-left: 18px; }
+.rule li ul { list-style: none; }
+.rule li ul li { padding-left: 14px; position: relative; }
+.rule li ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 8px;
+  height: 1px;
+  background: var(--g300);
+}
+.rule p { font-size: 15px; line-height: 1.58; }
+/* A paragraph that follows a list inside a box has to supply its own gap: the
+   lists in these boxes zero their margins so the hanging dashes sit flush, and
+   `.reader p` only carries a bottom one. Without this, Rule 1.8(a)'s "Does NOT
+   apply to" sat on the last bullet with no air between them. */
+.rule :is(ul, ol) + p, .mnem :is(ul, ol) + p { margin-top: 12px; }
+
+/* Worked example: a 2px ink rule over it, the numeral hanging in mono. */
+.example { border-top: 2px solid var(--ink); padding-top: 12px; }
+.example .ex-no {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g600);
+  margin-bottom: 8px;
+}
+.example p { font-size: 15px; line-height: 1.62; color: var(--g900); }
+.example .label { font-size: 11px; }
+
+/* The trap: double left border, and the one amber word on the page. */
+.trap { border-left: 5px double var(--ink); padding: 2px 0 2px 16px; }
+/* Every callout's `.x .label` has to set font-size itself and beat that
+   callout's own `.x p`/`.x li` body rule below on specificity (0,2,0 over
+   0,1,1) — `.label` alone (tokens.css, 0,1,0) loses that fight and the label
+   renders at the body's 15px instead of the page's 11px label size. */
+.trap .label { margin-bottom: 6px; font-size: 11px; }
+.label-trap { color: var(--sig-deep); }
+.trap p { font-size: 15px; line-height: 1.6; }
+
+/* The tip: the quiet one. Hairline border, grey body. */
+.tip { border-left: 1px solid var(--g300); padding: 2px 0 2px 16px; }
+.tip .label { margin-bottom: 6px; font-size: 11px; }
+.tip p, .tip li { font-size: 15px; line-height: 1.6; color: var(--g700); }
+
+/* Mnemonic: the inverted block. */
+.mnem { background: var(--ink); color: var(--paper); padding: 24px; }
+.mnem .label { color: inherit; opacity: .6; margin-bottom: 12px; font-size: 11px; }
+.mnem .mnem-word {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+.mnem p, .mnem li { font-size: 15px; line-height: 1.5; color: inherit; opacity: .86; }
+.mnem .mnem-word { opacity: 1; }
+.mnem .mnem-word.is-phrase { font-size: 20px; line-height: 1.3; letter-spacing: 0; }
+.mnem li::marker { color: inherit; }
+/* Hairline rows, no markers. The block inverts with the theme (ink ground,
+   paper text, both ways round), so the rule colour is mixed from the ground
+   rather than fixed white. */
+.mnem ul, .mnem ol { list-style: none; padding-left: 0; margin-bottom: 0; }
+.mnem li {
+  border-top: 1px solid color-mix(in srgb, var(--paper) 22%, transparent);
+  padding: 9px 0;
+  margin-bottom: 0;
+}
+@media (min-width: 900px) {
+  .mnem ul, .mnem ol { columns: 2; column-gap: 32px; }
+  .mnem li { break-inside: avoid; }
+}
+
+/* Tables: hairline rows, mono header. On `.reader table` (not `.tbl table`)
+   so a table nested inside a rule box or any other callout is styled too. */
+.reader table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.reader th {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--g600);
+  font-weight: 400;
+  text-align: left;
+  border-bottom: 1px solid var(--ink);
+  padding: 0 16px 8px 0;
+  vertical-align: bottom;
+}
+.reader td {
+  border-top: 1px solid var(--g200);
+  padding: 10px 16px 10px 0;
+  vertical-align: top;
+  line-height: 1.5;
+}
+.reader th:last-child, .reader td:last-child { padding-right: 0; }
+
+/* A group's subsection list (B6 in the pre-beta audit): under a short lead,
+   the way into each of its own subsections, so the page is never a title and
+   one paragraph with nowhere else to go. */
+.sec-subs { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--g200); }
+.sec-subs-lab { margin: 0 0 12px; }
+.sec-subs-list { margin: 0; padding: 0; list-style: none; }
+.sec-subs-list li { margin: 0; }
+.sec-sub {
+  display: block;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--g150);
+}
+.sec-subs-list li:last-child .sec-sub { border-bottom: none; }
+.sec-sub-title {
+  display: block;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -.018em;
+  color: var(--ink);
+}
+.sec-sub-line {
+  display: block;
+  margin-top: 3px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--g700);
+}
+.sec-sub:hover .sec-sub-title { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Nothing to correct in dark. `.rule` carries no fill, and the mnemonic is
+   `--ink` on `--paper` in both themes, which is a true inversion each way —
+   the light panel on a dark page is the point, not a fault to compensate for
+   with an outline. */

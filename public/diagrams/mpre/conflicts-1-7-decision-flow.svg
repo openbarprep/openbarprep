@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 530" width="600"
+     role="img" aria-labelledby="c17-t"
+     font-family="'Helvetica Neue', Arial, Helvetica, sans-serif">
+  <title id="c17-t">Rule 1.7 decision flow: spot the conflict, then test the four CLAW conditions for waiver.</title>
+  <defs>
+    <marker id="c17-arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/>
+    </marker>
+  </defs>
+
+  <text x="20" y="22" font-size="17" font-weight="700" fill="#111111">Rule 1.7: is there a conflict, and can it be waived?</text>
+
+  <rect x="20" y="42" width="370" height="44" rx="3" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <text x="36" y="69" font-size="13.5" fill="currentColor">Directly adverse to another current client?</text>
+
+  <path d="M205 86 V104" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#c17-arrow)"/>
+  <text x="213" y="100" font-size="11.5" fill="#9a6710">No</text>
+
+  <rect x="20" y="106" width="370" height="44" rx="3" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <text x="36" y="133" font-size="13.5" fill="currentColor">Significant risk of material limitation?</text>
+
+  <path d="M205 150 V176" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#c17-arrow)"/>
+  <text x="213" y="167" font-size="11.5" fill="#9a6710">No</text>
+
+  <rect x="20" y="178" width="370" height="40" rx="3" fill="none" stroke="#111111"
+        stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="36" y="203" font-size="13" fill="currentColor">No concurrent conflict under Rule 1.7(a).</text>
+
+  <path d="M390 64 H500 V234" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#c17-arrow)"/>
+  <path d="M390 128 H500" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <text x="398" y="58" font-size="11.5" fill="#9a6710">Yes</text>
+  <text x="398" y="122" font-size="11.5" fill="#9a6710">Yes</text>
+
+  <rect x="20" y="238" width="560" height="38" rx="3" fill="none" stroke="#111111" stroke-width="2"/>
+  <text x="36" y="263" font-size="14" font-weight="700" fill="#111111">Concurrent conflict. Waiver needs all four CLAW conditions.</text>
+
+  <path d="M300 276 V292" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#c17-arrow)"/>
+
+  <rect x="20" y="296" width="272" height="72" rx="3" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="44" cy="322" r="13" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="44" y="327" font-size="14" font-weight="700" fill="#9a6710" text-anchor="middle">C</text>
+  <text x="68" y="318" font-size="12.5" fill="currentColor">Competent and diligent work</text>
+  <text x="68" y="336" font-size="12.5" fill="currentColor">for each client is reasonably</text>
+  <text x="68" y="354" font-size="12.5" fill="currentColor">believed possible.</text>
+
+  <rect x="308" y="296" width="272" height="72" rx="3" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="332" cy="322" r="13" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="332" y="327" font-size="14" font-weight="700" fill="#9a6710" text-anchor="middle">L</text>
+  <text x="356" y="318" font-size="12.5" fill="currentColor">Lawful: the law does not</text>
+  <text x="356" y="336" font-size="12.5" fill="currentColor">prohibit it.</text>
+
+  <rect x="20" y="384" width="272" height="72" rx="3" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="44" cy="410" r="13" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="44" y="415" font-size="14" font-weight="700" fill="#9a6710" text-anchor="middle">A</text>
+  <text x="68" y="406" font-size="12.5" fill="currentColor">Never Against each other: no</text>
+  <text x="68" y="424" font-size="12.5" fill="currentColor">claim by one client against</text>
+  <text x="68" y="442" font-size="12.5" fill="currentColor">another in the same case.</text>
+
+  <rect x="308" y="384" width="272" height="72" rx="3" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <circle cx="332" cy="410" r="13" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="332" y="415" font-size="14" font-weight="700" fill="#9a6710" text-anchor="middle">W</text>
+  <text x="356" y="406" font-size="12.5" fill="currentColor">Written confirmation of each</text>
+  <text x="356" y="424" font-size="12.5" fill="currentColor">client's informed consent.</text>
+
+  <rect x="20" y="476" width="272" height="40" rx="3" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="36" y="501" font-size="12.5" fill="currentColor">All four met: waiver is available.</text>
+
+  <rect x="308" y="476" width="272" height="40" rx="3" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="324" y="501" font-size="12.5" fill="currentColor">Any one fails: no consent cures it.</text>
+</svg>

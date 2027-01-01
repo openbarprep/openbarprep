@@ -1,0 +1,152 @@
+cards:
+- id: "ch15-k01"
+  chapter: "17-ch15.md"
+  section: "15.1.1"
+  rule: "3.6(a)"
+  kind: rule
+  front: >-
+    What likely effect on an adjudicative proceeding makes a participating lawyer's extrajudicial statement
+    improper?
+  back: >-
+    A lawyer who is or has been participating in the investigation or litigation of a matter shall not make an
+    extrajudicial statement the lawyer knows or reasonably should know will be disseminated by public
+    communication and will have a substantial likelihood of materially prejudicing an adjudicative proceeding.
+    (Chapter 15, section 15.1.1)
+- id: "ch15-k02"
+  chapter: "17-ch15.md"
+  section: "15.1.1"
+  rule: "3.6(b)"
+  kind: exception
+  front: >-
+    What is the effect on a statement whose subject falls within one of Rule 3.6(b)'s plain-fact categories?
+  back: >-
+    The statement is allowed, even when its content would otherwise count as presumptively
+    prejudicial. Rule 3.6(b) applies notwithstanding (in spite of) paragraph (a).
+    (Chapter 15, section 15.1.1)
+- id: "ch15-k03"
+  chapter: "17-ch15.md"
+  section: "15.1.2"
+  rule: "3.6(c)"
+  kind: rule
+  front: >-
+    When may a lawyer publicly respond to recent adverse publicity in order to protect a client?
+  back: >-
+    A lawyer may make a statement that a reasonable lawyer would believe is required to protect a
+    client from the substantial undue prejudicial effect of recent publicity not initiated by the
+    lawyer or the lawyer's client, whatever its source. The reply may say only what is needed to
+    offset that recent publicity. (Chapter 15, section 15.1.2)
+- id: "ch15-k04"
+  chapter: "17-ch15.md"
+  section: "15.1.2"
+  rule: "3.6(d)"
+  kind: rule
+  front: >-
+    Which lawyers beyond the one subject to Rule 3.6(a) does the trial-publicity prohibition reach?
+  back: >-
+    No lawyer associated in a firm or government agency with a lawyer subject to paragraph (a) shall make a
+    statement paragraph (a) prohibits; the prohibition reaches all associated lawyers, not only lead trial
+    counsel. (Chapter 15, section 15.1.2)
+- id: "ch15-k05"
+  chapter: "17-ch15.md"
+  section: "15.2"
+  rule: "3.7(a)"
+  kind: rule
+  front: >-
+    What does Rule 3.7(a) forbid a lawyer who is likely to be a necessary witness from doing?
+  back: >-
+    A lawyer shall not act as advocate at a trial in which the lawyer is likely to be a necessary witness,
+    unless one of three narrow exceptions applies. (Chapter 15, section 15.2)
+- id: "ch15-k06"
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  rule: "3.8(a)"
+  kind: rule
+  front: >-
+    Which charges must a prosecutor refrain from prosecuting under Rule 3.8(a)?
+  back: >-
+    A charge the prosecutor knows is not supported by probable cause. Knows is actual knowledge, not suspicion,
+    and the duty attaches at filing. (Chapter 15, section 15.3.1)
+- id: "ch15-k07"
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  rule: "3.8(e)"
+  kind: rule
+  front: >-
+    When may a prosecutor subpoena a lawyer in a grand jury or other criminal proceeding to present evidence
+    about a past or present client?
+  back: >-
+    Only when the prosecutor reasonably believes all three of the following: the information is not protected by
+    privilege; the evidence is essential to the successful completion of an ongoing investigation or
+    prosecution; and there is no other feasible alternative. Failing one bars the subpoena. (Chapter 15, section
+    15.3.1)
+- id: "ch15-k08"
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  rule: "3.8(d)"
+  kind: trap
+  front: >-
+    How does a prosecutor's own view of the weight or admissibility of known evidence affect the Rule 3.8(d)
+    duty?
+  back: >-
+    The Rule 3.8(d) duty is unconditional and, under the ABA Model Rule, has no Brady-style materiality
+    test (ABA Formal Opinion 09-454); personal belief in guilt does not authorize withholding. The duty covers all
+    evidence or information tending to negate guilt or mitigate the offense, whatever the prosecutor's own view
+    of its weight or admissibility. (Chapter 15, section 15.3.1)
+- id: "ch15-k09"
+  chapter: "17-ch15.md"
+  section: "15.1.2"
+  rule: "3.8(f)"
+  kind: rule
+  front: >-
+    What extrajudicial comments about an accused does Rule 3.8(f) bar a prosecutor from making?
+  back: >-
+    A prosecutor shall not make extrajudicial comments that have a substantial likelihood of heightening public
+    condemnation of the accused, except statements necessary to inform the public of the nature and extent of
+    the prosecutor's action that serve a legitimate law-enforcement purpose. (Chapter 15, section 15.1.2)
+- id: "ch15-k10"
+  chapter: "17-ch15.md"
+  section: "15.1.2"
+  rule: "3.8(f)"
+  kind: distinction
+  front: >-
+    A prosecutor's statement carries no substantial likelihood of prejudicing the proceeding, so
+    Rule 3.6(a) allows it. Is Rule 3.8(f) satisfied too?
+  back: >-
+    Not necessarily. A statement Rule 3.6(a) allows can still break Rule 3.8(f). Rule 3.8(f) is an
+    added duty with its own test: a substantial likelihood of heightening public condemnation of the
+    accused. (Chapter 15, section 15.1.2)
+- id: "ch15-k11"
+  chapter: "17-ch15.md"
+  section: "15.3.2"
+  rule: "3.8(g)"
+  kind: rule
+  front: >-
+    What must a prosecutor who knows of new, credible, and material evidence creating a reasonable likelihood
+    that a convicted defendant did not commit the offense do?
+  back: >-
+    Promptly disclose that evidence to an appropriate court or authority. The duty falls on any prosecutor who
+    knows, whether or not that prosecutor handled the original case. (Chapter 15, section 15.3.2)
+- id: "ch15-k12"
+  chapter: "17-ch15.md"
+  section: "15.3.2"
+  rule: "3.8(g)"
+  kind: distinction
+  front: >-
+    What do the post-conviction duties add when the conviction was obtained in the prosecutor's own
+    jurisdiction?
+  back: >-
+    Promptly disclose the evidence to the defendant unless a court authorizes delay, and undertake — or make
+    reasonable efforts to cause — further investigation to determine whether the defendant was wrongly
+    convicted. For a conviction obtained in another jurisdiction, only (g)(1) applies. (Chapter 15, section
+    15.3.2)
+- id: "ch15-k13"
+  chapter: "17-ch15.md"
+  section: "15.3.2"
+  rule: "3.8(h)"
+  kind: rule
+  front: >-
+    What must a prosecutor do on knowing by clear and convincing evidence that a defendant in that jurisdiction
+    was wrongly convicted?
+  back: >-
+    Seek to remedy the conviction, even without personal involvement in the original prosecution. (Chapter 15,
+    section 15.3.2)

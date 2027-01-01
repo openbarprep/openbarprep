@@ -1,0 +1,422 @@
+questions:
+- id: ch01-e01
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.1.1"
+  primary_rule: "8.1"
+  rules:
+  - "8.1"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Applicant passed the bar examination and filed a character questionnaire with the admissions
+    committee. One item called for a list of every academic disciplinary proceeding the candidate
+    had faced. Seven years earlier, a university honesty panel had censured Applicant in writing
+    for turning in another student's laboratory results as her own. Thinking the episode stale and
+    trivial, Applicant left the item blank rather than describing it. A routine background check
+    by the committee turned up the censure, and Applicant conceded that she had understood the item
+    to call for it. The committee regards the censure itself as too old and too small to keep anyone
+    out of practice. May the committee deny Applicant admission on the basis of the blank answer?
+  options:
+    A: "Yes, but only if the underlying censure involved a criminal conviction as well."
+    B: "Yes, because a knowing omission on the application is itself a ground for denial."
+    C: "No, because the censure was minor and too remote to disqualify anyone."
+    D: >-
+      No, unless the committee first proves that the concealed censure would itself have disqualified.
+  answer: B
+  why_right: >-
+    An applicant bears the burden of proving fitness, and character review reaches all past conduct
+    bearing on honesty or integrity. Concealment on the bar application is an independent basis for
+    denial, regardless of whether the concealed act itself would have been disqualifying. Applicant
+    knew the questionnaire called for the censure and left the entry blank, so the omission alone
+    supports denial. (Chapter 1, section 1.1.1)
+  why_wrong:
+    A: >-
+      A criminal conviction is not needed. Character review reaches all past conduct bearing on honesty
+      or integrity, and no conviction is required to raise a character concern.
+    C: >-
+      Size and age measure the wrong thing. They would matter if the committee were deciding whether
+      the censure alone justified denial, but concealment is an independent ground whatever the hidden
+      act was worth.
+    D: >-
+      The committee need not establish that the hidden matter would have sunk the application. Concealment
+      stands on its own footing, and the applicant carries the burden of proving fitness.
+- id: ch01-e02
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1"
+  rules:
+  - "8.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney agreed to write a character reference for Applicant, a former summer associate at Attorney's
+    firm. Applicant told Attorney that her disclosure form listed every prior employer and every
+    civil judgment entered against her. Another lawyer in the suite mentioned an unverified rumor
+    that Applicant had once walked away from a business debt and had said nothing about it anywhere.
+    Attorney thought the rumor plausible, made no inquiry of any kind, and never learned anything
+    that confirmed it. Attorney then wrote the reference letter, describing what Applicant had told
+    her about the application. The admissions committee later established that a judgment had in
+    fact been left off the form. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because a lawyer vouching for an applicant must investigate the applicant's disclosures.
+    B: >-
+      Yes, because the reference letter repeated the applicant's account of her own disclosure form.
+    C: "No, because Attorney lacked actual knowledge and the rule imposes no duty to investigate."
+    D: "No, unless the omitted judgment turns out to be material to the applicant's fitness."
+  answer: C
+  why_right: >-
+    The candor duty in a bar admission matter reaches an admitted lawyer serving as a reference.
+    Rule 8.1 turns on what a lawyer knows, and knows means actual knowledge; strong suspicion never
+    starts the disclosure duty running, and the rule adds no duty to investigate. Attorney had only
+    an unverified rumor and never learned the form was false, so no duty arose. (Chapter 1, section
+    1.1.2)
+  why_wrong:
+    A: >-
+      No duty to investigate exists. A recommendation grounded in what the applicant told the lawyer
+      is not itself a violation, and the rule imposes no obligation to run down a rumor first.
+    B: >-
+      Repeating what the applicant said is permitted. The letter becomes a problem when the lawyer
+      knows the applicant's account is false or materially incomplete, and Attorney knew nothing
+      of the kind.
+    D: >-
+      Materiality is not the missing piece. A material omission triggers nothing for this lawyer
+      without actual knowledge of it, and the duty turns on what Attorney knew when she wrote.
+- id: ch01-e03
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1(b)"
+  rules:
+  - "8.1(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A state disciplinary authority opened a file on Attorney after a client complained about a fee.
+    The authority served Attorney with a lawful written demand for the billing records on that one
+    matter. Attorney produced nothing and sent no letter, no objection, and no claim of any privilege.
+    When the authority followed up months later, Attorney explained that she had stayed quiet because
+    the records might expose her to prosecution for tax offenses. She had said none of that to the
+    authority at the time and had asserted the privilege against self-incrimination in no form at
+    all. The records held no client confidence of any kind. Is it proper for Attorney to withhold
+    the records in this manner?
+  options:
+    A: "Yes, because a lawyer may not be forced to produce self-incriminating material."
+    B: "Yes, if the billing records would in fact have supported a criminal charge."
+    C: "No, unless the disciplinary authority first obtained a court order compelling production."
+    D: "No, because a lawful demand requires a response unless the privilege is openly invoked."
+  answer: D
+  why_right: >-
+    A lawyer connected with a disciplinary matter must not knowingly fail to respond to a lawful
+    demand from an admissions or disciplinary authority. Rule 8.1(b) carves out client confidences
+    and constitutionally privileged material, and a privilege must be invoked openly rather than
+    silently. No client confidence was involved and Attorney invoked nothing, so the demand still
+    called for a response. (Chapter 1, section 1.1.2)
+  why_wrong:
+    A: >-
+      The privilege is real but does not operate this way. A person relying on it must do so openly,
+      and may not use the right of nondisclosure as the justification for failing to comply.
+    B: >-
+      The strength of the underlying exposure decides nothing. Open invocation is what excuses withholding,
+      and a lawyer who says nothing has failed to respond whether or not the material was incriminating.
+    C: >-
+      No court order is needed before the duty attaches. It runs to a lawful demand from an admissions
+      or disciplinary authority, with no step of prior judicial approval in it.
+- id: ch01-e04
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.2.2"
+  primary_rule: "8.4(c)"
+  rules:
+  - "8.4(c)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney practices real estate law and sits on the board of her building's residents' association.
+    At an association meeting about a proposed parking levy, she told the residents in the room that
+    she had spent two years as a federal prosecutor before entering private practice. She had never
+    held that post or any government job. The remark had nothing to do with any client or any matter
+    she was handling. No resident hired her, no resident changed a vote because of what she said,
+    and no one lost anything. Attorney has never been charged with a crime. Is Attorney subject to
+    discipline?
+  options:
+    A: >-
+      Yes, because conduct involving dishonesty violates the rules whatever the setting or consequences.
+    B: "Yes, if a resident later shows that the remark affected the association's vote."
+    C: "No, because nobody relied on the statement and nobody suffered any identifiable loss."
+    D: "No, because the remark had no connection to Attorney's practice or any client."
+  answer: A
+  why_right: >-
+    Conduct involving dishonesty, fraud, deceit, or misrepresentation is professional misconduct.
+    Rule 8.4(c) requires no reliance, no harm to any person, and no connection to law practice, and
+    the violation is complete at the moment of the false statement. Attorney told a room of neighbors
+    she had held a prosecutor's post she never held, so the misrepresentation alone supports discipline.
+    (Chapter 1, section 1.2.2)
+  why_wrong:
+    B: >-
+      This waits on a consequence the rule never asks about. Deceit is complete upon making the false
+      statement, so a moved vote would add nothing to a violation that is already finished.
+    C: >-
+      Reliance and loss are not elements. The dishonesty prohibition requires neither, and reading
+      a harm requirement into it turns a finished violation into a question about what the listeners
+      did afterward.
+    D: >-
+      The prohibition is not confined to practice. Dishonesty is forbidden in all contexts, and a
+      false claim about the lawyer's own professional history is conduct involving misrepresentation
+      wherever it is made.
+- id: ch01-e05
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.2.2"
+  primary_rule: "8.4(e)"
+  rules:
+  - "8.4(e)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney was retained by a restaurant owner whose application for a liquor license had stalled
+    before the state licensing board. At their first meeting, Attorney told the owner that a senior
+    inspector at the board owed her a personal favor and would move the file to the front of the
+    queue outside the ordinary process. That was untrue. Attorney knew no one at the board, contacted
+    the board about nothing, and in the end filed only the standard papers the ordinary process called
+    for. The owner paid Attorney's usual hourly rate, and the license issued on the normal schedule.
+    Is Attorney subject to discipline?
+  options:
+    A: "Yes, because implying an ability to influence an official improperly is misconduct."
+    B: "Yes, if the inspector actually held authority to advance the file out of turn."
+    C: "No, because Attorney never contacted the board and the statement was false."
+    D: "No, because the client paid ordinary rates and suffered no financial injury."
+  answer: A
+  why_right: >-
+    Stating or implying an ability to influence improperly a government agency or official is professional
+    misconduct. Rule 8.4(e) reaches the claim even where the ability does not exist and no contact
+    ever follows. Attorney told her client that an inspector's personal favor would move the file
+    ahead outside the ordinary process. That is a claim of improper influence, so discipline follows.
+    (Chapter 1, section 1.2.2)
+  why_wrong:
+    B: >-
+      The inspector's real authority is irrelevant. The rule reaches a stated or implied ability
+      to influence improperly whether or not the lawyer or the official could have delivered on it.
+    C: >-
+      Falsity is not a defense. The prohibition bites even where the statement is untrue, and it
+      asks for a statement or an implication rather than an act.
+    D: >-
+      Money and injury are not part of this prong. What matters is what the lawyer said about her
+      access to the official, not what the representation cost or what it produced.
+- id: ch01-e06
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.2.2"
+  primary_rule: "8.4(g)"
+  rules:
+  - "8.4(g)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney tried a personal injury case to a jury. During jury selection she used one peremptory
+    challenge to strike a member of the panel. Opposing counsel objected, and the trial judge sustained
+    the objection, finding that the strike had been exercised on a discriminatory basis, and seated
+    the juror. Attorney had given a reason drawn from that panel member's answers about earlier insurance
+    claims, and nothing else in the record suggested she knew or should have known her stated reason
+    was a cover. A disciplinary complaint followed, resting on the trial judge's finding and on nothing
+    else. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a judicial finding of discrimination establishes the misconduct without more."
+    B: "Yes, because jury selection is conduct related to the practice of law."
+    C: "No, unless the struck panel member files a complaint with the disciplinary authority."
+    D: "No, because the judge's finding alone does not establish the knowledge the rule requires."
+  answer: D
+  why_right: >-
+    Rule 8.4(g) is freestanding, with its own elements: conduct the lawyer knows or reasonably should
+    know is harassment or discrimination on the enumerated grounds, related to the practice of law.
+    A ruling on one peremptory strike does not establish that violation by itself. Nothing here shows
+    Attorney knew or should have known her reason was a cover, so the knowledge element is unproved.
+    (Chapter 1, section 1.2.2)
+  why_wrong:
+    A: >-
+      A judicial finding does not carry the disciplinary rule's knowledge element with it. A trial
+      judge deciding a challenge mid-trial settles something different from what discipline asks,
+      so the ruling on its own leaves the violation unproved.
+    B: >-
+      This names a setting rather than a violation. Jury selection is conduct related to the practice
+      of law, but the rule also requires conduct the lawyer knows or reasonably should know is discriminatory,
+      and that knowledge is missing here.
+    C: >-
+      Who complains decides nothing. This misconduct is not conditioned on a complaint from the person
+      affected, and a disciplinary authority may act on information from any source.
+- id: ch01-e07
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.3.1"
+  primary_rule: "8.3(a)"
+  rules:
+  - "8.3(a)"
+  - "8.3(c)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney has no client in a contract dispute between a supplier and a distributor and no connection
+    to either side. Curious about a well-known neutral's methods, she sat in on a public session
+    of the hearing as a spectator. From a seat near the counsel table she watched Beta, the distributor's
+    lawyer, take a pen and change the date beside a signature on an original delivery record before
+    handing that record up to the neutral. Attorney saw the change made and has no doubt about what
+    happened. Beta has never been Attorney's client, and no client of Attorney's has any tie to the
+    proceeding or to either party. Nothing Attorney knows about the incident came to her in the course
+    of representing anyone. Must Attorney report Beta's conduct to the appropriate professional authority?
+  options:
+    A: "Yes, if Beta refuses to correct the altered record when asked to."
+    B: "Yes, because Attorney knows of a violation raising a substantial question about honesty."
+    C: "No, because the neutral rather than Attorney should raise the altered record."
+    D: "No, because Attorney was a spectator with no role in the proceeding."
+  answer: B
+  why_right: >-
+    Rule 8.3(a) requires a report to the appropriate professional authority when both prongs are
+    met: actual knowledge of another lawyer's violation, and a violation raising a substantial question
+    as to that lawyer's honesty, trustworthiness, or fitness. Attorney watched Beta alter an original
+    record, and falsifying evidence goes to honesty. She learned this as a spectator, not in a representation,
+    so neither carve-out applies and she must report. (Chapter 1, section 1.3.1)
+  why_wrong:
+    A: >-
+      The duty does not wait on a request or a refusal. Both prongs were satisfied the moment Attorney
+      saw the change made, and no step of asking the offending lawyer to put things right comes first.
+    C: >-
+      The duty sits on the lawyer who knows, not on whoever else might notice. It falls on a lawyer
+      with actual knowledge of a qualifying violation, and leaving the matter to the neutral is not
+      an alternative.
+    D: >-
+      Having no role in the case does not switch the duty off. It turns on what the lawyer knows
+      and how serious the violation is, not on the observer's position in the matter.
+- id: ch01-e08
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.3.1"
+  primary_rule: "8.3(a)"
+  rules:
+  - "8.3(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney and Beta rent offices in the same suite and are not in practice together. Over one year
+    Attorney has watched Beta arrive late for three client meetings, has heard Beta's assistant apologize
+    for telephone messages that went unanswered for days, and has heard Beta tell a colleague that
+    he lets routine letters sit for weeks. Nothing Attorney observed involved money, a court deadline,
+    or any statement Beta knew to be false. Attorney has no client of her own with any connection
+    to Beta's practice. Attorney regards Beta as discourteous and disorganized, and she has made
+    no report to any authority. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer must report every violation of the rules she knows about."
+    B: "Yes, because Attorney observed the conduct herself over an extended period of time."
+    C: >-
+      No, unless Beta's clients have already complained to the disciplinary authority themselves.
+    D: >-
+      No, because the conduct raises no substantial question about honesty, trustworthiness, or fitness.
+  answer: D
+  why_right: >-
+    Reporting is mandatory only when both prongs are satisfied, and the second turns on the word
+    substantial: the violation must raise a substantial question as to the other lawyer's honesty,
+    trustworthiness, or fitness. Rule 8.3(a) sets that threshold; below it reporting is permitted,
+    not required. Lateness and slow correspondence, with no money and no missed deadline, fall short,
+    so no report was owed. (Chapter 1, section 1.3.1)
+  why_wrong:
+    A: >-
+      Not every rules violation triggers mandatory reporting. Only a violation raising a substantial
+      question about honesty, trustworthiness, or fitness requires a report, and minor lapses do
+      not meet that threshold.
+    B: >-
+      How Attorney learned the facts goes to the first prong, not the second. A year of watching
+      may give her actual knowledge, but the duty still asks whether what she knows raises a substantial
+      question about Beta's fitness.
+    C: >-
+      Complaints from clients are not a condition of the duty. It falls on the lawyer who knows of
+      qualifying misconduct and never waits on someone else coming forward.
+- id: ch01-e09
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.3.1"
+  primary_rule: "8.3(c)"
+  rules:
+  - "8.3(c)"
+  - "8.3(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney volunteers as a peer counselor in the state bar's approved lawyers' assistance program.
+    Beta, a lawyer Attorney has never represented, enrolled in the program and was assigned to Attorney
+    for support. In a counseling session Beta disclosed that during the worst months of his illness
+    he had taken client money from his firm's trust account to cover personal debts. Attorney learned
+    of this through the session and from no other source at all. Beta has since restored the account
+    in full and remains in treatment. Attorney has told no one and has made no report. Is it proper
+    for Attorney to keep the disclosure to herself?
+  options:
+    A: "Yes, if Beta has fully restored the trust account and remains under treatment."
+    B: "No, because misuse of client money raises a substantial question about Beta's fitness."
+    C: >-
+      Yes, because information gained in an approved assistance program is outside the reporting
+      duty.
+    D: >-
+      No, unless Beta consents to Attorney withholding the information from the disciplinary authority.
+  answer: C
+  why_right: >-
+    The reporting duty yields to information the confidentiality rule protects and to information
+    gained while participating in an approved lawyers' assistance program. Rule 8.3(c) supplies both
+    carve-outs. Both prongs are otherwise met, since taking client money from a trust account raises
+    a substantial question about Beta's honesty. Attorney learned the facts only in the program,
+    so the duty never attached and her silence was proper. (Chapter 1, section 1.3.1)
+  why_wrong:
+    A: >-
+      Restoration and treatment do not decide it. Neither appears in the reporting duty or in its
+      carve-outs, and a violation is not undone by putting the money back.
+    B: >-
+      This proves the wrong half of the test. The seriousness of taking client money does satisfy
+      the substantial-question prong, but the assistance-program carve-out defeats a duty whose prongs
+      are otherwise met.
+    D: >-
+      Consent is not what this carve-out turns on. The duty is withheld because of where the information
+      came from, not because the other lawyer approves of the silence.
+- id: ch01-e10
+  tier: chapter-end
+  chapter: "03-ch01.md"
+  section: "1.2.1"
+  primary_rule: "8.5(b)(1)"
+  rules:
+  - "8.5(b)(1)"
+  - "8.5(b)(2)"
+  - "8.5(a)"
+  call_family: which
+  difficulty: 3
+  stem: >-
+    Attorney is admitted only in State A and keeps her office there. A client hired Attorney to defend
+    an enforcement proceeding already pending before an agency in State B, a body authorized to issue
+    a binding legal judgment. Attorney prepared the defense from her State A office and appeared
+    at the hearing in State B. The client's business and every witness sit in State C, where the
+    outcome of the proceeding will be felt most heavily. The agency's own rules say nothing about
+    which professional conduct rules apply to lawyers before it. A question later arose about how
+    Attorney handled the hearing. Which state's rules of professional conduct govern that conduct?
+  options:
+    A: "The rules of State C, where the predominant effect of the conduct falls."
+    B: "The rules of State B, where the tribunal hearing the matter sits."
+    C: "The rules of State A, where Attorney is admitted and keeps her office."
+    D: "The rules of any state that could discipline Attorney for the same conduct."
+  answer: B
+  why_right: >-
+    For conduct in connection with a matter pending before a tribunal, the rules of the jurisdiction
+    where the tribunal sits govern, unless the rules of the tribunal provide otherwise. Rule 8.5(b)(1)
+    states that branch, and a tribunal is any body authorized to issue a binding legal judgment,
+    agencies included. The proceeding was pending before a State B agency whose rules say nothing
+    different, so State B's rules govern. (Chapter 1, section 1.2.1)
+  why_wrong:
+    A: >-
+      The predominant effect test belongs to the other branch of the choice-of-law rule, which covers
+      conduct not connected to a matter pending before a tribunal. Attorney's handling of the hearing
+      was connected to a pending proceeding, so State C's rules never enter.
+    C: >-
+      Admission decides who may discipline, not which rules apply. Every admitting state may
+      discipline, wherever the conduct occurred, while the governing rules for conduct
+      connected to a pending tribunal matter come
+      from the state where the tribunal sits.
+    D: >-
+      This blends the jurisdiction inquiry into the governing-law inquiry. Several states may proceed
+      against Attorney for the same conduct, but the governing rules are settled separately, by asking
+      where the tribunal sits.

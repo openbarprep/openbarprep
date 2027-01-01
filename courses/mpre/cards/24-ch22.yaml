@@ -1,0 +1,132 @@
+cards:
+  - id: ch22-k01
+    chapter: "24-ch22.md"
+    section: "22.1.1"
+    rule: "6.1"
+    kind: number
+    front: >-
+      How many hours of pro bono legal work should each lawyer aim to deliver each year?
+    back: >-
+      Each lawyer should aim to deliver at least 50 hours of pro bono legal work each year. Serving
+      people who cannot afford counsel is a professional duty of every attorney.
+      (Chapter 22, section 22.1.1)
+  - id: ch22-k02
+    chapter: "24-ch22.md"
+    section: "22.1.1"
+    rule: "6.1"
+    kind: consequence
+    front: >-
+      What follows for a lawyer who falls short of Rule 6.1's yearly pro bono target?
+    back: >-
+      The benchmark is aspirational only — a lawyer who falls short is not subject to
+      discipline. Rule 6.1 creates no enforceable floor. (Chapter 22, section 22.1.1)
+  - id: ch22-k03
+    chapter: "24-ch22.md"
+    section: "22.1.2"
+    rule: "6.5"
+    kind: distinction
+    front: >-
+      Under a nonprofit or court short-term legal services program, which duties does Rule 6.5
+      leave untouched?
+    back: >-
+      Rules 1.6 and 1.9(c) apply in full — the confidentiality duties are not relaxed. The
+      competence standard is unchanged, and sloppy advice still draws discipline under Rule 1.1.
+      (Chapter 22, section 22.1.2)
+  - id: ch22-k04
+    chapter: "24-ch22.md"
+    section: "22.1.2"
+    rule: "6.5"
+    kind: condition
+    front: >-
+      Under Rule 6.5, when do Rules 1.7 and 1.9(a) still bite at a nonprofit or court
+      short-term program?
+    back: >-
+      Where the attorney actually knows of the conflict — presumed knowledge does not count,
+      and the relaxation holds only where neither side expects ongoing representation. Rule 1.10
+      bites only where the attorney actually knows that a firm colleague is disqualified.
+      (Chapter 22, section 22.1.2)
+  - id: ch22-k05
+    chapter: "24-ch22.md"
+    section: "22.1.3"
+    rule: "6.2"
+    kind: number
+    front: >-
+      Which three grounds does Rule 6.2 name as good cause for seeking to avoid a court appointment?
+    back: >-
+      Taking the case would likely breach the Rules or other law; accepting would likely place
+      an unreasonable financial burden on the attorney; or the client or the matter provokes
+      such repugnance that the client-lawyer relationship or the effectiveness of representation
+      would likely suffer. (Chapter 22, section 22.1.3)
+  - id: ch22-k06
+    chapter: "24-ch22.md"
+    section: "22.1.3"
+    rule: "6.2"
+    kind: trap
+    front: >-
+      What must repugnance do before it is good cause under Rule 6.2?
+    back: >-
+      The reaction must be likely to impair the client-lawyer relationship or the representation;
+      mere discomfort is not enough. Believing that a criminal
+      defendant almost certainly did the act is not good cause. (Chapter 22, section 22.1.3)
+  - id: ch22-k07
+    chapter: "24-ch22.md"
+    section: "22.2.1"
+    rule: "6.3"
+    kind: consequence
+    front: >-
+      What is the remedy when a lawyer on a legal services organization's board knows a decision
+      would clash with duties to a client?
+    back: >-
+      Step aside from that particular decision — the board seat itself stays, and the attorney
+      continues to take part in every other organizational decision.
+      (Chapter 22, section 22.2.1)
+  - id: ch22-k08
+    chapter: "24-ch22.md"
+    section: "22.2.1"
+    rule: "6.4"
+    kind: rule
+    front: >-
+      What does a lawyer in a law reform organization owe on knowing that a client may be materially
+      benefited by a decision?
+    back: >-
+      That fact must be disclosed, though the client's identity need not be revealed, and the
+      attorney keeps participating — disclosure is the remedy, and recusal is not required.
+      (Chapter 22, section 22.2.1)
+  - id: ch22-k09
+    chapter: "24-ch22.md"
+    section: "22.3.2"
+    rule: "7.6"
+    kind: rule
+    front: >-
+      When may an attorney or firm not take on a government legal matter or an appointment by a
+      judge?
+    back: >-
+      Where that attorney or firm has made or solicited political contributions to secure — or to
+      be put in the running for — that type of engagement or appointment. A contribution made to
+      get onto a roster is inside the rule even where the specific matter came later.
+      (Chapter 22, section 22.3.2)
+  - id: ch22-k10
+    chapter: "24-ch22.md"
+    section: "22.3.3"
+    rule: "8.4(e)"
+    kind: rule
+    front: >-
+      What claim about swaying a government body or official does Rule 8.4(e) bar an attorney
+      from making?
+    back: >-
+      A claim, outright or by implication, of the ability to improperly sway a government body or
+      official, or to deliver outcomes through methods that contravene the Rules or other law.
+      Whether the attorney actually possesses any such influence is beside the point — the claim
+      of corrupt access is itself the disciplinable act. (Chapter 22, section 22.3.3)
+  - id: ch22-k11
+    chapter: "24-ch22.md"
+    section: "22.3.4"
+    rule: "8.4(g)"
+    kind: number
+    front: >-
+      Which three elements must all be satisfied for a Rule 8.4(g) violation?
+    back: >-
+      The behavior is harassment or discrimination on one of the enumerated grounds; the attorney
+      knows or reasonably should know that it amounts to harassment or discrimination; and the
+      behavior bears a connection to the practice of law. Wholly personal conduct sits outside
+      Rule 8.4(g). (Chapter 22, section 22.3.4)

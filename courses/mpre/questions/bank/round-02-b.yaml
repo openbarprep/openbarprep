@@ -1,0 +1,1246 @@
+questions:
+- id: bank-0087
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  primary_rule: "1.8(a)"
+  rules:
+  - "1.8(a)"
+  - "1.8(a)(3)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Client owns an indoor climbing gym and hired Attorney two years ago to license the gym's name
+    to a chain of gear shops. That licensing work is still running. To open a second location Client
+    began raising money from outside investors, and a regional equipment supplier put in $60,000
+    for a fifteen percent stake on terms an independent appraiser later called generous to Client.
+    Attorney offered $40,000 for a ten percent membership interest on the same terms the supplier
+    had taken. Attorney sent Client a plain-language letter listing the price, the interest, the
+    voting rights, and every other material term, and the price matched the appraiser's valuation.
+    The same letter urged Client in writing to have another lawyer look the deal over, and Attorney
+    waited three weeks while Client thought about it. Client telephoned at the end of the third week
+    and said, "The price is fair and I am ready." Client then signed the gym's standard subscription
+    form, which recites the purchase price and the interest transferred and lists the buyer among
+    the members of the investor group. Every investor in the round signed that same form, the supplier
+    a month earlier. The gym's accountant filed the amended operating agreement with the state that
+    week, and the second location opened on schedule in March. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because a lawyer who takes equity in a client's business must have the price set by an
+      independent appraiser.
+    B: "Yes, because the form Client signed addressed only the terms of the sale."
+    C: "No, because a lawyer may take equity on the same terms an outside investor accepted."
+    D: >-
+      No, because Attorney advised Client in writing to consult another lawyer and waited three weeks.
+  answer: B
+  why_right: >-
+    A lawyer may not enter a business transaction with a client unless four conditions are all satisfied:
+    fair and reasonable terms fully disclosed in a writing the client can understand; written advice
+    about the desirability of independent counsel; a reasonable opportunity to obtain it; and the
+    client's informed consent, in a writing the client signs, to the essential terms and to the lawyer's
+    role in the transaction. A signed record of deal terms is not the same document as consent to
+    the lawyer's dual role, and both must be signed. Attorney cleared the first three conditions.
+    The subscription form recorded the price and the interest transferred and put Attorney down as
+    one investor among several, so the fourth failed. Attorney is subject to discipline. (Chapter
+    10, section 10.1.1)
+  why_wrong:
+    A: >-
+      An appraisal appears nowhere among the four conditions. The first asks that the terms be fair
+      and reasonable to the client and fully disclosed in a writing the client can understand, and
+      a valuation may help show that without being demanded. Attorney's letter did that work. What
+      failed was the last condition, Client's signed consent to Attorney's role as both lawyer and
+      investor.
+    C: >-
+      Matching an outside investor's terms carries at most the fairness condition, and clearing one
+      condition does not permit the transaction. The carve-out for ordinary commercial transactions
+      covers goods and services the client markets to the general public, which a closely held gym
+      raising capital from selected investors is not. An equity stake taken by the client's own lawyer
+      is the arrangement the rule was written for.
+    D: >-
+      Written advice to consult another lawyer is a separate condition, and Attorney met it, along
+      with the three weeks that gave Client a real chance to act on it. The condition that failed
+      is the last one, a writing signed by Client consenting to the essential terms and to Attorney's
+      role as buyer. Naming a satisfied condition does not answer for the missing one.
+- id: bank-0088
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  primary_rule: "1.8(a)(2)"
+  rules:
+  - "1.8(a)(2)"
+  - "1.8(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client restores antique pipe organs and has been Attorney's client for six years, most recently
+    in a dispute with a former employee. During that work Attorney learned that Client wanted to
+    sell a brick storage building used for seasoning wood, and Attorney offered to buy it. Client
+    hired a separate real estate lawyer, who set the asking price, bargained with Attorney over it,
+    and went through every closing document with Client line by line. "I will read every page before
+    you sign it," that lawyer told Client. The one writing Attorney has sent Client is a statement
+    of the price, the closing date, and the condition of the roof, and the price sits at the top
+    of the range the appraisal supported. Client has signed a one-page acknowledgment agreeing to
+    those terms and stating that Attorney is buying the building for himself while staying on as
+    Client's lawyer in the employment case. The employment hearing is set for autumn, and the closing
+    is set for Friday. Is it proper for Attorney to buy the building?
+  options:
+    A: "Yes, because the price stands at the top of the appraised range."
+    B: "Yes, because Client has separate counsel throughout the sale."
+    C: "No, because Attorney sent Client no written advice about independent counsel."
+    D: >-
+      No, because a lawyer may not acquire an interest in the subject matter of a client's litigation.
+  answer: B
+  why_right: >-
+    A lawyer may not enter a business transaction with a client unless the terms are fair and
+    reasonable and fully disclosed in a writing the client can understand, the client is advised in
+    writing of the desirability of independent counsel and given a reasonable opportunity to seek
+    it, and the client gives informed consent, in a signed writing, to the essential terms and the
+    lawyer's role. Where the client is already independently represented in the transaction, that
+    middle condition is inapplicable in full, and the disclosure requirement is satisfied by a
+    written disclosure from the lawyer in the deal or by the client's independent counsel. Client's
+    own real estate lawyer set the price and walked Client through the closing papers, and Client
+    has signed an acknowledgment covering the terms and Attorney's role. The purchase is proper.
+    (Chapter 10, section 10.1.1)
+  why_wrong:
+    A: >-
+      A price at the top of an appraised range goes to whether the terms were fair and reasonable,
+      which is one condition rather than the whole rule. Had the written disclosure been missing,
+      or the signed consent, a generous number would not have rescued the sale. What makes this purchase
+      permissible is that Client bargained through counsel of Client's own choosing.
+    C: >-
+      Written advice about independent counsel is required only where the client is not already independently
+      represented in the transaction. Client hired a real estate lawyer who set the asking price,
+      negotiated, and reviewed the closing documents, so that condition and the reasonable-opportunity
+      requirement dropped out together. Attorney satisfied everything the rule still asked for.
+    D: >-
+      A lawyer may not acquire a proprietary interest in the cause of action or the subject matter
+      of litigation the lawyer is conducting, subject to a lien authorized by law and a contingent
+      fee in a civil case. That prohibition is stated accurately and reaches something else here:
+      a brick storage building is not the subject matter of the employment dispute Attorney is litigating.
+- id: bank-0089
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(b)"
+  rules:
+  - "1.8(b)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Associate represents Client, a maker of playground safety surfacing, in an open matter before
+    a state products board. A hearing there last year showed Associate how the board's staff reads
+    the fall-height standard. A different client, which makes gymnasium floor mats and sells into
+    a separate market, asked how that standard applied. "I need to know where the staff draws the
+    line," that client wrote. Associate answered from what that hearing had taught him. Is Associate
+    subject to discipline?
+  options:
+    A: "Yes, because Associate used Client's own information."
+    B: "Yes, because information learned in one representation may not be used in another."
+    C: "No, unless Client consented to Associate's use of what the board matter taught him."
+    D: "No, unless answering the second inquiry set back an interest of Client's."
+  answer: D
+  why_right: >-
+    A lawyer shall not use information relating to the representation to the disadvantage of the
+    client unless the client gives informed consent or the Rules otherwise permit. Rule 1.8(b). Disadvantage
+    is written into the prohibition itself: the lawyer who learns that a client means to buy a particular
+    parcel and buys it first has turned the information against the client, and that is the use the
+    paragraph reaches. Associate's second client makes gymnasium mats for a separate market and asked
+    how a published standard is read. Whether Associate is subject to discipline turns on whether
+    that answer set an interest of Client's back; absent such a setback the prohibition never engages.
+    (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Use alone is not the violation. What the paragraph forbids is use to the disadvantage of the
+      client, which is why the land-parcel illustration turns on the client losing the purchase rather
+      than on the lawyer having learned of it. Naming the source of the knowledge leaves out the
+      element that decides the charge.
+    B: >-
+      Confidentiality restricts disclosure; this prohibition restricts use, and only use that works
+      against the client. As a flat ban on carrying knowledge from one matter into the next it states
+      a rule the profession does not have, and the paragraph would not have written disadvantage
+      into itself if every use were forbidden.
+    C: >-
+      Client consent is a real gate here, and it is the gate a lawyer passes through before using
+      information in a way that would hurt the client. Where the use costs the client nothing the
+      prohibition never engages and there is nothing for permission to unlock. Associate needed none
+      before describing how a published standard is read.
+- id: bank-0090
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(b)"
+  rules:
+  - "1.8(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    While auditing wage records for Client, a company that runs a fleet of bicycle couriers, Attorney
+    read the company's leases and learned that Client had decided to give up a downtown depot at
+    the end of the quarter. Attorney owns a bookbinding business that has been hunting for exactly
+    that kind of space, and taking the depot would strip Client of a fallback site if the wage audit
+    goes badly. Attorney raised the idea with Client, said what he wanted the space for, and said
+    what the loss of the fallback could cost. Client thought it over for a week and then telephoned
+    with a single word: "Yes." The depot rent is fixed for a five-year term. The bookbinding business
+    would move in once the quarter closes. May Attorney sign the lease?
+  options:
+    A: "Yes, because Client had already decided to give up the depot at the end of the quarter."
+    B: "Yes, because Client agreed after being told what the loss could cost."
+    C: "No, unless Client puts that agreement in a writing Client signs."
+    D: "No, because Attorney learned of the depot through the wage audit."
+  answer: B
+  why_right: >-
+    A lawyer may not use information relating to the representation of a client to the disadvantage
+    of the client unless the client gives informed consent. Attorney learned of the depot only through
+    the wage audit, and taking the space would strip Client of a fallback site, so the prohibition
+    applies unless Client consents. Consent is informed when the client is told what the lawyer proposes
+    to do and what it may cost the client. Attorney laid out both and waited a week for an answer,
+    and this rule asks for no writing and no signature. Attorney may sign the lease. (Chapter 10,
+    section 10.1.2)
+  why_wrong:
+    A: >-
+      Client's decision to release the depot does not empty the space of value to Client. Losing
+      the fallback site is the setback that matters, and it follows whoever takes the lease. What
+      makes signing permissible is Client's agreement, not an absence of harm.
+    C: >-
+      A writing signed by the client is the standard for a business transaction between lawyer and
+      client and for an aggregate settlement of several clients' claims. Both requirements are real,
+      and neither travels to the use of client information. Consent under this rule may be given
+      in a conversation, as Client gave it.
+    D: >-
+      Where the information came from settles that the rule is in play, not how the analysis ends.
+      Use of what a lawyer learned in a representation is forbidden only when the client has not
+      agreed to it. Client heard the plan and the risk and said yes.
+- id: bank-0091
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(c)"
+  rules:
+  - "1.8(c)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Client, a retired ferry pilot, spent eighteen months with Attorney on a boundary dispute with
+    the marina next door, which ended when the marina agreed to move its fence. A month after the
+    file closed Client telephoned Attorney at home. "I want to leave you sixty thousand dollars in
+    my will," Client said. Attorney gave Client the names of three estate lawyers in the county and
+    said the drafting had to be done by one of them. Client chose the first name on the list, and
+    that lawyer wrote the will and supervised its signing at her own office, with two of her staff
+    as witnesses. The will leaves the rest of Client's property to a maritime museum. Client has
+    since died, and the executor is ready to pay. May Attorney accept the bequest?
+  options:
+    A: "Yes, if Attorney neither asked for the bequest nor drafted the will."
+    B: "Yes, because a client's gift is measured against the fee the lawyer earned."
+    C: "No, because a lawyer may not take a substantial gift from a client."
+    D: "No, unless Attorney was related to Client."
+  answer: A
+  why_right: >-
+    A lawyer may not solicit any substantial gift from a client, including a testamentary gift, and
+    may not prepare on a client's behalf an instrument giving the lawyer or a relative of the lawyer
+    a substantial gift, unless the recipient is related to the client. Soliciting and drafting are
+    what the prohibition reaches; accepting is not. A lawyer may accept a client's gift, even a substantial
+    one, although such a gift may be voidable by the client under the doctrine of undue influence.
+    Client raised the bequest herself and an independent lawyer wrote and supervised the will. Attorney
+    may accept it. (Chapter 10, section 10.1.2)
+  why_wrong:
+    B: >-
+      Gifts are not sized against fees. An unsolicited gift may be accepted whatever it comes to
+      beside what the lawyer billed, and a solicited one stays improper however small it looks next
+      to the bill. The two acts the rule prohibits are asking for the gift and preparing the instrument
+      that carries it.
+    C: >-
+      Substantial client gifts are not forbidden, and neither is accepting one. The two prohibited
+      acts are asking for the gift and preparing the instrument that carries it, and Attorney did
+      neither, sending Client to lawyers with no stake in the outcome.
+    D: >-
+      Kinship between lawyer and client is the exception that lifts the ban on soliciting and the
+      ban on drafting. It is genuine law with nothing to do here, because neither ban was triggered:
+      Client proposed the gift and another lawyer wrote the will.
+- id: bank-0092
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(c)"
+  rules:
+  - "1.8(c)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney keeps a small estate planning practice. Client, who is Attorney's father, asked Attorney
+    to prepare a revocable trust and had already settled how he wanted his property to pass. "The
+    cottage goes to my granddaughter," Client said at the first meeting. As drafted, the trust gives
+    that rental cottage, the most valuable thing Client owns, to Attorney's daughter. Attorney prepared
+    the instrument alone and supervised its signing at his own office, with a local bank named as
+    trustee. The rest of the property passes to Client's church. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney drafted an instrument giving a relative a substantial gift."
+    B: >-
+      Yes, because a lawyer must send a client to another lawyer before drafting any family trust.
+    C: "No, because Client may revoke the trust at any time during his lifetime."
+    D: "No, if the cottage passes to a grandchild of Client."
+  answer: D
+  why_right: >-
+    A lawyer may not prepare on behalf of a client an instrument giving the lawyer or a person related
+    to the lawyer a substantial gift unless the lawyer or other recipient of the gift is related
+    to the client. Related persons include a spouse, child, grandchild, parent, grandparent, or another
+    individual with whom the lawyer or client maintains a close familial relationship. Attorney drafted
+    a trust handing a cottage to Attorney's own daughter, so the prohibition was in play. That daughter
+    is Client's granddaughter, which puts the recipient inside the family circle the exception names.
+    Attorney is not subject to discipline. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Preparing an instrument that gives a substantial gift to the lawyer's relative is prohibited,
+      and the sentence stating that prohibition carries its exception in the same breath. Where the
+      recipient is related to the client the drafting bar lifts, and a granddaughter sits squarely
+      inside it.
+    B: >-
+      No step of that kind attaches to the gift rule. Written advice about the desirability of independent
+      counsel belongs to a business transaction between lawyer and client and to settling a malpractice
+      claim with an unrepresented client. Where the gift rule's exception applies, the lawyer may
+      prepare the instrument outright.
+    C: >-
+      Revocability is not a feature this rule tracks. Testamentary gifts are covered in terms, and
+      a gift the client could still take back is neither more nor less permissible than one he could
+      not. Who receives it, and how that person is related to the client, is what decides.
+- id: bank-0093
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(d)"
+  rules:
+  - "1.8(d)"
+  - "1.8(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Two months into a salvage claim over a sunken cargo of copper ingots, a publisher approached
+    Attorney, who was litigating the claim for Client, a merchant sailor. The case had drawn steady
+    press attention for months. Over the next three months Attorney and the publisher settled the
+    advance, the royalty rate, and the delivery date for a book drawn largely from what the salvage
+    work had taught Attorney. "The signature waits until the case is over," Attorney told the publisher.
+    The claim settled that spring and the representation ended. Attorney signed the contract the
+    following week. The book appeared two years later and sold modestly. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because the representation had ended before Attorney signed."
+    B: "Yes, because a client's agreement lifts the bar on a lawyer's book contract."
+    C: >-
+      No, because the advance and the royalty rate were bargained before the representation ended.
+    D: >-
+      No, because using information from the representation to the client's disadvantage is barred.
+  answer: C
+  why_right: >-
+    Prior to the conclusion of representation of a client, a lawyer may not make or negotiate an
+    agreement giving the lawyer literary or media rights to a portrayal or account based in substantial
+    part on information relating to the representation. Negotiating is enough; the bar does not wait
+    for a signature. Media rights hand the lawyer a financial stake in how the matter turns out,
+    which can pull against the client's interest in settling. Attorney spent three months settling
+    the advance, the royalty rate, and the delivery date while the salvage claim was still being
+    litigated. Holding the pen back until the claim ended cured nothing. Attorney's conduct was not
+    proper. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Signature day is not the date this rule watches. What it forbids before the representation
+      concludes is making or negotiating the agreement, and the negotiating ran for months while
+      the salvage claim was pending. Waiting to sign leaves the earlier conduct exactly where it
+      was.
+    B: >-
+      Client's blessing is not written into this bar as an exception. The danger guarded against
+      is the lawyer's own stake in how the matter ends, which a client's agreement does not remove,
+      so the prohibition holds whether or not the client is content.
+    D: >-
+      Paragraph (b) of the same rule reaches use of information relating to a representation only
+      where the use works to the client's disadvantage, and even that use is open to the client with
+      informed consent. The salvage claim settled, the representation ended, and an account published
+      two years later to modest sales cost Client nothing. With no disadvantage in sight that prohibition
+      has nothing to reach, while the literary-rights bar reaches the months of bargaining that ran
+      before the claim settled.
+- id: bank-0094
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(c)"
+  rules:
+  - "1.8(c)"
+  - "1.7(a)(2)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Partner drafted a will for Client, who runs a small cranberry bog. At the drafting meeting Partner
+    proposed that Client name Partner as executor. Partner set out the commissions the estate would
+    pay, what the appointment was worth to Partner, and that a trust company and two of Client's
+    cousins were available for the job. Client thought it over for two weeks and chose Partner. The
+    will leaves the bog itself to those cousins. Is Partner subject to discipline?
+  options:
+    A: "Yes, because Partner asked for a paying position under a will he drafted."
+    B: "Yes, unless Client is related to Partner within the rule's family circle."
+    C: "No, because seeking a fiduciary appointment is not soliciting a gift."
+    D: "No, if a statute fixes the commissions."
+  answer: C
+  why_right: >-
+    The gift rule bars a lawyer from soliciting a substantial gift from a client and from preparing
+    on a client's behalf an instrument giving the lawyer or the lawyer's relative a substantial
+    gift. It does not bar a lawyer from seeking to have the lawyer, or a partner or associate, named
+    executor of a client's estate or given another potentially lucrative fiduciary position. Such an
+    appointment is tested instead as a personal-interest conflict, where there is a significant risk
+    that the lawyer's interest in obtaining it will materially limit the lawyer's independent
+    professional judgment in advising the client about the choice of fiduciary. Partner disclosed
+    the commissions, his own stake, and three alternative candidates. Partner is not subject to
+    discipline. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      An executor's commission pays for work the fiduciary will do, and gifts are what the gift rule
+      reaches. Asking to be named executor is permitted outright; what the appointment attracts is
+      the conflict analysis, which Partner met by naming the commissions, his own interest, and the
+      other candidates.
+    B: >-
+      Kinship between the client and the person taking the benefit is the exception that lifts the
+      ban on soliciting a gift and the ban on drafting the instrument carrying one. Both bans are
+      real and neither was triggered, so whether Client and Partner are related never has to be reached.
+    D: >-
+      How commissions are calculated decides nothing. A statutory schedule neither creates a problem
+      nor removes one, since seeking the appointment is permitted to begin with and the live issue
+      is whether the lawyer's stake in getting it distorts the advice about who should serve.
+- id: bank-0095
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(e)(1)"
+  rules:
+  - "1.8(e)(1)"
+  - "1.8(e)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client is a small cider maker suing a national bottler over the look of its bottles. Client pays
+    its own bills and is solvent, but the laboratory testing and expert testimony the case needs
+    will cost about $30,000, which is more than Client can raise. Client's bank will lend the money
+    against a guarantee, and Attorney has offered to sign one. The loan papers restrict every dollar
+    to expert fees, deposition transcripts, and filing fees; the bank may look to Client for repayment
+    only out of what the suit brings in, and if the suit brings in nothing Attorney pays the balance.
+    Attorney's own fee is hourly, billed and paid to date, and it leaves the recovery to Client.
+    The trade dress claim is the only litigation the company has. Client's owner draws the same salary
+    from the cider business as before, and the payroll runs through the company's ordinary bank account.
+    The bottler moved to dismiss eight months after the suit was filed, and that motion is pending.
+    Is it proper for Attorney to guarantee the loan?
+  options:
+    A: >-
+      Yes, if Client remains liable to the bank for the whole balance whatever the trade dress suit
+      finally yields at trial.
+    B: "Yes, because guaranteeing a loan for litigation expenses is a permitted advance."
+    C: "No, because guaranteeing the loan takes a proprietary interest in the litigation."
+    D: "No, unless Client is indigent when the guarantee is signed."
+  answer: B
+  why_right: >-
+    A lawyer may not provide financial assistance to a client in connection with pending or contemplated
+    litigation, but may advance court costs and expenses of litigation, and repayment of that advance
+    may be contingent on the outcome. That tier is open to any client, indigent or not. Guaranteeing
+    a client's bank loan for litigation expenses falls inside it: it is the contingent-advance tier,
+    not a prohibited outright gift or a subsidy of living costs. Every dollar of this loan is tied
+    to expert fees, deposition transcripts, and filing fees, and the owner's salary and the company's
+    payroll run as they always have. Guaranteeing the loan is proper. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Repayment win or lose is permitted but not required. Repayment of advanced court costs and
+      expenses of litigation may turn on the outcome, which is how this loan is written. Making that
+      condition mandatory would narrow an exception drawn deliberately wide.
+    C: >-
+      Acquiring a stake in the cause of action or in the subject matter of litigation a lawyer is
+      conducting is prohibited, with a lien authorized by law and a contingent fee in a civil case
+      excepted. Contingent repayment of an advanced litigation expense belongs to the financial-assistance
+      rule instead, and a guarantee of a bank loan gives Attorney no share of the trade dress claim
+      itself.
+    D: >-
+      Indigency unlocks the second and third tiers, where the lawyer pays litigation costs outright
+      or gives modest gifts for basic living needs to a pro bono client. It is not asked of an advance
+      whose repayment turns on the outcome, so Client's solvency costs it nothing.
+- id: bank-0096
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(e)(3)"
+  rules:
+  - "1.8(e)(3)"
+  - "1.8(e)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney agreed to handle free of charge a suit to restore the disability benefits a state agency
+    had cut off from Client. Client is indigent and came to Attorney directly rather than through
+    a legal aid society or a law school clinic. Money came up once, at the first meeting, when Attorney
+    said the work was a gift of his time and that he would leave on the table any award the court
+    might make under the fee-shifting statute that governs such suits. Four months in, Client ran
+    short of bus fare to the medical examinations the case required and short of groceries, and Attorney
+    handed Client $150 as a gift. Client's brother heard about it and mailed Attorney a check for
+    $150 marked "bus fare." The check is sitting on Attorney's desk. Is it proper for Attorney to
+    deposit the check?
+  options:
+    A: "Yes, because a fee-shifting statute does not disqualify an indigent pro bono client."
+    B: "Yes, if Attorney promised Client nothing about money before taking the case."
+    C: "No, because a lawyer may not pay a client's bus fare."
+    D: "No, because the money came back from a relative of Client."
+  answer: D
+  why_right: >-
+    A lawyer representing an indigent client pro bono may provide modest gifts for food, rent,
+    transportation, medicine and other basic living expenses, whether the representation is direct
+    or comes through a nonprofit legal services or public interest organization or a law school
+    program. That permission carries conditions. The lawyer may not promise, assure or imply the
+    availability of such gifts before retention or as an inducement to continue the relationship;
+    may not publicize or advertise to prospective clients a willingness to give them; and may not
+    seek or accept reimbursement from the client, a relative of the client, or anyone affiliated
+    with the client. The check on Attorney's desk was written by Client's brother. Depositing it
+    would not be proper. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Eligibility for court-awarded fees under a fee-shifting statute does not push an indigent pro
+      bono client out of the modest-gifts tier, and that reads the rule correctly. It rescues nothing,
+      because the gift itself was never the trouble; the reimbursement is.
+    B: >-
+      Saying nothing about money before being retained satisfies one condition attached to this tier,
+      and Attorney satisfied it. Meeting one leaves the others standing, and the one at stake forbids
+      taking reimbursement from a relative of the client.
+    C: >-
+      Bus fare and groceries are basic living expenses, and a lawyer serving an indigent client without
+      a fee may cover them. The payment Attorney made was permissible when he made it; what came
+      back from Client's brother is the trouble.
+- id: bank-0097
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(e)"
+  rules:
+  - "1.8(e)"
+  - "1.8(e)(1)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Client is charged with reckless operation of a snowmobile on a public trail and has retained
+    Attorney for a fee. Bail is set at $2,500. Client is employed and solvent but cannot raise that
+    sum before the next hearing. Attorney has the money and would expect repayment when the case
+    ends. May Attorney post Client's bail?
+  options:
+    A: "Yes, because Attorney expects repayment either way."
+    B: "Yes, if Client would otherwise lose his job."
+    C: "No, unless Client is indigent."
+    D: "No, because bail is not an expense of litigation."
+  answer: D
+  why_right: >-
+    A lawyer may not provide financial assistance to a client in connection with pending or contemplated
+    litigation, and the exceptions are narrow: advancing court costs and expenses of litigation,
+    with repayment allowed to turn on the outcome, for any client; paying those costs outright for
+    an indigent client; and modest gifts for basic living expenses to an indigent client represented
+    pro bono. Bail, living expenses and personal loans are not court costs or expenses of litigation.
+    Client is a paying client who is not indigent, and the money would go to bail. Attorney may not
+    post it. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Whether the lawyer will be paid back does not move a payment into an exception. The exceptions
+      are drawn by what the money buys and who the client is, so bail stays outside all three tiers
+      whether the lawyer treats it as a loan or a gift.
+    B: >-
+      Hardship to the client is not a door this rule opens. Losing a job is a serious consequence,
+      and it is the kind of pressure the ban on subsidizing clients accepts, because bail sits outside
+      every exception however badly the client needs it.
+    C: >-
+      An indigent client may have court costs and expenses of litigation paid outright by the lawyer,
+      which states the second tier correctly. Bail is neither a court cost nor an expense of litigation,
+      so indigency would not help Client either, and Client is employed in any event.
+- id: bank-0098
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(f)(1)"
+  rules:
+  - "1.8(f)(1)"
+  - "1.8(f)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Employee, a crane signaler, faces a licensing board proceeding after a load shifted on a jobsite.
+    Employee's union has agreed to pay Attorney's fees. Before taking the case Attorney went through
+    with Employee who would be paying, what the union would learn, and how a payer's own interests
+    might shape the defense. Employee said he understood and agreed. Must Attorney obtain Employee's
+    consent in writing?
+  options:
+    A: "Yes, because a writing protects both sides."
+    B: "Yes, unless the union agrees never to seek reimbursement from Employee."
+    C: "No, because the consent this rule asks for needs no writing."
+    D: "No, if the union never directs how the defense is run."
+  answer: C
+  why_right: >-
+    A lawyer may not accept compensation for representing a client from one other than the client
+    unless the client gives informed consent, there is no interference with the lawyer's independence
+    of professional judgment or with the client-lawyer relationship, and information relating to
+    the representation is protected as the confidentiality rule requires. The consent called for
+    here needs no writing and no signature; the confirmation-in-writing standard belongs to concurrent
+    conflicts and does not carry over. Attorney went through the payment arrangement, what the union
+    would learn, and how a payer's interests might shape the defense, and Employee agreed. No writing
+    is required. (Chapter 10, section 10.2)
+  why_wrong:
+    A: >-
+      Prudence is not the measure. A written record would be useful, and careful lawyers often make
+      one, but what a rule demands is what a lawyer must meet, and third-party payment asks only
+      for the client's informed consent.
+    B: >-
+      A promise by the payer not to chase the client for the money is not among the conditions. What
+      is required is the client's informed consent, no interference with the lawyer's independent
+      judgment or with the client-lawyer relationship, and information kept as the confidentiality
+      rule directs.
+    D: >-
+      Non-interference is a genuine condition of third-party payment, and nothing here suggests the
+      union has crossed it. It settles a different point. Whether consent must be written does not
+      turn on how the union behaves once the defense is under way.
+- id: bank-0099
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(f)(2)"
+  rules:
+  - "1.8(f)(2)"
+  - "1.8(f)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha was engaged by a warranty administrator to defend Defendant, a franchised repair shop,
+    against a customer's claim that a rebuilt transmission failed within a month. Beta, the administrator's
+    regular outside counsel, had a scheduling conflict and passed the file along. Defendant was told
+    exactly who was paying, what the administrator would be shown, and where the administrator's
+    interests might part from Defendant's, and Defendant signed a letter agreeing to the arrangement.
+    The administrator's engagement terms, which Alpha accepted, reserve to the administrator alone
+    the right to accept or reject any settlement offer, and Alpha has honored that term throughout.
+    Everything Defendant has told Alpha about its dealings with the customer has stayed inside Alpha's
+    office. The customer's demand is unchanged, and trial is set for autumn. Is Alpha subject to
+    discipline?
+  options:
+    A: "Yes, because the payer was given control over settlement decisions."
+    B: "Yes, unless Defendant's agreement named the settlement term expressly."
+    C: "No, because Defendant consented to the payment arrangement after full disclosure."
+    D: "No, because information relating to the representation was protected throughout."
+  answer: A
+  why_right: >-
+    A lawyer may accept compensation from one other than the client only where the client gives
+    informed consent, there is no interference with the lawyer's independence of professional
+    judgment or with the client-lawyer relationship, and information relating to the representation
+    is protected as the confidentiality rule requires. A client may agree that someone else will
+    pay, and that agreement does not let the payer run the case. The payer may not make the lawyer
+    get approval before acting on the lawyer's own judgment, and may not set the kind or size of a
+    settlement; consent cures neither. Alpha accepted terms handing the administrator the sole right
+    to take or refuse any offer. Alpha is subject to discipline. (Chapter 10, section 10.2)
+  why_wrong:
+    B: >-
+      Spelling the term out would change nothing. Consent cannot hand the settlement to the payer,
+      so a client's agreement does not become effective by growing more specific about what is being
+      surrendered.
+    C: >-
+      Consent is one condition of three, not a license covering the rest. A client may agree that
+      someone else will pay and remain entitled to a lawyer whose independent judgment, and whose
+      relationship with the client, are free of the payer's direction.
+    D: >-
+      Keeping the payer away from the client's confidences is a genuine condition, and Alpha met
+      it, since nothing about Defendant's dealings with the customer went to the administrator. Each
+      condition has to hold on its own, and the one that failed was non-interference.
+- id: bank-0100
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(g)"
+  rules:
+  - "1.8(g)"
+  - "1.8(i)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    The trees in five adjoining orchards died when a pipeline contractor sprayed a defoliant along
+    its right of way. Attorney represents all five owners. The contractor has offered $750,000 to
+    close every claim at once, and the offer expires Friday. Attorney called the owners together,
+    named the total, went through each owner's claim and each owner's share of the money, and answered
+    questions for two hours. "I want to know what the others are getting," one owner said, and Attorney
+    told her, and told the rest. All five said yes around the table. The contractor's lawyer has
+    sent over a draft release, and the orchards' crop insurer has already paid part of the loss.
+    Is it proper for Attorney to close the settlement?
+  options:
+    A: "Yes, because every owner learned each claim and each owner's share."
+    B: "Yes, because a settlement closes once every client accepts the total offered."
+    C: "No, because each client must give informed consent in a writing that client signs."
+    D: "No, because a lawyer may not acquire an interest in a client's claim."
+  answer: C
+  why_right: >-
+    A lawyer who represents two or more clients may not participate in an aggregate settlement of
+    their claims unless each client gives informed consent in a writing signed by that client. A
+    second condition sits beside it: the lawyer must disclose the existence and nature of all the
+    claims and the participation of each person in the settlement. Attorney satisfied the second
+    one, since every owner heard the total, every claim in the group, and every owner's allocation.
+    Both conditions must hold before a lawyer may take part, and a spoken yes, however well informed,
+    is not a writing signed by the client. Closing on five voices would not be proper. (Chapter 10,
+    section 10.2)
+  why_wrong:
+    A: >-
+      Disclosure of every claim and every allocation is one of two conditions, and Attorney did meet
+      it. The other asks for each client's informed consent in a writing that client signs, and no
+      owner has signed. Naming the condition Attorney satisfied leaves the failing one untouched.
+    B: >-
+      Acceptance of the total is not the currency this rule takes. It asks affirmatively for a signed
+      writing from each client before the lawyer participates, so five agreements around a table
+      leave the requirement open. What closes an aggregate settlement is paper from each client,
+      not assent.
+    D: >-
+      Acquiring a proprietary interest in a client's cause of action is separately forbidden, and
+      that prohibition is real law. Attorney acquired nothing here and simply closed a settlement.
+      The defect lies in the missing signatures, not in any stake taken in the orchards' claims,
+      so this ground arrives at the right result by a route these facts do not open.
+- id: bank-0102
+  tier: bank
+  chapter: "14-ch12.md"
+  section: "12.3.1"
+  primary_rule: "1.8(h)(1)"
+  rules:
+  - "1.8(h)(1)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Client, a dry dock operator, engaged Attorney to draft vendor contracts. The engagement letter
+    sends any later malpractice claim between them to arbitration under a state statute that permits
+    such clauses, and it leaves untouched whatever Client could recover. Attorney went through with
+    Client what the clause reached and how an arbitration would run, and answered every question.
+    Client signed it alone. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a prospective liability limit requires an independently represented client."
+    B: "Yes, because malpractice claims are not arbitrable."
+    C: "No, because choosing an arbitration forum does not limit the lawyer's liability."
+    D: "No, if the letter also fixed the most Client could recover."
+  answer: C
+  why_right: >-
+    A lawyer may not make an agreement prospectively limiting the lawyer's liability to a client
+    for malpractice unless the client is independently represented in making the agreement. An agreement
+    to send future malpractice claims to arbitration travels a different track. It is permitted where
+    the clause is proper under the governing local law and the client grasps what it covers and how
+    it will operate, and independent representation is not required for it. The state statute allows
+    such clauses, Attorney walked Client through the reach of this one and the mechanics of an arbitration,
+    and the letter left every dollar of recovery in place. Choosing where a claim will be heard does
+    not shrink the claim. Attorney is not subject to discipline. (Chapter 12, section 12.3.1)
+  why_wrong:
+    A: >-
+      Independent representation is exactly what a prospective limitation of malpractice liability
+      demands, and as a statement of law that is accurate. No such limitation appears in this engagement
+      letter. It fixed a forum and touched nothing Client could recover, so the condition never attached
+      to anything.
+    B: >-
+      Nothing bars a malpractice arbitration clause. Such an agreement stands where it is proper
+      under governing local law and the client understands its scope and effect, and these facts
+      supply both. A flat prohibition would have to come from somewhere, and the rules state none.
+    D: >-
+      A ceiling on recovery would spoil this letter rather than save it. Capping what a client may
+      recover is a prospective limitation of malpractice liability, permitted only where the client
+      is independently represented, and Client had no other lawyer. The addition supplies the very
+      term that triggers the prohibition.
+- id: bank-0103
+  tier: bank
+  chapter: "14-ch12.md"
+  section: "12.3.2"
+  primary_rule: "1.8(h)(2)"
+  rules:
+  - "1.8(h)(2)"
+  - "1.4"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney had represented Client through a licensing application for a small hydroelectric turbine,
+    and the representation ended when the license issued. Attorney's fee for the work was $4,000,
+    which Client paid on time. Six months later, while reviewing an unrelated file, Attorney found
+    that a filing he should have made during the application had gone in late, costing Client a year
+    of generating revenue. Attorney reported the matter to his malpractice carrier that week. Attorney
+    then wrote Client a letter setting out what he had missed and what it had cost, told Client in
+    that same letter that Client would be wise to take any claim against him to another lawyer, and
+    offered to hold off while Client did. Six weeks passed in silence. Attorney then offered $18,000
+    to end the matter. Client, still speaking for himself, accepted and signed a release. The carrier
+    paid the $18,000 the same month. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because Attorney advised Client in writing to get counsel and waited."
+    B: "Yes, if the eighteen thousand dollars covered all the revenue Client lost."
+    C: "No, because Client was not independently represented in signing the release."
+    D: "No, unless Attorney told Client of the error before naming a figure."
+  answer: A
+  why_right: >-
+    A lawyer may not settle a claim or potential claim for malpractice liability with an unrepresented
+    client or former client unless that person is advised in writing of the desirability of seeking
+    independent counsel and is given a reasonable opportunity to seek it. That is a lighter demand
+    than the one governing a prospective limitation, which requires the client to be independently
+    represented in fact. Attorney's letter described the missed filing and its cost, told Client
+    in writing to take any claim to another lawyer, and offered to wait; six weeks then ran before
+    any figure was named. Client's choice to consult no one does not undo what Attorney supplied.
+    Attorney's conduct was proper. (Chapter 12, section 12.3.2)
+  why_wrong:
+    B: >-
+      How much the settlement paid is not the measure. What governs is whether the unrepresented
+      person was advised in writing that independent counsel was desirable and given a reasonable
+      opportunity to obtain it. A settlement meeting those conditions holds up whether it covers
+      the whole loss or a slice of it.
+    C: >-
+      Actual independent representation is what a prospective limitation of liability requires, and
+      this was a settlement of a claim that already existed. Settling with an unrepresented client
+      or former client asks instead for written advice about independent counsel plus a reasonable
+      opportunity to get it, both of which Attorney supplied. The stricter standard belongs to a
+      different agreement.
+    D: >-
+      A lawyer must promptly inform a current client of a material error, and that disclosure comes
+      before any settlement talk; for a former client, an error the lawyer discovers only after the
+      representation ended carries no such duty. Either way Attorney wrote out the missed filing
+      and its cost in the very letter that pointed Client toward another lawyer, weeks before proposing
+      anything. The condition describes what happened.
+- id: bank-0104
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(i)(1)"
+  rules:
+  - "1.8(i)(1)"
+  - "1.8(i)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    The statutes of this jurisdiction give a lawyer a lien on a judgment the lawyer wins for a client,
+    to secure fees earned in that matter. Counsel won a $210,000 judgment for Client on a defaulted
+    equipment lease. Client owed $14,000 for a collection suit Counsel had handled four years earlier.
+    Counsel filed the required notice and claimed a lien on the judgment for that older bill. Is
+    Counsel subject to discipline?
+  options:
+    A: "Yes, because these statutes reach only fees earned in that same matter."
+    B: "Yes, because a lien on a client's judgment is forbidden."
+    C: "No, because a lien the law authorizes may secure a fee."
+    D: "No, unless Client signed a consent to the lien beforehand."
+  answer: A
+  why_right: >-
+    A lawyer may not acquire a proprietary interest in the cause of action or the subject matter
+    of litigation the lawyer is conducting for a client. Two exceptions stand inside the rule: a
+    lien authorized by law to secure the lawyer's fee or expenses, and a contingent fee in a civil
+    case. The first reaches only what the law in fact authorizes. These statutes create a lien on
+    the judgment for fees earned in the matter that produced it, and the $14,000 Counsel claims was
+    earned in a collection suit finished four years earlier. A claim beyond the statute's grant is
+    a proprietary interest in the judgment with the general prohibition and nothing else to meet
+    it. Counsel is subject to discipline. (Chapter 10, section 10.1.2)
+  why_wrong:
+    B: >-
+      Liens on a client's judgment are not forbidden. The rule had to carve one out expressly because
+      a charging lien is an interest in the judgment, and a lien authorized by law to secure the
+      lawyer's fee or expenses sits inside that carve-out. Stated as a flat prohibition the proposition
+      swallows an exception the rule writes in plain terms.
+    D: >-
+      A signed writing from the client is what a business transaction between lawyer and client demands.
+      The exception for a lien authorized by law carries no consent condition at all, and a consent
+      would not extend a statutory lien past the fees the statute names. Formalities borrowed from
+      a neighboring rule do not attach here.
+    C: >-
+      A lien authorized by law may indeed secure a fee, which is the first of the two exceptions
+      and an accurate statement of it. The lien these statutes authorize secures fees earned in the
+      matter that produced the judgment. The fee Counsel is securing came from a different case,
+      so the exception has nothing to cover and the general prohibition governs.
+- id: bank-0105
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(j)"
+  rules:
+  - "1.8(j)"
+  - "1.7(a)(2)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney and Client had been romantically involved for two years and shared a home when Client,
+    who restores violins, was sued for eviction from a rented studio. Client has asked Attorney to
+    take the defense. The studio lease stands in Client's name alone, and the arrangements at home
+    would carry on as they are. Is it proper for Attorney to defend the eviction?
+  options:
+    A: "Yes, if Attorney's judgment stayed independent."
+    B: "Yes, because a consensual involvement predated the eviction suit."
+    C: "No, because a lawyer may not have sexual relations with a client."
+    D: "No, unless Client agrees in writing to continue the relationship."
+  answer: B
+  why_right: >-
+    A lawyer shall not have sexual relations with a client unless a consensual sexual relationship
+    existed between them when the client-lawyer relationship commenced. Neither the client's consent
+    nor the client's initiation is a defense; a pre-existing relationship is the sole exception.
+    Attorney and Client had been involved for two years before the landlord sued, so the exception
+    covers this representation from its first day. A relationship that predates the work can still
+    raise a separate personal-interest conflict, and that is a different inquiry, one nothing here
+    answers against Attorney: the studio lease stands in Client's name alone and gives Attorney no
+    interest that could limit the defense. Defending the eviction is proper. (Chapter 10, section
+    10.2)
+  why_wrong:
+    A: >-
+      Whether a relationship threatens the lawyer's judgment is what a separate conflict rule asks,
+      and it is a real concern. It is not what makes this relationship permissible. A relationship
+      beginning during the representation would be barred however steady the lawyer's judgment remained,
+      so timing does the work here, not the quality of the judgment.
+    C: >-
+      Stated flat, the prohibition swallows the exception written into it. It applies unless a consensual
+      relationship existed between lawyer and client when the client-lawyer relationship commenced,
+      and this one had run two years before the landlord sued. An absolute reading of a conditional
+      rule loses the condition that decides.
+    D: >-
+      Consent is expressly no defense under this rule, and it is no requirement either. Where the
+      relationship predates the representation the prohibition simply does not reach it; where the
+      relationship begins afterward, no agreement from the client rescues it. Treating a signature
+      as the hinge gives paper work the rule denies it.
+- id: bank-0106
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(k)"
+  rules:
+  - "1.8(k)"
+  - "1.8(a)"
+  - "1.8(b)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha and Beta are the only lawyers in a two-lawyer firm and split every fee it earns. Beta represents
+    Client in an appeal of a citation over farm labor housing, and that file has sat on Beta's desk
+    since the day it opened. Alpha met Client once, at a firm reception. Hearing that Client was
+    selling a half interest in a roadside produce stand, Alpha bought it at a price two appraisers
+    called fair, and set the terms out in a letter to Client. That letter, signed by Alpha alone,
+    is the only paper the sale produced. The stand reopened under new management in April. Is Alpha
+    subject to discipline?
+  options:
+    A: "Yes, because the transaction rules bind every lawyer in the firm."
+    B: "Yes, because Alpha shares Beta's fee."
+    C: "No, because Alpha never acted for Client in any matter."
+    D: "No, because Alpha used nothing from the appeal against Client."
+  answer: A
+  why_right: >-
+    While lawyers are associated in a firm, a prohibition in paragraphs (a) through (i) of the specific-conflicts
+    rule that applies to any one of them applies to all of them, whether or not a given lawyer worked
+    on the matter. Client is Beta's client, and for this purpose that makes Client Alpha's client
+    too. Before buying a half interest, Alpha had to disclose fair terms in a writing Client could
+    understand, advise Client in writing of the desirability of independent counsel, allow a reasonable
+    opportunity to seek it, and obtain Client's informed consent in a signed writing to the essential
+    terms and to Alpha's role. The letter carried the terms and nothing more. Alpha is subject to
+    discipline. (Chapter 10, section 10.2)
+  why_wrong:
+    B: >-
+      Fee sharing is not the trigger. The prohibitions in paragraphs (a) through (i) bind every lawyer
+      while they are associated in a firm, whatever the compensation arrangement, so Alpha would
+      be caught in a firm that divided nothing. Resting the answer on the split points at a fact
+      the rule never consults.
+    C: >-
+      Never having acted for Client is precisely the situation the imputation paragraph was written
+      for. It carries the listed prohibitions to every lawyer associated in the firm, so a lawyer
+      who never opened the file is bound as to another lawyer's client. The distinction this ground
+      rests on is the one the rule erases.
+    D: >-
+      Using information relating to a representation to the client's disadvantage is its own prohibition,
+      and Alpha did nothing of the kind. The imputation paragraph works by association alone and
+      asks nothing about what any lawyer knows or uses. The transaction conditions would have bound
+      Alpha even if Beta had never mentioned the appeal.
+- id: bank-0101
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(g)"
+  rules:
+  - "1.8(g)"
+  - "1.2(a)"
+  - "1.7(b)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Two defendants were charged together with running an unlicensed shellfish operation, and both
+    asked Attorney to defend them. Attorney set out at the start how one lawyer handling both defenses
+    could go wrong, and each defendant wrote back agreeing to go forward on that footing. The prosecutor
+    has now put a package on the table: both defendants plead guilty to a reduced count, or the offer
+    dies Friday. Attorney met the two together, laid out both charges, both proposed sentences of
+    six months, and what each defendant would surrender and receive, and answered their questions.
+    Each defendant then signed a page accepting the package. The prosecutor's letter arrived by fax
+    on Tuesday. May Attorney tell the prosecutor that both defendants accept?
+  options:
+    A: "Yes, if the two proposed sentences were substantially equal."
+    B: "Yes, because each defendant learned the other's terms and signed his own consent."
+    C: "No, because each defendant alone decides what plea to enter."
+    D: "No, unless the trial court approved the package before either plea was entered."
+  answer: B
+  why_right: >-
+    The aggregate settlement rule reaches criminal cases. A lawyer representing two or more clients
+    may not participate in an aggregated agreement as to guilty or nolo contendere pleas unless each
+    client gives informed consent in a writing signed by the client. The disclosure that must come
+    first covers the existence and nature of all the pleas involved and the participation of each
+    person. Attorney laid out both charges, both proposed sentences, and what each defendant would
+    surrender and receive, so each man knew the other's terms as well as his own, and each then signed.
+    Both conditions are satisfied, and Attorney may carry that acceptance to the prosecutor. (Chapter
+    10, section 10.2)
+  why_wrong:
+    A: >-
+      Equal outcomes appear nowhere in the rule. It works through disclosure and signed consent,
+      so two defendants may take very different sentences under one package as long as each learns
+      what the other is giving and getting and then signs. A fairness measure is not the condition
+      this rule sets.
+    C: >-
+      The decision what plea to enter belongs to the defendant, after consultation with the lawyer,
+      and a package offer does not move it. Each defendant here made that choice himself and signed
+      a page accepting the package. Who owns the decision is a separate question from whether a lawyer
+      may carry a joint offer to two clients at once, which is what the aggregated-plea rule governs.
+    D: >-
+      A court's own decision whether to accept a plea runs on criminal procedure, and nothing in
+      the aggregated-plea rule waits on judicial approval. What must come first is disclosure of
+      all the pleas and of each person's participation, plus each client's signed consent. Adding
+      a step the rule does not impose changes the outcome for no reason the rule supplies.
+- id: bank-0107
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)(2)"
+  rules:
+  - "1.10(a)(2)"
+  - "1.0(k)"
+  - "1.9(a)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    While a suit over a failed municipal composting contract was pending, Attorney moved from the
+    firm bringing it to the firm defending it. At the old firm Attorney had built the plaintiff's
+    damages model and had sat in on every settlement conference. The new firm acts for the city.
+    On the morning Attorney arrived, the managing partner announced at a staff meeting that Attorney
+    was walled off from the composting case, and the firm sent the plaintiff a written notice that
+    day describing the walling-off procedures, stating compliance, offering review, and promising
+    to answer inquiries. Attorney draws a salary and a partnership share fixed by an agreement made
+    the year before, and is credited with no part of the fee on the case. The new firm has forty
+    lawyers on three floors, and the composting team sits on the floor above Attorney's office. Attorney's
+    login still opens the case folder, and the paper file room takes any key card in the building.
+    The defense team heard of Attorney's arrival at that same staff meeting and has gone on discussing
+    the case in the hallway. The city's outside auditor reviewed the composting invoices last month.
+    The plaintiff has moved to disqualify the new firm. Should the court grant the motion to disqualify?
+  options:
+    A: "Yes, because announcing a screen is not the same as imposing one."
+    B: "Yes, because a conflict carried from a prior firm can never be screened."
+    C: >-
+      No, because the firm noticed the plaintiff in writing and kept every dollar of that fee from
+      Attorney.
+    D: >-
+      No, because Attorney draws only the salary and the partnership share an earlier agreement fixed,
+      and is credited with none of the fee.
+  answer: A
+  why_right: >-
+    Screening cures an imputed former-client conflict only where the conflict arose at a prior firm,
+    and only where the disqualified lawyer is timely screened from any participation and apportioned
+    no part of the fee, prompt written notice reaches the affected former client, and certifications
+    of compliance are provided. To be screened is to be isolated from any participation through procedures
+    reasonably adequate under the circumstances to protect the information: denial of access to firm
+    files, electronic and paper, and instructions to firm personnel not to discuss the matter. Attorney's
+    login still opens the case folder, the file room takes any key card, and the defense team goes
+    on talking about the case in the hallway. The motion should be granted. (Chapter 9, section 9.1)
+  why_wrong:
+    B: >-
+      Screening is precisely the cure the rules supply for a conflict a lawyer brings from a prior
+      firm, provided its conditions are met. A firm that timely isolates the lawyer, withholds the
+      fee from that matter, gives the required written notice and provides certifications may keep
+      the case. Denying an exception the rule contains overshoots what went wrong here.
+    C: >-
+      Prompt written notice and a withheld fee are two of the four conditions, and the firm met both
+      of them. The one that failed is timely isolation of the lawyer through procedures reasonably
+      adequate to protect the information, and Attorney could still open the file at will. Counting
+      the conditions satisfied and skipping the one that was not leaves the motion unanswered.
+    D: >-
+      A screened lawyer may keep a regular salary and a partnership share established by prior independent
+      agreement; only the specific fee from the conflicted matter must be withheld. That allowance
+      is accurate law and the firm honored it. It speaks to the fee condition alone and says nothing
+      about whether the lawyer was actually isolated, which is where this arrangement failed.
+- id: bank-0108
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(c)"
+  rules:
+  - "1.10(c)"
+  - "1.10(a)"
+  - "1.7(a)(1)"
+  - "1.7(b)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Alpha represents Client, a seed cooperative, in an ongoing dispute over grain drying equipment.
+    A different customer of the cooperative then asked Beta, who practices in the same twelve-lawyer
+    firm as Alpha, to bring an unrelated collection action against Client. Beta sat down with Client
+    and with the customer, spelled out for each what it stood to lose if Beta took the collection
+    work, and each of them wrote back agreeing that Beta should go ahead. The collection action runs
+    on six unpaid invoices; the equipment dispute runs on a warranty. Both agreements still stand.
+    Opposing counsel in the collection action has moved to remove the firm. Should the court disqualify
+    the firm?
+  options:
+    A: "Yes, because one lawyer's conflict passes to every lawyer in the firm."
+    B: "Yes, because a screen is the only cure for a conflict inside one firm."
+    C: "No, because both affected clients waived the firm-wide bar on proper terms."
+    D: "No, because a mere appearance of impropriety is not itself a violation."
+  answer: C
+  why_right: >-
+    While associated in a firm, no lawyer may knowingly represent a client when any one of them practicing
+    alone would be prohibited by the current-client or former-client conflict rules. Alpha, practicing
+    alone, could not bring a collection action against Alpha's own current client, and that prohibition
+    is what spreads to Beta. A disqualification imposed by that imputation may be waived by the affected
+    client on the conditions of the current-client conflict rule. Beta explained to Client and to
+    the customer what each stood to lose, each answered in writing that Beta should proceed, and
+    the collection action has no bearing on the equipment dispute. The waiver removes the firm-wide
+    bar, and the motion should fail. (Chapter 9, section 9.1)
+  why_wrong:
+    A: >-
+      Imputation is where the analysis starts, not where it stops. The same rule that spreads one
+      lawyer's conflict across the firm lets the resulting disqualification be waived by the affected
+      client on the current-client rule's conditions, and both affected clients gave a written go-ahead
+      after being told what was at stake.
+    B: >-
+      Under Rule 1.10, screening cures only what a lawyer carries in from a prior firm; for a
+      conflict born inside the firm that holds it, that rule offers no screen at all. What it does
+      offer is a waiver by
+      the affected client on the current-client rule's conditions, which both clients gave.
+      Demanding a measure the rule withholds would block work the rule permits.
+    D: >-
+      An appearance of impropriety, standing alone, is indeed no violation; a conflict must actually
+      exist before disqualification follows. One did exist here, since Beta would be acting against
+      a current client of the firm. What clears the firm is the waiver, not the absence of a real
+      problem.
+- id: bank-0109
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)(1)"
+  rules:
+  - "1.10(a)(1)"
+  - "1.7(a)(2)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    A muralist wants to sue a building owner who painted over a commissioned mural, and has asked
+    the firm where Alpha and Beta practice to bring the case. The owner's lawyer is Alpha's sister,
+    who has kept the file to herself, and Alpha declines to litigate against family. Alpha's only
+    connection to the case is that family tie, and Alpha sits in a different practice group in a
+    different office from Beta. Beta would run the case alone, with the firm's other thirty lawyers
+    at hand. May Beta take the muralist's case?
+  options:
+    A: "Yes, if the building owner consents to the firm's involvement in writing."
+    B: "Yes, because Alpha's unwillingness rests on a purely personal interest."
+    C: "No, because one lawyer's disqualification spreads to every lawyer in the firm."
+    D: "No, unless Alpha is screened and paid no share of the fee."
+  answer: B
+  why_right: >-
+    While associated in a firm, no lawyer may knowingly take a matter that any one of them practicing
+    alone would be barred from taking by the current-client or former-client conflict rules. That
+    imputation does not run where the prohibition rests solely on a personal interest of the disqualified
+    lawyer and presents no significant risk of materially limiting the representation by the remaining
+    lawyers. A close family relationship with opposing counsel is named as an interest of exactly
+    that kind. Alpha holds a family tie and nothing else in the dispute, works in another group in
+    another office, and the sister has kept the file to herself while Beta runs the case alone. Beta
+    may take it. (Chapter 9, section 9.1)
+  why_wrong:
+    A: >-
+      Consent from the opposing party unlocks nothing. A waiver of an imputed disqualification comes
+      from the affected client, and here no disqualification arose at all, because a purely personal
+      interest posing no significant risk to the other lawyers' work is never imputed. Looking to
+      the wrong party's agreement answers something these facts never put in issue.
+    C: >-
+      The carve-out for a purely personal interest is written into the imputation rule itself. Where
+      the bar rests on the disqualified lawyer's own interest and creates no significant risk of
+      materially limiting the other lawyers' work, the firm is not disqualified, and a family tie
+      to opposing counsel is that kind of interest. Imputation without its exception is half a rule.
+    D: >-
+      Timely screening and a withheld fee are the conditions for curing a conflict a lawyer brings
+      in from a prior firm. Alpha's interest is personal and arose at this firm, so that machinery
+      has nothing to work on, and none of it is needed where the conflict is not imputed to begin
+      with.
+- id: bank-0110
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(b)"
+  rules:
+  - "1.10(b)"
+  - "1.9(c)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A lawyer left Firm two years ago to practice alone. While at Firm that lawyer had carried a nonprofit
+    choir through a long dispute with the operator of a concert hall over a canceled booking, and
+    the choir followed the lawyer out the door. Two lawyers who are still at Firm staffed that dispute,
+    and both of them know to the dollar what the choir was willing to pay to end it. Firm has treated
+    the choir's account as closed since the departure, and its letterhead now carries fourteen other
+    names. The departed lawyer would stay out of whatever Firm does next. The hall's operator, who
+    has used other counsel until now, asks Firm to sue the choir over a second canceled booking at
+    the same hall, under the same clauses of the same long-term agreement, and says the case will
+    come down to a settlement figure. The operator's new booking season opens in June. May Firm accept
+    the operator's case?
+  options:
+    A: "Yes, because the choir is no longer a client of Firm."
+    B: "Yes, because a firm may act against a former client once the file is closed."
+    C: "No, because lawyers still at Firm hold material confidential information."
+    D: "No, because the departed lawyer's conflict stays with Firm after the departure."
+  answer: C
+  why_right: >-
+    When a lawyer has terminated an association with a firm, the firm is not prohibited from representing
+    a person with interests materially adverse to those of a client represented by the formerly associated
+    lawyer and no longer represented by the firm, unless two things are both true. The matter must
+    be the same or substantially related to the departed lawyer's prior matter, and a lawyer remaining
+    in the firm must hold confidential information material to it. The new suit runs on the same
+    clauses of the same agreement over the same hall, and two lawyers still at Firm know what the
+    choir would pay to settle. Both conditions hold, so Firm may not take the case. (Chapter 9, section
+    9.1)
+  why_wrong:
+    A: >-
+      That the choir left with the departing lawyer is what brings these facts under this provision
+      instead of the current-client rule; had the choir stayed, Firm would be barred outright from
+      acting against it. Because the choir went, Firm is free to proceed unless the matter is substantially
+      related and a remaining lawyer holds material confidential information, and here both are so.
+    B: >-
+      Closing an account settles nothing on its own. The provision governing a firm after one of
+      its lawyers departs begins from freedom to act and shuts that door where the new matter is
+      substantially related to the departed lawyer's work and a remaining lawyer holds material confidential
+      information. Both are true here, so a closed file leaves Firm exactly where the rule leaves
+      it.
+    D: >-
+      The departed lawyer's conflict does not simply travel with the firm left behind. This provision
+      starts from the opposite position, that the firm is free to act against the former client,
+      and closes that door only where the matter is substantially related and a remaining lawyer
+      holds material confidential information. Right result, wrong route.
+- id: bank-0111
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)"
+  rules:
+  - "1.10(a)"
+  - "1.0(k)"
+  call_family: disqualified
+  difficulty: 1
+  stem: >-
+    Associate spent one summer as a law student clerk at the firm representing a bottler in a long-running
+    suit over well water rights, and wrote research memoranda on the bottler's pumping records. Associate
+    was admitted to practice two years later and has now joined Firm, which acts for the neighboring
+    landowner in that same suit. On Associate's first day Firm barred Associate from the case team,
+    shut off Associate's access to the electronic case folder, and told the team to keep the matter
+    away from Associate. The bottler has asked the court to take Firm off the case. Is Firm subject
+    to disqualification?
+  options:
+    A: "Yes, because Associate worked the bottler's side of this same suit."
+    B: >-
+      Yes, because a firm may act against a former client only with that client's written consent.
+    C: "No, because imputation does not reach work done before admission."
+    D: "No, if Associate in fact learned nothing confidential that summer."
+  answer: C
+  why_right: >-
+    The imputation rule does not disqualify a firm where a lawyer is prohibited from acting because
+    of events before that person became a lawyer, work done as a law student being the example given.
+    Such persons ordinarily must be screened from the matter, and the same analysis governs nonlawyers
+    in the firm, whom imputation does not reach either. Associate's only work on the bottler's side
+    was as an unadmitted summer clerk. Firm barred Associate from the case team, shut off access
+    to the electronic folder, and told the team to keep the matter away from Associate. Firm is not
+    subject to disqualification. (Chapter 9, section 9.1)
+  why_wrong:
+    A: >-
+      Personal work on the very matter would ordinarily sit at the heart of a former-client conflict.
+      The imputation rule nonetheless declines to disqualify the firm where the prohibition stems
+      from events before the person became a lawyer, and research memoranda written as a law student
+      are the example the rule itself supplies. A carve-out fitting these facts cannot be passed
+      over.
+    B: >-
+      Consent from the former client is one road out of an imputed disqualification, and it is neither
+      the only road nor a condition of acting. Imputation never reached Firm at all, because the
+      prohibition stems from events before Associate became a lawyer. What Firm owed was a screen,
+      and it built one on the first day.
+    D: >-
+      What Associate actually learned is not what the carve-out turns on. It applies because the
+      work predates admission to practice, and the screening obligation exists precisely so that
+      a firm need not litigate, matter by matter, what a former clerk carries in memory.

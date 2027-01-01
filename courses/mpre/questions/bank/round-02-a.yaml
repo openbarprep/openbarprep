@@ -1,0 +1,1277 @@
+questions:
+- id: bank-0062
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(3)"
+  rules:
+  - "1.7(b)(3)"
+  - "1.7(a)(1)"
+  - "1.7(b)(4)"
+  - "1.7(b)(1)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Supplier and Manufacturer were sued together by Hospital over a shipment of saline that reached
+    its operating rooms, and both defendants hired Attorney for a joint defense. Each agreed to the
+    arrangement at a meeting where Attorney went through the ways their accounts of the shipment
+    might later diverge, and Attorney emailed both a note recording what had been agreed. Six months
+    into discovery Manufacturer filed a cross-claim in the same action alleging that Supplier had
+    altered the storage logs, and Supplier answered with a demand for indemnity. Both defendants
+    wrote to Attorney the same week: "We still want one lawyer for the two of us." Attorney has gone
+    on preparing a single defense. Must Attorney withdraw from the joint defense?
+  options:
+    A: "Yes, because one client is now pressing a claim against the other."
+    B: "Yes, unless the cross-claim is later dismissed."
+    C: "No, because consent may be oral where the lawyer confirms it in writing."
+    D: "No, if Attorney can defend each of them competently and diligently."
+  answer: A
+  why_right: >-
+    Waiver of a concurrent conflict takes all four conditions, and one of them is that the representation
+    must not involve a claim by one client against another client the lawyer represents in the same
+    litigation or other proceeding before a tribunal. That condition sits on the unconsentable list,
+    so no signature and no email reaches it. Manufacturer's cross-claim set two of Attorney's own
+    clients against each other inside a single lawsuit, and the bar operated from the day it was
+    filed. A conflict that ripens in the middle of a matter has to be dealt with at once, so Attorney
+    must leave the joint defense, giving the court whatever notice or asking whatever permission
+    applicable law requires. (Chapter 8, section 8.1.1)
+  why_wrong:
+    B: >-
+      A dismissal later does not reach backward. The prohibition operates while one client presses
+      a claim against another inside the same proceeding, and it began the day the cross-claim was
+      filed. Holding the joint defense together in the hope that the claim falls away leaves both
+      clients unprotected for as long as the hope lasts.
+    C: >-
+      Oral agreement followed by a prompt written confirmation is a perfectly good way to waive a
+      conflict, and the emailed note did that job. What it waives are the conditions capable of being
+      waived. A claim by one client against another before the same tribunal is not among them, so
+      the form the consent took never reaches the difficulty.
+    D: >-
+      Confidence in the joint defense goes to a different condition, the one asking whether each
+      client can be served competently and diligently. Satisfying one condition does not repair the
+      failure of another. Where a client asserts a claim against a co-client in the same proceeding,
+      skill on Attorney's part changes nothing about the outcome.
+- id: bank-0063
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(4)"
+  rules:
+  - "1.7(b)(4)"
+  - "1.7(a)(2)"
+  - "1.0(b)"
+  - "1.8(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Two Neighbors asked Attorney to draft a maintenance agreement for their shared road. Attorney
+    spent an hour on how one lawyer serving both would narrow the advice each could get, and each
+    Neighbor agreed. That afternoon Attorney emailed each of them an unsigned note recording the
+    risks discussed and the agreement reached. Is it proper for Attorney to draft the agreement?
+  options:
+    A: "Yes, because clients who want the same document have no conflict to waive."
+    B: "Yes, because Attorney promptly confirmed each consent in writing."
+    C: "No, because neither Neighbor signed anything."
+    D: "No, because a client's signature is required for business transactions."
+  answer: B
+  why_right: >-
+    A concurrent conflict may be waived where the lawyer reasonably believes each client can be served
+    competently, the work is not forbidden by law, no client is asserting a claim against another
+    before a tribunal, and each affected client gives informed consent confirmed in writing. Confirmed
+    in writing is not the same as signed. A signature is what the rules on business transactions
+    with a client and on aggregate settlements demand; a conflict waiver may rest on oral consent
+    so long as the lawyer promptly transmits a writing confirming it. Attorney set out how shared
+    representation would narrow the advice, took each Neighbor's agreement, and emailed a confirming
+    record the same afternoon. (Chapter 8, section 8.1.1)
+  why_wrong:
+    A: >-
+      Two clients who want the same document still bring a concurrent conflict into the room: one
+      lawyer advising both narrows what each of them can be told and what each can be urged to press
+      for. That is why the disclosure and the agreement were needed at all. Shared goals make the
+      conflict waivable; they do not make it disappear.
+    C: >-
+      Signing is one way of recording an agreement, not the only one. The writing exists so the client
+      keeps a durable record and treats the decision seriously, and a lawyer may supply it by sending
+      a confirming note after the client has agreed. That same-afternoon email is exactly such a
+      note.
+    D: >-
+      Signed writings belong to a different pair of rules. A lawyer entering a business transaction
+      with a client, or settling the claims of several clients together, must have the client's signature;
+      drafting a road agreement for two neighbors is neither of those. Waiving a current-client conflict
+      does not import that requirement.
+- id: bank-0064
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  primary_rule: "1.7(a)(1)"
+  rules:
+  - "1.7(a)(1)"
+  - "1.7(b)(4)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney has drawn the vessel financing for a commercial fishing business for nine years, and
+    that file is still open: two boats refinanced last spring, a third under discussion, and a standing
+    arrangement to review the insurance certificates each January; the business has used other counsel
+    for its own litigation for years. Owner, another current client, keeps a dock on the same channel.
+    A boat belonging to the fishing business struck that dock in a night squall, and a marine surveyor
+    put the repair at $84,000. Owner asked Attorney to bring the claim. Attorney laid the situation
+    out for Owner, who answered, "Go ahead, I understand the position you are in," and signed a letter
+    to the same effect. Attorney filed the complaint the following week. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney sued a current client that never consented."
+    B: "Yes, because the fishing business has been put to the cost of defending itself."
+    C: "No, because the two matters are entirely unrelated."
+    D: "No, because Owner's written consent was fully informed."
+  answer: A
+  why_right: >-
+    A concurrent conflict exists when the representation of one client will be directly adverse to
+    another current client. Direct adversity is structural. A lawyer may not act as an advocate against
+    a person the lawyer represents in another matter even where the two matters share nothing, because
+    a client who finds its own lawyer on the far side of a case has already lost what the relationship
+    was for. Waiver takes informed consent confirmed in writing from each affected client. Owner
+    supplied that; the fishing business was never told the suit was coming and never agreed to it,
+    so a waiver condition is missing and the filing was barred. (Chapter 8, section 8.1.2)
+  why_wrong:
+    B: >-
+      Cost to the client is not an element of direct adversity. Loyalty is breached by where the
+      two clients stand, not by the size of the bill either of them runs up. The violation was complete
+      when a complaint was filed against a client that had agreed to nothing, and it would remain
+      one if the fishing business spent an hour on the case and walked away.
+    C: >-
+      Unrelatedness is what this prong is built to disregard. Loyalty bars advocacy against a current
+      client in any matter at all, whatever the subject. A dock claim sitting a long way from vessel
+      financing is still a case brought against a client Attorney continues to serve.
+    D: >-
+      Consent confirmed in writing is exactly what a waiver takes, and Owner gave it. Each affected
+      client must give it, though, and the client on the receiving end of the complaint heard nothing.
+      Agreement from the client for whom the adverse work is done accomplishes nothing for the client
+      being sued.
+- id: bank-0065
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  primary_rule: "1.7(a)(1)"
+  rules:
+  - "1.7(a)(1)"
+  - "1.7(a)(2)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Two scrap-metal recyclers compete for the same municipal collection contracts. Attorney represents
+    one in an equipment financing dispute and the other in an unrelated wage audit, and neither matter
+    touches the other business. When the first recycler learned of the second engagement, it complained
+    that Attorney was helping a rival stay in business. Must Attorney obtain consent from either
+    client?
+  options:
+    A: "Yes, if the two recyclers bid against each other again this year."
+    B: "Yes, because acting for one client against another current client is directly adverse."
+    C: "No, if Attorney tells each client about the other engagement."
+    D: "No, because clients who are only economic rivals are not directly adverse."
+  answer: D
+  why_right: >-
+    Direct adversity means one current client stands literally opposite another, as when a lawyer
+    sues one on the other's behalf or cross-examines one for the other. Representing two competing
+    businesses in unrelated litigation does not ordinarily create a conflict, because economic rivalry
+    is not legal adversity. Nor is there a significant risk that either engagement will materially
+    limit the other, since a financing dispute and a wage audit each leave the second business untouched.
+    With no concurrent conflict, the waiver machinery never switches on, and nothing had to be sought
+    from either recycler. (Chapter 8, section 8.1.2)
+  why_wrong:
+    A: >-
+      Chasing the same customers is competition, not adversity in a matter. Were that enough, a lawyer
+      could not serve any two businesses in one industry, and no such line is drawn. Nothing in either
+      engagement places one recycler opposite the other.
+    B: >-
+      Acting for one client against another current client is indeed direct adversity, and it would
+      call for agreement from both. That is not the shape of these facts. Attorney runs a financing
+      dispute for one recycler and a wage audit for the other, and neither engagement is aimed at
+      the second client.
+    C: >-
+      Mentioning the second engagement may be courteous and may keep a client from feeling blindsided,
+      yet nothing conditions this work on notice. Where no conflict exists, neither disclosure nor
+      agreement is required, so the outcome cannot turn on whether Attorney spoke up.
+- id: bank-0066
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  primary_rule: "1.7(a)(1)"
+  rules:
+  - "1.7(a)(1)"
+  - "1.7(b)(4)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Employer's operating permit is before a state licensing board, and Attorney appears for Employer
+    at the contested hearing. Attorney also handles a series of tax filings for Accountant, work
+    that is still open. The board's staff has called Accountant as a witness, and Attorney has drafted
+    a cross-examination exposing errors in Accountant's own past filings, enough to cost Accountant
+    a license. Those errors are documented in the board's own investigative file. Attorney kept the
+    plan inside the file and went on preparing it. Accountant heard about it from a clerk and moved
+    to bar Attorney from the hearing. Is Attorney subject to disqualification?
+  options:
+    A: "Yes, if Accountant's testimony turns out to decide the permit."
+    B: "Yes, because a damaging cross-examination of a current client is directly adverse."
+    C: "No, because clients who are merely economically adverse are not in conflict."
+    D: >-
+      No, unless the planned cross-examination would draw on confidential information Attorney picked
+      up while preparing the tax filings for Accountant.
+  answer: B
+  why_right: >-
+    Direct adversity reaches more than suing a client. Conducting a harmful or embarrassing cross-examination
+    of a current client opposes that client's interests, and it does so even where the lawyer's other
+    work for that client has nothing to do with the proceeding. Attacking Accountant's past filings
+    in front of the board that licenses Accountant is an attack of exactly that kind, and it puts
+    two current clients against each other inside one hearing. Both were entitled to disclosure and
+    to give informed consent confirmed in writing, and neither was asked for either. Disqualification
+    by the tribunal is one of the consequences of a conflict handled improperly. (Chapter 8, section
+    8.1.2)
+  why_wrong:
+    A: >-
+      What the board eventually makes of the testimony cannot be known while the conflict has to
+      be resolved, and the analysis does not wait for it. Adversity arrives the moment Attorney must
+      discredit a current client on the stand. A conflict measured by its results is a conflict addressed
+      after the damage.
+    C: >-
+      Two businesses that merely compete in the same market are not in conflict, and unrelated work
+      for each of them is ordinarily fine. That describes rivals bidding for the same customers,
+      not a lawyer preparing to discredit a client in a hearing that could cost that client a license.
+      Accountant is not a competitor here but the target.
+    D: >-
+      Using what a client told the lawyer is the test for a matter against a former client, where
+      what matters is whether the new matter is substantially related to the old one. Accountant
+      is a current client, and direct adversity does not turn on where the ammunition came from.
+      The board's own investigative file supplies these errors, and the attack on the stand opposes
+      Accountant all the same.
+- id: bank-0067
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  primary_rule: "1.7(a)(1)"
+  rules:
+  - "1.7(a)(1)"
+  call_family: disqualified
+  difficulty: 1
+  stem: >-
+    A certified class of ratepayers is suing a water utility, and Attorney defends the utility. Attorney
+    separately represents Broker, a current client, in a commission dispute. Broker is one ratepayer
+    among many thousands inside the class, learned of the case from the mailed notice, and has left
+    it at that; three other ratepayers serve as the named representatives. Broker has moved to disqualify
+    Attorney. Should Attorney be disqualified?
+  options:
+    A: "Yes, because a lawyer may not oppose a current client in any matter."
+    B: "Yes, if Broker opts out of the class."
+    C: "No, if Broker's share of any recovery is small."
+    D: "No, because an unnamed class member is ordinarily not a client."
+  answer: D
+  why_right: >-
+    Where a lawyer represents a class, unnamed members of that class are ordinarily not treated as
+    clients for conflict purposes, and a lawyer generally may represent someone adverse to an
+    unnamed member in a separate matter without asking that member for anything. The same holds for
+    a lawyer who opposes the class (Comment [25]). Broker's whole connection to the class action is
+    a notice in the mail: no role as a named representative, no participation, one stake among
+    thousands. Attorney therefore has a client on the commission dispute and, across the aisle in
+    the class case, a person who is not treated as a client in that case. No concurrent conflict
+    arose, so a disqualification motion has nothing to rest on. (Chapter 8, section 8.1.2)
+  why_wrong:
+    A: >-
+      Opposing a current client is barred whatever the second matter concerns, and that is sound
+      law. It bites only where the person across the aisle is in fact a client. Sitting inside a
+      certified class creates no lawyer-client relationship with the lawyer defending the case, so
+      the loyalty bar never attaches to Broker at all.
+    B: >-
+      Leaving the class would change where Broker stands in the litigation and change nothing in
+      the conflict analysis. Broker is not Attorney's client in the class case either way, and the
+      commission dispute runs on untouched. Disqualification cannot hinge on a step that alters neither
+      relationship.
+    C: >-
+      Dollar amounts do not decide client status. Were Broker a client for conflict purposes, a modest
+      stake would not rescue the representation, and a large one would not doom it. Everything turns
+      on whether a lawyer-client relationship exists, and an unnamed member of a class ordinarily
+      has none.
+- id: bank-0068
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(1)"
+  - "1.7(b)(4)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Owner and Employee were charged together with receiving stolen catalytic converters at a salvage
+    yard on the edge of a county fairground. The yard has been in the same family for three generations,
+    holds a state recycling license, and buys scrap from dozens of small garages. A county fair ran
+    on the adjoining lot the weekend of the arrest. Employee faces an extra count for a sale three
+    weeks earlier, a sale the charging papers lay at Employee's door alone. Both of them asked Attorney
+    to take the case together. "We trust the same lawyer, and one bill is cheaper than two," Owner
+    said at the first meeting, and both had used Attorney before on unrelated traffic matters. Attorney
+    entered an appearance for each of them at the arraignment, on the strength of that conversation
+    alone. The prosecutor has told the court the case will be ready within three months and has so
+    far kept every plea offer off the table. Early police reports, produced the week after that appearance,
+    show that each defendant told officers a story putting the converters in the other's hands. Attorney
+    has begun preparing a single defense for both, drawn from the account Owner gave. Must Attorney
+    stop representing one of the two defendants?
+  options:
+    A: "Yes, unless the two defendants are tried separately."
+    B: "Yes, because a lawyer ordinarily should not defend two criminal co-defendants."
+    C: "No, because co-parties may share one lawyer when each of them consents."
+    D: "No, if neither defendant has yet blamed the other in court."
+  answer: B
+  why_right: >-
+    A concurrent conflict exists where a significant risk runs that the representation of one client
+    will be materially limited by the lawyer's responsibilities to another client. The potential
+    for conflict among defendants charged together is grave enough that a lawyer ordinarily should
+    decline to represent more than one criminal co-defendant, since their defenses, their exposure
+    and their reasons to shift blame come apart. Here the divergence already sits in the file: each
+    statement to officers puts the converters in the other defendant's hands, and Employee carries
+    a count Owner does not. Attorney appeared for both on the strength of a conversation about trust
+    and money, which asked neither client to accept what a shared defense would cost him. (Chapter
+    8, section 8.1.3)
+  why_wrong:
+    A: >-
+      Splitting the trials leaves the difficulty untouched, because the divergence lives inside the
+      defense itself. In either courtroom Attorney would have to choose whether to press each client's
+      strongest point, which is that the other one handled the converters. A separate calendar does
+      not make that choice any easier to make twice.
+    C: >-
+      Clients on the same side of a civil case may indeed share a lawyer where the lawyer can serve
+      each of them and all of them agree. Defendants charged together in a criminal case sit under
+      a different instruction, and in any event nobody here was told what a shared defense costs
+      or asked to accept it. Wanting one lawyer to save money is not that agreement.
+    D: >-
+      Significant risk is what the analysis looks for, not accusations already made from the witness
+      box. Each defendant has given officers an account that shifts the blame, which is the very
+      divergence the rule anticipates. Waiting for it to surface in open court means confronting
+      a conflict the defense has already been built around.
+- id: bank-0069
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(1)"
+  - "1.7(b)(4)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Owner and Neighbor each hold land crossed by the same buried pipeline, and both want damages
+    from the operator for a single rupture that flooded their fields. Their claims come out of that
+    one event on identical theories, and each of them lays the whole loss at the operator's door.
+    Attorney gave the two of them twenty minutes before taking the case, ran through how a shared
+    lawyer handles what either of them says, and added: "If you two ever end up suing each other,
+    these conversations lose their privilege." Neighbor stepped out to take a call partway through
+    and came back as Attorney was finishing. Both said they wanted to go ahead. Owner signed a letter
+    that afternoon; Neighbor's signed letter arrived a week after Attorney filed the complaint for
+    both of them. May Attorney represent both landowners in the suit?
+  options:
+    A: "Yes, unless the landowners' views on settlement later pull apart."
+    B: "Yes, if what Attorney told the landowners left each of them able to weigh the risk."
+    C: "No, unless the operator agrees to settle both claims together."
+    D: "No, because a written confirmation must be in hand before the complaint is filed."
+  answer: B
+  why_right: >-
+    Common representation of clients with similar interests in civil litigation is permitted where
+    the lawyer can effectively represent both and all of them consent. That consent has to be informed:
+    at the outset the lawyer must advise jointly represented clients that information will be shared
+    between them, and that privilege will not protect their joint communications if they later litigate
+    against each other. Attorney raised both points before either landowner agreed. Whether twenty
+    minutes, part of them spent with one landowner out of the room, left each of them able to weigh
+    what a shared lawyer would cost is what the permission turns on. Two claims from one rupture
+    on one theory, with each landowner laying the loss at the operator's door, leave Attorney able
+    to press both cases fully. (Chapter 8, section 8.1.3)
+  why_wrong:
+    A: >-
+      Interests that pull apart later are handled when they pull apart. An agreement at the outset
+      does not lock a representation in place, and a lawyer whose co-clients actually diverge must
+      resolve the ripening conflict then. That prospect bars nothing today. One rupture, one legal
+      theory, and each landowner blaming the operator alone is what sits in front of Attorney.
+    C: >-
+      An opponent's settlement posture belongs to the other side of the courtroom. Whether Attorney
+      may take on two aligned plaintiffs depends on Attorney's ability to serve each of them and
+      on what each was told and agreed to, and the operator has no voice in either. A defendant can
+      neither license nor forbid the arrangement.
+    D: >-
+      Consent may be given orally so long as the lawyer promptly transmits a writing confirming it,
+      and no filing deadline governs that confirmation. Both landowners agreed at the meeting; the
+      letters recorded what had already been decided. A signature that arrives after the complaint
+      is a question about promptness, and it says nothing about whether the agreement behind it was
+      informed.
+- id: bank-0070
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.4"
+  - "1.16"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Two Shareholders of a family bakery with three retail outlets jointly retained Attorney to sell
+    their shares to an outside buyer, and each signed a conflict disclosure at the start. Five weeks
+    into the talks one of them telephoned Attorney: "A second buyer has offered me 40 percent more
+    for my shares alone. Keep it between us." Whether the pending offer should be accepted at all
+    now turns on what that second buyer is willing to pay. Attorney promised to keep the approach
+    quiet and carried on negotiating the joint sale for both Shareholders. Was Attorney's conduct
+    proper?
+  options:
+    A: >-
+      Yes, because a lawyer may in limited circumstances withhold one co-client's confidential information.
+    B: "Yes, if the other shareholder loses nothing."
+    C: "No, because a co-client is owed anything bearing on the decision being made."
+    D: "No, unless the approach is disclosed before the sale closes."
+  answer: C
+  why_right: >-
+    In a common representation the lawyer owes an equal duty of loyalty to each client, and each
+    client has the right to be informed of anything bearing on the representation that might affect
+    that client's interests. Once one client decides that a matter material to the representation
+    should be kept from the other, continued common representation is almost certainly inadequate
+    and the lawyer will have to withdraw. The rival approach sets the price the pending offer has
+    to beat, so it goes to the central decision both clients are paying Attorney to help them make.
+    Promising silence and negotiating on takes a position that cannot be held for both. (Chapter
+    8, section 8.1.3)
+  why_wrong:
+    A: >-
+      With both clients properly informed and each consenting, a lawyer may in narrow situations
+      hold back a co-client's confidential material, trade secrets in a joint venture being the standard
+      example. No arrangement of that shape exists here. One client asked for silence, the other
+      was never told there was anything to agree to, and the buried fact fixes the price of the sale
+      being negotiated.
+    B: >-
+      That measures the wrong thing, and measures it too late. Nobody can know while a negotiation
+      runs whether the uninformed client ends up worse off, and the duty is to keep each co-client
+      informed of what bears on the joint matter rather than to guarantee an outcome. Silence that
+      happens to cost nothing is still silence the representation cannot carry.
+    D: >-
+      Disclosure at the closing arrives after the decision it was needed for. The other shareholder
+      has to weigh the pending offer while there is still a choice about accepting it, and Attorney
+      is steering that choice in the meantime. Speaking up at the end repairs nothing in a representation
+      that has already gone one-sided.
+- id: bank-0071
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(4)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Two manufacturers asked Attorney to act for both of them in forming a joint venture to build
+    battery housings, a project in which their interests line up. Each business guards its own coating
+    formula as a trade secret, and the venture terms turn instead on tooling costs, delivery dates
+    and a long-term license. Before any drafting began Attorney told both of them that a lawyer serving
+    two clients ordinarily passes what one says to the other, spelled out that the two formulas would
+    be the one exception and why, and asked each of them whether it would accept that arrangement.
+    Each accepted the arrangement, and Attorney sent each a letter recording the exchange. Was Attorney's
+    conduct proper?
+  options:
+    A: "Yes, because neither manufacturer objected to the arrangement."
+    B: "Yes, because a narrow exception to sharing may be agreed in advance."
+    C: "No, because a co-client is entitled to everything the lawyer knows."
+    D: "No, because co-clients must be told that information will be shared."
+  answer: B
+  why_right: >-
+    The default in a common representation is that information moves between the clients, and the
+    lawyer should say so at the outset. In limited circumstances the lawyer may agree with both clients
+    to keep certain information confidential where each has been properly informed and each gives
+    informed consent. Trade secrets are the standard example: a lawyer may reasonably conclude that
+    not disclosing one client's formula to the other will not adversely affect a joint venture between
+    them. Attorney stated the default, identified exactly what would be held back and why, took each
+    client's agreement and confirmed it by letter, and the venture terms turn on tooling, delivery
+    and a license rather than on either formula. (Chapter 8, section 8.1.3)
+  why_wrong:
+    A: >-
+      Silence afterward is not agreement. What makes this arrangement good is that each client heard
+      in advance exactly what would be held back and accepted it then, with a letter recording the
+      exchange. A withholding that rested on nobody complaining later would bind both clients to
+      a term neither had ever considered.
+    C: >-
+      Put that broadly, the sharing principle swallows the narrow exception the rule allows. A co-client
+      is owed information bearing on the representation, and a coating formula with no effect on
+      the venture terms does not bear on it. Where both clients are properly informed and both agree,
+      a lawyer may hold material of that kind back.
+    D: >-
+      Jointly represented clients do have to be told at the outset that information will pass between
+      them, and Attorney gave exactly that advice before any drafting started. The warning is why
+      the arrangement works rather than a reason it fails. Having stated the default, Attorney was
+      free to seek agreement to a narrow exception from it.
+- id: bank-0072
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(4)"
+  call_family: civil
+  difficulty: 1
+  stem: >-
+    Borrower hired Attorney to negotiate a construction loan for the renovation of an eight-unit
+    apartment building. The building had been in Borrower's family since 1962, the roof work was
+    already under contract, and the city granted the permits a month early. Attorney held a 22 percent
+    equity stake in the lending institution across the table and left that fact out of every conversation.
+    Two other lenders were offering 6 percent and free prepayment; Attorney advised Borrower to take
+    9 percent and a penalty running the full seven years, calling it the best paper Borrower would
+    see that month. Borrower signed on that advice and paid $71,000 more over the life of the loan
+    than the other offers would have cost. Borrower learned of the equity stake afterward and has
+    sued Attorney for the difference. Is Attorney subject to civil liability?
+  options:
+    A: "Yes, because an undisclosed personal stake that cost the client money supports liability."
+    B: "Yes, because a lawyer who holds any stake in a deal is automatically liable."
+    C: "No, because a conflict of interest draws only professional discipline."
+    D: "No, because a lawyer's personal conflict is not imputed to the firm."
+  answer: A
+  why_right: >-
+    A concurrent conflict exists where a significant risk runs that the representation will be materially
+    limited by a personal interest of the lawyer, and a financial stake in the matter is the plain
+    case: it must be disclosed, and the work may go forward only on informed consent confirmed in
+    writing. Attorney's equity sat on the far side of the very terms being negotiated, went unmentioned,
+    and was never agreed to. Civil malpractice liability is one of the consequences of a conflict
+    handled improperly, alongside discipline and disqualification by a court, and Borrower took a
+    real loss on advice shaped by the hidden stake. (Chapter 8, section 8.1.1)
+  why_wrong:
+    B: >-
+      A stake in the matter must be disclosed and consented to; it is not an automatic ticket to
+      damages. Liability rests on the loss the client actually took from advice the stake shaped.
+      Had Attorney disclosed the shareholding, taken agreement confirmed in writing and steered Borrower
+      to market terms, the same stake would have supported no claim at all.
+    C: >-
+      Discipline is one consequence of mishandling a conflict and not the only one. The same conduct
+      can draw disqualification by a court and a malpractice judgment, and those run alongside the
+      disciplinary track rather than in place of it. A client who lost money on advice steered by
+      a hidden stake is not confined to filing a grievance.
+    D: >-
+      Imputation decides whether a lawyer's colleagues are also barred from a matter, and a purely
+      personal conflict ordinarily does not spread to them. Borrower is not suing the firm. The claim
+      runs against the lawyer who held the stake, gave the advice and stayed silent, and imputation
+      says nothing about that lawyer's own exposure.
+- id: bank-0073
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(4)"
+  - "1.10(a)(1)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    The school district hired Attorney to defend a claim over a fleet of buses it refused to accept.
+    Attorney is married to Beta, who practices elsewhere and appeared for the business bringing the
+    claim. Attorney raised the marriage with the district's board before taking the defense and stayed
+    while the board worked through what it might mean. The board resolved that evening to go ahead
+    and put the resolution in writing. Beta had the same conversation with the business, which also
+    agreed in writing. Attorney's partners know of the marriage, and the case file stays open to
+    all of them. The business has moved to have Attorney removed. Is Attorney subject to disqualification?
+  options:
+    A: "Yes, because opposing counsel cannot be spouses."
+    B: "Yes, because the other lawyers in Attorney's firm were left unscreened."
+    C: "No, because a personal conflict is ordinarily not imputed to the firm."
+    D: "No, because a conflict of this kind is one the clients may accept."
+  answer: D
+  why_right: >-
+    A close personal relationship with opposing counsel can materially limit a representation and
+    must be disclosed, so each client is entitled to learn of the relationship and what it could
+    mean before the lawyer takes the matter on. A conflict of that kind is consentable. Conflicts
+    that consent cannot cure include work the lawyer cannot competently do, work the law forbids,
+    a claim by one client against another before the same tribunal, and a situation where confidentiality
+    owed to one client would keep another from getting what informed consent requires. A marriage
+    across the table is none of those. Attorney raised it with the board before taking the defense
+    and stayed for its questions; the board resolved to go ahead and put that in writing, and Beta
+    did the same on the other side. (Chapter 8, section 8.1.3)
+  why_wrong:
+    A: >-
+      Treating a marriage as beyond waiver files it under a heading it does not belong to. What consent
+      cannot cure is work the lawyer is unable to handle competently, work the law forbids, a claim
+      between two of the lawyer's own clients before the same tribunal, or a duty of confidence that
+      blocks real agreement. A spouse on the other side is a risk to be disclosed and accepted.
+    B: >-
+      Screening answers a conflict that spreads through a firm, and this one stays where it started.
+      A close personal relationship of this kind is personal to the lawyer who has it, so long as it
+      creates no significant risk of limiting the other lawyers' work. Telling the partners was
+      sensible; a wall around the file was never a condition of going forward.
+    C: >-
+      Non-imputation is sound law answering a different motion. It explains why Attorney's partners
+      could work the file, not whether Attorney may. What clears Attorney is the disclosure to the
+      district before the defense was taken on, followed by the board's written agreement.
+- id: bank-0074
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(4)"
+  - "1.2(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Employee was hurt on a loading dock and asked his trade union to find him a lawyer; the union
+    retained Attorney for the compensation hearing and agreed to pay the fees. Employee has been
+    a member for eleven years. The retainer letter between Attorney and the union gave the union
+    the right to approve or reject any settlement and to decide which theories Attorney would press
+    at the hearing. Attorney accepted those terms, sent Employee a copy of the fee arrangement showing
+    who was paying, and left the rest of the letter in the file. Employee assumed throughout that
+    Attorney answered to him alone. Attorney prepared the case thoroughly, met Employee four times
+    and filed everything on schedule. When the employer offered $38,000 that Employee wanted to take,
+    the union instructed Attorney to refuse it, because accepting would weaken a position the union
+    wanted preserved for other members. Attorney refused the offer. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because an outside payer was given control over settlement and strategy."
+    B: "Yes, unless Employee later approves the refusal."
+    C: "No, because a lawyer must abide by the client's decision about settlement."
+    D: "No, if the union's position was sound for its members."
+  answer: A
+  why_right: >-
+    An arrangement with a third person that materially limits the representation of a client is itself
+    a concurrent conflict, an independent trigger under the current-client rule and separate from
+    the provisions governing who pays. The retainer handed the union power to approve or reject any
+    settlement and to choose the theories pressed at the hearing, which is a significant risk that
+    the representation of Employee would be materially limited by Attorney's responsibilities to
+    someone else. Employee saw only who was paying and was never told about the control, so informed
+    consent confirmed in writing never existed. The risk then arrived in fact when the union ordered
+    a favorable offer refused for reasons belonging to other members. (Chapter 8, section 8.1.3)
+  why_wrong:
+    B: >-
+      Agreement has to come before the representation takes its shape from the conflict, not after
+      the offer has gone. Employee was entitled to hear about the union's control at the outset and
+      to decide then whether to accept it, in a consent confirmed in writing. A sign-off collected
+      once the settlement is refused cannot give back a choice that was never offered.
+    C: >-
+      A lawyer does have to abide by the client's decision whether to accept a settlement, and that
+      duty is exactly what went wrong. The client at this hearing is Employee, whose injury and whose
+      claim it is. The union pays the bills and is not the person whose decision the rule protects,
+      so following its instruction defeated the duty rather than discharging it.
+    D: >-
+      Whether the union's institutional judgment served the membership well does nothing for Attorney,
+      and it sharpens the difficulty. Attorney was there for Employee, and a good reason belonging
+      to other members is precisely the outside interest that narrowed what could be done for the
+      client in the room.
+- id: bank-0075
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(1)"
+  rules:
+  - "1.7(b)(1)"
+  - "1.7(a)(2)"
+  - "1.7(b)(4)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    The transit authority will award a single harbor ferry franchise this spring. Two operators,
+    each running excursion boats out of the same port for a decade, asked Attorney to prepare and
+    present their competing applications. Attorney has appeared before the authority many times,
+    is paid an hourly rate by each operator, and comes to both of them as a new client. Each operator
+    knows the other has applied. Each was taken line by line through a written disclosure of the
+    risks of one lawyer carrying two applications, and each agreed in writing to go ahead. The authority's
+    rules leave the number of applicants a single lawyer may present to the lawyer, and its hearing
+    officer has allowed the practice for years. The one argument that gives either operator a real
+    chance is that the other's proposed schedule would strand the outer islands. Attorney intends
+    to file both applications and to argue both at the hearing. Is it proper for Attorney to represent
+    both operators?
+  options:
+    A: "Yes, because each operator agreed in writing after a full disclosure."
+    B: "Yes, if Attorney files both applications and argues neither."
+    C: "No, because a claim by one client against another can never be waived."
+    D: "No, because neither operator's case can be pressed without attacking the other."
+  answer: D
+  why_right: >-
+    Waiver of a concurrent conflict is available only where the lawyer reasonably believes that competent
+    and diligent representation can be provided to each affected client. Where that belief is unavailable
+    the conflict is unconsentable, and no signature reaches it. One franchise will be awarded, and
+    the one argument that gives either operator a chance is that the other's schedule would strand
+    the outer islands. Attorney cannot press that point for one client without pressing it against
+    the other. No reasonable lawyer could conclude that both applications would be argued with full
+    diligence, so the representation is improper however carefully the disclosures were taken. (Chapter
+    8, section 8.1.1)
+  why_wrong:
+    A: >-
+      Consent is necessary and never sufficient. Careful paperwork answers the condition requiring
+      each client's informed agreement and leaves untouched the separate condition that the lawyer
+      be able to serve both clients competently and diligently. Once that condition fails, the conflict
+      lies beyond the reach of any signature, however thorough the disclosure that preceded it.
+    B: >-
+      Filing without arguing removes nothing; it hands both clients less than either retained a lawyer
+      for, at the moment the franchise is decided. A lawyer who cannot advocate for one operator
+      without advocating against the other has already failed the competence-and-diligence condition,
+      and doing less for both is no way to satisfy it.
+    C: >-
+      An absolute bar does apply where one client asserts a claim against another client in the same
+      litigation or other proceeding before a tribunal, and no consent reaches it. Neither operator
+      is asserting a claim against the other. Both are applying for the same franchise, which is
+      competition for a license rather than one client's claim against another, so that bar is not
+      what defeats this representation.
+- id: bank-0076
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(2)"
+  rules:
+  - "1.7(b)(2)"
+  - "1.7(b)(4)"
+  - "1.7(b)(1)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    A statute in the jurisdiction forbids one lawyer from acting both for an estate's personal representative
+    and for a creditor claiming against that estate. Executor asked Attorney to administer a probate
+    estate. A lender holding an undisputed note against the same estate then asked Attorney to collect
+    it. Attorney went through the risks with each at length, and both agreed in signed letters. May
+    Attorney accept both engagements?
+  options:
+    A: "Yes, because each client agreed after Attorney explained the risks at length."
+    B: "Yes, if Attorney promptly transmits a writing confirming each client's agreement."
+    C: "No, unless the probate court approves."
+    D: "No, because consent cannot license work a statute forbids."
+  answer: D
+  why_right: >-
+    Waiver of a concurrent conflict requires all four conditions, and one of them is that the representation
+    not be prohibited by law. Where a statute forbids the pairing, the conflict is unconsentable:
+    a client cannot license work the law places off limits, and the lawyer may not ask for that license.
+    A statute here bars the same lawyer from acting for the personal representative of an estate
+    and for a creditor claiming against it. However well the risks were explained and however willing
+    both clients are, their agreement cannot supply what the statute withholds. (Chapter 8, section
+    8.1.1)
+  why_wrong:
+    A: >-
+      Agreement taken after a full explanation of the risks satisfies one of the four waiver conditions
+      and no others. Where the law prohibits the representation, the conflict sits outside the reach
+      of consent altogether, so how thoroughly the risks were explained changes nothing about the
+      answer.
+    B: >-
+      Rule 1.7 asks for no signature from the client: the client may agree orally so long as the
+      lawyer promptly sends a writing confirming it. That is an accurate account of how the consent
+      condition is satisfied, and it speaks to a condition already met on these facts. What fails
+      is the separate condition that the law not prohibit the work.
+    C: >-
+      Approval from the probate court is not among the four conditions that permit waiver. Those
+      conditions are set by the conflict rule itself: a reasonable belief in competent and diligent
+      service, no prohibition by law, no claim by one client against another in the same proceeding,
+      and informed consent confirmed in writing. A judge's permission substitutes for none of them.
+- id: bank-0077
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(4)"
+  rules:
+  - "1.7(b)(4)"
+  - "1.7(a)(1)"
+  - "1.0(e)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Two years ago a commercial bakery retained Attorney for its supply-contract work. Attorney took
+    the owner through the engagement letter clause by clause, including one sentence allowing Attorney
+    to act for any other client in any future matter of any kind, including matters against the bakery.
+    That sentence used the phrase "any future matter" twice. The owner asked what the clause was
+    for, was told it let Attorney keep other clients, carried the letter away for a week and signed
+    it. Last month a flour mill asked Attorney to sue the bakery over a delivery shortfall. Attorney
+    pointed to the clause and prepared to file. Is it proper for Attorney to rely on that advance
+    consent?
+  options:
+    A: "Yes, because the owner read the sentence and signed it a week later."
+    B: "Yes, if the bakery has not revoked the clause since signing."
+    C: "No, unless the clause named the kinds of matters it covered and what they could cost."
+    D: "No, unless the delivery dispute overlaps the supply-contract work."
+  answer: C
+  why_right: >-
+    A client may be asked to consent in advance to a conflict that has not yet arisen, and that consent
+    is tested under the ordinary waiver conditions. Its effectiveness turns on how far the client
+    understood the material risks the waiver entails, which is why the comprehensiveness of the explanation
+    matters: the more fully the types of future representations and their foreseeable consequences
+    are spelled out, the likelier the client had the necessary understanding. A consent that is general
+    and open-ended is ordinarily ineffective, because the client is not reasonably likely to have
+    understood what was given up. One sentence about any client and any matter names no type and
+    no consequence, and the answer given to the owner added neither. (Chapter 8, section 8.1.1)
+  why_wrong:
+    A: >-
+      Reading a sentence and signing it a week later shows care rather than an understanding of the
+      risks. An advance waiver works to the extent the client grasped the matters it might cover
+      and the harm that could follow, and a sentence reaching any client and any matter offers nothing
+      to grasp. Time spent with the letter cannot fill that gap.
+    B: >-
+      A client may revoke consent at any time, which matters where there is an effective consent
+      to revoke. This clause was general and open-ended and was never explained by type of matter
+      or by consequence, so nothing took effect that two years of silence could preserve.
+    D: >-
+      Overlap with the supply-contract work would deepen the problem rather than create it. Direct
+      adversity to a current client exists even where the new matter is wholly unrelated, so a delivery
+      dispute needs consent whether or not it touches the earlier engagement. What is defective is
+      the quality of the advance consent itself.
+- id: bank-0078
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(4)"
+  rules:
+  - "1.7(b)(4)"
+  - "1.7(a)(1)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A national freight insurer that buys legal services from dozens of firms each year signed a
+    waiver negotiated by its own in-house counsel, allowing Attorney to accept future matters
+    against it in claims unconnected to any work Attorney does for it. The waiver listed the kinds
+    of matters contemplated and the harms that could follow, and reached only disputes outside
+    Attorney's coverage-drafting engagement. Three years later a trucking business asked Attorney to
+    sue the insurer over a $250,000 cargo claim that another firm had handled from the start.
+    Attorney measured the claim against the terms of the waiver and filed suit. The trucking
+    business, told of Attorney's work for the insurer, consented in writing. Is Attorney subject to
+    discipline?
+  options:
+    A: "Yes, because a client cannot consent before the conflict has arisen."
+    B: "Yes, because advance consent never reaches a conflict that is unconsentable."
+    C: "No, if an insurer of this experience understood the risks the waiver spelled out."
+    D: >-
+      No, unless the insurer gives a fresh consent for every new matter, however plainly the matter
+      falls within the waiver's terms.
+  answer: C
+  why_right: >-
+    An advance waiver is tested under the same conditions as any other consent, and its effectiveness
+    is measured by how far the client understood the material risks it entails. Consent is likelier
+    to be effective where the client is an experienced user of the legal services involved, is reasonably
+    informed about the risk, and is independently represented by other counsel in giving it, particularly
+    where the waiver is limited to future conflicts unrelated to the subject of the representation.
+    This insurer buys legal services constantly, negotiated through its own counsel, had the types
+    of matters and their consequences spelled out, and confined the waiver to claims outside the
+    coverage work. The cargo suit falls inside those terms. (Chapter 8, section 8.1.1)
+  why_wrong:
+    A: >-
+      Consenting to a conflict that has not yet arisen is permitted; what varies is whether a given
+      waiver works. Effectiveness turns on the client's understanding of the risks rather than on
+      when the signature was collected. A flat rule against advance waivers would erase a practice
+      the conflict rules expressly contemplate.
+    B: >-
+      Advance consent indeed cannot reach a conflict that turns out to be unconsentable, which is
+      an accurate limit and not the situation on these facts. Suing an insurer over a claim unconnected
+      to Attorney's coverage work is ordinary adverse representation: no law forbids it, neither
+      client asserts a claim against the other in one proceeding, and competent service to each remains
+      possible.
+    D: >-
+      A waiver setting out the kinds of matters contemplated and the consequences that could follow
+      covers later matters falling within its terms. Consent renewed matter by matter is one way
+      a firm may proceed, and nothing requires it. The cargo claim sits inside the terms this insurer
+      negotiated through its own counsel, and a fresh signature would add nothing to what was already
+      understood.
+- id: bank-0079
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(4)"
+  rules:
+  - "1.7(b)(4)"
+  - "1.7(a)(2)"
+  - "1.7(b)(1)"
+  - "1.7(b)(3)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Two franchisees of the same coffee chain jointly challenged the franchisor's redrawing of their
+    delivery territories, and each agreed in writing at the start to Attorney's carrying both claims.
+    Halfway through, the franchisor offered to restore one franchisee's territory in full and the
+    other's in part. Attorney went through with each franchisee what that offer would mean for the
+    other, then asked whether each still wanted one lawyer; both said yes, and a letter from Attorney
+    recorded each answer that week. Each territory claim rests on its own delivery records. The chain
+    runs hundreds of outlets, and these two franchisees hold a handful of them. Must Attorney withdraw
+    from both representations?
+  options:
+    A: "Yes, because a conflict that arises mid-matter requires withdrawal from both clients."
+    B: >-
+      Yes, because an offer that restores one client's territory and shortens the other's leaves
+      the two of them competing for the same relief.
+    C: "No, because each affected client agreed again once the conflict appeared."
+    D: "No, if neither client wants material information kept from the other."
+  answer: C
+  why_right: >-
+    A conflict that ripens in the middle of a matter must be addressed immediately, and the lawyer
+    must withdraw unless each affected client consents under the four waiver conditions. All four
+    hold. Each territory claim stands on its own delivery records, so each franchisee can still be
+    served competently and diligently; nothing in a challenge to redrawn territories is prohibited
+    by law; both franchisees press their claims against the franchisor, so neither asserts a claim
+    against the other; and each agreed again after learning what the settlement offer would mean
+    for the other, with a letter from Attorney confirming it. Withdrawal follows a conflict left
+    uncured, not the mere appearance of one. (Chapter 8, section 8.1.1)
+  why_wrong:
+    A: >-
+      Withdrawal is required when a ripening conflict cannot be cured, not on every occasion one
+      appears. A lawyer who discloses the new tension, obtains fresh agreement from each affected
+      client and confirms it in writing, on a matter where the remaining conditions hold, may go
+      on acting for both. Treating the settlement offer itself as disqualifying skips the waiver
+      conditions entirely.
+    B: >-
+      The offer does set the two franchisees against each other, which is why a fresh look was required
+      rather than an automatic exit. A conflict that ripens mid-matter may be cured: a reasonable
+      belief that each client can still be served competently, work the law permits, no claim between
+      the clients in the proceeding, and consent from each confirmed in writing. All four hold here.
+    D: >-
+      Keeping nothing back genuinely matters in a joint representation: where one client decides
+      that something material should be kept from the other, common representation is almost certainly
+      inadequate and the lawyer will have to withdraw. That difficulty has not arisen here, and its
+      absence is not what permits Attorney to continue. The satisfied waiver conditions do that work.
+- id: bank-0080
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(4)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    Attorney argues in a state appellate court, for an outdoor advertising company, that a city's
+    sign ordinance is displaced by that state's billboard statute. In a neighboring state Attorney
+    also acts for a homeowners association, which defends a village's sign ordinance against a displacement
+    argument built on that state's own billboard statute. The two legislatures wrote their statutes
+    a generation apart, using different definitions of a sign and different lists of what a locality
+    may still regulate. Each case is tried on its own record in the courts of its own state. Attorney
+    took the second case eight months after the first and told each client at the outset that the
+    firm handles sign disputes for advertisers and for property owners alike. The association's board
+    includes a lawyer who read the engagement letter before signing it. The advertising company pays
+    the firm many times what the association pays. The advertising company has moved to have Attorney
+    removed from the association's case. Is Attorney subject to disqualification?
+  options:
+    A: "Yes, because a lawyer may never argue both sides of one question."
+    B: >-
+      Yes, because the client paying many times the other's fees will inevitably get the better of
+      Attorney's judgment.
+    C: "No, because clients who are only economic competitors present no conflict."
+    D: "No, because neither argument narrows what Attorney can do for the other client."
+  answer: D
+  why_right: >-
+    A lawyer may ordinarily take inconsistent legal positions in separate cases on behalf of different
+    clients, and advocating a position for one client that might create precedent adverse to another
+    client in an unrelated matter does not by itself create a conflict. It becomes one where there
+    is a significant risk that acting for one client will materially limit the lawyer's effectiveness
+    for another, as where a decision favoring one client would create a precedent likely to seriously
+    weaken the position taken for the other. Two legislatures in two states wrote these statutes
+    a generation apart on different definitions, and each case is tried on its own record in its
+    own state's courts. Neither judgment governs the other. No such risk exists. (Chapter 8, section
+    8.1.3)
+  why_wrong:
+    A: >-
+      Put as an absolute, that is not the rule. Arguing opposite sides of one legal question for
+      different clients in separate cases is ordinarily permitted. A conflict arises from a significant
+      risk that one argument will materially limit the lawyer's effectiveness for the other client,
+      and these two cases carry no such risk.
+    B: >-
+      Fee size does not decide loyalty. A lawyer owes each client competent and diligent work whatever
+      the bill, and the analysis asks whether one representation creates a significant risk of materially
+      limiting the other. Two states' statutes, drawn differently and applied on separate records
+      in separate court systems, create no such risk, and a rule that the better-paying client captures
+      the lawyer's judgment would condemn every firm whose clients differ in size.
+    C: >-
+      Two clients who merely compete economically create no conflict, which is a sound proposition
+      that these facts never reach. An advertising company and a homeowners association compete in
+      no market at all; they sit on opposite sides of a legal argument in unrelated cases. What clears
+      Attorney is the absence of any material limitation.
+- id: bank-0081
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(1)"
+  - "1.7(b)(4)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Owner, Manager and Accountant asked Attorney to set up the company for their rooftop plant nursery.
+    Owner is putting in $200,000, Manager $50,000 and Accountant $10,000, and the three have settled
+    between themselves on one lease, one supply contract and an equal vote. At the first meeting
+    Attorney went through what could happen if one of them later wanted out, or wanted the supply
+    contract reopened, and told them, "If the three of you ever sue each other, everything said in
+    these meetings is fair game." Each of them then agreed in writing to go ahead on those terms.
+    Attorney has begun drafting the formation papers. Is it proper for Attorney to represent all
+    three?
+  options:
+    A: "Yes, because entrepreneurs organizing one venture together may share a lawyer."
+    B: "Yes, if Attorney agrees to withdraw for all three should they fall out."
+    C: >-
+      No, because their joint communications would not be privileged in a later suit between them.
+    D: "No, unless each founder has separate counsel."
+  answer: A
+  why_right: >-
+    Common representation outside litigation, such as helping to organize a business in which two
+    or more clients are entrepreneurs, is permissible where the clients are generally aligned in
+    interest. The lawyer must disclose the potential conflict, obtain informed consent confirmed
+    in writing, and warn at the outset that joint communications will not be privileged if the jointly
+    represented clients later litigate against each other. Attorney did each of those before drafting
+    began. The three founders want the same venture on the same terms, and money put in at different
+    levels leaves them aligned on what the company is for. (Chapter 8, section 8.1.3)
+  why_wrong:
+    B: >-
+      A pledge to withdraw for everyone if the founders fall out describes what may become necessary
+      later; it is not what makes the representation proper at the outset. Propriety now rests on
+      aligned interests, the disclosure and written agreement obtained, and the warning about privilege
+      given at intake, none of which turns on a promise about the future.
+    C: >-
+      Joint communications among commonly represented clients lose the protection of privilege if
+      those clients later litigate against each other, which is exactly why the warning belongs at
+      intake. It is something the founders must be told, not a bar on the work. Attorney gave that
+      warning before the formation began, and all three agreed on those terms.
+    D: >-
+      Independent review for each founder is a precaution clients sometimes choose and not a condition
+      of this work. What is required is disclosure of the potential conflict, informed consent confirmed
+      in writing, and a warning at intake that privilege will not protect the joint communications.
+      All three were in place before the formation work began.
+- id: bank-0082
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(4)"
+  rules:
+  - "1.7(b)(4)"
+  - "1.7(a)(2)"
+  - "1.16"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Two tenants jointly retained Attorney to fight a 22 percent rent increase before a municipal
+    board, and both agreed in writing to the joint representation. Four months into the hearing one
+    tenant wrote to Attorney: "I am taking back my agreement to the two of us using one lawyer. Please
+    sort this out." Attorney filed the letter away and appeared for both tenants at the next three
+    sessions. May Attorney continue to appear for both tenants?
+  options:
+    A: "Yes, because the two tenants still want the same result from the board."
+    B: "Yes, because withdrawal from a pending matter needs the tribunal's permission."
+    C: "Yes, if the municipal board approves Attorney's continued appearance for both."
+    D: "No, because a client may take back consent, and a ripening conflict must be addressed."
+  answer: D
+  why_right: >-
+    A client who has consented to a conflict may revoke that consent at any time, and a conflict
+    that ripens during a matter must be resolved immediately rather than left to run. The letter
+    took back the agreement that had been holding the joint representation together. From that day
+    Attorney appeared for two clients in a conflicted representation with the agreement of only one,
+    which called for an immediate response: fresh consent from both tenants, or withdrawal with whatever
+    leave the board requires. Filing the letter away and going on appearing for both leaves the conflict
+    unresolved. (Chapter 8, section 8.1.1)
+  why_wrong:
+    A: >-
+      Shared goals were the reason the joint representation looked workable at the start, and they
+      do not stand in for a consent the client has taken back. One tenant no longer wants a lawyer
+      who also speaks for the neighbor, whatever result she still hopes the board reaches, and that
+      choice belongs to her.
+    B: >-
+      Mandatory withdrawal from a pending matter does have to comply with law requiring notice to
+      or permission from the tribunal, so a lawyer cannot simply walk out mid-hearing. That constraint
+      shapes how a lawyer leaves; it excuses nobody from doing anything at all. Seeking fresh agreement
+      from both tenants and moving for leave to withdraw were both open, and neither was tried.
+    C: >-
+      What a rent board will tolerate is no measure of a disciplinary rule. The board may say nothing
+      at all about who appears before it. Resolving a conflict once consent has been withdrawn is
+      a duty of the lawyer, and it does not wait on approval from the body hearing the case.
+- id: bank-0083
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(4)"
+  rules:
+  - "1.7(b)(4)"
+  - "1.7(a)(2)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Buyer asked Attorney to handle the purchase of a warehouse. Attorney already acts for Lender,
+    which holds a mortgage on that warehouse and has told Attorney in confidence that it will call
+    the loan in 60 days. Attorney told Buyer, "A client of mine has an interest that touches this
+    deal," obtained Buyer's written agreement to go ahead, and drafted the contract. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because a lawyer may never act for two clients with an interest in the same property."
+    B: "Yes, because Buyer could not be given what it needed to weigh the risk."
+    C: "No, because Attorney was bound to keep Lender's disclosure in confidence."
+    D: >-
+      No, if Buyer's written agreement followed a fair account of the risks Attorney could describe.
+  answer: B
+  why_right: >-
+    A concurrent conflict exists where there is a significant risk that the representation of one
+    client will be materially limited by the lawyer's responsibilities to another client. Waiver
+    takes all four conditions, and one of them is consent from each affected client given with the
+    material risks in view. A conflict cannot be waived at all where the confidence owed to one client
+    keeps the other from receiving what it must have to decide. Lender's decision to call the loan
+    in 60 days is what would tell Buyer whether to take this warehouse at all, and Attorney holds
+    that decision under a promise to Lender. Attorney could not ask Buyer to agree to a risk Buyer
+    was in no position to measure. (Chapter 8, section 8.1.1)
+  why_wrong:
+    A: >-
+      A buyer and a lender with interests in the same building may share one lawyer where the conditions
+      for waiver are met, and lawyers do that work every day. The absolute in this choice has no
+      support. What defeats this engagement is narrower: the single fact Buyer needed sits under
+      a promise of confidence to Lender.
+    C: >-
+      Protection of what Lender said is a real duty, and Attorney could not have passed the plan
+      on without Lender's agreement. That duty is the reason the conflict cannot be waived; it is
+      no license to take the second engagement. Where a lawyer cannot say what a client must hear
+      in order to choose, the engagement has to be refused.
+    D: >-
+      Agreement has to rest on the material risks, not on whatever the lawyer happens to be free
+      to describe. A fair account of everything Attorney could say still left out the demand coming
+      on the loan, the one thing that would have told Buyer whether to sign. A writing recording
+      a decision reached on that footing supplies nothing the rule asks for.
+- id: bank-0084
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)"
+  rules:
+  - "1.10(a)"
+  - "1.7(a)(1)"
+  - "1.10(c)"
+  call_family: disqualified
+  difficulty: 1
+  stem: >-
+    The firm has drawn a state university's research contracts for six years, and that work is still
+    open. Associate agreed to sue the university for a graduate student over a stipend program and
+    filed the complaint before anyone ran a conflict check. The stipend dispute sits a long way from
+    the research contracts, and the university heard of the suit from a docket alert rather than
+    from the firm. The university has moved to remove the firm from the student's case. Is the firm
+    subject to disqualification?
+  options:
+    A: "Yes, because the bar on suing a current client reaches the whole firm."
+    B: "Yes, if the stipend case and the research contracts turn out to share facts."
+    C: "No, because personal conflicts are not imputed."
+    D: "No, if Associate is screened from the research files at once."
+  answer: A
+  why_right: >-
+    While lawyers are associated in a firm, none of them may knowingly take a matter that any one
+    of them practicing alone would be barred from by the current-client or former-client conflict
+    rules. A lawyer at this firm could not sue the university, a current client, without that client's
+    informed consent confirmed in writing, because advocacy against a current client is directly
+    adverse even in an unrelated matter. That bar is imputed to every lawyer in the firm, Associate
+    included, and nobody asked the university to waive it. Disqualification by the court is one of
+    the consequences of a conflict handled improperly. (Chapter 9, section 9.1)
+  why_wrong:
+    B: >-
+      Shared facts are unnecessary. Advocacy against a current client is directly adverse even where
+      the two matters have nothing in common, which is precisely why the stipend suit needed the
+      university's agreement. Conditioning the firm's disqualification on an overlap would leave
+      a client's own lawyers free to sue it in every other matter.
+    C: >-
+      A conflict resting solely on one lawyer's personal interest is not imputed where it poses no
+      significant risk of materially limiting the other lawyers' work: strong political beliefs,
+      a family tie to opposing counsel, a relationship with a client. Nothing personal to Associate
+      is in play. This bar comes from the loyalty the firm owes a client it currently serves.
+    D: >-
+      Screening lifts an imputed bar only where the disqualification arose out of a lawyer's association
+      with a prior firm. This conflict sits inside Associate's own firm, where the university is
+      a present client, so no screen is on offer. The way out is a waiver from the affected client.
+- id: bank-0085
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)(2)"
+  rules:
+  - "1.10(a)(2)"
+  - "1.10(a)"
+  - "1.7(a)(1)"
+  - "1.10(c)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    For years the firm has drafted storage contracts for a grain cooperative, and that work continues.
+    One of the firm's own partners took on a rail shipper as a new client, then learned that the
+    shipper meant to sue the cooperative over those very contracts. Every lawyer at the firm has
+    practiced here since admission. The firm cut that partner off from the shipper's file the same
+    day, routed the whole fee to the other partners, and wrote to the cooperative describing the
+    wall it had built. The cooperative refused by return of post to agree to any of it. May the remaining
+    lawyers keep representing the shipper?
+  options:
+    A: "Yes, because the conflict belongs to the partner who took the shipper on."
+    B: "Yes, if the cooperative received written notice describing the screening measures."
+    C: "No, because screening does not cure a conflict that arose inside the firm."
+    D: >-
+      No, unless the partner who brought the shipper in leaves the firm before suit is filed and
+      takes that file along.
+  answer: C
+  why_right: >-
+    Screening removes an imputed bar only where the prohibition arises out of the disqualified lawyer's
+    association with a prior firm. Nobody arrived from another firm on this matter: the partner picked
+    the shipper up while inside this firm, and the cooperative is this firm's own current client,
+    so suing it on the very contracts that partner drafted is directly adverse to a current client.
+    Because the exception cannot reach a conflict that began at the current firm, the timing of the
+    wall, the withheld fee and the letter to the cooperative have nothing to attach to. What would
+    lift the bar is a waiver from the affected client, and the cooperative has refused. (Chapter
+    9, section 9.1)
+  why_wrong:
+    A: >-
+      Imputation is what makes that wrong. While lawyers are associated in a firm, none of them may
+      knowingly take a matter any one of them would be barred from, so a bar resting on the partner
+      who brought the shipper in rests on every lawyer here. Cutting that partner off from the file
+      and routing the fee elsewhere leaves the firm-wide bar exactly where it was.
+    B: >-
+      Prompt written notice to the affected client, describing the screening procedures, is another
+      element of a proper screen, and it too counts only once screening is a route the firm may take.
+      Here it is not, because the conflict began inside the firm. Faultless compliance with an exception
+      that does not apply lifts nothing.
+    D: >-
+      A departure would leave the remaining lawyers no better off, whatever went out of the door
+      with the partner. The cooperative is a current client of the firm, and suing a current client
+      requires that client's informed consent confirmed in writing, which has been refused. Moving
+      a lawyer out does not answer the loyalty owed to a client the firm still has.
+- id: bank-0086
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(b)"
+  rules:
+  - "1.10(b)"
+  - "1.10(a)(2)"
+  - "1.9(a)"
+  - "1.6"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A lawyer who ran a long trade-secret case for a seed breeder left the firm two years ago and
+    took that client along; the breeder has been a client of the departed lawyer's new practice ever
+    since. A rival grower now asks the firm to bring a claim against the breeder over the same seed
+    line and the same confidentiality agreements that lawyer litigated. The firm has doubled in size
+    since the departure and moved to a building on the other side of the river. None of the lawyers
+    it has hired since then has ever worked on a seed case, and the grower has told the firm it will
+    take the claim elsewhere if nothing is filed this month. The old case files went out of the door
+    with the departing lawyer, and the firm's document system was purged of them at the time. An
+    associate who stayed sat in on strategy meetings throughout the old case and still keeps a notebook
+    recording what the breeder was prepared to license and at what price, positions that bear directly
+    on the new claim. The firm has offered to wall that associate off and to have the notebook sealed.
+    The breeder, asked to consent, refused. Is it proper for the firm to take the grower's case?
+  options:
+    A: "Yes, because the breeder is no longer a client of the firm."
+    B: "Yes, if the associate is screened from the grower's claim promptly."
+    C: "No, unless the departed lawyer agrees to the firm's new representation."
+    D: "No, because a remaining lawyer holds material confidential information."
+  answer: D
+  why_right: >-
+    Once a lawyer departs, the firm is not barred from acting for a person whose interests are materially
+    adverse to a client of that lawyer whom the firm no longer represents, unless two conditions
+    are both satisfied: the new matter is the same as or substantially related to the departed lawyer's
+    matter, and at least one lawyer remaining in the firm holds confidential information material
+    to it. Both are satisfied. The grower's claim arises out of the same seed line and the same confidentiality
+    agreements, and the associate who stayed holds notes on licensing positions that bear on the
+    new claim. The breeder's refusal to agree leaves the bar in place. (Chapter 9, section 9.1)
+  why_wrong:
+    A: >-
+      Losing the breeder as a client is what brings the departed-lawyer provision into play instead
+      of the current-client rule; it is where the analysis starts rather than where it ends. That
+      provision still bars the firm where the new matter is substantially related to the old one
+      and a remaining lawyer holds material confidential information, which describes this firm exactly.
+    B: >-
+      Screening answers a prohibition that a lawyer carries in from a prior firm. Nothing was carried
+      in from anywhere: the associate learned the breeder's licensing positions at this firm and
+      holds them still. Isolating that associate now leaves the firm knowing what it has always known,
+      and both conditions barring the representation remain satisfied.
+    C: >-
+      The lawyer who left is not the person whose agreement counts. Confidential information belongs
+      to the client it concerns, and a disqualification of this kind may be waived by the affected
+      client under the conditions governing current-client conflicts. The breeder has refused, and
+      a former colleague cannot supply that agreement in the client's place.

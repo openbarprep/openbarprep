@@ -1,0 +1,423 @@
+questions:
+- id: ch19-e01
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.1.1"
+  primary_rule: "3.8(a)"
+  rules:
+  - "3.8(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Prosecutor received an anonymous letter claiming that a warehouse supervisor had set fire to
+    a storage building for the insurance money. The letter named no witness, and the fire marshal's
+    report listed the cause as undetermined. Prosecutor understood that the letter alone did not
+    establish probable cause for arson and filed the charge anyway, hoping the pressure would produce
+    a confession. Four months later investigators recovered receipts for accelerant purchases that
+    independently supported the charge, and the supervisor pleaded guilty. Prosecutor made no false
+    statement at any stage of the case. Is Prosecutor subject to discipline?
+  options:
+    A: "Yes, because Prosecutor knew the charge lacked probable-cause support when it was filed."
+    B: "Yes, unless the accelerant receipts surfaced before the preliminary hearing was held."
+    C: "No, because the later evidence and the guilty plea confirmed the charge was sound."
+    D: "No, because Prosecutor made no false statement to the court about the evidence."
+  answer: A
+  why_right: >-
+    At filing, a prosecutor must not go forward on any count the prosecutor actually knows lacks
+    probable-cause support. Rule 3.8(a). Prosecutor understood that an anonymous letter naming no
+    witness, against a report calling the cause undetermined, didn't establish probable cause, and
+    filed anyway. A later conviction on other evidence doesn't cure that filing. Prosecutor is subject
+    to discipline. (Chapter 19, section 19.1.1)
+  why_wrong:
+    B: >-
+      When the receipts surfaced is beside the point. The bar runs at filing, and nothing recovered
+      afterward feeds back into the decision Prosecutor made that day. The duty is fixed at a single
+      moment.
+    C: >-
+      A correct outcome doesn't repair a charge that should never have been filed. A later conviction
+      on other evidence doesn't cure a filing made with knowledge of insufficient facts. The plea
+      shows guilt, not probable cause on filing day.
+    D: >-
+      Honesty with the court is a different duty. The charging bar polices whether the prosecutor
+      actually knew the count lacked probable-cause support at filing. A prosecutor can be entirely
+      truthful and still file a forbidden charge.
+- id: ch19-e02
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.1.1"
+  primary_rule: "3.8(c)"
+  rules:
+  - "3.8(b)"
+  - "3.8(c)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Prosecutor charged Defendant with theft from a farm-equipment dealer. Defendant appeared without
+    a lawyer at the first hearing. Prosecutor arranged for the court clerk to hand Defendant a written
+    notice of the right to counsel and of the steps for obtaining appointed counsel, and the court
+    set the next hearing three weeks out so that Defendant could secure someone. In the corridor
+    afterward Defendant offered to give up the preliminary hearing in return for a lower charge.
+    Prosecutor declined to discuss any waiver and told Defendant to raise the idea with a lawyer.
+    Is Prosecutor subject to discipline?
+  options:
+    A: "Yes, because Prosecutor discussed the charge with an accused who had no lawyer."
+    B: "Yes, unless Defendant actually obtained counsel within the three weeks the court allowed."
+    C: "No, because Prosecutor sought no waiver and saw that Defendant had counsel notice."
+    D: "No, because a prosecutor need not see that the accused receives counsel notice."
+  answer: C
+  why_right: >-
+    A prosecutor must take reasonable steps to see the accused has notice of the right to counsel,
+    how to obtain counsel, and a reasonable window to do so. Rule 3.8(b). The written notice and
+    the three-week gap supplied all three. Rule 3.8(c) bars seeking a waiver of an important pretrial
+    right from an unrepresented accused; the offer came from Defendant, and Prosecutor declined.
+    Neither duty was breached. (Chapter 19, section 19.1.1)
+  why_wrong:
+    A: >-
+      Speaking with an unrepresented accused isn't the violation. What's forbidden is seeking a waiver
+      of an important pretrial right from such a person, and Prosecutor refused to discuss the waiver
+      Defendant offered.
+    B: >-
+      Whether Defendant actually found a lawyer isn't the measure. The duty asks for reasonable steps
+      to see that the accused has notice of the right to counsel, how to obtain it, and a reasonable
+      window. What Defendant did with the window is Defendant's own affair.
+    D: >-
+      That duty sits squarely on the prosecutor: reasonable steps to confirm the accused has notice
+      of the right to counsel, how counsel may be secured, and a reasonable window. Denying it exists
+      misstates the law.
+- id: ch19-e03
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.1.2"
+  primary_rule: "3.8(d)"
+  rules:
+  - "3.8(d)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Prosecutor tried Defendant for an armed robbery of a hardware store. Three weeks before trial
+    an analyst at the state crime laboratory told Prosecutor that a partial palm print lifted from
+    the store counter did not match Defendant and matched no one in the database. Defense counsel
+    had never asked for print results. Prosecutor read the analyst's memorandum, decided the print
+    was smudged, was probably left by a customer, and was unlikely to move any juror, and said nothing
+    about it. Defendant was convicted on eyewitness testimony. Is Prosecutor subject to discipline?
+  options:
+    A: "Yes, unless the eyewitness testimony was strong enough to support the conviction alone."
+    B: "Yes, because the print result tended to negate guilt and was known to Prosecutor."
+    C: "No, because defense counsel never requested the laboratory's print results before trial."
+    D: "No, because a smudged print left by a customer proves nothing about guilt."
+  answer: B
+  why_right: >-
+    All evidence or information known to the prosecutor that tends to negate the guilt of the accused
+    or mitigates the offense goes to the defense on a timely basis. Rule 3.8(d). A print from the
+    store counter that excludes the accused tends to negate guilt, and Prosecutor knew of it three
+    weeks before trial. Prosecutor is subject to discipline. (Chapter 19, section 19.1.2)
+  why_wrong:
+    A: >-
+      The strength of the state's other proof is no answer to the disclosure duty. The Rule 3.8(d) duty is unconditional,
+      and its timing is as soon as reasonably practicable, so the defense can make meaningful use
+      of the material.
+    C: >-
+      There is no request prerequisite. The duty is pinned to what the prosecutor knows, not to what
+      the defense thinks to ask for. A defense that never learns the print exists can't request it.
+    D: >-
+      This substitutes Prosecutor's reading of the evidence for the governing standard. The prosecutor's
+      view of weight or admissibility is irrelevant, and defense counsel decides what to do with
+      the material.
+- id: ch19-e04
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.2.1"
+  primary_rule: "3.8(g)"
+  rules:
+  - "3.8(g)"
+  - "3.8(h)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Prosecutor serves in the county where, five years ago, another lawyer in the same office obtained
+    Defendant's conviction for a residential burglary. While preparing an unrelated case, Prosecutor
+    found a pawnshop ledger never produced at the original trial that places the stolen property
+    in a different person's hands on the morning of the burglary. Prosecutor regards the ledger as
+    new, credible and material, and believes it creates a reasonable likelihood that Defendant did
+    not commit the burglary. Prosecutor did not handle the original prosecution, and no court has
+    authorized any delay. Which of the following describes what Prosecutor must now do?
+  options:
+    A: "Disclose the ledger promptly to an appropriate court and take no further step."
+    B: "Disclose promptly to a court and to Defendant, and investigate the conviction."
+    C: "Seek to remedy the conviction, because the ledger points away from Defendant's guilt."
+    D: "Wait for Defendant to move for relief, then disclose the ledger to the court."
+  answer: B
+  why_right: >-
+    On knowing of new, credible, material evidence raising a reasonable likelihood that the defendant
+    did not commit the offense, the prosecutor must promptly disclose it to a court or proper authority.
+    Rule 3.8(g). For an in-jurisdiction conviction, the prosecutor must also disclose to the defendant
+    and undertake or cause a follow-up investigation. The burglary conviction came from Prosecutor's
+    own county, and no court has authorized delay. (Chapter 19, section 19.2.1)
+  why_wrong:
+    A: >-
+      Disclosure to a court is only the opening step. Because the conviction was obtained in Prosecutor's
+      own jurisdiction, the duty adds disclosure to the defendant, absent court-authorized delay,
+      and an investigation the prosecutor must undertake or cause.
+    C: >-
+      Seeking to remedy the conviction belongs to the higher threshold. Affirmative steps to remedy
+      are required only where the evidence is clear and convincing that the defendant did not commit
+      the offense. A reasonable likelihood sits lower.
+    D: >-
+      Nothing lets the prosecutor wait for the defendant to move first. The duty is triggered by
+      the prosecutor's own knowledge, and the disclosure must be prompt. Court-authorized delay is
+      what postpones it, and no court has authorized any here.
+- id: ch19-e05
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.2.2"
+  primary_rule: "3.8(e)"
+  rules:
+  - "3.8(e)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Prosecutor is investigating a scheme to launder cash through a chain of car washes. Attorney
+    represents the target of the investigation and sat in on a meeting where the participants mapped
+    out the scheme, which Prosecutor reasonably believes strips that meeting of any privilege. Prosecutor
+    also reasonably believes that Attorney's account of the meeting is essential to completing the
+    investigation. A bookkeeper who attended the same meeting has agreed to cooperate and can describe
+    what was said there in substantially the same detail. Prosecutor issued a grand jury subpoena
+    to Attorney. Was it proper for Prosecutor to issue the subpoena?
+  options:
+    A: "Yes, because the meeting fell outside any privilege the client could claim."
+    B: "Yes, because a grand jury is not a criminal proceeding for this purpose."
+    C: "No, because a cooperating witness can supply the same account of the meeting."
+    D: "No, unless Attorney's testimony would be admissible at a later criminal trial."
+  answer: C
+  why_right: >-
+    A prosecutor may not subpoena a lawyer about a current or former client in a grand jury or other
+    criminal proceeding unless the prosecutor reasonably believes all three, independently: no privilege,
+    evidence essential to an ongoing investigation or prosecution, and no feasible alternative. Rule
+    3.8(e). The bookkeeper attended the same meeting and can describe it in substantially the same
+    detail, so the third fails. The subpoena was not proper. (Chapter 19, section 19.2.2)
+  why_wrong:
+    A: >-
+      Clearing the privilege hurdle settles one condition and no more. The prosecutor must reasonably
+      believe all three, independently, and the cooperating bookkeeper supplies the feasible alternative
+      the third rules out.
+    B: >-
+      The restriction names grand jury proceedings first. It bars the subpoena in a grand jury or
+      other criminal proceeding alike, so nothing about the grand jury setting relaxes the three
+      conditions.
+    D: >-
+      Admissibility at a later trial is not among the conditions. The three the prosecutor must reasonably
+      believe are absence of privilege, evidence essential to an ongoing investigation or prosecution,
+      and no feasible alternative.
+- id: ch19-e06
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.3"
+  primary_rule: "3.9"
+  rules:
+  - "3.9"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney was retained by a company that wants a state tax credit for restoring old mill buildings.
+    A committee of the state legislature held a public hearing on a bill creating the credit, and
+    Attorney signed up to speak in the general comment period. Attorney opened by saying that the
+    appearance was being made on behalf of a paying client. Attorney then presented a study projecting
+    the jobs the credit would create, knowing that the study's author had retracted it a month earlier
+    after tracing every job figure in it to a data-entry error that tripled the count. Attorney told
+    the committee nothing about the retraction and vouched for the projection as sound. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, unless Attorney also named the client for the committee's benefit."
+    B: "Yes, because Attorney offered evidence and a statement Attorney knew to be false."
+    C: "No, because Attorney disclosed that the appearance was in a representative capacity."
+    D: "No, because a legislative hearing is not a proceeding before a tribunal."
+  answer: B
+  why_right: >-
+    A lawyer appearing for a client before a legislative body or administrative agency in a non-adjudicative
+    proceeding must act as if before a court: no false evidence, no false statements of law or fact.
+    Rule 3.9. Attorney vouched for a jobs projection the author had retracted for an error Attorney
+    knew about. That is false evidence and a false statement of fact. (Chapter 19, section 19.3)
+  why_wrong:
+    A: >-
+      The client's identity need not be disclosed; only the representative character of the appearance
+      must be, and Attorney supplied that. Making the violation turn on the client's name inverts
+      the rule.
+    C: >-
+      Disclosing representative capacity satisfies one duty and leaves the other standing. The lawyer
+      must also act as if before a court: no false evidence, no false statements of fact. Saying
+      whom Attorney speaks for doesn't license tripled job figures.
+    D: >-
+      That the body is not a court is the premise of the rule rather than a defense to it. Court-appearance
+      standards reach a legislative body or administrative agency in a non-adjudicative proceeding.
+- id: ch19-e07
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.3"
+  primary_rule: "3.9"
+  rules:
+  - "3.9"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents a produce wholesaler in three dealings with state government. Attorney negotiates
+    the terms of a supply contract with a state purchasing office and files the wholesaler's application
+    for a cold-storage license, saying nothing in either matter about whom Attorney acts for. Attorney
+    then speaks at an open rule-making session held by the state agriculture agency on proposed refrigeration
+    standards, presenting the wholesaler's cost figures and urging a longer phase-in period. Attorney
+    again does not say that the appearance is on behalf of a client. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because a lawyer need never name the client before a state agency."
+    B: "Yes, because none of the three dealings was an adjudicative proceeding."
+    C: "No, because Attorney owed that disclosure at the agency rule-making session."
+    D: "No, because the contract talks and the license application also required that disclosure."
+  answer: C
+  why_right: >-
+    A lawyer representing a client before a legislative body or administrative agency in a non-adjudicative
+    proceeding shall disclose that the appearance is in a representative capacity. Rule 3.9. An open
+    rule-making session of a state agency is such a proceeding, and Attorney spoke there for the
+    wholesaler without saying so. Bilateral negotiations with a government agency and license applications
+    fall outside; the rule-making session does not. (Chapter 19, section 19.3)
+  why_wrong:
+    A: >-
+      This confuses what must be disclosed with what need not. The client's identity need not be
+      revealed; the representative capacity of the appearance must be. Attorney could leave the wholesaler
+      unnamed and still owed that sentence.
+    B: >-
+      The duty attaches to non-adjudicative proceedings, so calling the session non-adjudicative
+      argues for the duty rather than against it. The negotiation and the application escape for
+      a different reason: they are carve-outs.
+    D: >-
+      Those two dealings sit outside the duty: bilateral negotiations with a government agency, and
+      applications for a license or other privilege. Attorney owed no disclosure of representative
+      capacity there, so pinning the violation on them misreads the coverage.
+- id: ch19-e08
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.4.1"
+  primary_rule: "1.13(b)"
+  rules:
+  - "1.13(a)"
+  - "1.13(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney serves as in-house counsel to a company that makes diesel generators. The company's
+    plant manager told Attorney that for two years the plant has been submitting emissions test results
+    it knows to be false to the agency that certifies the generators for sale. The manager put the
+    exposure at tens of millions in penalties and a recall, asked Attorney to keep the matter between
+    them, and promised to fix the testing quietly. Attorney told no one else and let the certifications
+    stand. The company's board of directors met twice in the following months and heard nothing of
+    it. Is Attorney subject to discipline?
+  options:
+    A: "Yes, if the company later suffers a penalty or a product recall."
+    B: "Yes, because Attorney did not refer the matter to higher authority in the company."
+    C: "No, because the manager asked Attorney to keep the matter between them."
+    D: "No, because the false results injured the certifying agency rather than the company."
+  answer: B
+  why_right: >-
+    The client is the organization, not any constituent. Rule 1.13(a). When the lawyer knows a constituent's
+    conduct violates a law that reasonably might be imputed to the organization and is likely to
+    cause substantial injury, the lawyer must refer the matter to higher authority unless the lawyer
+    reasonably believes referral is not necessary in the organization's best interest. Rule 1.13(b).
+    Attorney knew of two years of false filings and stayed quiet. (Chapter 19, section 19.4.1)
+  why_wrong:
+    A: >-
+      The duty doesn't wait for the harm to land. It triggers when the constituent's conduct is likely
+      to cause substantial injury to the organization, which is a forecast rather than a tally. Referral
+      was owed months earlier.
+    C: >-
+      The manager is a constituent, not the client. The client is the organization acting through
+      its duly authorized constituents, so the person whose conduct triggered the duty can't switch
+      it off by asking for silence.
+    D: >-
+      The injury that counts is injury to the organization. False certifications exposing the company
+      to penalties and a recall are substantial injury to the company, whoever else was deceived.
+- id: ch19-e09
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.4.2"
+  primary_rule: "1.13(c)"
+  rules:
+  - "1.13(c)"
+  - "1.13(d)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    A company that operates a chain of storage yards retained Attorney for one purpose, to look into
+    a whistleblower's claim that the company's officers had been billing customers for insurance
+    coverage the company never bought. Attorney found the claim true and reported it to the board
+    of directors. The board heard the evidence, said the practice would continue, and refused to
+    address it. Attorney reasonably believes the practice plainly violates law and is reasonably
+    certain to cost the company far more in restitution and penalties than the billing has ever earned.
+    May Attorney reveal information relating to the representation to prevent that loss?
+  options:
+    A: "Yes, because the board refused to address a plain violation of law."
+    B: "Yes, but only so far as needed to prevent the substantial injury."
+    C: "No, unless the board first consents to disclosure outside the company."
+    D: "No, because Attorney was engaged to investigate the alleged violation."
+  answer: D
+  why_right: >-
+    Where the highest authority presses ahead with, or fails to respond timely and properly to, an
+    action or refusal to act plainly amounting to a violation of law, and the lawyer reasonably believes
+    substantial injury to the organization is reasonably certain, the lawyer may reveal information
+    only so far as needed to prevent it. Rule 1.13(c). The permission falls away where the lawyer
+    was engaged to investigate or defend the allegation (Rule 1.13(d)), and this company retained
+    Attorney for exactly that. (Chapter 19, section 19.4.2)
+  why_wrong:
+    A: >-
+      The board's refusal is one condition of the permission, and Attorney meets it. What defeats
+      disclosure is the engagement: the permission falls away where the lawyer was retained to investigate
+      or defend the alleged violation.
+    B: >-
+      The limit on extent is stated correctly and is beside the point. Any permitted disclosure goes
+      only so far as needed, but that limit matters once the permission exists. Here the investigative
+      engagement removes it.
+    C: >-
+      Consent has no part in this provision. The permission exists precisely because the organization's
+      highest authority has refused to act, so conditioning it on that authority's agreement would
+      empty it.
+- id: ch19-e10
+  tier: chapter-end
+  chapter: "21-ch19.md"
+  section: "19.4.2"
+  primary_rule: "1.13"
+  rules:
+  - "1.13"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney advises a publicly traded restaurant group on its filings with the securities regulator
+    and regularly practices before it. Attorney obtained credible evidence that the group's chief
+    financial officer had booked franchise fees as current revenue years before they were earned,
+    materially overstating revenue in two annual filings. Attorney reported the evidence to the group's
+    chief legal officer, who also holds the title of chief executive. Four weeks passed. No investigation
+    began, Attorney received no account of any steps taken, and the officer said the group was handling
+    the matter internally. Must Attorney carry the report beyond the chief legal officer?
+  options:
+    A: "Yes, because the chief legal officer failed to obtain an appropriate response."
+    B: "Yes, and Attorney must also disclose the evidence to the securities regulator."
+    C: "No, because the report to the chief legal officer discharged Attorney's duty."
+    D: >-
+      No, unless Attorney reasonably believes the overstatement is reasonably certain to injure investors.
+  answer: A
+  why_right: >-
+    A lawyer who practices before the securities regulator or advises on an issuer's filings must
+    report credible evidence of a material violation to the chief legal officer. The officer must
+    report back with a finding of no violation or an account of the reasonable steps taken to secure
+    an appropriate response. Where none comes back, the report goes on to the board, the audit committee,
+    or a committee of outside directors. Four weeks of silence is no appropriate response, and escalation
+    is mandatory. (Chapter 19, section 19.4.2)
+  why_wrong:
+    B: >-
+      Sharing the information with the regulator is permitted, not required. That disclosure is discretionary
+      and available without client consent in defined situations. What is mandatory once the chief
+      legal officer's response falls short is the report to the board.
+    C: >-
+      The initial report is the first step, not the last. The chief legal officer must report back
+      with a finding of no violation or an account of the steps taken, and escalation is mandatory
+      when neither arrives.
+    D: >-
+      That condition belongs to the other regime. Under the Model Rules the organizational lawyer
+      may report outside after the highest authority fails, and reasonable certainty of substantial
+      injury is part of that permission. The securities framework escalates on credible evidence
+      and a failed response.

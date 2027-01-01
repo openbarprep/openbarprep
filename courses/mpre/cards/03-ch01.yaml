@@ -1,0 +1,63 @@
+cards:
+  - id: ch01-k01
+    chapter: "03-ch01.md"
+    section: "1.1.2"
+    rule: "8.1"
+    kind: rule
+    front: >-
+      Beyond the applicant, whom does Rule 8.1 reach in a bar admission matter?
+    back: >-
+      Rule 8.1 binds an applicant and an admitted lawyer alike in a bar admission or
+      disciplinary matter, and it reaches an admitted lawyer serving as a reference or bar
+      supervisor who knows an applicant fraudulently concealed material facts.
+      (Chapter 1, section 1.1.2)
+  - id: ch01-k02
+    chapter: "03-ch01.md"
+    section: "1.1.2"
+    rule: "8.1"
+    kind: exception
+    front: >-
+      How should a person relying on the Fifth Amendment against an admissions or disciplinary
+      demand invoke it?
+    back: >-
+      Openly. Material the person is constitutionally privileged not to disclose under the
+      Fifth Amendment falls outside the duty, and Comment [2] adds that the privilege should
+      be invoked openly, and not used as a justification for failing to comply with this Rule.
+      (Chapter 1, section 1.1.2)
+  - id: ch01-k03
+    chapter: "03-ch01.md"
+    section: "1.3.1"
+    rule: "8.3"
+    kind: condition
+    front: >-
+      When must a lawyer report another lawyer's violation of the Rules to a professional
+      authority?
+    back: >-
+      When both conditions are satisfied: the lawyer knows — actual knowledge, inferable from
+      circumstances — of the violation, and the violation raises a substantial question as to
+      that lawyer's honesty, trustworthiness, or fitness. "Substantial" means a material matter
+      of clear and weighty importance. No report is due where Rule 1.6 or an approved lawyers'
+      assistance program protects the information. (Chapter 1, section 1.3.1)
+  - id: ch01-k04
+    chapter: "03-ch01.md"
+    section: "1.3.1"
+    rule: "8.3"
+    kind: trap
+    front: >-
+      Whose confidences does Rule 1.6 protect when it blocks the reporting duty?
+    back: >-
+      Rule 1.6 blocks the reporting duty whenever the information relates to the representation
+      of a client — any client of the reporting lawyer, the offending lawyer included.
+      (Chapter 1, section 1.3.1)
+  - id: ch01-k05
+    chapter: "03-ch01.md"
+    section: "1.2.1"
+    rule: "8.5"
+    kind: rule
+    front: >-
+      Which states may discipline a lawyer for the same course of conduct?
+    back: >-
+      Every state where the lawyer is admitted, wherever the conduct occurred, and every state
+      where the lawyer provides or offers
+      to provide legal services, even without admission there. Each may proceed on the same
+      conduct. (Chapter 1, section 1.2.1)

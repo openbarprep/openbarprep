@@ -1,0 +1,1351 @@
+questions:
+- id: bank-0461
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.1.1"
+  primary_rule: "1.18(c)"
+  rules:
+  - "1.18(b)"
+  - "1.18(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    The owner of an alpaca fiber cooperative met with an attorney about the cooperative's
+    fence-line dispute with a neighboring ranch, describing a survey the owner believed showed
+    the ranch's barn encroaching, and the size of the herd at risk if it had to be moved off the
+    disputed ground. The cooperative did not retain the attorney and hired another firm instead.
+    Three years later the ranch, now suing the cooperative over the very same fence line, asks
+    the attorney to represent it. Is the attorney subject to discipline for accepting the
+    representation?
+  options:
+    A: "Yes, unless both the ranch and the cooperative give informed consent confirmed in writing."
+    B: "Yes, because a consultation that ended without an engagement created no protected relationship at all."
+    C: "No, because three years had passed since the consultation occurred."
+    D: "No, unless the cooperative paid a fee for the earlier consultation."
+  answer: A
+  why_right: >-
+    Rule 1.18(b) protects information a prospective client shares in a consultation even where no
+    representation follows. Rule 1.18(c) bars the lawyer from later representing a client with
+    interests materially adverse to the prospective client's in the same or a substantially related
+    matter where the disclosed information could be significantly harmful to the prospective client
+    in that matter, unless both the affected client and the prospective client give informed consent
+    confirmed in writing. The survey and herd details the cooperative shared bear directly on the
+    fence-line dispute now before the attorney. Elapsed time and the absence of a fee appear nowhere
+    among the rule's conditions. Accepting the ranch's case is discipline unless the rule's own escape
+    hatch is used. (Chapter 4, section 4.1.1)
+  why_wrong:
+    B: >-
+      The consultation is exactly what triggers Rule 1.18's duties regardless of whether representation
+      follows; a no-engagement meeting protects the prospective client's disclosures rather than
+      leaving them exposed. Treating the absence of an engagement as an absence of protection inverts
+      the rule.
+    C: >-
+      No time limit appears in Rule 1.18(c). The bar runs to the same or a substantially related
+      matter and turns on whether the earlier disclosure could be significantly harmful, not on a
+      clock. Three years changes nothing about that inquiry.
+    D: >-
+      A fee is not one of Rule 1.18's conditions. Prospective-client duties attach to the consultation
+      itself, and a lawyer who advised for free owes the same protection as one who was paid.
+- id: bank-0462
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.1.1"
+  primary_rule: "1.18(d)(2)"
+  rules:
+  - "1.18(c)"
+  - "1.18(d)(2)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    A collector who restores vintage motorcycles consulted a lawyer at a two-lawyer firm about a
+    fraud claim against a parts supplier, disclosing which shipments were counterfeit and how the
+    collector had traced them. The collector retained different counsel. Eight months later the
+    parts supplier, sued by the collector over those same shipments, asked the consulting lawyer's
+    firm to defend it. The consulting lawyer took reasonable measures to learn no more than was
+    reasonably necessary to decide whether to take the collector's matter, was screened from the
+    defense with no share of the fee, and the collector received prompt written notice. Is the
+    consulting lawyer's partner, who is handling the defense, disqualified from representing the
+    supplier?
+  options:
+    A: "Yes, because the consulting lawyer learned information that could significantly harm the collector."
+    B: "No, if the screening and notice conditions were each fully satisfied."
+    C: "No, if the collector never paid the consulting lawyer a fee."
+    D: "Yes, because the consulting lawyer personally remains barred from the matter."
+  answer: B
+  why_right: >-
+    Rule 1.18(c) bars a lawyer who received significantly harmful information in a consultation from
+    later opposing that prospective client in the same or a substantially related matter. Rule
+    1.18(d)(2) cures the imputation of that bar to the rest of the firm, not the consulting lawyer's
+    own disqualification, where the consulting lawyer took reasonable measures to avoid exposure to
+    more disqualifying information than was reasonably necessary to decide whether to represent the
+    prospective client, is timely screened with no share of the fee, and the prospective client
+    receives prompt written notice. The facts recite each element. If all three genuinely held, the
+    partner may proceed even though the consulting lawyer personally could not. (Chapter 4, section
+    4.1.1)
+  why_wrong:
+    A: >-
+      Significantly harmful information is exactly what triggers the bar in the first place; naming
+      it does not answer whether the firm's imputed disqualification has been cured. Rule 1.18(d)(2)
+      exists precisely for cases where that condition is met.
+    C: >-
+      A fee is not one of the screen-and-notice conditions. The cure turns on limited exposure, timely
+      screening with no fee share, and prompt written notice, none of which depends on whether the
+      collector ever paid anyone.
+    D: >-
+      That statement is accurate on its own but answers the wrong question. The consulting lawyer's
+      personal bar under Rule 1.18(c) is not in dispute; what is asked is whether the screen lifts
+      the imputation to the partner, and Rule 1.18(d)(2) says it can.
+- id: bank-0463
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.1.2"
+  primary_rule: "6.2"
+  rules:
+  - "6.2"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    A tribunal appointed an attorney to represent an indigent defendant in a contempt proceeding
+    arising from a community theater company's noise dispute with its landlord. The attorney has
+    never handled a contempt matter, finds the assignment unwelcome, and would rather spend the
+    week on paying clients. The attorney asks whether withdrawal from the appointment can be sought
+    merely because the work is disagreeable and unpaid. Must the attorney accept and continue with
+    the appointment?
+  options:
+    A: "No, because a lawyer may decline any appointment that pays no fee."
+    B: "No, if inexperience with contempt proceedings counts as good cause by itself."
+    C: "Yes, unless a recognized ground such as unreasonable financial burden or repugnance applies."
+    D: "Yes, because appointed counsel may never seek to avoid an assignment."
+  answer: C
+  why_right: >-
+    A lawyer appointed by a tribunal must not seek to avoid the appointment except for good cause,
+    and the rule's own illustrations, such as a likely rule or law violation, an unreasonable
+    financial burden, or a client or cause so repugnant that it is likely to impair the
+    relationship or the lawyer's ability to represent the client, are examples rather
+    than a closed list. Mere distaste for the assignment or the fact that it pays nothing does not
+    amount to good cause standing alone. Nothing here rises to a financial burden or repugnance
+    beyond ordinary reluctance, so the attorney must accept and continue absent a showing that meets
+    one of those categories. (Chapter 4, section 4.1.2)
+  why_wrong:
+    A: >-
+      Unpaid work is the norm for appointed counsel, and the rule does not list absence of a fee
+      among its illustrations of good cause. An appointment does not become avoidable merely because
+      no one is paying for it.
+    B: >-
+      Newness to an area of practice is not itself good cause; a lawyer who lacks experience can
+      still study the field or associate with more experienced counsel. Inexperience alone does not
+      clear the bar the rule sets.
+    D: >-
+      The rule is not absolute. It permits withdrawal for good cause, including the illustrations
+      it names, so "never" overstates a standard that in fact leaves room for a genuine showing.
+- id: bank-0464
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.1.3"
+  primary_rule: "1.14(b)"
+  rules:
+  - "1.14(a)"
+  - "1.14(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    An attorney represents a client who restores antique carousels in a dispute over a shipment of
+    hand-carved horses. The client, in his nineties, has begun repeating the same instructions within
+    the same phone call and recently authorized a wire transfer to a caller claiming to be a shipping
+    agent who does not exist. The attorney reasonably believes the client cannot protect himself in
+    dealing with the caller and that the client stands to lose the money set aside to pay for the
+    horses if nothing is done. May the attorney consult the client's adult daughter, who has offered
+    to help, and disclose what the situation requires?
+  options:
+    A: "No, because a lawyer whose client has trouble with decisions may only observe and report to the tribunal."
+    B: "No, unless the client first consents to the daughter's involvement."
+    C: "Yes, because any client difficulty in a matter licenses consulting a relative."
+    D: "Yes, if decision-making limitations, a risk of substantial harm, and inability to act adequately all coexist."
+  answer: D
+  why_right: >-
+    Rule 1.14(b) permits, but does not require, a lawyer to take reasonably necessary protective
+    action, including consulting individuals or entities able to protect the client, where the lawyer
+    reasonably believes three things together: decision-making limitations (the older text: diminished capacity), a risk of substantial physical,
+    financial or other harm unless action is taken, and an inability to act adequately in the client's
+    own interest. Disclosure in taking that action runs only as far as reasonably necessary. The
+    repeated instructions, the transfer to a fictitious agent, and the threat to the money for the
+    horses support all three beliefs, so the attorney may consult the daughter and disclose what
+    protecting the client requires. (Chapter 4, section 4.1.3)
+  why_wrong:
+    A: >-
+      Protective action reaches further than watching and reporting. It includes
+      consulting people able to protect the client and, in appropriate cases, seeking a guardian or
+      similar appointment, not merely observing from the sidelines.
+    B: >-
+      Rule 1.14(b) is not conditioned on the client's advance consent; it operates precisely because
+      such a client may be unable to give or withhold that consent meaningfully.
+      Requiring it first would defeat the protection the rule supplies.
+    C: >-
+      Difficulty alone is not the trigger. The rule requires the three beliefs together, decision-making
+      limitations, risk of substantial harm, and an inability to act adequately, not a generalized license
+      whenever a matter grows complicated.
+- id: bank-0465
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(a)"
+  rules:
+  - "1.2(a)"
+  - "1.4(a)(1)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    An attorney represented a competitive dog-agility trainer in a claim against an equipment maker
+    over a collapsing weave-pole set that injured one of the trainer's dogs. Three weeks before trial,
+    the equipment maker offered $60,000 to settle. Believing the case was worth far more once
+    veterinary and retraining costs were added up, the attorney rejected the offer without telling
+    the trainer it had been made. The case went to trial and the jury awarded $38,000. Is the attorney
+    subject to discipline?
+  options:
+    A: "Yes, because the decision to accept or reject a settlement offer belongs to the client."
+    B: "Yes, only because the trial verdict came in below the rejected offer."
+    C: "No, because the attorney's assessment of the claim's value was reasonable."
+    D: "No, because the trainer never asked whether an offer had been made."
+  answer: A
+  why_right: >-
+    Whether to accept a settlement offer is the client's decision, and a lawyer must communicate
+    every settlement offer to the client unless the client has already indicated the offer would be
+    acceptable or unacceptable or has authorized the lawyer to decide. The attorney's own view that
+    the case was worth more supplied no authority to reject the offer unilaterally, and nothing here
+    shows the trainer had given any prior instruction. Withholding the offer entirely took the
+    decision away from the person the rule gives it to. The attorney is subject to discipline.
+    (Chapter 4, section 4.2.1)
+  why_wrong:
+    B: >-
+      The verdict's size is not what creates the violation. The duty to convey a settlement offer
+      and let the client decide is unconditional within its scope, and it would be broken exactly
+      the same way had the jury awarded more than the rejected offer.
+    C: >-
+      A lawyer's own confidence in the value of a claim does not substitute for the client's decision
+      on whether to settle. However reasonable that assessment, it answers a different question from
+      the one the rule puts to the client.
+    D: >-
+      The client is not required to ask about offers that were never mentioned. The duty to communicate
+      a settlement offer runs to the lawyer regardless of whether the client thought to inquire.
+- id: bank-0466
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(c)"
+  rules:
+  - "1.2(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A small-batch soda bottler asked an attorney to review a co-packing agreement but, to hold down
+    cost, wanted the attorney to look only at the pricing and delivery terms and to skip any review
+    of the agreement's indemnity language, even though the indemnity clause exposed the bottler to
+    open-ended liability for a co-packer's own negligence. The attorney explained in plain terms
+    what skipping that clause could mean, and the bottler agreed in writing to the narrower scope.
+    Was it proper for the attorney to limit the review that way?
+  options:
+    A: "Yes, because the bottler gave informed consent to the narrower scope in writing."
+    B: "No, because a scope limitation is permissible only if it is reasonable under the circumstances."
+    C: "No, because a lawyer may never divide a single engagement into separate parts."
+    D: "Yes, unless the co-packer later invokes the indemnity clause against the bottler."
+  answer: B
+  why_right: >-
+    Limiting the scope of a representation is permissible only where two conditions both hold: the
+    limitation is reasonable under the circumstances, and the client gives informed consent. A
+    limitation that is objectively unreasonable is impermissible even where the client has agreed
+    to it. Carving out the indemnity language left the bottler exposed to open-ended liability for
+    someone else's negligence, which is precisely the kind of exposure a review of a co-packing
+    agreement exists to catch, so the limitation was not reasonable regardless of how clearly it was
+    explained or how willingly the bottler accepted it. The review was not proper. (Chapter 4, section
+    4.2.1)
+  why_wrong:
+    A: >-
+      Informed consent is only half of what the rule requires. A reasonable limitation plus consent
+      is permissible, but consent to an unreasonable one does not cure the defect; the bottler's
+      agreement in writing answers only one of the two conditions.
+    C: >-
+      Rule 1.2(c) expressly contemplates a representation limited in scope, so dividing an engagement
+      into parts is not itself forbidden. What sinks this limitation is its unreasonableness, not
+      the fact that a limitation was drawn at all.
+    D: >-
+      Whether the co-packer later invokes the clause has no bearing on whether the scope limitation
+      was permissible at the time it was made. The reasonableness of a limitation is judged going
+      in, not by what happens afterward.
+- id: bank-0467
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.3"
+  primary_rule: "1.2(d)"
+  rules:
+  - "1.2(d)"
+  - "2.1"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    The owner of a taxidermy studio asked an attorney whether mounted specimens made from a species
+    that recently became protected could still be sold from existing inventory without disclosing
+    the change in status to buyers. The studio's own records, which the attorney had read, showed
+    that every remaining specimen was acquired after the listing, so that selling any of them was
+    a crime. The attorney explained which transactions the new protections reached and that
+    enforcement in the region had been rare. When the owner asked, "So nobody checks paperwork on
+    sales this small, right?", the attorney answered, "That's been my experience. Your call." Is
+    the attorney subject to discipline?
+  options:
+    A: "Yes, because describing enforcement patterns for a recently protected species is never permitted."
+    B: "No, if each of the attorney's statements about enforcement was separately accurate."
+    C: "Yes, if the reply encouraged selling inventory the attorney knew was unlawful to sell."
+    D: "No, because the owner asked about enforcement rather than about the sale's legality."
+  answer: C
+  why_right: >-
+    A lawyer may discuss the legal consequences of a proposed course of conduct, including noting
+    that a law is rarely enforced, but may not counsel or assist conduct the lawyer knows is criminal
+    or fraudulent, and the duty of candor runs to the overall impression created, not merely to each
+    sentence in isolation. Explaining which transactions the new listing reached was permitted.
+    Answering a direct question about detection with "That's been my experience. Your call." did the
+    work of a green light for inventory the attorney knew was unlawful to sell,
+    which crosses from describing consequences into steering the sale. Whether that crossing occurred
+    turns on what the exchange communicated as a whole. (Chapter 4, section 4.2.3)
+  why_wrong:
+    A: >-
+      Rule 1.2(d) expressly permits discussing the legal consequences of a proposed course, enforcement
+      patterns included; a flat ban on that topic overstates the rule and would forbid advice the
+      rule protects.
+    B: >-
+      Candor is measured by the overall picture created, not sentence by sentence. A series of
+      individually accurate statements can still combine, through a reply like "Your call," into
+      something that functions as approval of unlawful conduct.
+    D: >-
+      The form of the owner's question does not control. What matters is whether the attorney's
+      answer, read as a whole, described the risk or instead nudged the owner toward selling inventory
+      the attorney knew was off-limits.
+- id: bank-0468
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(a)"
+  rules:
+  - "1.5(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    An attorney billed a beekeeping supply company $22,000 for reviewing a two-page hive-lease
+    renewal that took roughly ninety minutes of work, at a rate far above what similarly experienced
+    lawyers in the area charge for comparable matters. The company's owner signed the engagement
+    letter setting that flat fee without objection and paid the invoice in full. Is the attorney
+    subject to discipline?
+  options:
+    A: "No, because the owner signed the engagement letter setting the fee in advance."
+    B: "No, because the company paid the invoice without any objection."
+    C: "Yes, only because the fee exceeded what similarly experienced lawyers charge locally."
+    D: "Yes, because a fee this disproportionate to the work is unreasonable despite the agreement."
+  answer: D
+  why_right: >-
+    A lawyer may not charge or collect a fee that fails an objective standard of reasonableness,
+    measured against factors including the time and labor the matter required and the fee customarily
+    charged locally for similar work, and a client's agreement to the fee does not override that
+    standard. Ninety minutes of routine review billed at $22,000, far above the local customary rate,
+    fails that test on its face. Neither the signed engagement letter nor payment without complaint
+    answers the objective question the rule asks. The attorney is subject to discipline. (Chapter 5,
+    section 5.1.1)
+  why_wrong:
+    A: >-
+      Rule 1.5(a)'s reasonableness requirement operates independently of any agreement the client
+      signed; a signature at the outset cannot validate a fee that is objectively unreasonable for
+      the work performed.
+    B: >-
+      Silent payment is not consent that cures an unreasonable fee, any more than a signature is.
+      The standard asks whether the fee was reasonable when charged, not whether the client later
+      complained about it.
+    C: >-
+      The local-rate comparison is one of several factors bearing on reasonableness, not the sole
+      basis for a violation here; the mismatch between ninety minutes of routine work and a $22,000
+      charge fails the standard on more than that one factor alone.
+- id: bank-0469
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.5(c)"
+  rules:
+  - "1.5(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A canoe and kayak outfitter hired an attorney on a one-third contingency to sue a marina over
+    damaged rental equipment. Before any work began, the outfitter signed a written agreement
+    stating the percentage at settlement, at trial, and on appeal, the expenses to be deducted,
+    whether those expenses came out before or after the percentage was applied, and the expenses the
+    outfitter would owe win or lose. The claim settled for $90,000. The attorney sent the outfitter
+    a written statement showing the settlement amount, the expenses deducted, the fee taken, and the
+    net remittance. Was it proper for the attorney to structure the fee this way?
+  options:
+    A: "Yes, if the contingent percentage was itself a reasonable one for this matter."
+    B: "Yes, because a contingent fee needs no separate closing statement once collected."
+    C: "No, because contingent fees may not vary the percentage across settlement, trial, and appeal."
+    D: "No, unless the outfitter's claim would have failed without a contingency arrangement."
+  answer: A
+  why_right: >-
+    A contingent fee agreement must be a writing signed by the client that discloses the percentage
+    at settlement, at trial, and on appeal, the expenses to be deducted, whether they come out
+    before or after the percentage is calculated, and any expenses the client owes win or lose, and
+    it must be followed at the matter's end by a written statement showing the outcome and, where
+    there is a recovery, the remittance and how it was figured. Both writings are described here.
+    Beyond the two writings, the fee itself must still be reasonable; an outsized percentage for a
+    case that was always going to settle quickly and easily would fail even with compliant
+    paperwork. Structuring the fee this way was proper if that reasonableness requirement is also
+    met. (Chapter 5, section 5.1.2)
+  why_wrong:
+    B: >-
+      The closing statement is not optional. Upon conclusion, the lawyer must provide a written
+      statement showing the outcome, and where there is a recovery, the remittance to the client and
+      how it was determined; a contingent fee is not complete once collected.
+    C: >-
+      Varying the percentage across settlement, trial, and appeal is exactly what the required writing
+      is supposed to disclose; the rule assumes the percentage may differ at each stage rather than
+      forbidding that variation.
+    D: >-
+      Whether the underlying claim needed a contingency arrangement to be brought is not one of the
+      rule's conditions. The rule asks about the two writings and the fee's reasonableness, not about
+      whether some other fee structure could have worked.
+- id: bank-0470
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.5(d)(2)"
+  rules:
+  - "1.5(d)(2)"
+  - "1.5(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    The manager of a roller derby league was charged criminally after a scuffle at a bout escalated
+    into an assault charge against a rival team's coach. The manager's attorney agreed to defend the
+    charge for 30 percent of whatever the manager would have owed in restitution if convicted, payable
+    only if the manager was acquitted, with the agreement fully compliant with the written disclosures
+    a contingent fee otherwise requires. The manager was acquitted. Is the attorney subject to
+    discipline?
+  options:
+    A: "No, because the written agreement satisfied every disclosure a contingent fee requires."
+    B: "Yes, because a contingent fee for defending a criminal charge is prohibited without exception."
+    C: "No, because the fee was tied to restitution rather than to a civil recovery."
+    D: "Yes, only because the percentage exceeded what a reasonable contingent fee would allow."
+  answer: B
+  why_right: >-
+    A contingent fee for representing a defendant in a criminal case is prohibited absolutely, with
+    no exception for a compliant writing, a favorable outcome, or client agreement. The disclosures
+    a contingent fee otherwise requires do not matter once the prohibited subject matter is present.
+    Structuring the fee around avoided restitution rather than a civil judgment does not move it
+    outside the criminal-defense bar; the case being defended was still a criminal charge. The
+    attorney is subject to discipline regardless of the acquittal or the paperwork. (Chapter 5,
+    section 5.1.2)
+  why_wrong:
+    A: >-
+      The two-writing disclosures required of contingent fees generally cannot rescue a fee that
+      falls into a category barred outright. Criminal-defense contingencies are prohibited without
+      exception, so satisfying the disclosure requirements never becomes relevant.
+    C: >-
+      What matters is that the underlying matter was a criminal defense, not the particular figure
+      the percentage was pegged to. Tying the fee to restitution instead of a civil award does not
+      remove the case from the prohibited category.
+    D: >-
+      The prohibition on criminal-defense contingent fees is categorical rather than a question of
+      degree; even a modest, otherwise reasonable percentage would fail for the same reason a steep
+      one would.
+- id: bank-0471
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.3"
+  primary_rule: "1.5(e)"
+  rules:
+  - "1.5(e)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    An attorney referred a specialty popcorn maker's trademark-infringement claim to a lawyer at a
+    different firm who focused on intellectual property, and the two agreed to split any fee 25/75
+    in favor of the intellectual-property lawyer, who would handle the matter alone while the
+    referring attorney performed no further work and assumed joint responsibility for the
+    representation. The popcorn maker signed a writing agreeing to the arrangement, but the writing
+    said only that the fee would be divided between two lawyers and did not state either lawyer's
+    percentage. Was the fee division proper?
+  options:
+    A: "Yes, because the total fee charged to the popcorn maker remained reasonable."
+    B: "Yes, if the intellectual-property lawyer alone did all of the compensable work."
+    C: "No, unless the client's agreement states each lawyer's specific share."
+    D: "No, because a referring lawyer with no ongoing role may take no share at all."
+  answer: C
+  why_right: >-
+    A division of a fee between lawyers at different firms is permissible only where the division
+    is in proportion to services performed, or the lawyers have agreed to assume joint responsibility,
+    the client agrees to the arrangement, including the specific share each lawyer will receive,
+    confirmed in writing, and the total fee is reasonable. Assuming joint responsibility supplies the
+    first condition even where the referring lawyer performs no further work, but the writing here
+    recorded only that a division would occur, not what share either lawyer would take. That gap
+    defeats the second condition regardless of how the first and third are satisfied. The division
+    was not proper. (Chapter 5, section 5.1.3)
+  why_wrong:
+    A: >-
+      A reasonable total fee is one of three required conditions, not a substitute for the other
+      two. Reasonableness in the aggregate says nothing about whether the client agreed to each
+      lawyer's specific share.
+    B: >-
+      The proportion-to-services branch is one route to the first condition, but assuming joint
+      responsibility is an alternative route that does not require any further work from the referring
+      lawyer. Either path still needs the client's agreement to specific shares, which is what is
+      missing here.
+    D: >-
+      A referral is not automatically fee-free for the referring lawyer. Where the referring lawyer
+      assumes joint responsibility for the representation, a division in some other proportion than
+      services performed is permitted; the defect here lies in the missing share disclosure, not in
+      the referral itself.
+- id: bank-0472
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(a)"
+  rules:
+  - "1.16(a)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    An attorney represents a small comic-book publisher in a licensing dispute. The publisher's
+    founder has become difficult to reach, occasionally misses meetings, and once asked the attorney
+    to draft a cease-and-desist letter the attorney considered needlessly aggressive, though not
+    unlawful. No conflict with the rules or other law is created by continuing, the attorney's health
+    is unaffected, the publisher has not discharged the attorney, and no crime or fraud is involved.
+    Must the attorney withdraw from the representation?
+  options:
+    A: "Yes, because a client's difficult behavior alone can compel withdrawal."
+    B: "Yes, because requesting an aggressive letter is itself a ground for mandatory withdrawal."
+    C: "No, unless the publisher's founder formally discharges the attorney in writing."
+    D: "No, because none of the four mandatory withdrawal grounds is present here."
+  answer: D
+  why_right: >-
+    Mandatory withdrawal is limited to four grounds: the representation will result in a violation
+    of the Rules or other law, the lawyer's physical or mental condition materially impairs the
+    representation, the client discharges the lawyer, or, after being told of the limits on
+    assisting, the client or a prospective client persists in using the lawyer's services to commit
+    or further a crime or fraud. A difficult founder and a request for an aggressive but lawful
+    letter do not fit any of the four; withdrawal for that kind of friction, if it is available at
+    all, would rest on a permissive ground rather than a mandatory one. The attorney need not
+    withdraw. (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      Difficult behavior by itself sits outside the four mandatory grounds. It might support a
+      permissive withdrawal in the right circumstances, but nothing compels the attorney to leave
+      over friction alone.
+    B: >-
+      A demand for lawful, if aggressive, correspondence is not conduct that would require the
+      attorney to violate the rules or other law by continuing. Mandatory withdrawal is not triggered
+      by tone or ordinary tactical disagreements.
+    C: >-
+      Formal discharge is one of the four mandatory grounds, but its absence does not mean it is the
+      only route to a permissible exit; the question here is only whether withdrawal is required,
+      and none of the four grounds is satisfied either way.
+- id: bank-0473
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.2"
+  primary_rule: "1.16(c)"
+  rules:
+  - "1.16(c)"
+  - "1.16(a)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Midway through a jury trial over a model railroad hobby shop's collapsed storefront awning, the
+    attorney representing the shop learned that the shop's owner had fabricated a repair invoice
+    being offered as an exhibit. Continuing to offer the invoice would require the attorney to violate
+    the rules against assisting false evidence, giving the attorney a mandatory ground to withdraw.
+    The trial court's local practice requires permission before any attorney may leave a case already
+    underway. Must the attorney first seek that permission before withdrawing?
+  options:
+    A: "Yes, because a mandatory ground does not excuse the tribunal's permission requirement."
+    B: "No, if a mandatory withdrawal ground displaces the local permission practice."
+    C: "No, because discovering the fabricated invoice ends the representation automatically without any further step."
+    D: "Yes, because a tribunal's permission is required before any withdrawal, mandatory or not, in every matter."
+  answer: A
+  why_right: >-
+    Where applicable law requires notice to or permission of the tribunal before a lawyer withdraws,
+    the lawyer must comply with that requirement before terminating, and a mandatory ground for
+    withdrawal does not excuse that step. A trial already in progress is exactly the setting in which
+    a court's permission requirement applies, and the fabricated invoice supplies a mandatory ground
+    without supplying an exemption from the local practice governing exits from pending matters. The
+    attorney must seek the court's permission before withdrawing. (Chapter 5, section 5.2.2)
+  why_wrong:
+    B: >-
+      A mandatory ground answers whether withdrawal is permitted at all; it does not answer whether
+      a tribunal's permission is a precondition to acting on that ground. The two requirements operate
+      independently, and satisfying one does not dispense with the other.
+    C: >-
+      Nothing in the rule makes withdrawal automatic upon discovering client misconduct. The attorney
+      still must take the procedural step of seeking permission where applicable law calls for it
+      before the representation actually ends.
+    D: >-
+      The rule's requirement is not free-standing in every matter; it applies where applicable law
+      requires notice to or permission of the tribunal, which is typically a matter already pending
+      before that tribunal, not an unconditional universal rule.
+- id: bank-0474
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    An attorney with no background in land-use law agreed to handle a disc golf course developer's
+    zoning variance application, the attorney's first zoning matter. The developer signed a form
+    acknowledging the attorney's inexperience and agreeing to proceed anyway. The attorney did not
+    study the applicable zoning code provisions or consult anyone familiar with variance practice
+    before filing, and missed a notice requirement that doomed the application on a technicality a
+    basic review of the code would have caught. Is the attorney subject to discipline?
+  options:
+    A: "No, because the developer expressly agreed to proceed despite the inexperience."
+    B: "Yes, because the attorney lacked the preparation reasonably necessary for the matter."
+    C: "No, because the variance application would likely have failed regardless."
+    D: "Yes, only because the developer's variance application was ultimately denied by the zoning board."
+  answer: B
+  why_right: >-
+    Competence requires the legal knowledge, skill, thoroughness, and preparation reasonably
+    necessary for the representation, and Rule 1.1 looks at whether that preparation was there, not
+    at what the client signed or how the case came out. Filing a variance application without
+    studying the governing code or consulting anyone familiar with the practice, and missing a basic
+    notice requirement as a result, shows the reasonably necessary preparation was never reached.
+    The developer's signed acknowledgment does not supply the missing competence. The attorney is
+    subject to discipline. (Chapter 11, section 11.1.1)
+  why_wrong:
+    A: >-
+      A client's acknowledgment of a lawyer's inexperience does not waive the competence standard;
+      consent of that kind cannot authorize incompetent representation, and the duty runs independently
+      of what the client agreed to.
+    C: >-
+      Whether the application would have failed regardless is not the measure of a competence
+      violation. The duty is competent preparation, not a guaranteed result, so a plausible loss on
+      the merits does not answer the discipline question.
+    D: >-
+      Discipline does not turn on the outcome at all. A lawyer who proceeds without reasonably
+      necessary preparation is disciplinable whether the matter succeeds or fails; the loss here is
+      evidence of the gap, not the basis for the violation.
+- id: bank-0475
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    An attorney handling a food-truck operator's dispute over a commissary-kitchen lease realized
+    the matter also raised a health-code licensing question outside the attorney's experience. The
+    attorney located a lawyer at another firm who regularly handled health-code licensing, reasonably
+    believed that lawyer's work would competently round out the representation, explained the
+    arrangement to the operator, and obtained the operator's informed consent before bringing the
+    licensing lawyer in. Was it proper for the attorney to proceed this way?
+  options:
+    A: "Yes, because any lawyer may bring in outside counsel without telling the client."
+    B: "No, because only a lawyer within the attorney's own firm may be added to a matter."
+    C: "Yes, because the attorney reasonably believed in the added lawyer's competence and obtained informed consent."
+    D: "No, unless the licensing lawyer charged no additional fee for the added work."
+  answer: C
+  why_right: >-
+    Before retaining or contracting with a lawyer outside the lawyer's own firm to provide or assist
+    in providing legal services to a client, the lawyer must reasonably believe the other lawyer's
+    services will contribute to competent and ethical representation, and should ordinarily obtain
+    the client's informed consent. The attorney reasonably concluded the licensing lawyer could
+    competently handle the health-code question, explained the arrangement, and secured the operator's
+    informed consent before proceeding. That satisfies both parts of the duty this kind of arrangement
+    carries. Bringing in the licensing lawyer was proper. (Chapter 11, section 11.1.1)
+  why_wrong:
+    A: >-
+      Silence toward the client is not permitted here; the lawyer should ordinarily obtain the
+      client's informed consent before retaining outside counsel to assist with the representation,
+      which is exactly the step this option would skip.
+    B: >-
+      Nothing confines competence-supplying help to lawyers within the same firm. Retaining or
+      contracting with a lawyer outside the firm is one of the routes contemplated for closing a
+      competence gap.
+    D: >-
+      The fee charged by the added lawyer is not a condition of this duty. What the rule asks for
+      is a reasonable belief in the added lawyer's competence and, ordinarily, the client's informed
+      consent, not a particular billing arrangement.
+- id: bank-0476
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    An attorney accepted a contract dispute for a kombucha brewery in February and by October had
+    sent no discovery requests, made no calls to opposing counsel, and taken no other step to move
+    the matter forward. No trial date had been set, and the limitations period still had over a year
+    left to run. The bar opened an inquiry after the brewery complained. Is the attorney subject to
+    discipline?
+  options:
+    A: "No, because no filing deadline or trial date was ever missed."
+    B: "No, unless the brewery can show its claim was actually damaged by the delay."
+    C: "Yes, only if this kind of inactivity happened more than once."
+    D: "Yes, because eight months of total inactivity is itself a failure of diligence."
+  answer: D
+  why_right: >-
+    A lawyer must act with reasonable diligence and promptness in representing a client, and
+    unreasonable delay is a violation on its own, without a missed deadline and without a
+    demonstrated
+    pattern. Eight months with no discovery, no contact with opposing counsel, and no other step
+    taken is exactly the kind of drift the diligence duty is meant to catch, whether or not a deadline
+    happened to survive it. A single stretch of that length is enough. The attorney is subject to
+    discipline. (Chapter 11, section 11.2.1)
+  why_wrong:
+    A: >-
+      An intact deadline is not a defense. Neglect does not require a missed filing date or a lost
+      trial date; the unreasonable delay itself is the violation, regardless of what the calendar
+      still
+      allowed.
+    B: >-
+      Discipline for a diligence violation requires no showing of actual harm to the client's claim.
+      That question matters for a malpractice suit, not for whether the attorney's inaction itself
+      breached the duty of reasonable diligence.
+    C: >-
+      A single episode of prolonged inactivity is sufficient for discipline; no pattern across multiple
+      matters or multiple lapses is required to establish a violation.
+- id: bank-0477
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Opposing counsel in a dispute over a precision clock and watch repair shop's warranty claims
+    asked the shop's attorney to agree to a three-week extension of the discovery deadline because
+    opposing counsel's father had just been hospitalized. The extension would not move the trial
+    date and would cause the shop no lost evidence or added expense. The attorney agreed to the
+    extension without consulting the shop first. Was it proper for the attorney to grant the
+    extension?
+  options:
+    A: "Yes, because a reasonable postponement that does not prejudice the client is permitted."
+    B: "No, because any extension without the client's prior approval breaches the duty of diligence."
+    C: "Yes, because a lawyer must always accommodate a personal emergency raised by opposing counsel."
+    D: "No, unless the shop later ratified the extension after being told about it."
+  answer: A
+  why_right: >-
+    Promptness under the diligence rule does not preclude agreeing to a reasonable request for a
+    postponement that will not prejudice the client; what turns a postponement into a violation is
+    a delay that does prejudice the client's interests. A three-week discovery extension that leaves
+    the trial date untouched and costs the shop nothing in evidence or expense is the kind of
+    accommodation the rule leaves room for. Granting it was proper. (Chapter 11, section 11.2.1)
+  why_wrong:
+    B: >-
+      Diligence does not require client sign-off before every scheduling accommodation. The rule
+      asks whether the postponement prejudices the client, not whether the client pre-approved each
+      procedural courtesy extended to opposing counsel.
+    C: >-
+      A personal circumstance on the other side does not obligate the attorney to agree to anything
+      asked. The permission the rule grants is conditioned on the absence of prejudice to the client,
+      not on the sympathy of the request.
+    D: >-
+      Nothing in the rule conditions a reasonable, non-prejudicial postponement on the client's
+      after-the-fact ratification; the inquiry is whether the extension prejudiced the client, which
+      it did not, regardless of what the shop later said about it.
+- id: bank-0478
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.3.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: civil
+  difficulty: 3
+  stem: >-
+    An attorney representing an indoor climbing gym in a contract claim against a bolt supplier
+    never sent the expert report the court had ordered, and the court struck the claim. The gym
+    complained to the bar and sued the attorney for malpractice. In the malpractice suit the
+    attorney proved that nobody with authority to bind the supplier had ever signed the contract. Is
+    the attorney subject to civil liability to the gym?
+  options:
+    A: "Yes, because ignoring a court order is negligence whatever the claim was worth."
+    B: "No, unless the gym can show the underlying contract claim would have succeeded."
+    C: "No, because the court that struck the claim must also decide any malpractice."
+    D: "Yes, if the bar's own finding about the missing report binds the civil court."
+  answer: B
+  why_right: >-
+    Where a lawyer's negligence cost the client a claim, the malpractice plaintiff must also prove,
+    as a case within a case, that the underlying claim would have succeeded; a meritless underlying
+    claim leaves no recoverable harm even though the lapse may still warrant discipline. If nobody
+    with authority signed the contract, the gym's claim against the supplier was never winnable,
+    report or no report, and the causation element of the malpractice claim fails. Discipline and
+    civil liability are independent, so the attorney may face one without the other. (Chapter 11,
+    section 11.3.1)
+  why_wrong:
+    A: >-
+      Ignoring the order may well be negligent, and it can support discipline without any showing of
+      harm. Civil liability also requires that the negligence caused a loss, and a contract that did
+      not bind the supplier means the missing report cost the gym nothing it could have recovered.
+    C: >-
+      No rule sends the malpractice claim back to the court that struck the first one. It is a
+      separate suit, and what defeats it is causation, not the choice of court.
+    D: >-
+      A disciplinary finding does not bind a civil court on the separate question of civil
+      liability; the malpractice plaintiff must independently prove causation and damages by a
+      preponderance of the evidence, whatever the disciplinary result was.
+- id: bank-0479
+  tier: bank
+  chapter: "14-ch12.md"
+  section: "12.1.1"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: civil
+  difficulty: 2
+  stem: >-
+    An attorney represented an artisanal chocolate maker in a dispute over a cacao supply contract,
+    choosing to pursue a claim for the full contract price rather than a narrower claim for cover
+    damages after researching both theories and consulting a colleague who handled similar disputes.
+    The chosen theory succeeded in part but recovered less than the narrower theory probably would
+    have, based on evidence that surfaced only after trial. The chocolate maker sued the attorney
+    for the difference. Is the attorney subject to civil liability?
+  options:
+    A: "Yes, because the chosen theory produced a smaller recovery than the alternative would have."
+    B: "Yes, unless the chocolate maker had approved the chosen theory before filing."
+    C: "No, unless the choice fell outside the range of reasonable options available at the time."
+    D: "No, because a lawyer's tactical choices are never subject to review in a malpractice suit."
+  answer: C
+  why_right: >-
+    A well-informed judgment call reached within the range of reasonable choices is not a breach of
+    the standard of care, even where the outcome later disappoints; the measure is reasonable attorney
+    conduct, not the best conceivable result viewed with hindsight. The attorney researched both
+    theories and consulted a colleague before choosing, which is the kind of informed process the
+    standard asks for. Absent some basis for concluding the choice itself fell outside what a
+    reasonable attorney would have considered at the time, the breach element is not met. (Chapter
+    12, section 12.1.1)
+  why_wrong:
+    A: >-
+      A smaller recovery than an alternative theory might have produced shows only that hindsight
+      favors the road not taken; it does not show the chosen road was unreasonable when the attorney
+      selected it.
+    B: >-
+      The client's advance approval is not an element of the breach inquiry here; whether a choice
+      was within the range of reasonable options does not depend on whether the client separately
+      signed off on it beforehand.
+    D: >-
+      Tactical choices are not immune from scrutiny altogether; a choice made without adequate
+      information or clearly outside the range of reasonable options can still be a breach. What
+      protects this attorney is the reasoned process behind the choice, not blanket immunity for
+      tactics.
+- id: bank-0480
+  tier: bank
+  chapter: "14-ch12.md"
+  section: "12.1.2"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: civil
+  difficulty: 3
+  stem: >-
+    A custom surfboard shaper hired an attorney to sue a resin supplier for shipping contaminated
+    batches that ruined a season's inventory. The attorney miscalculated the limitations period and
+    filed nineteen days late, and the suit was dismissed. At the malpractice trial, the shaper
+    introduced lab results identifying the contaminant, delivery records tying it to the supplier's
+    batches, and an unrebutted damages calculation. Is the attorney subject to civil liability for
+    the dismissed claim?
+  options:
+    A: "Yes, because filing outside the limitations period is negligence as a matter of law."
+    B: "Yes, only if the supplier had already admitted fault before the dismissal."
+    C: "No, because a dismissed complaint can never be revived through a later malpractice suit."
+    D: "Yes, if the shaper's evidence shows the underlying claim would have succeeded."
+  answer: D
+  why_right: >-
+    Recovering for a claim a lawyer lost or failed to file requires the malpractice plaintiff to
+    prove, as a case within a case, that the underlying claim would have succeeded. The lab results,
+    delivery records, and unrebutted damages calculation go directly to proving the supplier's
+    contaminated batches caused the shaper's losses, which is what the underlying suit would have
+    needed to show. If that proof persuades the fact-finder, causation is satisfied and the attorney
+    is subject to civil liability for the late filing that cost the shaper the chance to recover.
+    (Chapter 12, section 12.1.2)
+  why_wrong:
+    A: >-
+      A missed limitations period supports discipline on its own, but civil liability additionally
+      requires proof that the underlying claim would have succeeded; negligence in the filing is not,
+      by itself, the whole of the causation inquiry.
+    B: >-
+      An admission from the supplier is not required. The case-within-a-case requirement is satisfied
+      by proof, of whatever kind, that the underlying claim would have prevailed, not specifically
+      by a pre-dismissal admission from the defendant.
+    C: >-
+      A malpractice suit does not revive the dismissed claim itself, but it does allow the plaintiff
+      to prove, within the malpractice action, that the dismissed claim would have succeeded; that
+      is exactly the mechanism causation requires here.
+- id: bank-0481
+  tier: bank
+  chapter: "14-ch12.md"
+  section: "12.2.2"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: civil
+  difficulty: 1
+  stem: >-
+    A falconry supply outfitter retained an attorney to prepare a will leaving the entire business
+    to the outfitter's apprentice. The attorney mistakenly drafted the will to leave the business to
+    the outfitter's estranged sibling instead. The apprentice, who never had any relationship with
+    the attorney, wants to sue over the error after the outfitter dies. Is the attorney subject to
+    civil liability to the apprentice?
+  options:
+    A: "Yes, because the apprentice was the intended beneficiary of the legal services."
+    B: "No, because only a client of the attorney may bring a malpractice claim."
+    C: "No, because the apprentice never paid the attorney any fee for the drafting."
+    D: "Yes, only if the attorney had personally met with the apprentice beforehand."
+  answer: A
+  why_right: >-
+    Someone who never hired the lawyer can still hold the lawyer to due care if the legal work was
+    meant to benefit that person, such as a named beneficiary of a will the lawyer was retained to
+    draft, even without any direct relationship between the lawyer and that person. The apprentice
+    was exactly the person the outfitter intended to benefit through the will the attorney was hired
+    to prepare, and the attorney's drafting error defeated that intent. The absence of any direct
+    dealings between the attorney and the apprentice does not defeat the claim. (Chapter 12, section
+    12.2.2)
+  why_wrong:
+    B: >-
+      Privity with the attorney is not required; intended beneficiaries of the lawyer's legal services
+      may sue without ever having been the lawyer's client, which is precisely the apprentice's
+      position here.
+    C: >-
+      A fee paid to the attorney is not a condition of this duty; the duty runs to the intended
+      beneficiary of the will regardless of who, if anyone, compensated the lawyer for preparing it.
+    D: >-
+      A prior meeting between the attorney and the apprentice is not required. The duty attaches
+      because the apprentice was the person the outfitter intended the will to benefit, not because
+      of any direct contact with the drafting lawyer.
+- id: bank-0482
+  tier: bank
+  chapter: "14-ch12.md"
+  section: "12.2.3"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    An attorney for a small aviation charter service filed a fraud claim against a fuel supplier,
+    based on invoices and a mechanic's written assessment suggesting the supplier had delivered
+    underweight fuel loads while billing for full loads. Outside the courthouse while preparing for
+    trial, the attorney told a reporter that the supplier had been "cheating customers for years,"
+    a claim broader than anything in the pending suit. The fraud claim later failed at trial when
+    the mechanic's methodology was undermined on cross-examination. Which of the following best
+    describes the attorney's exposure?
+  options:
+    A: "The courthouse statement to the reporter is privileged because it concerns a pending matter."
+    B: "The fraud filing is shielded from malicious prosecution because probable cause existed at filing."
+    C: "The trial loss alone defeats the litigation privilege for statements made about the supplier."
+    D: "Losing at trial establishes that the fraud claim was filed without probable cause."
+  answer: B
+  why_right: >-
+    A lawyer who initiates a claim has a complete defense to malicious prosecution where probable
+    cause existed at filing, even if the claim later fails; invoices and a mechanic's written
+    assessment supporting a coherent theory of underbilling supply exactly that probable cause.
+    Separately, the litigation privilege against defamation covers only statements made in connection
+    with a judicial proceeding in which the lawyer is counsel and related to that proceeding; a
+    broader accusation to a reporter outside the courthouse is not such a statement and receives no
+    special protection. The fraud filing is shielded from a malicious prosecution claim; the reporter
+    comment is not shielded by the litigation privilege. (Chapter 12, section 12.2.3)
+  why_wrong:
+    A: >-
+      The litigation privilege reaches statements connected to the proceeding and related to it;
+      telling a reporter the supplier had been cheating customers "for years" goes well beyond the
+      pending fraud theory and was not made as part of the proceeding itself.
+    C: >-
+      The privilege turns on whether the statement was made in connection with a judicial proceeding
+      and related to it, not on whether the underlying claim ultimately won or lost; a trial loss
+      does not retroactively strip protection from statements that otherwise qualify.
+    D: >-
+      Probable cause is assessed as of the time of filing, based on what the attorney then had; a
+      later trial loss, including a successful cross-examination of an expert, does not show the
+      filing lacked probable cause when it was made.
+- id: bank-0483
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1(a)"
+  rules:
+  - "8.1(a)"
+  call_family: which
+  difficulty: 1
+  stem: >-
+    An applicant for bar admission had worked part time at an antique map dealer during college and
+    been asked to leave after a customer accused the applicant of altering a provenance label on a
+    map, though no charges were ever filed. The bar application asked whether the applicant had ever
+    been dismissed from a position for suspected dishonesty, and the applicant answered no. A
+    background investigator later found the dealer's old personnel file describing the incident.
+    Which of the following best describes the applicant's exposure?
+  options:
+    A: "The applicant is subject to discipline only if the provenance label was actually altered."
+    B: "The applicant faces no exposure because the incident predates law school."
+    C: "The applicant knowingly made a false statement of material fact on the application."
+    D: "The applicant's exposure depends on whether the customer's accusation was ever proven true."
+  answer: C
+  why_right: >-
+    An applicant for bar admission may not knowingly make a false statement of material fact in
+    connection with the admission process. The application asked directly whether the applicant had
+    ever been dismissed for suspected dishonesty, and the applicant answered no despite knowing about
+    the map-dealer dismissal. Whether the underlying accusation was ever substantiated is beside the
+    point; the question asked about suspicion and dismissal, both of which the applicant knew had
+    occurred, and the answer given was false. That is a complete violation. (Chapter 1, section
+    1.1.2)
+  why_wrong:
+    A: >-
+      Whether the label was actually altered does not control. The application asked about being
+      dismissed for suspected dishonesty, a fact the applicant knew to be true, and answering no
+      about that known fact is the violation regardless of what really happened at the map dealer.
+    B: >-
+      The timing of the incident relative to law school does not matter; the duty of candor covers
+      any material fact the application specifically asks about, whenever that fact arose, and this
+      application asked directly about it.
+    D: >-
+      Proof of the underlying accusation is not what the question on the application asked about,
+      and it is not what the candor rule turns on; the applicant's knowledge of the dismissal and
+      the suspicion behind it is what makes the false answer a violation.
+- id: bank-0484
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.2.1"
+  primary_rule: "8.5"
+  rules:
+  - "8.5"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    An attorney licensed only in State M advised a glassblowing studio's owner, who lived in State
+    N, about a supply contract entirely by phone and email from the attorney's State M office; no
+    proceeding was ever filed. State N later opened a disciplinary inquiry into how the advice was
+    given, and State M did the same for the identical conduct. The attorney argues that facing two
+    disciplinary inquiries over one course of conduct is impermissible. May both states proceed?
+  options:
+    A: "No, because only the state where the conduct occurred may discipline it."
+    B: "No, because pursuing the same conduct in two states violates due process."
+    C: "Yes, but only the state where the predominant effect fell may impose a sanction."
+    D: "Yes, because admitting states and states where services were provided may both proceed."
+  answer: D
+  why_right: >-
+    Any state that admitted a lawyer and any state where the lawyer provides or offers to provide
+    legal services may discipline that lawyer, and both may proceed on the same conduct without
+    offending due process; a "double jeopardy" argument does not block a second state from disciplining
+    the same act. State M admitted the attorney, and State N is where the studio's owner received
+    the advice, so both states have disciplinary authority over the identical course of conduct.
+    Both states may proceed. (Chapter 1, section 1.2.1)
+  why_wrong:
+    A: >-
+      Disciplinary authority is not confined to the state where the conduct occurred; every admitting
+      state retains authority as well, and every state where the lawyer provided services may also
+      proceed, so more than one state can have a legitimate claim.
+    B: >-
+      Two states disciplining the same act is not a due-process violation; the rule expressly permits
+      every admitting state and every state where services were provided to proceed on the same
+      conduct simultaneously.
+    C: >-
+      The predominant-effect analysis determines which state's rules govern the conduct for
+      choice-of-law purposes; it does not limit which states may exercise disciplinary authority or
+      impose a sanction, which both states may separately do.
+- id: bank-0485
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.2.3"
+  primary_rule: "8.5"
+  rules:
+  - "8.5"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    A lawyer licensed in two states was found by State P's disciplinary authority to have misused a
+    therapy-dog training service's retainer funds, and State P suspended the lawyer for one year.
+    State Q, the lawyer's other admitting state, opened its own proceeding based on the same findings.
+    Which of the following best describes how State Q may treat State P's misconduct finding?
+  options:
+    A: "State Q may treat the finding as conclusive and will ordinarily impose the same sanction."
+    B: "State Q must impose the identical one-year suspension that State P imposed."
+    C: "State Q may not act at all once State P has already disciplined the lawyer."
+    D: "State Q must independently re-litigate whether the misconduct occurred before acting."
+  answer: A
+  why_right: >-
+    Under the ABA's model, Rule 22 of the Model Rules for Lawyer Disciplinary Enforcement, another
+    state's misconduct finding is conclusive proof of the underlying misconduct, and the receiving
+    state ordinarily imposes the same sanction. It departs only on listed grounds: a denial of due
+    process, proof too weak to accept, grave injustice, or misconduct that warrants substantially
+    different discipline. State Q may treat State P's finding about the misused retainer funds as
+    established without re-trying the facts, and its starting point is the same one-year suspension.
+    (Chapter 1, section 1.2.3)
+  why_wrong:
+    B: >-
+      The same sanction is the default, not an absolute duty. State Q may impose different
+      discipline on one of the listed grounds, for example where the misconduct warrants
+      substantially different discipline in State Q or where the first proceeding denied due
+      process. "Must" overstates it.
+    C: >-
+      A second admitting state is not barred from acting once another state has disciplined the same
+      lawyer; both states retain independent authority to discipline, and one proceeding does not
+      foreclose the other.
+    D: >-
+      Full re-litigation of the underlying facts is exactly what the conclusive-proof treatment
+      avoids; State Q may rely on State P's finding rather than independently retrying whether the
+      misconduct occurred.
+- id: bank-0486
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.1.1"
+  primary_rule: "5.5(a)"
+  rules:
+  - "5.5(a)"
+  - "5.3"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    An attorney who runs a solo practice handling import compliance for a specialty tea importer
+    relies heavily on a paralegal to manage the account. The paralegal meets independently with the
+    importer's staff, quotes fees, advises on which customs classification to use for a new blend,
+    and sends engagement letters, all without the attorney's involvement beyond a brief file review
+    every other week. Is the attorney subject to discipline?
+  options:
+    A: "No, if the paralegal rather than the attorney gave the classification advice."
+    B: "Yes, because the attorney gave up the client contact and responsibility supervision requires."
+    C: "No, because paralegals may always advise on regulatory classifications under attorney supervision."
+    D: "Yes, only if the importer suffered a financial loss from the classification advice."
+  answer: B
+  why_right: >-
+    Delegation to a nonlawyer is permitted only with supervision, the lawyer's ultimate responsibility,
+    and actual client contact by the lawyer; advising on the legal effect of a classification, as
+    opposed to filling in a form, is practice of law. A paralegal who independently meets with the
+    client, quotes fees, advises on customs classification, and sends engagement letters, with only
+    biweekly file review from the attorney, has taken over functions the attorney was required to
+    retain, and no responsibility transfers to the paralegal for having done so. The attorney is
+    subject to discipline. (Chapter 2, section 2.1.1)
+  why_wrong:
+    A: >-
+      The identity of who gave the advice does not shift the discipline away from the supervising
+      attorney; a supervising lawyer who lets a nonlawyer run client relationships is personally
+      exposed regardless of which of them spoke the words.
+    C: >-
+      Advising on which classification to use is exactly the kind of legal-effect advice nonlawyers
+      may not give; filling in a standard form is permitted, but advising on its legal consequences
+      is not, supervision or no supervision.
+    D: >-
+      Discipline for permitting unauthorized practice does not require proof that the client lost
+      money; the violation lies in delegating legal advice and client management to a nonlawyer
+      without the required contact and responsibility, independent of outcome.
+- id: bank-0487
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.2.1"
+  primary_rule: "5.5(c)"
+  rules:
+  - "5.5(c)(2)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A lawyer licensed only in State X represents a pottery studio and kiln rental business, also
+    based in State X, in a dispute with an out-of-state glaze supplier. Before any lawsuit was filed,
+    the lawyer traveled to State Y, where the supplier is based, to interview the supplier's former
+    employees and gather documents in anticipation of filing suit there, reasonably expecting to be
+    granted permission to appear in State Y once the suit was filed. The lawyer opened no office in
+    State Y and did not advertise there. Was it proper for the lawyer to do this work in State Y?
+  options:
+    A: "No, because special permission to appear must be granted before any work begins there."
+    B: "No, because the lawyer's home state has no connection to the anticipated proceeding."
+    C: "Yes, because the work related to a potential proceeding the lawyer reasonably expected authorization to join."
+    D: "Yes, because an out-of-state trip for a matter under twenty percent of the practice is always exempt."
+  answer: C
+  why_right: >-
+    A lawyer not disbarred or suspended anywhere may perform services in another jurisdiction that
+    are in or reasonably related to a pending or potential proceeding where the lawyer reasonably
+    expects to be authorized to appear in it, without first obtaining that authorization. Interviewing
+    witnesses and gathering documents in anticipation of a suit not yet filed, with a reasonable
+    expectation of pro hac vice admission once it is, fits that description, so long as the lawyer
+    keeps no office and does not hold out as locally admitted. What this door does not cover is
+    actually appearing before the tribunal before admission is granted, which did not happen here.
+    (Chapter 2, section 2.2.1)
+  why_wrong:
+    A: >-
+      The door for proceedings reaches preparation for one not yet filed, not only work done after
+      admission is granted; what it does not permit is appearing before the tribunal before that
+      admission is obtained, which is a different act from interviewing witnesses.
+    B: >-
+      The doorway does not require any independent connection between the home state and the
+      anticipated proceeding beyond the lawyer's authorization or reasonable expectation of
+      authorization to appear in it; the lawyer's home-state license is what anchors the analysis,
+      not a tie between the two states.
+    D: >-
+      No such percentage-of-practice exemption exists in the temporary-practice framework; the
+      doorways turn on the nature of the work and the lawyer's status, not on how much of the lawyer's
+      overall practice the matter represents.
+- id: bank-0488
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.2.2"
+  primary_rule: "5.5(d)"
+  rules:
+  - "5.5(d)(1)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A lawyer licensed only in State R serves as in-house counsel for a regional cider mill
+    headquartered in State S, and maintains a standing office at the mill's State S facility,
+    advising daily on supply contracts and labeling compliance for the mill and its wholly owned
+    bottling subsidiary. When a distributor sues the mill in State S court, the lawyer wants to argue
+    the motion to dismiss personally. May the lawyer do so without further steps?
+  options:
+    A: "Yes, if in-house counsel may appear in the courts of the employer's home state."
+    B: "Yes, because advising the bottling subsidiary is treated the same as appearing in court."
+    C: "No, because in-house counsel may never maintain a continuous office outside the state of admission."
+    D: "No, unless the lawyer first obtains State S bar admission or pro hac vice permission."
+  answer: D
+  why_right: >-
+    In-house counsel may maintain a continuous office presence in a state that has not admitted them,
+    serving the employer and its organizational affiliates, which reaches a wholly owned subsidiary
+    like the bottling operation, but that permission stops at the courthouse door. Litigating in
+    State S still requires either full admission there or pro hac vice permission. The lawyer's daily
+    advisory work is covered by the standing exception; arguing the motion to dismiss personally is
+    not, unless one of those two further steps is taken first. (Chapter 2, section 2.2.2)
+  why_wrong:
+    A: >-
+      The in-house exception authorizes a standing advisory office, not a general right to appear
+      in court; litigating in the employer's home state still requires local bar admission or pro
+      hac vice permission, regardless of how long the office has been maintained.
+    B: >-
+      Advising an organizational affiliate is within the scope of the standing office exception, but
+      that has no bearing on courtroom appearances; the two are governed by entirely different
+      requirements, and satisfying one says nothing about the other.
+    C: >-
+      The rule does the opposite of forbidding a continuous office; it specifically permits in-house
+      and government counsel to maintain one in a state where they are not admitted, subject only to
+      the courtroom limitation.
+- id: bank-0489
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(c)"
+  rules:
+  - "5.4(c)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    An attorney serves as staff counsel for an insurer, defending a marionette theater sued after a
+    rigging failure injured an audience member. The insurer's claims adjuster instructs the attorney
+    in writing not to retain any engineering expert on the file, citing cost, even though the attorney
+    believes expert testimony is needed to evaluate the rigging failure. The theater has consented
+    to being represented by staff counsel and has not been told of the instruction. Must the attorney
+    do something beyond simply following the adjuster's instruction?
+  options:
+    A: "Yes, the attorney must inform the theater and withdraw if the instruction stands."
+    B: "No, because insurers may direct any aspect of a staff-counsel defense they are paying for."
+    C: "No, if the theater's consent to staff counsel covered the adjuster's instruction."
+    D: "Yes, because staff-counsel arrangements are never permitted in an insurance-defense setting."
+  answer: A
+  why_right: >-
+    A lawyer may not permit a person who recommends, employs, or pays the lawyer to render legal
+    services for another to direct or regulate the lawyer's professional judgment in rendering those
+    services, and this prohibition carries no consent exception. The adjuster's instruction to forgo
+    an expert the attorney believes is needed removes an option the attorney's professional judgment
+    would otherwise exercise for the theater. The attorney must advise the theater of the constraint,
+    and if the insurer will not lift the instruction, must withdraw; simply complying is not permitted.
+    (Chapter 3, section 3.1)
+  why_wrong:
+    B: >-
+      Payer control has no exception for cost concerns or for the fact that the payer is footing the
+      bill; the rule forbids permitting any instruction that removes options professional judgment
+      would otherwise exercise for the client, regardless of who is paying.
+    C: >-
+      Consent to staff counsel representation generally is not the same as consent to a specific
+      instruction that constrains the defense; the theater's earlier agreement to the arrangement
+      does not authorize a directive it was never told about.
+    D: >-
+      Staff-counsel arrangements are not themselves forbidden; insurance defense through staff counsel
+      is common and permissible. What creates the problem is the payer's direction of professional
+      judgment, not the arrangement's existence.
+- id: bank-0490
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.2.1"
+  primary_rule: "5.1(c)(2)"
+  rules:
+  - "5.1(c)(2)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A partner at a firm representing a rare-book appraiser does not supervise the associate handling
+    the appraiser's authentication dispute. The partner learns, while there is still time to fix the
+    problem, that the associate has missed a discovery deadline in a way that violates the rules,
+    but the partner does nothing about it because it is not the partner's case. The partner never
+    ordered or approved the associate's handling of the file. Is the partner subject to discipline
+    for the associate's violation?
+  options:
+    A: "No, because the partner never ordered or ratified the associate's conduct."
+    B: "Yes, because a partner who learns in time and does nothing is responsible."
+    C: "No, if the partner does not directly supervise the associate's work."
+    D: "Yes, only if the partner's own billable matters were also affected by the delay."
+  answer: B
+  why_right: >-
+    Responsibility for another lawyer's violation attaches, apart from ordering or ratifying the
+    conduct, where the lawyer is a partner or has comparable managerial authority in the firm in
+    which the other lawyer practices and knows of the conduct at a time when its consequences can
+    still be avoided or mitigated but fails to take reasonable remedial action. Direct supervision
+    of the associate is not required under this track; managerial status in the firm plus timely
+    knowledge plus inaction is enough. This partner is a partner in the firm where the associate
+    practices, knew while the problem was still fixable, and did nothing, so the partner is subject
+    to discipline. (Chapter 3, section 3.2.1)
+  why_wrong:
+    A: >-
+      Ordering or ratifying the conduct is one route to responsibility, but it is not the only one;
+      a partner with managerial authority who learns of a violation in time to act and fails to take
+      remedial action is responsible on a separate, independent basis.
+    C: >-
+      Direct supervisory authority over the associate is a separate route to responsibility, not the
+      only one available; a partner's managerial authority in the firm itself can trigger
+      responsibility even without a direct supervisory relationship.
+    D: >-
+      Whether the partner's own matters were affected has no bearing on this analysis; the relevant
+      question is the partner's status in the firm, timely knowledge of the violation, and whether
+      reasonable remedial action was taken.
+- id: bank-0491
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.1"
+  primary_rule: "5.6(b)"
+  rules:
+  - "5.6(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A custom furniture maker sued a former apprentice for taking trade secrets to a rival shop. The
+    furniture maker's attorney offered to settle on the condition that the apprentice's attorney
+    agree never to represent another client against the furniture maker again. The apprentice's
+    attorney, eager to close the case, agreed to the condition so the case could settle. Are both
+    attorneys subject to discipline?
+  options:
+    A: "No, because only the attorney who proposed the restriction may be disciplined."
+    B: "No, because a restriction agreed to end a lawsuit is not the kind the rule addresses."
+    C: "Yes, because a settlement may not be conditioned on restricting a lawyer's practice."
+    D: "Yes, only if the restriction named specific future clients the apprentice's attorney could not represent."
+  answer: C
+  why_right: >-
+    A settlement may not be conditioned on a restriction of a lawyer's right to practice, and both
+    the lawyer who proposes such a restriction and the lawyer who accepts it are subject to discipline.
+    Conditioning the settlement on the apprentice's attorney never again taking a case against the
+    furniture maker is precisely that kind of restriction, regardless of how badly either side wanted
+    the case closed. Both attorneys are subject to discipline. (Chapter 3, section 3.3.1)
+  why_wrong:
+    A: >-
+      The rule reaches both the proposing lawyer and the accepting lawyer; accepting a restriction
+      on the right to practice is disciplinable in its own right, not merely a lesser fault that
+      escapes sanction.
+    B: >-
+      A restriction is not exempted because it appears in a settlement rather than an employment or
+      partnership agreement; the rule specifically bars a settlement from being conditioned on a
+      restriction of the lawyer's right to practice.
+    D: >-
+      The restriction need not name specific future clients to fall within the rule; a blanket bar
+      on ever representing another client against the furniture maker is the more sweeping version
+      of exactly what the rule forbids, not an exception from it.

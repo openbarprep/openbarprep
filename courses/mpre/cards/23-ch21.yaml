@@ -1,0 +1,228 @@
+cards:
+- id: "ch21-k01"
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  rule: "7.1"
+  kind: rule
+  front: >-
+    What kind of statement of fact or law makes a communication about a lawyer's services false or
+    misleading under Rule 7.1?
+  back: >-
+    A lawyer shall not make a false or misleading communication about the lawyer or the lawyer's
+    services. A communication is false or misleading if it contains a material misrepresentation of
+    fact or law. (Chapter 21, section 21.1.1)
+- id: "ch21-k02"
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  rule: "7.1"
+  kind: rule
+  front: >-
+    Beyond what a communication says, what can a lawyer leave out and still make the communication
+    misleading under Rule 7.1?
+  back: >-
+    A communication about the lawyer or the lawyer's services is false or misleading if it omits a
+    fact necessary to make the statement, considered as a whole, not materially misleading.
+    (Chapter 21, section 21.1.1)
+- id: "ch21-k03"
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  rule: "7.1"
+  kind: trap
+  front: >-
+    What makes a truthful statement about a lawyer's past results misleading under Rule 7.1?
+  back: >-
+    A truthful statement is misleading if it creates an unjustified expectation of results based on
+    past results without appropriate caveat, as in "Every client I took to trial last year walked
+    out with a check" or "My last three injury cases each paid six figures." (Chapter 21, section
+    21.1.1)
+- id: "ch21-k04"
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  rule: "7.1"
+  kind: rule
+  front: >-
+    When does a claim about a lawyer's own services or fees, or a comparison with other lawyers,
+    cross into misleading?
+  back: >-
+    A truthful statement is misleading if it contains an unsubstantiated claim about the lawyer's
+    or the firm's services or fees, or an unsubstantiated comparison with the services or fees of
+    other lawyers, presented with such specificity as would lead a reasonable person to conclude
+    that the claim or comparison can be substantiated. (Chapter 21, section 21.1.1)
+- id: "ch21-k05"
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  rule: "7.1"
+  kind: rule
+  front: >-
+    What belief about a reader's own next step makes a communication misleading under Rule 7.1?
+  back: >-
+    A truthful statement is misleading if it creates a substantial likelihood that a reasonable
+    person would believe further action is required when no action is required. (Chapter 21,
+    section 21.1.1)
+- id: "ch21-k06"
+  chapter: "23-ch21.md"
+  section: "21.1.2"
+  rule: "7.1"
+  kind: rule
+  front: >-
+    When must the name of a lawyer who holds public office come out of the firm name?
+  back: >-
+    A firm may not use the name of a lawyer who holds public office during any substantial period
+    when that lawyer is not actively and regularly practicing with the firm. The governing test is
+    whether the lawyer is practicing, not whether the lawyer intends to return. (Chapter 21,
+    section 21.1.2)
+- id: "ch21-k07"
+  chapter: "23-ch21.md"
+  section: "21.1.2"
+  rule: "7.1"
+  kind: consequence
+  front: >-
+    What does a single joint name on the door do for two lawyers who share space but have formed no
+    partnership?
+  back: >-
+    The name violates Rule 7.1 because it implies a partnership or organizational structure that
+    does not exist. Each lawyer must present only their own practice identity, or the sign must
+    make clear that the two are separate practices sharing a space. (Chapter 21, section 21.1.2)
+- id: "ch21-k08"
+  chapter: "23-ch21.md"
+  section: "21.2.1"
+  rule: "7.2(d)"
+  kind: rule
+  front: >-
+    What must appear on every communication a lawyer makes under Rule 7.2?
+  back: >-
+    Every communication made under Rule 7.2 — an advertisement and a targeted solicitation letter
+    alike — must carry the name of, and contact information for, at least one lawyer or law firm
+    answerable for its content. (Chapter 21, section 21.2.1)
+- id: "ch21-k09"
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  rule: "7.2(b)"
+  kind: rule
+  front: >-
+    What may a lawyer not give or promise to a person for recommending the lawyer's services, and
+    what five
+    exceptions sit outside that bar?
+  back: >-
+    A lawyer shall not compensate, give, or promise anything of value to a person for recommending
+    the lawyer's services.
+    Five narrow exceptions sit outside that anything-of-value bar: reasonable costs of permitted
+    advertising media; usual charges of a legal service plan or a not-for-profit or qualified lawyer
+    referral service; payment for a law practice under Rule 1.17; referring clients under a
+    nonexclusive reciprocal referral agreement disclosed to the client; and nominal gifts neither
+    intended nor reasonably expected to be compensation. (Chapter 21, section 21.2.2)
+- id: "ch21-k10"
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  rule: "7.2(b)"
+  kind: distinction
+  front: >-
+    What must a communication do before it counts as a recommendation under Rule 7.2?
+  back: >-
+    Comment [2]: a communication is a recommendation when it endorses or vouches for a lawyer's
+    credentials, abilities, competence, character, or other professional qualities. Directory
+    listings and group advertisements that list lawyers by practice area, without more, are not
+    recommendations. (Chapter 21, section 21.2.2)
+- id: "ch21-k11"
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  rule: "7.2(b)(4)"
+  kind: condition
+  front: >-
+    What two conditions must a reciprocal referral arrangement satisfy?
+  back: >-
+    The black letter states two conditions, and both must be satisfied simultaneously: the
+    arrangement is not exclusive, so both parties remain free to refer elsewhere; and the client is
+    informed of the existence and nature of the arrangement. (Chapter 21, section 21.2.2)
+- id: "ch21-k12"
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  rule: "7.2(b)"
+  kind: trap
+  front: >-
+    Which three impressions must a paid lead generator not give, if the lawyer is to go on paying
+    it?
+  back: >-
+    That it is recommending the lawyer; that it is making the referral without payment from the
+    lawyer; or that it has analyzed a person's legal problems in deciding which lawyer should
+    receive the referral. Stating it, implying it, or creating a reasonable impression of it is
+    enough. (Chapter 21, section 21.2.2)
+- id: "ch21-k13"
+  chapter: "23-ch21.md"
+  section: "21.2.3"
+  rule: "7.2(c)"
+  kind: condition
+  front: >-
+    What two conditions must both be met before a lawyer states or implies certification as a
+    specialist?
+  back: >-
+    The lawyer has actually been certified by an organization that an appropriate state or
+    territorial authority has approved or the ABA has accredited, and the communication identifies
+    the name of that certifying
+    organization. (Chapter 21, section 21.2.3)
+- id: "ch21-k14"
+  chapter: "23-ch21.md"
+  section: "21.2.3"
+  rule: "7.2(c)"
+  kind: distinction
+  front: >-
+    Which words about a lawyer's field of practice need no certifying body behind them?
+  back: >-
+    Language such as "specializes in," "focuses on," "concentrates on," or "limits practice to"
+    is permitted when based on the lawyer's experience, specialized training, or education
+    (Comment [9]) and does not by itself trigger the certification requirement. Every such
+    communication remains subject to Rule 7.1's false-and-misleading standard.
+    (Chapter 21, section 21.2.3)
+- id: "ch21-k15"
+  chapter: "23-ch21.md"
+  section: "21.3.1"
+  rule: "7.3"
+  kind: rule
+  front: >-
+    What three elements define a solicitation under Rule 7.3, and what live contact does the rule
+    then prohibit?
+  back: >-
+    A solicitation is initiated by or on behalf of the lawyer, directed to a specific person the
+    lawyer knows or reasonably should know needs legal services in a particular matter, and offers
+    to provide them. A lawyer shall not solicit by live person-to-person contact when a significant
+    motive is the lawyer's or law firm's pecuniary gain, unless the person contacted falls within a
+    listed exception; a contingency fee is a financial motive even before any recovery. (Chapter 21,
+    section 21.3.1)
+- id: "ch21-k16"
+  chapter: "23-ch21.md"
+  section: "21.3.1"
+  rule: "7.3(b)"
+  kind: distinction
+  front: >-
+    Which forms of contact count as live person-to-person contact under Rule 7.3?
+  back: >-
+    Comment [2]: in-person face-to-face contact, live telephone calls, and real-time visual or
+    auditory communication. Text messages and emails are not live person-to-person contact under
+    the current ABA rule, though Rule 7.1 and the content rules still reach them. (Chapter 21,
+    section 21.3.1)
+- id: "ch21-k17"
+  chapter: "23-ch21.md"
+  section: "21.3.1"
+  rule: "7.3(b)"
+  kind: mnemonic
+  front: >-
+    Which three persons may a lawyer solicit by live contact even when pecuniary gain is a
+    significant motive?
+  back: >-
+    LPR. L — another lawyer. P — a person whose relationship with the lawyer or law firm is one of
+    family, close personal ties, or prior business or professional dealings, current and former
+    clients included. R — a person who routinely uses for business purposes the type of legal
+    services offered. (Chapter 21, section 21.3.1)
+- id: "ch21-k18"
+  chapter: "23-ch21.md"
+  section: "21.3.2"
+  rule: "7.3"
+  kind: rule
+  front: >-
+    What follows when a lawyer sends a paralegal to make a contact the lawyer could not make
+    directly?
+  back: >-
+    A lawyer cannot use an agent to make contact the lawyer is prohibited from making directly, and
+    the prohibition extends to all persons acting on the lawyer's behalf. The agent rule carries no
+    exception for delegation, and discipline runs to the directing lawyer. (Chapter 21, section
+    21.3.2)

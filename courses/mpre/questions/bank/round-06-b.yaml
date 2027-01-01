@@ -1,0 +1,1301 @@
+questions:
+- id: bank-0292
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.1.2"
+  primary_rule: "3.8(d)"
+  rules:
+  - "3.8(d)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Prosecutor charged Defendant with stripping and reselling electric bicycles taken from a rental
+    dock. Nine months before trial a patrol officer handed Prosecutor a garage security recording
+    that shows a heavy man in a work apron loading the frames into a panel van; Defendant is slight
+    and drives a pickup. Prosecutor filed the disc in the case folder and turned to other cases.
+    Defense counsel asked twice in writing whether the file held anything favorable, and both times
+    Prosecutor answered that everything required would come in the ordinary course. Defendant let
+    a plea offer expire five months before trial. Prosecutor produced the recording three days before
+    jury selection along with the exhibit list, the witness list, and certified copies of the bicycle
+    registrations. Is Prosecutor subject to discipline?
+  options:
+    A: >-
+      Yes, because evidence tending to negate guilt must reach the defense soon enough to be used.
+    B: >-
+      Yes, because a prosecutor must disclose to the tribunal all unprivileged mitigating information
+      known at sentencing.
+    C: "No, because the recording reached the defense before the trial began."
+    D: "No, unless the scheduling order set an earlier exchange date."
+  answer: A
+  why_right: >-
+    A prosecutor must make timely disclosure to the defense of all evidence or information known
+    to the prosecutor that tends to negate the guilt of the accused. Timely means as soon as reasonably
+    practicable, so the defense can make meaningful use of the material in deciding such things as
+    whether to plead guilty and how to conduct its own investigation. A recording of a different,
+    heavier man loading the frames tends to negate guilt. It sat in the folder for nine months while
+    the plea offer came and went, and it arrived three days before jury selection, too late for the
+    decisions the duty exists to protect. Prosecutor is subject to discipline. (Chapter 19, section
+    19.1.2)
+  why_wrong:
+    B: >-
+      Sentencing disclosure is real: unprivileged mitigating information goes to the defense and
+      to the tribunal once a case reaches that stage. This one failed earlier. What was owed here
+      was pretrial delivery of material tending to negate guilt, while the plea decision and the
+      defense investigation were both still open.
+    C: >-
+      Delivery before opening statements does not measure timeliness. The yardstick is what the defense
+      could still do with the evidence, and by jury selection the plea offer had lapsed and the defense
+      theory was fixed. Arriving in time to be marked as an exhibit is not arriving in time to be
+      used.
+    D: >-
+      A scheduling order for exhibit lists sets no floor for exculpatory material, and an earlier
+      exchange date would not supply one. This duty runs on its own clock, attaching when the prosecutor
+      learns of the evidence, and a discovery calendar cannot license holding back proof that someone
+      else loaded the frames.
+- id: bank-0293
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  - "1.2(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Client asked Attorney to sue a town festival board that pulled a cidery's vendor permit two days
+    before the harvest festival. Attorney read the permit ordinance and the three reported decisions
+    applying it, concluded the claim was a long shot, told Client, "We will probably lose this one,"
+    and filed the complaint. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a position the lawyer expects to lose is frivolous."
+    B: "Yes, because the board bore needless cost."
+    C: "No, because a good faith argument on the merits supports the filing."
+    D: "No, because a lawyer must abide by a client's decision to sue."
+  answer: C
+  why_right: >-
+    A lawyer may bring a proceeding where there is a basis in law and fact for a position that is
+    not frivolous, and a good faith argument on the merits meets that standard. Probable loss is
+    a separate matter. A position resting on a good faith argument stays inside the rule even where
+    the lawyer believes the client will ultimately not prevail. Attorney read the ordinance and every
+    decision construing it before filing and formed a considered view of the claim's strength. Predicting
+    defeat is not the same as having no argument to make. Attorney is not subject to discipline.
+    (Chapter 13, section 13.1.1)
+  why_wrong:
+    A: >-
+      Frivolousness turns on whether any good faith argument exists, never on the odds. Claims that
+      will probably fail are filed properly every day; the line is crossed only where the lawyer
+      can make no argument on the merits and none for extending, modifying or reversing existing
+      law.
+    B: >-
+      Litigation costs a defendant something whenever it is defended, and the merits gate adds no
+      separate harm requirement to make up for that. What the standard asks is whether a basis in
+      law and fact exists. Attorney had read the ordinance and every decision applying it and had
+      an argument to make on both.
+    D: >-
+      Whether to sue is indeed the client's decision, and that proposition is correctly stated. It
+      answers something nobody asked here. Client authority supplies no basis in law and fact, and
+      a lawyer must refuse to file a claim lacking one however firmly the client insists.
+- id: bank-0294
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.1.1"
+  primary_rule: "3.6(a)"
+  rules:
+  - "3.6(a)"
+  - "3.6(b)"
+  - "3.6(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Lawyer represents the injured passenger in a suit over a hot-air balloon crash, with a jury trial
+    six weeks off. Lawyer took a call from a radio reporter who covers the county courts. Lawyer
+    gave the docket number, described the negligence claim, and added that the operator's chief witness
+    "was let go from two companies for writing up inspections he never ran." The station broadcast
+    the interview that evening across the three counties the jury pool is drawn from, and a morning
+    program replayed it twice. The reporter also asked what balloon liability insurance costs a small
+    operator, and Lawyer referred her to the state trade association. Lawyer's client heard the broadcast
+    and was pleased with it. Is Lawyer subject to discipline?
+  options:
+    A: "Yes, unless the operator's lawyers had already spoken publicly about that witness."
+    B: >-
+      Yes, because publicly disparaging a witness's honesty carries a substantial likelihood of material
+      prejudice.
+    C: >-
+      No, because Lawyer gave the docket number and the nature of the claim, both permitted subjects.
+    D: >-
+      No, because the interview described the witness's work history rather than his expected testimony.
+  answer: B
+  why_right: >-
+    A lawyer participating in a matter may not make an extrajudicial statement the lawyer knows or
+    reasonably should know will be publicly disseminated and will carry a substantial likelihood
+    of materially prejudicing the proceeding. Intent is beside the point; probable effect controls.
+    Derogatory public statements about a witness's character or credibility in a pending matter are
+    presumptively prejudicial (Comment [5]). Telling a county-wide radio audience that the
+    operator's chief witness
+    was dismissed twice for faking inspections attacks credibility in front of the pool the jury
+    will come from, six weeks out. Lawyer is subject to discipline. (Chapter 15, section 15.1.1)
+  why_wrong:
+    A: >-
+      Publicity from the other side would matter only for a reply, and a reply reaches no further
+      than what is necessary to mitigate coverage the lawyer's own side did not start. Nothing here
+      was answering anyone. Lawyer volunteered the attack when a reporter called about an upcoming
+      trial.
+    C: >-
+      Both of those subjects are indeed open ground, and had Lawyer stopped there nothing would have
+      come of the interview. Permitted content in one sentence gives no immunity to prejudicial content
+      in the next. Each statement is measured on its own.
+    D: >-
+      Character, credibility and reputation of a witness sit on the presumptively prejudicial list
+      alongside expected testimony. Dressing an attack on honesty as employment history changes the
+      wrapping and leaves the payload: listeners learn that the operator's main witness falsifies
+      records.
+- id: bank-0295
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.1.1"
+  primary_rule: "3.8(a)"
+  rules:
+  - "3.8(a)"
+  - "3.8(d)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Investigator took an informant's tip that a dive shop was moving stolen outboard motors and ran
+    the four serial numbers the informant supplied. All four came back to boats still registered
+    to their original owners, the shop's purchase receipts matched invoices from a licensed wholesaler,
+    and the wholesaler confirmed each sale by telephone. Prosecutor read the report, understood that
+    the theft theory had collapsed, and filed a receiving-stolen-property charge anyway, telling
+    Investigator, "We can always develop more in discovery." The shop owner spent six days in custody
+    before making bail. A grand jury later indicted the owner on a separate tax count supported by
+    other evidence, and he was convicted on it. Was it proper for Prosecutor to file the charge?
+  options:
+    A: >-
+      Yes, because a prosecutor may charge on evidence that further investigation may strengthen.
+    B: "Yes, unless the receipts were checked afterward."
+    C: >-
+      No, because a prosecutor owes the defense information that points away from the accused's guilt.
+    D: "No, because a prosecutor may not press a charge known to lack probable cause."
+  answer: D
+  why_right: >-
+    A prosecutor shall refrain from prosecuting a charge the prosecutor knows is not supported by
+    probable cause. Actual knowledge is the trigger, and the duty attaches at filing. The serial
+    numbers came back to registered owners, the receipts matched a licensed wholesaler's invoices,
+    and Prosecutor read the report and understood that the theft theory was gone. Filing on the hope
+    that discovery would supply what the investigation had disproved is what the probable-cause floor
+    forbids. It was not proper for Prosecutor to file it. (Chapter 19, section 19.1.1)
+  why_wrong:
+    A: >-
+      Charging in the expectation that a case will improve inverts the floor. Probable cause has
+      to support the count when it is filed, and a prosecutor who knows the support has evaporated
+      cannot borrow against evidence that may or may not appear.
+    B: >-
+      Sequence makes no difference. Whether the arrest came before or after the receipts were checked,
+      Prosecutor read the completed report and knew the support was gone before signing the charging
+      instrument, and that is the moment the rule measures.
+    C: >-
+      Turning over material tending to negate guilt is a genuine and constant duty, and the wholesaler's
+      confirmations would qualify. That duty governs what a prosecutor shares inside a case properly
+      brought. The wrong committed here happened a step earlier, when the charge went in at all.
+- id: bank-0296
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  - "3.3(a)(3)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Defendant stood trial for setting fire to a shuttered bowling alley. In a private meeting Defendant
+    admitted lighting the rags himself. At trial Attorney cross-examined the fire marshal on the
+    origin testing, moved for a directed verdict, and argued in closing that the state had failed
+    to prove intent. Attorney rested at the close of the state's case. Was it proper for Attorney
+    to defend as he did?
+  options:
+    A: "Yes, because a lawyer may keep out evidence he reasonably believes to be false."
+    B: >-
+      Yes, because a criminal defendant may require the prosecution to prove every element of the
+      case.
+    C: "No, because Defendant privately admitted setting the fire."
+    D: "No, because a lawyer may not defend a proceeding the lawyer knows will fail."
+  answer: B
+  why_right: >-
+    A lawyer defending a criminal charge may so defend the proceeding as to require that every element
+    of the case be established, even where the client has privately admitted the act. That carve-out
+    covers defensive posture: testing the state's proof, cross-examining its witnesses, arguing a
+    failure of proof. It stops short of affirmatively asserting facts the lawyer knows to be false,
+    a limit imposed by the candor rules. Attorney challenged the origin testing and argued the state
+    had not proved intent, claiming nothing about where Defendant was that night. It was proper for
+    Attorney to defend as he did. (Chapter 13, section 13.1.1)
+  why_wrong:
+    A: >-
+      Permissive refusal is a genuine rule: a lawyer may decline to offer evidence reasonably believed
+      false, though a criminal defendant must still be allowed to testify. Attorney offered no evidence
+      at all, so the permission never came into play. This defense was cross-examination and argument.
+    C: >-
+      A private admission changes what Attorney may assert, not whether Attorney may test the prosecution's
+      case. Knowledge of guilt bars affirmative false statements; it leaves untouched the entitlement
+      to make the state prove each element it charged.
+    D: >-
+      Nothing in the merits gate forbids defending a case likely to end in conviction. The criminal
+      carve-out exists precisely because the accused may put the state to its proof whatever the
+      expected outcome, and defense counsel who does so violates nothing.
+- id: bank-0297
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.3"
+  primary_rule: "3.9"
+  rules:
+  - "3.9"
+  - "3.3(a)(1)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A state aviation agency opened a rulemaking hearing on where survey drones may fly over private
+    land. Attorney signed the speakers' list, took the microphone, and said, "I am here on behalf
+    of a company that flies these routes every week." Attorney then walked the panel through a year
+    of flight logs and argued for a wider corridor along the river valleys. A board member asked
+    which company, and Attorney answered that the client preferred to stay unnamed. Two farmers spoke
+    after Attorney and a county planner spoke last. The agency published a proposed rule three weeks
+    later that adopted part of the corridor Attorney had urged. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer appearing before an agency must identify the client."
+    B: "Yes, unless the agency's own rules permit an appearance without naming the client."
+    C: "No, because a lawyer must deal with an agency as honestly as with a court."
+    D: >-
+      No, because a lawyer in a nonadjudicative proceeding discloses only the representative capacity.
+  answer: D
+  why_right: >-
+    A lawyer representing a client before a legislative body or administrative agency in a nonadjudicative
+    proceeding shall disclose that the appearance is in a representative capacity. What has to be
+    disclosed is the representative character of the appearance; the client's identity does not.
+    Attorney opened by telling the panel he appeared for a company that flies the routes, which puts
+    the decisionmakers on notice of exactly what the rule protects: whether the voice belongs to
+    a citizen or to a paid advocate. Declining to name the client took nothing away from that. Attorney
+    is not subject to discipline. (Chapter 19, section 19.3)
+  why_wrong:
+    A: >-
+      Naming the client is precisely what the disclosure duty leaves out. A decisionmaker needs to
+      know that the voice is a paid advocate's, and that much Attorney supplied at the microphone.
+      A rule demanding the client's identity would be a different rule from the one that governs.
+    B: >-
+      Agency practice rules are beside the point. The professional duty runs whatever the agency's
+      procedures allow, and it would bind Attorney even if the agency demanded more. Withholding
+      the name was already permissible, so a local rule permitting it adds nothing.
+    C: >-
+      Honesty is genuinely required: candor duties, the ban on false evidence, and the rules against
+      improper influence all travel with the lawyer into a legislative or agency hearing. That obligation
+      is correctly stated and untouched by these facts, where the flight logs and the argument stand
+      unchallenged.
+- id: bank-0298
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.3.2"
+  primary_rule: "3.8(g)"
+  rules:
+  - "3.8(g)"
+  - "3.8(h)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Prosecutor handles waterfront burglaries in a coastal county. A print examiner retired from a
+    regional crime laboratory wrote to Prosecutor about two old files in which he had matched latent
+    prints to whichever suspect the investigators had already named. One of those files ended in
+    an acquittal. The other produced a conviction in a county 200 miles inland, where Prosecutor
+    holds no authority of any kind. Prosecutor checked the examiner's employment dates and his signature
+    on both reports, forwarded the letter to the court that entered the inland conviction, and went
+    back to her own docket. Must Prosecutor take any further action?
+  options:
+    A: >-
+      Yes, because credible evidence of innocence requires notice to the defendant and investigation.
+    B: >-
+      Yes, because a prosecutor must ask the inland court to vacate a conviction the new evidence
+      undermines.
+    C: >-
+      No, unless the laboratory that employed the print examiner sat inside Prosecutor's district.
+    D: >-
+      No, because prompt disclosure to an appropriate court discharges the duty for a conviction
+      obtained elsewhere.
+  answer: D
+  why_right: >-
+    A prosecutor who knows of new, credible and material evidence creating a reasonable likelihood
+    that a convicted defendant did not commit the offense must promptly disclose that evidence to
+    an appropriate court or authority. Jurisdiction then decides how much further the duty runs.
+    Where the conviction was obtained in the prosecutor's own jurisdiction, the prosecutor must also
+    disclose to the defendant, absent court-authorized delay, and undertake or cause further investigation.
+    An examiner who matched prints to whoever the file already named undercuts the identification,
+    and the one file that produced a conviction came from a county 200 miles away. The obligation
+    stopped at disclosure to the court that entered it. (Chapter 15, section 15.3.2)
+  why_wrong:
+    A: >-
+      Notice to the defendant and a follow-up investigation are real obligations, correctly stated,
+      and they would have bound Prosecutor had the conviction been entered in her own county. Those
+      two sub-duties reach in-jurisdiction convictions only. The initial disclosure is the piece
+      that travels everywhere.
+    B: >-
+      Seeking to undo a conviction is the remedial duty, and it is reserved for a defendant in the
+      prosecutor's own jurisdiction where the evidence rises to clear and convincing. Neither half
+      fits. This judgment came from a county Prosecutor has no authority in, and a letter about one
+      examiner's matching habits is a long way from that standard.
+    C: >-
+      Which laboratory employed the print examiner makes no difference, and moving it inside the
+      district would change nothing. These duties fall on the prosecutor who knows, whether or not
+      that prosecutor handled the original case or supervised the analyst, so distance from the old
+      file removes nothing that was owed.
+- id: bank-0299
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  - "1.4(b)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Client, a seed house that sells heirloom tomato stock, believed a contract packer had blended
+    its lots with cheaper commercial seed. The seed house's manager brought Attorney three germination
+    reports from an independent laboratory, a packing slip showing a half-ton lot moved in a single
+    day, and the name of a former line worker who had described the blending to two growers at a
+    trade meeting. The worker has since moved abroad and has answered none of the letters sent to
+    him. Attorney read the supply agreement and pulled the state seed-labeling statute. Attorney
+    told the manager that the packer's own plant records would hold the proof, and drafted a complaint
+    for filing on Monday. The seed house also asked Attorney about registering its logo as a trademark,
+    and Attorney referred that work to another firm. Is it proper for Attorney to file the complaint?
+  options:
+    A: >-
+      Yes, because a lawyer must explain a matter so the client can make informed decisions about
+      it.
+    B: >-
+      Yes, because a claim is not frivolous merely because its facts have yet to be fully substantiated.
+    C: >-
+      No, because a lawyer must hold admissible proof of every element in hand before filing a complaint.
+    D: "No, unless someone other than the client can confirm the blending first."
+  answer: B
+  why_right: >-
+    Filing is not frivolous merely because the facts have not first been fully substantiated, or
+    because the lawyer expects to develop vital evidence only through discovery. What the standard
+    demands is that the lawyer inform himself about the facts of the client's case and the applicable
+    law and determine that a good faith argument can be made for the client's position. Attorney
+    worked through the supply agreement and the labeling statute, and holds laboratory reports and
+    a packing slip pointing at the blending. Seeking the plant records in discovery is the ordinary
+    way such a case is proved. It is proper for Attorney to file. (Chapter 13, section 13.1.1)
+  why_wrong:
+    A: >-
+      Explaining a matter so the client can make informed decisions is owed in every representation,
+      and Attorney appears to have done it. Communication duties govern the conversation between
+      lawyer and client. Whether a complaint may be filed on this record is measured against the
+      merits gate instead.
+    C: >-
+      Admissible proof of every element in hand at filing is a standard no rule imposes and few plaintiffs
+      could meet. Discovery exists to reach what the other side holds, and a claim built on laboratory
+      reports, a shipping document and a named former worker sits well above the floor.
+    D: >-
+      Independent confirmation is no precondition to suing. A lawyer must inform himself about the
+      facts and the applicable law and reach a good faith judgment, which Attorney has done. Corroboration
+      is the object of discovery rather than its entry fee, and a bar of this kind would close the
+      courthouse to every claim whose proof sits in the defendant's own files.
+- id: bank-0300
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.1.2"
+  primary_rule: "3.6(c)"
+  rules:
+  - "3.6(a)"
+  - "3.6(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represents the operator of a zip-line course in a wrongful-death suit set for a jury
+    in three months. Six weeks before trial the operator's marketing director, acting on the operator's
+    written instruction and paid for out of its advertising budget, sent every local outlet a release
+    calling the family's claim "a shakedown dressed up as grief" and saying that the deceased had
+    "ignored the posted braking instructions." Two papers ran the release and a local blog reprinted
+    it with a long comment thread underneath. The family's lawyer stayed silent throughout. Attorney
+    then held a press conference on the courthouse steps. He said the deceased had twice been asked
+    to leave other courses for climbing outside his harness, and that a bartender would testify she
+    had served him four drinks that evening. Attorney told a reporter afterward that he was balancing
+    the coverage. The trial date was later moved by two weeks for reasons unrelated to the publicity.
+    Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, unless the publicity Attorney answered was set in motion by someone outside his client's
+      control.
+    B: >-
+      Yes, because a lawyer may not describe a witness's expected testimony to reporters at any time.
+    C: "No, because a lawyer may answer recent publicity threatening a client's fair trial."
+    D: "No, if the remarks went no further than mitigating the coverage."
+  answer: A
+  why_right: >-
+    The right of reply covers a statement a reasonable lawyer would believe is required to protect
+    a client from the substantial undue prejudicial effect of recent publicity not initiated by the
+    lawyer or the lawyer's client, and it reaches only what is necessary to mitigate that publicity.
+    Initiation is where this turns. The release came from the operator's own marketing director on
+    the operator's written instruction, so the campaign Attorney says he was balancing belongs to
+    his client. Answering it with the deceased's history and a bartender's expected testimony escalates
+    publicity the client started. Attorney is subject to discipline. (Chapter 15, section 15.1.2)
+  why_wrong:
+    B: >-
+      A blanket ban on discussing expected testimony overstates the rule. Statements are measured
+      for a substantial likelihood of materially prejudicing the proceeding, and several subjects
+      stay open whatever their effect. What sinks this press conference is its source, not a prohibition
+      reaching every case.
+    C: >-
+      So a lawyer may, where the publicity came from somewhere else. That permission is drafted around
+      a condition this record fails: the recent adverse coverage grew from a release the operator
+      wrote and paid for. A reply provision cannot be turned on a campaign the client launched.
+    D: >-
+      Proportion matters once the right of reply is open, and it never opened here. Even taking the
+      remarks as measured, a lawyer cannot mitigate his own client's publicity by adding the deceased's
+      expulsions and a drink count to what the jury pool reads.
+- id: bank-0301
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  primary_rule: "3.8(d)"
+  rules:
+  - "3.8(d)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Defendant pleaded guilty to taking cash from a library book-sale box and waited six weeks for
+    sentencing. Days before the hearing the director of a homeless shelter sent Alpha, the assistant
+    prosecutor handling the case, a signed account describing Defendant's year of volunteer work
+    in the shelter kitchen and a head injury from a bicycle collision that had left him confused
+    about money. Alpha emailed a copy to defense counsel that afternoon. Alpha's own sentencing filing
+    set out the loss figure, the prior record, and a victim statement from the library board. Defense
+    counsel mentioned the shelter work in passing at the hearing. The judge imposed sentence that
+    Friday afternoon. Is Alpha subject to discipline?
+  options:
+    A: "Yes, unless Alpha doubted the shelter director's account of the head injury."
+    B: >-
+      Yes, because at sentencing unprivileged mitigating information known to the prosecutor must
+      reach both the defense and the tribunal.
+    C: >-
+      No, because timely disclosure to the defense is what the duty to turn over favorable evidence
+      requires.
+    D: "No, because defense counsel could have filed the account with the court."
+  answer: B
+  why_right: >-
+    In connection with sentencing a prosecutor must disclose to the defense and to the tribunal all
+    unprivileged mitigating information known to the prosecutor. The turnover expands at that stage:
+    before trial the duty runs to the defense, and at sentencing the court is added, because the
+    judge is the one setting the sentence. A signed account of a year of shelter work and a head
+    injury affecting Defendant's grasp of money is unprivileged mitigating information. Emailing
+    it to defense counsel covered half of what was owed, and the filing gave the judge the loss figure
+    and the prior record instead. Alpha is subject to discipline. (Chapter 15, section 15.3.1)
+  why_wrong:
+    A: >-
+      A prosecutor's own assessment of mitigating material carries no weight in this duty. The sole
+      carve-out from the sentencing turnover is a protective order of the tribunal, and Alpha sought
+      none. Unprivileged mitigating information known to the prosecutor reaches the defense and the
+      tribunal whether or not the prosecutor credits the source, because the judge imposing sentence
+      is the one who weighs it.
+    C: >-
+      Timely delivery to the defense is the whole of the pretrial obligation, accurately described.
+      Sentencing lengthens the addressee list. Once a case reaches that stage the tribunal must receive
+      the unprivileged mitigating material as well, and this filing gave the judge only what hurt
+      Defendant.
+    D: >-
+      What the defense chooses to file is the defense's business. A prosecutor's obligation is personal
+      and runs to the court directly; it cannot be discharged by handing material to an opponent
+      who may or may not use it. Counsel's passing mention at the hearing substitutes for nothing.
+- id: bank-0302
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.2"
+  primary_rule: "3.2"
+  rules:
+  - "3.2"
+  - "1.2(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Lawyer defends a commercial laundry sued for $180,000 in unpaid linen-supply invoices. The laundry's
+    owner earns 9 percent on the money while it sits in his own account and told Lawyer, "Every month
+    you buy me is 1,350 dollars in my pocket." Lawyer's calendar for the coming quarter was clear,
+    the file was indexed, and two associates had finished the exhibit binders in April. Lawyer has
+    prepared a motion to continue the pretrial conference for 90 days, citing a document exchange
+    that both sides in fact completed in March. The conference now stands for May. Is it proper for
+    Lawyer to seek the continuance?
+  options:
+    A: "Yes, because a lawyer must pursue the client's financial interests."
+    B: >-
+      Yes, because the objectives of the representation are the client's to settle, not the lawyer's.
+    C: "No, unless the owner directed the request."
+    D: >-
+      No, because financial benefit from improper delay is not a legitimate interest of the client.
+  answer: D
+  why_right: >-
+    A lawyer shall make reasonable efforts to expedite litigation consistent with the interests of
+    the client. Realizing financial or other benefit from otherwise improper delay is not a legitimate
+    interest of the client, and the test is whether a competent lawyer acting in good faith would
+    regard the course of action as having some substantial purpose other than delay. The only thing
+    90 days buys here is 9 percent on money the laundry owes its supplier, and the document exchange
+    Lawyer cites closed in March. The client gains and the interest the rule recognizes does not.
+    It is not proper for Lawyer to seek it. (Chapter 13, section 13.1.2)
+  why_wrong:
+    A: >-
+      No rule directs a lawyer to chase whatever pays the client best. Advocacy runs inside limits,
+      one of which withholds recognition from money made by improper delay. A duty framed this broadly
+      would swallow the expediting rule whole.
+    B: >-
+      Objectives of the representation do belong to the client, and the proposition is stated correctly.
+      Client authority reaches what the representation is for, never the means forbidden to reach
+      it. A client cannot instruct a lawyer into a continuance whose only purpose is the interest
+      that delay earns.
+    C: >-
+      Direction from the owner would deepen the problem rather than solve it. A dilatory request
+      stays dilatory whoever thought of it, and profit from improper delay falls outside legitimate
+      client interest no matter which of them raised the idea first.
+- id: bank-0303
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Client, who runs a stained-glass studio, wants to challenge a sales-tax assessment on the theory
+    that restoring a leaded window is a service rather than a sale. The state's highest court has
+    settled that point against the studio's reading, and the legislature has since written the same
+    rule into the tax code in words the department quoted in its assessment letter. Attorney read
+    the decisions and the statute and told Client, "We have the argument that lost the last three
+    times, and the ground under it is unchanged." Client has asked Attorney to file a complaint restating
+    that reading word for word. The studio has paid the assessment under protest and kept its doors
+    open. May Attorney file the complaint?
+  options:
+    A: "Yes, because a lawyer may file a claim the client will probably lose."
+    B: "Yes, unless the letter quoted the statute."
+    C: "No, because the theory has no remaining basis in law."
+    D: "No, because a lawyer may not press a reading the highest court has rejected."
+  answer: C
+  why_right: >-
+    A lawyer shall not bring a proceeding, or assert an issue in one, unless there is a basis in
+    law and fact for doing so that is not frivolous. The standard accepts two kinds of argument:
+    one fitting within existing law, and one seeking the extension, modification or reversal of existing
+    law. Each has to rest on good faith. A reading the highest court has rejected and the legislature
+    has since overridden fits neither, and the proposed complaint would repeat the losing argument
+    word for word with nothing offered for changing the law. Attorney may not file it. (Chapter 13,
+    section 13.1.1)
+  why_wrong:
+    A: >-
+      Probable loss really does leave a claim inside the rule, and a lawyer may take a doubtful position
+      to court. Doubtful is a different animal from foreclosed. Here the point is settled by the
+      highest court and codified by statute, so what remains is not a weak argument but an absent
+      one.
+    B: >-
+      What the department wrote in its letter changes nothing about the law behind the claim. The
+      assessment quotes the statute accurately, and a claim that would be frivolous otherwise stays
+      frivolous whether or not the agency spelled out its authority.
+    D: >-
+      That states the bar too widely and gets it wrong. A good faith argument for the extension,
+      modification or reversal of existing law is written into the standard, so a rejected reading
+      may be urged again by a lawyer who offers a case for changing it. This complaint offers none.
+      It repeats the losing argument after the legislature wrote the other reading into the code.
+- id: bank-0304
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  primary_rule: "3.8(c)"
+  rules:
+  - "3.8(c)"
+  - "3.8(b)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Defendant asked the court to let him represent himself on a charge of running an unlicensed passenger
+    launch. After a colloquy the judge granted the request and appointed standby counsel. At the
+    next setting Prosecutor offered Defendant a written waiver of the preliminary hearing in exchange
+    for dropping one count, and Defendant read it and signed. Is Prosecutor subject to discipline?
+  options:
+    A: >-
+      Yes, because a prosecutor may not seek a waiver of an important pretrial right from an accused
+      who has no lawyer.
+    B: "Yes, unless standby counsel reviewed the waiver before Defendant signed it."
+    C: >-
+      No, because the waiver bar does not reach an accused appearing pro se with the tribunal's approval.
+    D: "No, because a preliminary hearing is not an important pretrial right."
+  answer: C
+  why_right: >-
+    A prosecutor shall not seek to obtain from an unrepresented accused a waiver of important pretrial
+    rights, such as the right to a preliminary hearing. Two limits sit on that bar. It does not apply
+    to an accused appearing pro se with the approval of the tribunal, and it does not forbid lawful
+    questioning of an uncharged suspect who has knowingly waived the rights to counsel and silence.
+    Defendant asked to represent himself and the judge granted the request after a colloquy, which
+    places him inside the first limit. Prosecutor is not subject to discipline. (Chapter 15, section
+    15.3.1)
+  why_wrong:
+    A: >-
+      That is the bar itself, correctly quoted, and it is what makes this a close call. An accused
+      who has chosen self-representation with the court's approval is treated differently from one
+      who simply has no lawyer yet, because the judge has already satisfied himself the choice was
+      knowing.
+    B: >-
+      Review by standby counsel would be prudent and changes nothing legally. The limit turns on
+      the tribunal's approval of self-representation, which happened at the colloquy; it never asks
+      whether the standby lawyer looked at the paperwork afterward.
+    D: >-
+      A preliminary hearing is the textbook example of an important pretrial right, since it is where
+      probable cause can be tested before anything else happens. Calling it unimportant misstates
+      the rule in the plainest way. The exception has to be found elsewhere, and it is.
+- id: bank-0305
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.1.2"
+  primary_rule: "3.6(d)"
+  rules:
+  - "3.6(a)"
+  - "3.6(d)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Alpha and Beta practice in a six-lawyer firm above a hardware store. Alpha alone handles the
+    firm's defense of a bell foundry charged with dumping solvent into a creek, a case set for jury
+    trial in two months. A trade magazine telephoned the firm for comment and Beta, who had spent
+    the morning on a different client's lease, took the call. Beta said the plant manager who will
+    testify for the state "has been settling a grudge since the day he was demoted." The magazine
+    printed the remark, posted it online, and mailed copies to every foundry in the state. Is Beta
+    subject to discipline?
+  options:
+    A: "Yes, because the prohibition reaches a lawyer associated in the same firm."
+    B: "Yes, because a lawyer may never comment publicly on a pending criminal case."
+    C: "No, because Beta has taken no part in the investigation or the litigation."
+    D: "No, because a lawyer may publicly state the offense and the persons involved."
+  answer: A
+  why_right: >-
+    No lawyer associated in a firm or government agency with a lawyer subject to the trial-publicity
+    prohibition shall make a statement that prohibition forbids. The bar travels across the firm
+    and is not confined to lead trial counsel. A public claim that the state's plant manager is settling
+    a grudge attacks the credibility of a witness in a pending criminal matter, which carries a substantial
+    likelihood of material prejudice. Alpha could not have said it, and Beta, in the same six-lawyer
+    firm, falls under the same prohibition. Beta is subject to discipline. (Chapter 15, section 15.1.2)
+  why_wrong:
+    B: >-
+      Silence is not demanded of anyone. Lawyers may describe the offense charged, report information
+      already in the public record, and give the schedule and result of steps in a case. What Beta
+      said falls outside all of that, so this overstatement arrives at the right side of the line
+      by the wrong route.
+    C: >-
+      Beta's distance from the file is exactly what the associated-lawyer provision covers. Were
+      personal involvement required, a firm could route its prejudicial statements through whichever
+      partner had never opened the folder, and the fair-trial protection would be worth nothing.
+    D: >-
+      Both of those subjects are open, and a lawyer may name the offense and the people involved
+      without hesitation. A remark about a witness's motive and demotion belongs to neither category.
+      It goes to credibility, which sits on the presumptively prejudicial side of the line.
+- id: bank-0306
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  - "3.3(a)(1)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Defendant was tried for taking a bronze weathervane from a grange hall. In a meeting at the jail
+    Defendant told Lawyer that he had pried the vane loose himself and sold it the same night for
+    $900 to a dealer three towns over. The state had offered a plea to a misdemeanor before trial,
+    which Defendant turned down. The grange hall had been closed since a roof fire the previous autumn,
+    and the trustees had voted in the spring to sell the building. Two of the state's witnesses were
+    members of the hall's supper committee, and the trial was moved once for a scheduling conflict.
+    At trial Lawyer cross-examined the state's two witnesses on lighting and distance and argued
+    that the identification was unreliable. Lawyer also told the jury in his opening that Defendant
+    had spent that evening 60 miles away at a relative's wake, an account Lawyer knew to be untrue.
+    The jury acquitted after four hours. Is Lawyer subject to discipline?
+  options:
+    A: "Yes, unless Defendant authorized the account Lawyer gave the jury."
+    B: "Yes, because a lawyer may not assert to a jury a fact the lawyer knows is false."
+    C: "No, because a criminal defendant may put the state to its proof on each element."
+    D: "No, because an unsworn statement in an opening cannot be disciplined."
+  answer: B
+  why_right: >-
+    A lawyer defending a criminal charge may require that every element of the case be established,
+    and that carve-out covers defensive posture only. It never authorizes affirmatively asserting
+    facts the lawyer knows to be false; that limit comes from the ban on knowingly making a false
+    statement of fact to a tribunal. Cross-examining on lighting and distance and arguing that the
+    identification failed sit inside the carve-out. Telling the jury that Defendant was 60 miles
+    away at a wake, knowing he was prying the vane loose, asserts a fact Lawyer knew to be false.
+    Lawyer is subject to discipline. (Chapter 13, section 13.1.1)
+  why_wrong:
+    A: >-
+      Client authorization cannot license a false statement of fact to a tribunal. Were it otherwise
+      every knowing falsehood would come with a ready cure, supplied by the one person with most
+      to gain from it. Defendant's blessing would add a second problem rather than remove the first.
+    C: >-
+      So he may, and Lawyer was entitled to make the state prove identity, intent and the taking.
+      That entitlement describes what a lawyer may demand of the prosecution. It says nothing about
+      what the lawyer may assert on his own account, which is where this defense went wrong.
+    D: >-
+      An opening statement is made to the tribunal by a lawyer who knows what he is saying, and the
+      candor rule does not wait for an oath. A knowing falsehood in an opening is a false statement
+      of fact to a tribunal in the ordinary sense of the words.
+- id: bank-0307
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.2.2"
+  primary_rule: "3.8(e)"
+  rules:
+  - "3.8(e)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A county grand jury is looking into rigged bidding on school-bus contracts. Prosecutor has traced
+    seven winning bids to a single company and holds the bid forms, the bond applications, and three
+    years of the county's award records.
+
+
+    Attorney once represented the company's owner in the sale of a bus depot and prepared the corporate
+    resolution naming the officers authorized to sign bids. Attorney closed that file two years ago
+    and has taken other work since. Prosecutor wants the grand jury to hear who told Attorney to
+    name those particular officers in the resolution.
+
+
+    The company's own minute book records the same authorization and Prosecutor holds a certified
+    copy of it. The county clerk keeps signature cards for every bidder, which Prosecutor obtained
+    in March. The bonding agent who witnessed the signings has agreed to testify and has given a
+    statement matching the minute book in every particular.
+
+
+    The grand jury's term runs through November, and the case agent has asked for a decision this
+    week. Prosecutor drafted a subpoena to Attorney on Tuesday and remarked to the agent that this
+    company kept better books than most bidders did. The office files dozens of grand jury subpoenas
+    a year, and this would be its first to a lawyer. May Prosecutor issue the subpoena?
+  options:
+    A: "Yes, if the evidence is essential to completing the grand jury's investigation."
+    B: "Yes, because the representation had already ended."
+    C: "No, because the client has not waived the privilege."
+    D: >-
+      No, because a subpoena requires a reasonable belief that no other feasible alternative exists.
+  answer: D
+  why_right: >-
+    A prosecutor may not subpoena a lawyer in a grand jury or other criminal proceeding to present
+    evidence about a past or present client unless the prosecutor reasonably believes three things:
+    that the information is not protected by any applicable privilege, that the evidence is essential
+    to the successful completion of an ongoing investigation or prosecution, and that there is no
+    other feasible alternative. All three must hold, and failing one bars the subpoena. The minute
+    book records the same authorization, the signature cards are already in hand, and the bonding
+    agent who watched the signings will testify to it. Another route to those facts is open. Prosecutor
+    may not issue it. (Chapter 19, section 19.2.2)
+  why_wrong:
+    A: >-
+      Essentiality is one condition of three, not the whole test, and each has to be reasonably believed
+      before a subpoena goes out. Evidence can matter to an investigation while the same facts sit
+      in a certified minute book and a witness statement. Satisfying a single condition authorizes
+      nothing on its own.
+    B: >-
+      A closed file offers no shelter. The rule speaks of a past or present client in the same breath,
+      and the resolution work is exactly the kind of past representation it protects. Ending an engagement
+      changes the tense and leaves the duty where it was.
+    C: >-
+      Waiver is not the gateway. A prosecutor may subpoena a lawyer without any waiver where all
+      three conditions are reasonably believed to hold, so a rule making the client's consent the
+      price of admission describes a system nobody operates.
+- id: bank-0308
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.2"
+  primary_rule: "3.7(a)(2)"
+  rules:
+  - "3.7(a)"
+  - "3.7(a)(2)"
+  - "3.7(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney represented a letterpress print shop in a suit under a statute that shifts fees to the
+    losing party. The shop won at trial and the court set a separate evidentiary trial on the fee
+    application. Attorney is the only person who can describe the 240 hours claimed, the rates charged,
+    and why the case required three experts on ink chemistry. The opposing party contests every hour
+    and has retained its own billing expert. Attorney intends to take the stand on those matters
+    and to argue the application herself. Her partner is available but knows little about the case.
+    May Attorney serve as advocate at the fee trial?
+  options:
+    A: "Yes, because the disqualification is personal and does not reach the lawyer's firm."
+    B: >-
+      Yes, if Attorney's testimony is confined to the nature and value of the services rendered in
+      the case.
+    C: "No, because the hours claimed are contested and Attorney is a necessary witness."
+    D: >-
+      No, because a lawyer may not testify as a witness in a proceeding in which the lawyer also
+      appears as counsel.
+  answer: B
+  why_right: >-
+    A lawyer likely to be a necessary witness may not act as advocate at a trial, subject to three
+    exceptions: testimony on an uncontested issue, testimony relating to the nature and value of
+    legal services rendered in the case, and disqualification that would work substantial hardship
+    on the client. The second exists because the judge already has firsthand knowledge of the work
+    and a second trial with fresh counsel would waste it. Hours, rates and the need for three experts
+    are the nature and value of the services rendered here, so Attorney may hold both roles so long
+    as her testimony stays inside them. (Chapter 15, section 15.2)
+  why_wrong:
+    A: >-
+      The disqualification is indeed personal, and a firm colleague may try a case the testifying
+      lawyer cannot, unless a separate conflict bars it. That answers a question about the partner.
+      Attorney is asking whether she herself may hold both roles, and for her the exceptions decide
+      it.
+    C: >-
+      Contest matters for the uncontested-issue exception and is fatal there. It leaves the fee exception
+      untouched, which covers testimony about legal services precisely because fee amounts are usually
+      fought over. Were a contest enough to close it, that exception would apply to nothing.
+    D: >-
+      A flat ban on combining the roles is not the rule and never has been. Three exceptions are
+      written into it and one was drafted for this situation. The bar also reaches trial advocacy
+      alone, leaving depositions, drafting and negotiation untouched.
+- id: bank-0309
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.3.2"
+  primary_rule: "3.8(h)"
+  rules:
+  - "3.8(g)"
+  - "3.8(h)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Defendant was convicted nine years ago by a jury in Prosecutor's county of a night burglary at
+    a glass-blowing studio, on the strength of a single hair found in a smashed display case. This
+    spring a state laboratory retested the hair by a method developed after the trial and reported
+    that it came from a man now serving time in another state for four similar break-ins. That man
+    has since described the studio job in a recorded interview, giving the layout of the back room
+    and the make of the safe, details the police had held back. The studio has changed hands twice
+    since the burglary and now sells lamp glass to restorers in three states. Prosecutor read the
+    report and the transcript, checked the interview against the old scene photographs, and accepts
+    both. Prosecutor sent copies to the trial court and to the lawyer who last represented Defendant,
+    then closed the file. Is Prosecutor subject to discipline?
+  options:
+    A: >-
+      Yes, because a prosecutor must seek to remedy a conviction shown by clear and convincing evidence
+      to be wrong.
+    B: "Yes, if the retesting method had been available at the time of the trial."
+    C: >-
+      No, because prompt disclosure to the court and to the defense discharges the duty when evidence
+      of innocence appears.
+    D: "No, because Prosecutor took no part in the original trial."
+  answer: A
+  why_right: >-
+    Two thresholds govern after conviction. Knowledge of new, credible and material evidence creating
+    a reasonable likelihood that a defendant did not commit the offense requires prompt disclosure
+    to an appropriate court or authority, plus disclosure to the defendant and further investigation
+    where the conviction came from the prosecutor's own jurisdiction. Knowledge by clear and convincing
+    evidence that a defendant in that jurisdiction was convicted of an offense he did not commit
+    requires the prosecutor to seek to remedy the conviction. A confirmed retest plus a confession
+    carrying held-back details clears the higher threshold, where disclosure alone falls short. Prosecutor
+    is subject to discipline. (Chapter 15, section 15.3.2)
+  why_wrong:
+    B: >-
+      Availability of the method at trial would bear on whether the evidence counts as new, and the
+      record answers that: the technique came later. Reversing the fact would weaken the reasonable-likelihood
+      trigger, and the confession with its held-back details would still carry the case over the
+      higher threshold on its own.
+    C: >-
+      Sending copies is the opening step at the lower threshold, and for a conviction from Prosecutor's
+      own county that threshold also calls for a follow-up investigation, which never began. Above
+      it the duty changes shape again: clear and convincing evidence of a wrongful conviction requires
+      affirmative steps to undo it, and mailing the report out before closing a file is not one of
+      those steps.
+    D: >-
+      Personal non-involvement limits nothing. Post-conviction duties fall on the prosecutor who
+      knows, whoever tried the case nine years ago, because the office holding the information is
+      the only party positioned to reopen the judgment.
+- id: bank-0310
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  - "1.16(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Lawyer sued a webbing supplier on behalf of a livestock hauler, claiming that two cargo straps
+    parted because the weave was defective. The hauler runs a dozen trucks out of two yards and has
+    bought webbing from the same supplier for a decade. The complaint rested on the yard foreman's
+    account of a January haul and a photograph of the parted ends taken at the scale house. In discovery
+    the supplier produced mill certificates for the whole lot and the hauler's own maintenance log,
+    which showed that its crew had cut and resewn both straps in a pattern the maker's instructions
+    warn against. Lawyer's own expert examined the ends, read the log, and reported that the weave
+    had held while the stitching let go. Lawyer has told the hauler that the original count should
+    go to trial as pleaded. Trial is three weeks off, and the fee statute shifts the winner's costs
+    to the losing party. Is it proper for Lawyer to try the count as pleaded?
+  options:
+    A: "Yes, because a claim is not frivolous merely because its facts are unsubstantiated."
+    B: "Yes, because withdrawal from a case is the client's decision rather than the lawyer's."
+    C: "No, if what discovery produced left the claim without a colorable ground."
+    D: "No, because Lawyer's expert blamed the stitching."
+  answer: C
+  why_right: >-
+    A filing proper when made can become frivolous later. Where facts developed after filing eliminate
+    any colorable basis for the position, the lawyer must reassess and stop pressing it, including
+    by withdrawing where that is what compliance takes. Mill certificates for the lot, a maintenance
+    log showing the hauler's own crew resewing against instructions, and an expert reporting that
+    the stitching rather than the weave failed leave the theory with nothing to stand on. Trying
+    it on those facts is what the merits gate forbids, and the discovery record is what settles the
+    condition. (Chapter 13, section 13.1.1)
+  why_wrong:
+    A: >-
+      Unsubstantiated facts at filing are fine, and this complaint was proper on the day it went
+      in. Discovery is where the second half of the standard bites. Facts arriving later that destroy
+      every colorable basis turn a permissible claim into one that may no longer be pressed.
+    B: >-
+      Ending a representation is not the client's choice to make when the rules compel it. A lawyer
+      must withdraw where continuing would mean violating them, and a client's preference cannot
+      keep a claim alive after its basis has gone.
+    D: >-
+      The expert's conclusion is the strongest single fact in the file and it appears in the reasoning
+      either way. Standing alone it marks a weakness rather than an absence; what closes the claim
+      is that the certificates and the maintenance log leave no other route to a defect at all.
+- id: bank-0311
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.1.1"
+  primary_rule: "3.6(b)"
+  rules:
+  - "3.6(a)"
+  - "3.6(b)"
+  - "3.6(b)(7)"
+  call_family: which
+  difficulty: 1
+  stem: >-
+    Defendant is charged with selling stolen paint out of a hardware wholesaler's van, and a jury
+    trial is set for five weeks from Monday. Attorney, who defends him, is telephoned by a radio
+    reporter who wants something on the record before the weekend news. Which of the following statements
+    may Attorney properly make?
+  options:
+    A: "That Defendant drives a delivery route and lives with his family in the county."
+    B: "That the store manager who identified Defendant has twice been caught shorting inventory."
+    C: "That Defendant refused to make a statement."
+    D: "That a fingerprint comparison on the paint cans excluded three other drivers."
+  answer: A
+  why_right: >-
+    In a criminal case a lawyer may state the identity, residence, occupation and family status of
+    the accused, on top of the subjects open in every matter. Those categories are safe harbors written
+    into the rule, so a statement inside one is permissible even where its content might otherwise
+    trouble the general prohibition on statements substantially likely to materially prejudice the
+    proceeding. Describing Defendant as a delivery driver living with his family in the county gives
+    occupation, residence and family status and touches nothing about the evidence. Attorney may
+    say it. (Chapter 15, section 15.1.1)
+  why_wrong:
+    B: >-
+      Character, credibility and reputation of a witness are presumptively prejudicial subjects,
+      and an accusation of dishonesty aimed at the person who identified Defendant reaches all three.
+      No safe harbor picks it up: the charge comes from Attorney rather than from any record, so
+      the remark is measured on its likely effect and fails.
+    C: >-
+      An accused's refusal or failure to make a statement is listed among the presumptively prejudicial
+      subjects in a criminal matter, for the obvious reason: jurors invited to notice silence tend
+      to read guilt into it. The identity categories cover who Defendant is, never what he declined
+      to do.
+    D: >-
+      Results of an examination or test, and the identity or nature of physical evidence expected
+      to be offered, sit on the same presumptively prejudicial list. Telling a radio audience five
+      weeks before trial that a comparison cleared three other drivers puts the state's forensic
+      case in front of the jury pool ahead of the courtroom.
+- id: bank-0312
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Plaintiff, an alpaca breeder, sued a shearing contractor for damage to thirty fleeces. The contractor
+    handed Lawyer the signed delivery receipt showing that he had taken the fleeces on the day in
+    question and said, "That is my signature at the bottom." Lawyer's answer denied that the contractor
+    ever received the fleeces and demanded strict proof of delivery. Is Lawyer subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not file an answer without the client's verification."
+    B: >-
+      Yes, because the basis in law and fact must exist to controvert an issue, not only to bring
+      a proceeding.
+    C: "No, because a party may require proof of every element at trial."
+    D: >-
+      No, because the requirement of a basis in law and fact applies only to the party who brings
+      the proceeding.
+  answer: B
+  why_right: >-
+    The standard covers more than starting a case. A lawyer shall not bring or defend a proceeding,
+    or assert or controvert an issue in one, unless there is a basis in law and fact for doing so
+    that is not frivolous. Denying delivery is controverting an issue, and the basis for that denial
+    has to exist when it is made. The contractor gave Lawyer the signed receipt and identified his
+    own signature on it, which leaves the denial with nothing in law or fact behind it. Lawyer is
+    subject to discipline. (Chapter 13, section 13.1.1)
+  why_wrong:
+    A: >-
+      Verification requirements come from procedural rules and vary by court and by pleading; no
+      ethics rule conditions an answer on the client's signature. The defect here lies in the content
+      of the denial, which the client's own document contradicts.
+    C: >-
+      Putting the other side to its proof belongs to a defendant in a criminal proceeding, or a respondent
+      facing incarceration, and there it is written into the rule. A civil defendant enjoys no such
+      carve-out, so each denial he files needs its own basis in law and fact.
+    D: >-
+      The floor governs both sides of a case. One sentence forbids bringing or defending a proceeding
+      without a basis in law and fact, and it reaches asserting or controverting an issue inside
+      that proceeding, so a defendant's denial answers to the same standard as a complaint. Lawyer
+      denies receipt while holding the receipt his own client signed.
+- id: bank-0313
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.2.2"
+  primary_rule: "3.8(f)"
+  rules:
+  - "3.8(f)"
+  - "3.6(b)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Prosecutor announced an indictment charging the operator of a hot-tub rental business with billing
+    60 customers for inspections that were skipped. On the courthouse steps Prosecutor gave the counts,
+    the number of complainants, and the arraignment date. Prosecutor then told the crowd that the
+    operator had been convicted four years ago of the same billing fraud, a judgment on file with
+    the county clerk. The remark led the evening news in three counties. Was Prosecutor's conduct
+    proper?
+  options:
+    A: >-
+      Yes, because announcing the nature and extent of the charges serves a law enforcement purpose.
+    B: >-
+      Yes, because a prosecutor speaking from a public record answers to the trial-publicity rule
+      alone.
+    C: >-
+      No, because the complainant count and the arraignment date exceeded what an announcement needs.
+    D: >-
+      No, because the added remark carried a substantial likelihood of heightening public condemnation.
+  answer: D
+  why_right: >-
+    A prosecutor carries a restraint of his own on top of the general trial-publicity rule, and it
+    is an obligation in addition to that one. Except for statements necessary to inform the public
+    of the nature and extent of the prosecutor's action that serve a legitimate law enforcement purpose,
+    a prosecutor shall refrain from extrajudicial comments having a substantial likelihood of heightening
+    public condemnation of the accused. The counts, the number of complainants and the arraignment
+    date sit inside that exception. A four-year-old judgment for the same fraud describes nothing
+    about the present action, and putting it before a courthouse crowd is built to raise opprobrium.
+    Prosecutor's conduct was improper. (Chapter 19, section 19.2.2)
+  why_wrong:
+    A: >-
+      That exception is real and covers the first part of the announcement, which is why the counts
+      and the arraignment date raise nothing. It runs out at the old judgment. A conviction from
+      four years ago says nothing about the extent of this prosecution and serves no enforcement
+      purpose in the telling.
+    B: >-
+      Information already contained in a public record is open ground under the general publicity
+      rule, and a clerk's judgment file is such a record. Satisfying that rule leaves the prosecutor's
+      own restraint untouched, since the restraint is an obligation in addition to the one every
+      lawyer carries. A true fact taken from the courthouse files heightens public condemnation exactly
+      as an invented one would.
+    C: >-
+      Those items are the announcement. How many counts, how many customers are said to have been
+      billed, and when the operator answers the charge all describe the nature and extent of the
+      action the office has taken, and an office unable to say that much could not explain its own
+      docket. The trouble starts in the sentence after them.
+- id: bank-0314
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.1.1"
+  primary_rule: "3.6(a)"
+  rules:
+  - "3.6(a)"
+  - "3.6(b)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Lawyer defends a kite manufacturer against a civil claim over a snapped spar, with a jury trial
+    set in four months. A hobby newsletter asked Lawyer about the season ahead. Lawyer plans to say
+    that the company will sponsor a coastal kite festival in June, has taken on a dozen new sewers
+    at the plant, and expects its widest color range yet. The newsletter reaches kite clubs across
+    the state. Is it proper for Lawyer to answer the newsletter?
+  options:
+    A: "Yes, because a lawyer may describe the claim or defense involved in a pending matter."
+    B: "Yes, because an unlisted subject is measured by the likelihood of material prejudice."
+    C: "No, because a lawyer in a pending case may discuss only listed subjects."
+    D: "No, because publicity about a defendant's prosperity can sway a jury weighing damages."
+  answer: B
+  why_right: >-
+    The safe-harbor list is not an exhaustive catalog of what a lawyer may discuss. A statement on
+    a subject the list omits is not prohibited by omission; it is measured against the general standard,
+    which asks whether the lawyer knows or reasonably should know the statement will be disseminated
+    publicly and will carry a substantial likelihood of materially prejudicing the proceeding. A
+    festival sponsorship, a dozen new sewers and next season's colors say nothing about the snapped
+    spar, the evidence, the witnesses or anyone's credibility, and nothing in them moves a juror
+    toward deciding the claim on something other than the record. It is proper for Lawyer to answer.
+    (Chapter 15, section 15.1.1)
+  why_wrong:
+    A: >-
+      Describing the claim or defense involved is open ground and a lawyer may do it in any matter.
+      Lawyer describes neither. What would go to the newsletter is the company's plans for the coming
+      season, a subject the list omits, and a subject the list omits is answered by applying the
+      general standard to it.
+    C: >-
+      Reading the list as a closed world inverts it. Those categories are described as not exhaustive
+      precisely so ordinary commentary is measured rather than banned, and a rule confining lawyers
+      to seven or so approved topics would silence most of what is said about litigation.
+    D: >-
+      Prosperity is not among the subjects treated as presumptively prejudicial, and relevance to
+      damages is not the measure in any event. The standard asks for a substantial likelihood of
+      material prejudice. A sponsorship and a hiring figure printed in a hobby newsletter come nowhere
+      near how a juror will decide why the spar broke.
+- id: bank-0315
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.1.2"
+  primary_rule: "3.8(d)"
+  rules:
+  - "3.8(d)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Prosecutor tried Defendant for the theft of 90 cases of maple syrup from a sugarhouse. A month
+    before trial a delivery driver gave the investigating officer a signed statement that the truck
+    he saw pulling away from the sugarhouse at 4 in the morning was a flatbed with a cracked tailgate,
+    while Defendant drives a closed van. Prosecutor read the statement, concluded that the driver
+    was guessing at that hour and that the account would be excluded as hearsay in any event, and
+    filed it in the office folder. The case went to verdict on the testimony of the sugarhouse manager
+    and the payroll records. Was Prosecutor's conduct proper?
+  options:
+    A: "Yes, because a protective order relieves a prosecutor of the sentencing turnover duty."
+    B: "Yes, because the account was inadmissible hearsay."
+    C: >-
+      No, because information tending to negate guilt goes to the defense whatever the prosecutor
+      thinks.
+    D: "No, because a prosecutor must turn over only evidence the defense has requested."
+  answer: C
+  why_right: >-
+    A prosecutor must make timely disclosure to the defense of all evidence or information known
+    to the prosecutor that tends to negate the guilt of the accused or mitigates the offense. The
+    duty is unconditional. A prosecutor's own view of the weight of the material, of its admissibility,
+    or of the defendant's guilt supplies no license to withhold, and defense counsel rather than
+    the prosecutor decides what to do with it. A signed statement describing a different vehicle
+    leaving the sugarhouse tends to negate guilt on its face. Prosecutor's conduct was improper.
+    (Chapter 19, section 19.1.2)
+  why_wrong:
+    A: >-
+      That carve-out sits on the sentencing turnover, where unprivileged mitigating information goes
+      to the defense and to the tribunal unless the tribunal relieves the prosecutor of it. The pretrial
+      duty carries no such exception. Evidence tending to negate guilt goes to the defense as soon
+      as reasonably practicable, whatever the tribunal has or has not been asked for.
+    B: >-
+      Admissibility is the one thing this duty refuses to ask about. Material a judge would exclude
+      can still point the defense toward witnesses and theories, which is why the obligation attaches
+      to evidence and information alike rather than to what a jury would be allowed to hear.
+    D: >-
+      Waiting for a request inverts the obligation. Disclosure of material tending to negate guilt
+      is affirmative and turns on the prosecutor's own knowledge, since the defense cannot ask for
+      a statement whose existence only the state knows about.
+- id: bank-0316
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  - "3.3(a)(1)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    The county moved to hold a former quarry hand in contempt for 14 months of unpaid support, and
+    the governing statute allows a jail term of up to six months. The quarry hand told Attorney privately
+    that he had been paid in cash all year and had spent most of it on a truck. At the hearing Attorney
+    cross-examined the county's records clerk on gaps in the payment ledger and on how the notice
+    had been served, then argued in closing that the ledger left the arrears unproved. Attorney also
+    asked the clerk about the county's practice of mailing reminders, which the clerk said had lapsed
+    in 2019. The judge reserved decision until Monday. Was it proper for Attorney to conduct the
+    defense in this way?
+  options:
+    A: >-
+      Yes, because a respondent in a proceeding that risks incarceration may require proof of every
+      element.
+    B: "Yes, if the county could have proved the quarry hand's earnings from another source."
+    C: >-
+      No, because putting the other side to its proof belongs to a defendant charged with a crime.
+    D: "No, because a lawyer may not assert a fact the lawyer knows to be false."
+  answer: A
+  why_right: >-
+    A lawyer for the defendant in a criminal proceeding, or the respondent in a proceeding that could
+    result in incarceration, may so defend the proceeding as to require that every element of the
+    case be established. A contempt motion carrying a possible six-month jail term is such a proceeding,
+    so the carve-out reaches it although nobody has been charged with a crime. Attorney tested the
+    ledger and the service of the notice and argued that the arrears were unproved, claiming nothing
+    about where the cash went. It was proper for Attorney to defend in that way. (Chapter 13, section
+    13.1.1)
+  why_wrong:
+    B: >-
+      What the county might have proved from other sources goes to how the hearing would come out.
+      The entitlement to require proof of each element belongs to the respondent whatever the strength
+      of the case against him, so a stronger county file would leave this conduct where it stands.
+    C: >-
+      Criminal charges are one route into this permission, not the boundary of it. Any matter whose
+      potential outcome includes incarceration carries the same defensive freedom, and a support
+      contempt punishable by six months in jail is such a matter. The quarry hand may put the county
+      to its proof though the county filed a motion rather than an indictment.
+    D: >-
+      Knowing falsehoods to a tribunal are indeed forbidden, and that limit is what keeps the carve-out
+      honest. Attorney asserted no facts at all. Cross-examining a records clerk and arguing that
+      the county's proof falls short states nothing about where the money went.
+- id: bank-0317
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  primary_rule: "3.8(a)"
+  rules:
+  - "3.8(a)"
+  - "3.8(b)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    A rowing club reported that $47,000 raised for new shells had gone missing from its equipment
+    fund. Prosecutor received the file from a detective who had spent five months on it: bank records
+    showing nine transfers from the club account to a personal account, the club treasurer's signature
+    on seven of the transfer slips, and a handwriting examiner's report calling the remaining two
+    signatures consistent with the treasurer's writing.
+
+
+    The treasurer's brother told the detective that the treasurer had been paying a gambling debt
+    that winter. The club president told the detective that the board had once discussed lending
+    the treasurer money and had voted the idea down. A former board member said the club's books
+    had been a mess for a decade, and the club's own auditor resigned in the spring over a separate
+    dispute about fees.
+
+
+    Prosecutor has doubts about the case. The examiner's report is hedged, the brother sounds bitter,
+    and Prosecutor privately puts the odds of conviction at even. A colleague who read the file over
+    lunch guessed that a jury would acquit, and the office has lost two similar prosecutions since
+    January. Prosecutor weighs the file again and drafts a theft count for filing on Monday. May
+    Prosecutor file the theft charge?
+  options:
+    A: "Yes, because the records and the signed slips support a belief that probable cause exists."
+    B: "Yes, if the handwriting examiner will testify at trial."
+    C: "No, because a prosecutor who doubts the strength of a case may not charge it."
+    D: >-
+      No, because a prosecutor must first make reasonable efforts to see that the accused can obtain
+      counsel.
+  answer: A
+  why_right: >-
+    A prosecutor shall refrain from prosecuting a charge the prosecutor knows is not supported by
+    probable cause. Knows means actual knowledge, and suspicion falls short of it. The mirror image
+    holds as well: doubt about how a case will end is a long way from knowledge that probable cause
+    is missing. Bank records showing nine transfers, the treasurer's signature on seven slips and
+    a report calling the other two consistent give Prosecutor a supported charge, whatever the odds
+    of conviction look like from here. Prosecutor may file it. (Chapter 15, section 15.3.1)
+  why_wrong:
+    B: >-
+      Whether the handwriting examiner testifies is a trial-preparation question with no bearing
+      on the charging floor. Probable cause is measured on what the prosecutor knows when the charge
+      is filed, and the transfers and the signed slips carry it without the report.
+    C: >-
+      Charging is not reserved for cases a prosecutor expects to win. Trials exist to resolve genuine
+      doubt, and the floor the rule sets is probable cause rather than confidence; a standard keyed
+      to the odds would leave every hard case unbrought.
+    D: >-
+      Reasonable efforts to see that the accused knows of the right to counsel, how to obtain one,
+      and has a window to do it are owed in every prosecution, and that duty is stated correctly.
+      It arrives once a charge is filed and governs what happens next, so it conditions nothing about
+      filing.

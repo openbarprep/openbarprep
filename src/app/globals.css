@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* The house stylesheet, split at the boundaries it already carried. Order
+   matters: tokens first, then the reader column, then the screens built on it.
+   Nothing here but the imports. */
+@import "./styles/tokens.css";
+@import "./styles/reader.css";
+@import "./styles/section.css";
+@import "./styles/map.css";
+@import "./styles/practice.css";
+@import "./styles/cards.css";
+@import "./styles/exams.css";
+@import "./styles/plan.css";
+@import "./styles/today.css";
+@import "./styles/progress.css";
+@import "./styles/public.css";
+@import "./styles/products.css";
+
+/* The skip link: the first thing a keyboard or screen-reader visitor meets
+   on every page. Off-screen until it holds focus, then pinned in the
+   top-left corner in the house's own type so it reads as part of the site
+   rather than a debugging leftover. */
+.skip {
+  position: absolute;
+  top: -40px;
+  left: 8px;
+  z-index: 50;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 8px 14px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.skip:focus {
+  top: 8px;
+}

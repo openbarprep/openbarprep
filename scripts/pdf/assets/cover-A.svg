@@ -1,0 +1,46 @@
+<!--
+  Cover A: the lantern.
+
+  A hand lantern on its ring, throwing short rays. Drawn as strokes only in
+  currentColor, so the cover's accent is the only colour on the page.
+  Coordinates run at 100 units to the inch. The viewBox is cropped to
+  the ink, so the cover's 4x3in art box scales the drawing up to fill it.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 12 208 224" width="208" height="224" role="img">
+  <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- the carrying ring and the strap down to the cap -->
+    <circle cx="200" cy="34" r="12"/>
+    <path d="M200 46 L200 58"/>
+
+    <!-- the cap, a shallow trapezoid over the body -->
+    <path d="M174 58 L226 58 L241 80 L159 80 Z"/>
+    <path d="M152 80 L248 80"/>
+
+    <!-- the body: a tapered case with a mid rail -->
+    <path d="M166 80 L234 80 L241 198 L159 198 Z"/>
+    <path d="M176 94 L224 94 L229 184 L171 184 Z"/>
+    <path d="M192 94 L188 184"/>
+    <path d="M208 94 L212 184"/>
+    <path d="M173 139 L227 139"/>
+
+    <!-- the base and its two feet -->
+    <path d="M152 198 L248 198 L240 216 L160 216 Z"/>
+    <path d="M168 216 L168 226"/>
+    <path d="M232 216 L232 226"/>
+
+    <!-- the flame: a teardrop, point up, sitting on its wick -->
+    <path d="M200 114 C210 133 217 146 212 157 C207 167 193 167 188 157 C183 146 190 133 200 114 Z" stroke-width="2.6"/>
+    <path d="M200 166 L200 176" stroke-width="2.6"/>
+
+    <!-- the light it throws, six short strokes clear of the case -->
+    <g stroke-width="2.6">
+      <path d="M138 104 L116 94"/>
+      <path d="M132 139 L106 139"/>
+      <path d="M138 174 L116 184"/>
+      <path d="M262 104 L284 94"/>
+      <path d="M268 139 L294 139"/>
+      <path d="M262 174 L284 184"/>
+    </g>
+  </g>
+</svg>

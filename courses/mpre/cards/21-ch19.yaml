@@ -1,0 +1,34 @@
+cards:
+- id: "ch19-k01"
+  chapter: "21-ch19.md"
+  section: "19.3"
+  rule: "3.9"
+  kind: rule
+  front: >-
+    Appearing for a client before a legislative body in a non-adjudicative proceeding, what must
+    the lawyer disclose about the appearance?
+  back: >-
+    That the appearance is in a representative capacity; the client's identity need not be
+    disclosed. (Chapter 19, section 19.3)
+- id: "ch19-k02"
+  chapter: "21-ch19.md"
+  section: "19.4.1"
+  rule: "1.13(a)"
+  kind: rule
+  front: >-
+    Under Rule 1.13(a), who is the organizational lawyer's client?
+  back: >-
+    The organization acting through its duly authorized constituents; no individual director,
+    officer, employee, member, or shareholder is the client. (Chapter 19, section 19.4.1)
+- id: "ch19-k03"
+  chapter: "21-ch19.md"
+  section: "19.4.2"
+  rule: "1.13(c)"
+  kind: distinction
+  front: >-
+    How do Rule 1.13(c) and SOX escalation differ when internal action fails?
+  back: >-
+    Rule 1.13(c): the lawyer may report outside after the board fails, which is permissive. SOX:
+    the lawyer must escalate to the board once the CLO fails, which is mandatory. The two
+    directions are opposite, and "may" and "must" are never interchangeable.
+    (Chapter 19, section 19.4.2)

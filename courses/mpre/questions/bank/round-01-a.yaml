@@ -1,0 +1,1698 @@
+questions:
+- id: bank-0001
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Client, a maple syrup cooperative, is defending a grading dispute brought by a state agency,
+    and Attorney handles it. A hauler who moved the barrels told Attorney that two seasons' output
+    had been blended in one tank. At a trade dinner Attorney repeated the hauler's account, named
+    the cooperative, and described the tank the two crops went into. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the duty covers matter information whatever its source."
+    B: "Yes, because the hauler expected the blending account to stay out of conversation."
+    C: "No, because privilege reaches only communications between a lawyer and a client."
+    D: "No, because the cooperative lost nothing."
+  answer: A
+  why_right: >-
+    A lawyer may not reveal information relating to the representation unless the client gives informed
+    consent, the disclosure is impliedly authorized to carry out the representation, or a Rule 1.6(b)
+    exception applies. Information relating to the representation covers everything connected to
+    the matter from any origin: what a client says, what a witness says, what a document shows. Attorney
+    gathered the blending account from a hauler, and that origin gives no license to repeat it. Naming
+    the cooperative over dinner revealed protected information with no consent, no implied authority
+    and no exception open. Attorney is subject to discipline. (Chapter 7, section 7.1)
+  why_wrong:
+    B: >-
+      A witness's preferences settle nothing. The protection belongs to the client and fastens on
+      matter-related information by itself, so whether the hauler wanted the account kept quiet neither
+      creates the duty nor lifts it. Handing an outsider the power to switch confidentiality on and
+      off puts the obligation in the wrong hands entirely.
+    C: >-
+      Two different shields are being confused. The attorney-client privilege does cover confidential
+      communications between lawyer and client and nothing wider, which is an accurate statement
+      of evidence law about compelled testimony. Confidentiality under the ethics rules sweeps further,
+      catching information relating to the representation whatever its origin, so what a hauler told
+      Attorney about the barrels sits squarely inside it.
+    D: >-
+      Loss is not an element of the prohibition. What Rule 1.6 forbids is revealing the information;
+      nothing in its operative language asks whether the cooperative ended up poorer. A disclosure
+      that costs a client nothing at all is still a disclosure.
+- id: bank-0002
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, a video game studio with two dozen employees, retained Attorney to negotiate royalty
+    terms with a distributor. The studio's founders financed the company from the sale of an earlier
+    one. Client's first letter set one condition on the engagement: the draft term sheet and the
+    studio's revenue projections were to be read by Attorney and by Attorney alone. Attorney's firm
+    has forty lawyers, a shared document system, and a standing practice of putting a second reader
+    on every deal. The firm bills the studio monthly and keeps its work in a matter folder open to
+    every lawyer in it. Six weeks in, the distributor proposed an escalator clause with an unusual
+    reset trigger, and Attorney wanted another set of eyes on it. Attorney forwarded the whole package
+    to Partner, who works two floors up, bills time to a dozen other clients, and had met the studio's
+    founders once at a launch party. Partner read the clause over a weekend, sent back two lines
+    of comment, and deleted the file from the shared system that Monday. The negotiation closed a
+    month later on terms the studio called excellent, and the studio has since sent Attorney two
+    more matters. Was it proper for Attorney to forward the package to Partner?
+  options:
+    A: >-
+      Yes, because lawyers in one firm share client information in the ordinary course of practice.
+    B: "Yes, unless the second reader used the projections to the studio's disadvantage."
+    C: "No, because the studio had confined that material to one named lawyer."
+    D: >-
+      No, unless the studio can show that its bargaining position with the distributor was weakened
+      by the second reader's involvement.
+  answer: C
+  why_right: >-
+    Lawyers in a firm may disclose client information to each other in the course of the firm's practice,
+    but that implied authority stops where the client has instructed that particular information
+    be confined to specified lawyers. Rule 1.6(a) permits only disclosures the client has consented
+    to, disclosures impliedly authorized to carry out the representation, and disclosures a paragraph
+    (b) exception covers. The studio's opening letter confined the term sheet and the projections
+    to Attorney and no one else, which switched the ordinary within-firm permission off. No fresh
+    consent followed and no exception applies, so sending the package to Partner was not proper.
+    (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      Half of a two-part rule is quoted here. Within-firm sharing is indeed the norm, and it is the
+      norm precisely unless the client has instructed that particular information be confined to
+      specified lawyers. The studio gave that instruction in writing before any work began, which
+      is the very condition the default carries with it.
+    B: >-
+      Revealing and using are separate prohibitions. Rules 1.8(b), 1.9(c)(1) and 1.18(b) forbid a
+      lawyer from using a client's information to that client's disadvantage, and it is true that
+      nothing here was turned against the studio. Rule 1.6 forbids something else, namely revealing
+      the information at all, and a disclosure inside the firm that helped the studio is still a
+      disclosure.
+    D: >-
+      Damage is nowhere in the operative language. The prohibition runs against revealing protected
+      information, not against causing a setback, and a client who ends up better off has still had
+      material passed to a lawyer the client excluded. Grafting a harm requirement onto Rule 1.6
+      would leave most breaches unpunishable.
+- id: bank-0003
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  - "1.9(c)(2)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Four years ago Attorney settled a licensing fight for Client, a maker of specialty bowling equipment,
+    and closed the file. A magazine writer preparing a feature on the sport telephoned Attorney last
+    week. "Which dispute was the ugliest you ever handled?" the writer asked, and named that one.
+    Attorney is deciding what to say. Must Attorney decline to describe the licensing fight?
+  options:
+    A: "Yes, because a lawyer may not use a former client's information adversely."
+    B: "Yes, because the duty of confidentiality outlives the representation."
+    C: "No, because the settlement imposed no obligation of silence."
+    D: "No, because the feature would leave the equipment maker's standing in the sport untouched."
+  answer: B
+  why_right: >-
+    The duty of confidentiality runs to current clients and to former clients alike. It survives
+    termination of the representation and is enforced as to former clients through Rule 1.9(c)(2),
+    and it survives the death of client and lawyer. Rule 1.6(a) allows revealing information relating
+    to the representation only on informed consent, implied authority, or a paragraph (b) exception.
+    Four years and a closed file change none of that, and the equipment maker has consented to nothing.
+    Describing the dispute to a writer, with the former client identified, would reveal protected
+    information, so Attorney must decline. (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      Adverse use and disclosure are governed by different provisions. Rules 1.8(b) and 1.9(c)(1)
+      do bar a lawyer from using a former client's information to that client's disadvantage, and
+      the proposition is accurate on its own terms. Nothing would be used against the equipment maker
+      here; what is proposed is telling a writer about the matter, which Rule 1.6 reaches through
+      its own prohibition on revealing.
+    C: >-
+      Silence clauses come from the parties; this obligation comes from the rules. A settlement that
+      says nothing about confidentiality leaves the professional duty exactly where it stood, and
+      a settlement that imposed silence would add a contractual layer on top of it. Bargained-for
+      terms neither create nor cancel Rule 1.6.
+    D: >-
+      Reputational injury is not the trigger. Rule 1.6 forbids revealing information relating to
+      the representation whatever the audience later does with it, so a flattering profile and a
+      damaging one breach the duty in the same way. Standing in the sport measures a consequence
+      the prohibition never mentions.
+- id: bank-0004
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(c)"
+  rules:
+  - "1.6(c)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    A firm laptop holding the survey files of Client, a drone mapping company, was taken from the
+    trunk of a car during a site visit. The laptop is encrypted at rest, opens only with a long passphrase,
+    and is enrolled in a service that wipes it the next time it reaches a network. Attorney telephoned
+    Client and the police within the hour and triggered the wipe that afternoon. Investigators recovered
+    the machine from a pawn shop three days later and found the login screen untouched. The company,
+    whose permit application was due the following week, says the theft by itself shows its files
+    were handled carelessly, and adds that it left the security arrangements entirely to the firm.
+    Which of the following best describes the safeguarding duty on these facts?
+  options:
+    A: "The theft by itself establishes a failure to safeguard the survey files."
+    B: "Only proof that the thief opened no file would answer the duty."
+    C: >-
+      A client may demand safeguards beyond the rules, and this client left the arrangements to the
+      firm.
+    D: "The efforts running before the theft answer the safeguarding duty."
+  answer: D
+  why_right: >-
+    Rule 1.6(c) requires a lawyer to make reasonable efforts to prevent inadvertent or unauthorized
+    disclosure of, or unauthorized access to, information relating to the representation. The command
+    falls on the efforts, and what counts as reasonable is measured by how confidential the material
+    is together with how burdensome or expensive the available protections would be to deploy. Encryption
+    at rest, a long passphrase and enrollment in a remote-wipe service were all running before the
+    car was broken into, and the wipe went out the same afternoon. Weighed against the sensitivity
+    of survey files and the cost of those measures, that is the safeguarding the paragraph asks for.
+    (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      Effort and outcome are separate measures. What paragraph (c) commands is reasonable efforts
+      to prevent unauthorized access, weighed against how sensitive the material is and how burdensome
+      or expensive the available safeguards would be. A break-in answers none of those questions
+      by itself. Read as a guarantee against every loss, the provision would condemn a lawyer who
+      deployed everything it calls for and was robbed anyway.
+    B: >-
+      What answers the duty is the set of safeguards running before the laptop went missing, not
+      a later demonstration about what a thief managed to read. Proof of that kind is rarely available,
+      and paragraph (c) does not ask for it: the inquiry it sets is about the efforts made, weighed
+      against sensitivity and cost.
+    C: >-
+      A client may indeed require security measures the rule does not, and may give informed consent
+      to a means of communication the rule would otherwise prohibit. Both statements are accurate,
+      and neither describes what happened here. Leaving the arrangements to the firm simply leaves
+      the ordinary standard in place, and that standard is answered by what Attorney had running
+      before the trunk was opened, not by which side chose the safeguards.
+- id: bank-0005
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(c)"
+  rules:
+  - "1.6(c)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney emails Client, a mushroom farm, the drafts and scheduling notes for a routine supply-contract
+    renewal from the firm's password-protected account, and Client reads them on a private account
+    of its own. The farm's manager described the renewal at the outset as the same as last year's.
+    The papers run to three pages. Is it proper for Attorney to keep sending drafts by ordinary email?
+  options:
+    A: "Yes, because a client may give consent to a means the rules would otherwise prohibit."
+    B: "Yes, unless the circumstances call for special precautions."
+    C: "No, because client material must travel encrypted."
+    D: "No, because a free secure portal was available to the firm throughout."
+  answer: B
+  why_right: >-
+    Rule 1.6(c) calls for reasonable efforts to prevent inadvertent or unauthorized disclosure of,
+    or unauthorized access to, information relating to the representation. Comment [19] adds that
+    no special security measures are required where the method of communication affords a reasonable
+    expectation of privacy, though special circumstances can warrant special precautions. Messages
+    moving between a firm account under the firm's control and a private account of the farm's own,
+    carrying nothing more delicate than a routine renewal, present no such circumstance. Ordinary
+    email is proper here. (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      Consent is a real route and an unnecessary one here. A client may give informed consent to
+      a means of communication the rules would otherwise prohibit, which reads Comment [19] correctly.
+      Ordinary email between two protected accounts was never prohibited in the first place, so the
+      farm has nothing to consent to.
+    C: >-
+      Encryption is not a fixed requirement. The safeguarding duty is measured against how confidential
+      the material is and how burdensome the available protections would be, and where the method
+      already affords a reasonable expectation of privacy no special measures are called for. A standing
+      command to encrypt everything appears nowhere in Rule 1.6.
+    D: >-
+      Cost is one factor rather than the test. It sits alongside the sensitivity of the information
+      and the difficulty of putting safeguards in place, and a cheap upgrade does not by itself convict
+      the method already in use. What governs is whether that method affords a reasonable expectation
+      of privacy, and this one does.
+- id: bank-0006
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  - "1.6(a)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Client, a hot-air balloon tour operator, hired Attorney to renew a county license. Client handed
+    Attorney a mechanic's report: a crack is spreading through one balloon's burner mount, and "the
+    mount will part in flight and drop the basket." Client intends to fly that balloon through the
+    summer season and has told Attorney to keep the report quiet. May Attorney tell the aviation
+    regulator about the crack?
+  options:
+    A: "Yes, because the operator's own conduct created the danger to the booked passengers."
+    B: "Yes, if the operator used Attorney's license work to hide the crack."
+    C: "Yes, because disclosure may prevent reasonably certain death or substantial bodily harm."
+    D: "No, because a client's instruction binds Attorney."
+  answer: C
+  why_right: >-
+    Rule 1.6(b)(1) permits a lawyer to reveal information relating to the representation to the extent
+    the lawyer reasonably believes necessary to prevent reasonably certain death or substantial bodily
+    harm. Death need not be imminent, and the threat may come from any source, including the client.
+    A mount that a mechanic says will separate in flight and drop the basket puts reasonably certain
+    death in view for every passenger booked this summer. Unlike the financial-harm exceptions, this
+    one asks nothing about whether the lawyer's services were used. Attorney may tell the regulator.
+    (Chapter 7, section 7.2.1)
+  why_wrong:
+    A: >-
+      Origin of the danger is beside the point. This exception covers threats from any source at
+      all, whether a client endangering others, a stranger endangering anyone, or a threat aimed
+      at the client, so it would be available whether the crack came from neglect, from sabotage
+      or from bad luck. Resting the permission on the operator's fault narrows a provision written
+      without that limit.
+    B: >-
+      A services nexus is a genuine requirement in the wrong place. Rules 1.6(b)(2) and 1.6(b)(3),
+      the financial-harm exceptions, both demand that the client used or is using the lawyer's services
+      in furtherance of the crime or fraud, which states those provisions accurately. The physical-harm
+      exception carries no such element, so license paperwork unconnected to the burner mount is
+      no obstacle.
+    D: >-
+      Client control has limits. An exception in paragraph (b) operates independently of what the
+      client wants; it is a separate route from the consent branch of Rule 1.6(a), and a client who
+      forbids disclosure cannot close it. Read otherwise, the permission would evaporate in exactly
+      the situations where a life is at stake.
+- id: bank-0008
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney represents Tenant against Landlord in a rent-withholding case over a heating system
+    that failed in January. Waiting outside the hearing room, Attorney heard Landlord's brother tell
+    a companion: "I followed her home last night, and I will break her legs before the next hearing."
+    The brother is a stranger to the lease and to the case, and he has spoken to Attorney once, to
+    ask the time. Attorney had spent the morning on a witness list and on a second demand for the
+    building's maintenance logs, which Landlord's counsel had promised for Friday. The clerk expected
+    the hearing to be adjourned to a date six weeks out. Attorney stepped into the corridor and telephoned
+    the police, then the cousin whom Tenant had listed as an emergency contact. Attorney said that
+    Tenant was a client in a housing case, gave the address of the temporary lodging Tenant had disclosed
+    in confidence, hung up, and returned to the bench. Was it proper for Attorney to make those calls?
+  options:
+    A: "Yes, if Landlord's brother had made some use of the work Attorney had done."
+    B: "Yes, because the exception reaches serious threats whatever their source."
+    C: "No, because Tenant had given the lodging address to Attorney in confidence."
+    D: >-
+      No, unless Tenant had agreed in advance that Attorney could call the police about a threat
+      from someone outside the case.
+  answer: B
+  why_right: >-
+    Rule 1.6(b)(1) permits a lawyer to reveal information relating to the representation to the extent
+    the lawyer reasonably believes necessary to prevent reasonably certain death or substantial bodily
+    harm. Its reach is deliberately wide: threats from any source count, including a client threatening
+    others, a third party threatening anyone, and a threat aimed at the client. A stranger to the
+    case promising to break a client's legs before the next hearing sits squarely inside it. Both
+    the fact of the representation and the lodging address are protected material, and this exception
+    is what permits their release. Attorney gave out nothing beyond what the danger required, so
+    the disclosure was proper. (Chapter 7, section 7.2.1)
+  why_wrong:
+    A: >-
+      The danger need not run through the lawyer's desk. Rules 1.6(b)(2) and 1.6(b)(3) require that
+      a client used the lawyer's services in furtherance of the wrong, and the physical-harm exception
+      deliberately carries no equivalent element. Whether the brother touched anything Attorney drafted
+      is therefore irrelevant to the permission Attorney used.
+    C: >-
+      Protected status is the starting point, not the finish. The lodging address is information
+      relating to the representation, and saying so is correct, since it is exactly the kind of material
+      Rule 1.6(a) shields. Paragraph (b) then operates on such material and authorizes its release
+      when one of the listed dangers is present, so naming the shield leaves the exception unexamined.
+    D: >-
+      Advance permission is not the only doorway. Paragraph (b) opens a route that runs alongside
+      the client-consent branch and does not depend on it, so a lawyer facing a threat of serious
+      injury need not stop to collect an authorization first. Requiring one would disable the exception
+      in the emergencies it exists for.
+- id: bank-0009
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Two seasons ago a chairlift cable parted at a ski resort and three riders fell and broke bones.
+    The lift was cut up for scrap that spring, the resort sold its slopes to a conservation trust,
+    and the riders settled their claims for $4.2 million. Winding up the business, Attorney was told
+    by Client in a confidential meeting that a manager had skipped four required cable inspections
+    in the year before the failure. A reporter writing an anniversary piece asked Attorney what had
+    gone wrong on the mountain. Saying that the riders deserved the truth, Attorney described the
+    skipped inspections and named Client as the operator. Client learned of the interview from the
+    reporter's editor. Is Attorney now subject to discipline?
+  options:
+    A: "Yes, because the exception reaches only harm that can still be prevented."
+    B: "Yes, because death need not be imminent under the exception."
+    C: "No, because the riders suffered exactly the harm the exception names."
+    D: "No, because Attorney believed the account would help the injured riders."
+  answer: A
+  why_right: >-
+    Rule 1.6(a) forbids revealing information relating to the representation absent informed consent,
+    implied authority, or a paragraph (b) exception. The exception for reasonably certain death or
+    substantial bodily harm operates on future or ongoing threats; it does not cover disclosure aimed
+    at past death or bodily harm that can no longer be prevented. The lift was scrapped two seasons
+    ago and the slopes have closed, so nothing about the missed inspections endangers anyone now.
+    What Client said in the wind-up meeting stayed protected, no other exception fits, and a wish
+    to correct the public record is not one of them. Attorney is subject to discipline. (Chapter
+    7, section 7.2.1)
+  why_wrong:
+    B: >-
+      Imminence was never the obstacle. Death need not be imminent for this exception to apply, since
+      a present and substantial threat of harm at a later date is enough, and that describes its
+      reach accurately. What defeats the disclosure is direction in time rather than distance: the
+      harm is finished, and a permission to prevent has nothing left to work on.
+    C: >-
+      Matching the noun is not matching the rule. Broken bones are serious bodily harm and the words
+      line up, but the exception is defined by what a disclosure can accomplish rather than by how
+      bad the injuries were. These injuries were suffered two seasons ago on equipment that no longer
+      exists, and checking the harm without checking the timing leaves the operative limit unread.
+    D: >-
+      Good motive is not one of the listed permissions. Paragraph (b) sets out the situations in
+      which a lawyer may reveal, and a sincere belief that speaking would help injured strangers
+      is nowhere among them. Confidentiality does not yield to a lawyer's own view of what would
+      be fair to third parties.
+- id: bank-0010
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(2)"
+  rules:
+  - "1.6(b)(2)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney drafted the supply contracts and the warranty certificates that Client, a modular housing
+    factory, hands to homebuyers. Reviewing a new order file, Attorney found that the factory has
+    been attaching those certificates to units framed with a substituted timber two grades below
+    the certified one, and that three more shipments go out on the same terms next month. Deposits
+    from eleven buyers sit with an escrow agent, each buyer standing to lose the price of a home.
+    Attorney raised the substitution with the factory's owner, who answered, "The certificates stay
+    as they are." Attorney is weighing a telephone call to the escrow agent describing the timber
+    substitution and holding the rest of the file back. Is it proper for Attorney to telephone the
+    escrow agent?
+  options:
+    A: "Yes, because a physical-harm disclosure needs no link to the lawyer's work."
+    B: "Yes, because the factory used Attorney's certificates to advance a continuing fraud."
+    C: "No, unless a buyer has already lost a deposit."
+    D: >-
+      No, because a lawyer must withdraw from the representation before revealing a client's fraud.
+  answer: B
+  why_right: >-
+    Rule 1.6(b)(2) permits a lawyer to reveal information to prevent a client from committing a crime
+    or fraud that is reasonably certain to result in substantial injury to the financial interests
+    or property of another, in furtherance of which the client has used or is using the lawyer's
+    services. The factory attaches warranty certificates Attorney drafted to units those certificates
+    misdescribe, which supplies the services nexus this exception demands. Eleven pending deposits,
+    each worth the price of a home, are substantial financial injury reasonably certain to follow.
+    A call limited to the timber substitution tells the escrow agent only what protecting those deposits
+    requires, so telephoning would be proper. (Chapter 7, section 7.2.2)
+  why_wrong:
+    A: >-
+      The right prong matters as much as the right result. It is true that the exception for reasonably
+      certain death or substantial bodily harm carries no requirement that the client used the lawyer's
+      services, because physical danger needs no such link. The injury threatened by the substituted
+      timber is financial, and the exception fitting financial injury is built around the very element
+      this reasoning discards.
+    C: >-
+      Losses need not have landed yet. The prevent prong is aimed at exactly this moment, with a
+      fraud under way, shipments still to go out and deposits still recoverable, and it asks whether
+      substantial financial injury is reasonably certain to result rather than whether it already
+      has. Waiting for the money to be gone would empty the provision.
+    D: >-
+      Withdrawal is not a precondition to speaking. Where practicable a lawyer should first seek
+      to persuade the client to take suitable action that removes the need to disclose anything,
+      and Attorney tried that with the owner. The permission then opens on its own elements: a client
+      using the lawyer's services to work a fraud reasonably certain to cause substantial financial
+      injury to another. Ending the representation is a separate decision.
+- id: bank-0011
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(3)"
+  rules:
+  - "1.6(b)(3)"
+  - "1.6(b)(2)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Client borrowed against a fleet of sixty taxi medallions on appraisals Client had forged, and
+    two lenders advanced $8 million and lost it. Two years after the last advance, and after both
+    lenders had sued for fraud, Client hired Alpha for one purpose: defending those claims. The firm
+    that papered the loans dissolved last year, and its files went into commercial storage in another
+    state. Alpha's own practice is criminal and civil defense; the appraisals were prepared by a
+    valuer the lenders themselves had recommended, and the loan documents were drawn by the dissolved
+    firm. Alpha met Client for the first time at the retainer meeting, three weeks after the second
+    suit was served. Reading the defense file, Alpha learned that Client keeps a pledged account
+    at a savings bank holding most of the advanced money, and that a transfer of that account to
+    a relative is scheduled for the end of the month. Alpha concluded that the lenders could recover
+    a large part of their money if they moved before the transfer. Asked for authority to warn them,
+    Client answered that the lenders could find it themselves. Alpha telephoned Beta, the lenders'
+    counsel, and gave the account details Client had disclosed in confidence, saying only what a
+    recovery would need. Is Alpha subject to discipline?
+  options:
+    A: "Yes, if the lenders had yet to obtain a judgment against Client for the fraud."
+    B: "Yes, because Client never used Alpha's services to further the fraud."
+    C: "No, because the mitigation permission stays open after a fraud is complete."
+    D: >-
+      No, unless Alpha revealed more about the pledged account than the lenders reasonably needed
+      in order to recover their money.
+  answer: B
+  why_right: >-
+    Both financial-harm exceptions rest on a services nexus: the client must have used or be using
+    the lawyer's services in furtherance of the crime or fraud. Rule 1.6(b)(3) permits disclosure
+    to prevent, mitigate or rectify substantial injury to another's financial interests resulting
+    from a client's crime or fraud carried out with the lawyer's help. Client forged the appraisals
+    and drew the loans two years before Alpha was retained, and Alpha's only work was defending the
+    claims that followed. Independent client fraud unconnected to the lawyer's work falls outside
+    both prongs, so nothing permitted the disclosure. Alpha is subject to discipline. (Chapter 7,
+    section 7.2.2)
+  why_wrong:
+    A: >-
+      Litigation milestones do not switch exceptions on. Whether the lenders hold a judgment affects
+      what they can collect, not whether Rule 1.6 permitted Alpha to speak. The permission turns
+      on the client's use of the lawyer's services, and that answer is identical before and after
+      judgment.
+    C: >-
+      Completion is genuinely no bar. Comment [8] addresses a lawyer who does not learn of a client's
+      wrongdoing until after it is finished, and it allows disclosure so affected persons can attempt
+      to recoup their losses, which states the provision's timing accurately. Timing was never the
+      difficulty; the shared element about the lawyer's services is missing, and lateness cannot
+      supply it.
+    D: >-
+      Volume is measured only once a door is open. The minimum-disclosure limit constrains how much
+      a lawyer may reveal after an exception applies, and here none did, so the amount of detail
+      never became the deciding factor. A two-sentence call and an exhaustive one would breach the
+      duty alike.
+- id: bank-0012
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(3)"
+  rules:
+  - "1.6(b)(3)"
+  - "1.6(a)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    One year after the last container cleared customs, Attorney learned that Client, a specialty
+    food importer, had used the origin certificates and customs declarations Attorney prepared to
+    pass an inexpensive industrial product off as a protected regional cheese. A dozen grocers paid
+    the higher price and resold at a loss averaging $30,000 each. The substitution stopped when the
+    last container sold, and the grocers still put their thin margins down to a soft market. A refund
+    claim against Client would be timely if the grocers knew what to plead. Client, asked to tell
+    them, replied that the season was closed and left the file shut. May Attorney tell the grocers
+    what was substituted?
+  options:
+    A: "Yes, because disclosures that carry out the representation are impliedly authorized."
+    B: "Yes, because the permission reaches injury a client's fraud has already caused."
+    C: "No, because Attorney prepared the certificates without knowing of the substitution."
+    D: "No, because the substitution has stopped."
+  answer: B
+  why_right: >-
+    Rule 1.6(b)(3) permits a lawyer to reveal information to prevent, mitigate or rectify substantial
+    injury to the financial interests or property of another that is reasonably certain to result
+    or has resulted from a client's crime or fraud in furtherance of which the client used the lawyer's
+    services. Comment [8] applies the prong even after the crime or fraud is complete. Client used
+    the declarations and certificates Attorney prepared to work the substitution, which supplies
+    the services nexus. The grocers' losses are already suffered yet can still be recouped through
+    a timely claim, so Attorney may speak, limited to what recoupment reasonably needs. (Chapter
+    7, section 7.2.2)
+  why_wrong:
+    A: >-
+      Implied authority points the other way. A lawyer is impliedly authorized to make disclosures
+      appropriate to carrying out the representation, such as admitting a fact that cannot properly
+      be disputed, and that branch of Rule 1.6(a) is stated accurately. Telling a dozen grocers how
+      to sue the importer carries out nothing the importer retained anyone to do; the route that
+      fits is an exception in paragraph (b).
+    C: >-
+      A lawyer's innocence is not an element. Both financial-harm prongs turn on the client's use
+      of the lawyer's services in furtherance of the crime or fraud, and neither asks what the lawyer
+      understood while doing the work. Client turned the origin certificates and customs declarations
+      into the instrument of the substitution, which is the whole of the nexus. A lawyer who drafted
+      in good faith and learned the truth a year later is precisely the lawyer this permission was
+      written for.
+    D: >-
+      That condition belongs to the other prong. Rule 1.6(b)(2) is aimed at a client's ongoing or
+      future crime or fraud, and it is the reason a still-running scheme can be disclosed. The prong
+      that mitigates injury already inflicted asks nothing about whether the conduct continues, so
+      a stopped scheme with recoverable losses sits comfortably inside it.
+- id: bank-0013
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(3)"
+  rules:
+  - "1.6(b)(3)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Client, a textbook publisher, reports sales to its writers on royalty statements generated from
+    templates Attorney designed during a nine-year retainer that also covered trademark filings and
+    a lease renegotiation. Attorney learned that Client had put a second print run of forty thousand
+    copies through those templates and recorded it as returns, underpaying forty writers, and that
+    the writers could recover the shortfall if someone told them which run to examine. Attorney raised
+    it with Client, whose managing editor replied that the writers could read the statements like
+    everyone else. Attorney then sent the writers' association the whole client file. It held the
+    print-run records. It also held correspondence about a tax audit of Client's warehouse subsidiary,
+    a memorandum on a family dispute over control of the imprint, and the lease papers for the editorial
+    offices. The audit concerned import duties at the warehouse; the family dispute concerned voting
+    shares in the imprint; the lease has years to run. The association's counsel read all of it and
+    returned the extra papers a week later. Is Attorney now subject to discipline?
+  options:
+    A: "Yes, because the disclosure went well beyond anything its purpose could have required."
+    B: "Yes, because a lawyer may hand a client's file to a body representing the injured parties."
+    C: "No, because an exception permitted Attorney to reveal the second print run."
+    D: "No, because the association's counsel returned the extra papers within a week."
+  answer: A
+  why_right: >-
+    Rule 1.6(b)(3) permits a lawyer to reveal information to prevent, mitigate, or rectify substantial
+    injury to another's financial interests resulting from a client's crime or fraud in furtherance
+    of which the client used the lawyer's services. A permission of that kind runs only as far as
+    its purpose, and any adverse disclosure must be no greater than the lawyer reasonably believes
+    necessary. Identifying the royalty shortfall took the print-run records alone, yet the association
+    also received the tax-audit correspondence, the family-dispute memorandum and the lease papers.
+    Nothing outside the purpose lost the protection of Rule 1.6(a), and no exception reached it.
+    Attorney is subject to discipline. (Chapter 7, section 7.2.2)
+  why_wrong:
+    B: >-
+      No permission of that shape exists. A lawyer may reveal what an exception opens and only so
+      far as its purpose runs, and an association acting for injured writers is not thereby an authorized
+      recipient of everything in a client's file. The print-run records served the purpose. The tax
+      audit, the family dispute and the lease papers served none of it and stayed protected.
+    C: >-
+      Revealing the second print run was indeed permitted: the rectify prong opens when a client's
+      fraud runs through the lawyer's own work. That accurate proposition settles the records that
+      served the purpose and nothing more. It leaves the tax audit, the family dispute and the lease
+      papers exactly where they were, outside every exception, and those are what draw the discipline.
+    D: >-
+      Confining the extra papers to a single recipient does not undo a disclosure. What is forbidden
+      is revealing protected information to anyone outside the representation, and the association
+      stood outside it, so the breach closed when the file arrived. How far material travels afterward
+      bears on the harm, not on whether the duty was broken.
+- id: bank-0014
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(2)"
+  rules:
+  - "1.6(b)(2)"
+  - "1.6(b)(1)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, a cattle feedlot, retained Attorney for one task: registering a brand name. At the signing
+    meeting Client said, "A load of the treated feed goes to the ranch next door on Friday." Client
+    explained that the additive is banned, that it kills cattle within days, and that the neighboring
+    ranch would lose its herd of nine hundred head and close. The additive is harmless to people.
+    The feedlot's brand certificate arrived in the post on Thursday. Is it proper for Attorney to
+    telephone the ranch about the treated load?
+  options:
+    A: "Yes, because substantial financial injury to the ranch is reasonably certain here."
+    B: "Yes, unless the feedlot drops the sale once Attorney objects."
+    C: "No, because the feedlot put Attorney's services to no use in the feed sale."
+    D: "No, because the loss falls on cattle."
+  answer: C
+  why_right: >-
+    Rule 1.6(b)(2) permits disclosure to prevent a client's crime or fraud that is reasonably certain
+    to cause substantial injury to the financial interests or property of another, but only where
+    the client has used or is using the lawyer's services in furtherance of it. That services nexus
+    is shared by both financial-harm exceptions and is what separates them from the exception for
+    reasonably certain death or substantial bodily harm, which needs no such link. Attorney was retained
+    to register a brand name and has drafted nothing touching the feed sale. With property loss alone
+    threatened and no services nexus, no exception is open, so telephoning the ranch would not be
+    proper. (Chapter 7, section 7.2.2)
+  why_wrong:
+    A: >-
+      Reasonably certain injury to another's financial interests or property is one element of the
+      exception, not the whole of it. The client must also have used or be using the lawyer's work
+      to advance the wrongdoing. A brand registration was put to no such use, so naming the injury
+      carries the analysis only halfway.
+    B: >-
+      Urging the client to act so that no disclosure is needed is something a lawyer should try whenever
+      that is feasible, and the proposition is sound. It governs how a lawyer approaches an exception
+      that exists; it does not manufacture one where an element is missing. A change of heart at
+      the feedlot would leave the services nexus exactly as absent as before.
+    D: >-
+      Property loss sits squarely inside the financial-harm exceptions, which reach the financial
+      interests or property of another. The line that matters is not the one between herds and people
+      but the one between work a client turned into a tool and work it left alone. Right result,
+      wrong reason.
+- id: bank-0007
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney represents Client, a community radio station, in a dispute over the lease of a transmitter
+    mast. A rigger employed by the mast's owner stopped Attorney in the car park. "They are sending
+    us up at first light with ice on the guy wires," the rigger said. "The mast will come down with
+    the crew on it." The owner, a stranger to Attorney, has brushed the rigger off twice. Must Attorney
+    warn the crew?
+  options:
+    A: "Yes, because reasonably certain death opens the confidentiality exception."
+    B: "Yes, because the threatened harm is death rather than a financial loss."
+    C: "No, if the owner had promised the rigger a postponement of the climb."
+    D: "No, because the exception permits disclosure without requiring it."
+  answer: D
+  why_right: >-
+    A lawyer may reveal information relating to the representation to prevent reasonably certain
+    death or substantial bodily harm, and that permission is discretionary: a lawyer who chooses
+    not to use it violates Rule 1.6 in no way. Every exception in Rule 1.6(b) is permissive as to
+    Rule 1.6 itself. Mandatory disclosure lives elsewhere. Rule 3.3(c) carries every duty in Rule
+    3.3(a) and (b) past Rule 1.6. Rules 8.1 and 8.3 command disclosure only where Rule 1.6(b) already
+    permits it, and Rule 4.1(b) requires it only where disclosure is necessary to avoid assisting the
+    client's crime or fraud, unless Rule 1.6 forbids it. No tribunal, no false evidence and no client crime or fraud is anywhere
+    in view. The rigger's warning opens a door and leaves Attorney free to stay put. (Chapter 7,
+    section 7.2.1)
+  why_wrong:
+    A: >-
+      Reasonably certain death is exactly what opens this exception, so the permission is plainly
+      available on these facts, and availability is where the paragraph stops. A lawyer who declines
+      to reveal what an exception would allow breaks nothing, however grave the threatened harm.
+      Gravity does not turn a may into a must.
+    B: >-
+      Choosing the right exception is not the same as being commanded to use it. Physical harm needs
+      no services nexus and financial harm requires one, so naming the harm does pick out the paragraph
+      that fits these facts. Which paragraph applies settles nothing about whether Attorney must
+      speak, and every exception in Rule 1.6(b) leaves that choice with the lawyer.
+    C: >-
+      A promise made to a rigger settles nothing in this analysis. What settles it is the verb: a
+      lawyer may reveal information to prevent reasonably certain death or substantial bodily harm,
+      so silence is permitted whether or not the owner undertook to hold the crew back. The conclusion
+      is right and the road to it is one the rules do not run.
+- id: bank-0015
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(3)"
+  rules:
+  - "1.6(b)(3)"
+  - "4.1(b)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Client, a dental laboratory, invoiced health insurers on billing templates Attorney had drafted.
+    Two insurers paid $1.4 million on invoices for nine hundred crowns that existed only on paper,
+    every one of them produced on those templates. An internal audit led Client to close the laboratory
+    in March; its equipment was sold at auction and its billing codes were surrendered to the insurers'
+    clearing house. The last invoice went out five months ago. The insurers could still recover the
+    money if someone told them which codes to pull. Attorney raised the matter with Client, whose
+    owner answered that the laboratory was closed and told Attorney to leave it there. Attorney has
+    kept the whole matter inside the firm since. Is Attorney now subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not stay silent about a client's completed fraud."
+    B: "Yes, if the insurers could still recover the money once they were told."
+    C: "No, because the rectify exception is permissive as against the confidentiality rule."
+    D: "No, because Attorney pressed the laboratory to notify the insurers of the false codes."
+  answer: C
+  why_right: >-
+    Rule 1.6(b)(3) permits a lawyer to reveal information to prevent, mitigate, or rectify substantial
+    injury to another's financial interests that has resulted from a client's crime or fraud in furtherance
+    of which the client used the lawyer's services, and it stays available after the crime or fraud
+    is complete. Every exception in Rule 1.6(b) is permissive as to Rule 1.6 itself: a lawyer who
+    declines to use one breaks nothing. Other rules turn a permitted disclosure into a required one
+    only where speaking is necessary to avoid assisting a client's crime or fraud. The laboratory
+    is shut, the false billing has stopped and the templates are in use nowhere, so nothing is left
+    to assist. Attorney is not subject to discipline. (Chapter 7, section 7.2.2)
+  why_wrong:
+    A: >-
+      A duty to speak does exist, and it is narrower than that. Rule 4.1(b) forbids a lawyer to
+      withhold a material fact from a third person where disclosure is necessary to avoid assisting
+      a client's criminal or fraudulent act, and it bites while the wrongdoing is live. The
+      laboratory has closed, the last false invoice is months old, and the templates are in use
+      nowhere, so no ongoing act remains for silence to help along.
+    B: >-
+      Whether a warning would have worked is beside the point. The exception describes when a lawyer
+      may speak, not when a lawyer must weigh the odds of recovery. A loss that could still be repaired
+      and one that could not leave the permission equally optional.
+    D: >-
+      Pressing the client to put the matter right is what a lawyer should attempt where that is feasible,
+      and Attorney did attempt it. That attempt is not what protects Attorney. What protects Attorney
+      is that the exception grants a choice and demands nothing, which would hold even if the conversation
+      had never happened.
+- id: bank-0016
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(5)"
+  rules:
+  - "1.6(b)(5)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Client, unhappy with the terms that ended a fence-line dispute, posted on a neighborhood forum:
+    "My lawyer bungled this case and cost me the whole boundary." Attorney replied on the same thread,
+    setting out the settlement figure and Client's instructions about staying out of trial. Client's
+    complaint has stayed on the forum, where forty neighbors have read it. Was Attorney's conduct
+    proper?
+  options:
+    A: "Yes, because a lawyer may answer a public attack."
+    B: "Yes, because everything Attorney posted about the settlement was accurate."
+    C: "No, because the duty outlives the matter."
+    D: "No, because public criticism is not by itself a controversy with the client."
+  answer: D
+  why_right: >-
+    Rule 1.6(b)(5) permits a lawyer to reveal information to establish a claim or defense in a
+    controversy between the lawyer and the client, to defend against a criminal charge or civil
+    claim based on conduct the client was involved in, or to respond to allegations in a proceeding
+    concerning the representation. ABA Formal Opinion 496 adds that public criticism, such as a
+    negative online review of the lawyer or the lawyer's services, is not in itself a controversy
+    between that lawyer and the client. Client posted a complaint on a forum and started nothing
+    else: no suit, no charge, no proceeding. With no exception open, the settlement figure and the
+    instructions stayed protected, and the reply was not proper. (Chapter 7, section 7.2.3)
+  why_wrong:
+    A: >-
+      Self-defense opens on a controversy with the client, a criminal charge, a civil claim, or allegations
+      in a proceeding about the representation. A critical post is none of those. A lawyer who could
+      answer every public complaint with client confidences would hold a permission far wider than
+      the one written.
+    B: >-
+      Truth is not the test. What is forbidden is revealing information relating to the representation,
+      and an accurate account of the settlement figure and the client's instructions reveals precisely
+      that. Nothing excuses a disclosure on the ground that the facts disclosed were correct.
+    C: >-
+      The duty does outlast the matter, and it survives the client's death as well, which is why
+      the settlement figure was still protected when the post appeared. Knowing that much shows only
+      that something was there to protect. It does not say whether anything lifted the protection,
+      and what settles that is the standing of a bad review.
+- id: bank-0029
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    At a hearing on the consignment of an antique clock collection, Client was traveling abroad.
+    Opposing counsel asked Attorney to recount what Client had said, in a closed meeting held so
+    that Attorney could advise on the consignment terms, about the lowest price Client would take.
+    The collection went to a saleroom in the spring and the catalog is already printed. The judge
+    told Attorney to answer or to state a ground. Must Attorney answer the questions?
+  options:
+    A: "Yes, because objects a client hands to a lawyer are not privileged communications."
+    B: "Yes, because a judge's direction compels an answer to every question put."
+    C: "No, because the lawyer asserts an absent client's privilege."
+    D: "No, if Client had instructed Attorney beforehand to object."
+  answer: C
+  why_right: >-
+    The client holds the attorney-client privilege, and the lawyer asserts it on the client's behalf
+    when the client is absent. The privilege covers a confidential communication between attorney
+    and client made for the purpose of obtaining legal assistance, and it blocks compelled disclosure.
+    Client was traveling while the meeting about the lowest acceptable price, held so Attorney could
+    advise on the consignment terms, was put in issue. Failure to claim the privilege when the opportunity
+    arises is itself a ground of waiver, so objecting was the whole of Attorney's job in that chair.
+    Attorney need not answer. (Chapter 6, section 6.1)
+  why_wrong:
+    A: >-
+      Objects and words are being swapped. Physical items a client hands over are not privileged,
+      and a clock is plainly an object, but what counsel asked for is what Client said about the
+      price, a communication made to obtain advice on the consignment terms. Statements about an
+      object are where privilege lives.
+    B: >-
+      Compelled disclosure is the very thing privilege exists to block, so a valid objection is a
+      lawful response rather than a refusal to take part. Reading a direction from the bench as an
+      obligation to answer regardless would leave the privilege with no work to do in any courtroom.
+    D: >-
+      Advance instructions add nothing to the lawyer's authority. Asserting a client's privilege
+      belongs to the role itself, which is what shields a client who is not in the room from losing
+      the protection by silence. An instruction would have confirmed the course, not created the
+      power to take it.
+- id: bank-0017
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(5)"
+  rules:
+  - "1.6(b)(5)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    The sale of a marina closed in April with Alpha acting for Client, the seller. A month later
+    Beta, who acts for the buyer, wrote to Alpha: "That obligation was buried with your help, and
+    a claim against you personally will follow." Beta's letter gave Alpha a month to answer before
+    any suit. Alpha replied that week, setting out what Client had said about the dredging permit
+    and the advice Alpha had given in return. Client heard of the exchange from Beta afterward. Is
+    Alpha subject to discipline?
+  options:
+    A: "Yes, because no suit or disciplinary complaint had been filed when Alpha replied."
+    B: "Yes, unless Client had authorized Alpha to answer the letter from Beta."
+    C: "No, because the right to respond arose when the accusation was made."
+    D: >-
+      No, because a lawyer's duty of confidentiality ends when the matter that produced the information
+      closes.
+  answer: C
+  why_right: >-
+    Rule 1.6(b)(5) permits a lawyer to reveal information to establish a defense to a civil claim
+    against the lawyer based upon conduct in which the client was involved. Comment [10] fixes the
+    moment: the right to respond arises when an assertion of the lawyer's complicity has been made,
+    the lawyer need not await the commencement of an action or proceeding, and the lawyer may answer
+    the third person who made the assertion. Counsel for the buyer asserted that Alpha had helped
+    bury the dredging obligation, and that is such an assertion. Alpha answered it with the exchanges
+    the accusation put in issue and no more. Alpha is not subject to discipline. (Chapter 7, section
+    7.2.3)
+  why_wrong:
+    A: >-
+      Waiting for a filing is exactly what the exception does not require. The right to respond opens
+      when the assertion of complicity is made, and the lawyer may answer the accuser directly rather
+      than sit silent until someone sues. A permission keyed to commencement would mute the lawyer
+      during the very weeks it was written for.
+    B: >-
+      Client approval is one route to a permitted disclosure, and self-defense is another that runs
+      independently of it. That independence matters most when the accusation concerns what the client
+      did, since such a client has every reason to withhold approval. Making consent a condition
+      would fold the two routes into one.
+    D: >-
+      Confidentiality outlives the matter that produced it. The duty survives termination of the
+      representation and is enforced against a lawyer who has closed the file for good, which is
+      why a sale that completed in April protects Client still. What opened the door was the assertion
+      of complicity, and the reply had to stay inside what meeting that assertion required.
+- id: bank-0018
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(5)"
+  rules:
+  - "1.6(b)(5)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney negotiated a licensing deal for Client, a wedding photographer, at an agreed rate of
+    $340 an hour. Client used the license terms through two busy seasons, paid the first three invoices,
+    and then let the balance run to $18,600 over eleven months. Attorney sent reminders in March,
+    June and September; Client's studio manager answered the last one with a promise to look at the
+    account after the wedding season. Attorney sued in a local court to collect the fee. The complaint
+    attached a task-by-task account of the hours: the drafting, the calls with the other side, and
+    the revisions each round produced. The account showed dates, tasks and time, and the rest of
+    the file stayed in Attorney's office. Was it proper for Attorney to attach the account?
+  options:
+    A: "Yes, if the account proved no more than the services and their value."
+    B: "Yes, because disclosure to carry out the representation needs no consent."
+    C: "No, because Client never accused Attorney of mishandling the work."
+    D: "No, unless Client had approved the account in writing."
+  answer: A
+  why_right: >-
+    Rule 1.6(b)(5) permits a lawyer to reveal information to establish a claim on behalf of the lawyer
+    in a controversy between the lawyer and the client, and Comment [11] states that a lawyer entitled
+    to a fee may prove the services rendered in an action to collect it. An unpaid balance after
+    months of unanswered reminders is that controversy. A task-by-task account is the proof such
+    a claim needs, and nothing beyond the services and their value went into the filing, which keeps
+    the disclosure no greater than reasonably necessary. Attaching the account was proper. (Chapter
+    7, section 7.2.3)
+  why_wrong:
+    B: >-
+      Implied authority is real: a lawyer may make the disclosures appropriate to carrying out the
+      representation without asking first. Suing a former client for money is not carrying out that
+      representation, which ended before the complaint was drafted. What permits the account is the
+      exception for the lawyer's own claim, not the authority that runs with a live matter.
+    C: >-
+      Answering a charge of complicity is one branch of the exception. Establishing a claim of the
+      lawyer's own in a controversy with the client is a separate branch that stands on its own feet.
+      A lawyer suing for an unpaid fee waits to be accused of nothing.
+    D: >-
+      No writing appears anywhere in this permission. A client who has stopped paying will not bless
+      an itemized account, and an exception that waited for that blessing would never operate at
+      all. The formality is invented.
+- id: bank-0019
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(6)"
+  rules:
+  - "1.6(b)(6)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client runs archaeological salvage digs and relies on Attorney for permit compliance: which permits
+    a site needs, how long finds may be held, what the state museum must be told. In litigation between
+    two other parties over the ownership of a shipwreck cargo, a subpoena reached the whole salvage
+    file: field notes, photographs, permit correspondence, and a folder of Attorney's advice memoranda,
+    four boxes in all. The subpoena set a return date two weeks out. Attorney asserted two nonfrivolous
+    objections: part of the file recorded confidential legal advice, and the issuing body lacked
+    authority over an out-of-state custodian. Both were briefed and argued over three weeks, and
+    Client paid for every hour of it. The court overruled both objections on a Tuesday and ordered
+    production. That same afternoon Attorney had the file copied and delivered to the parties' counsel.
+    Client learned of the ruling a week later, from the other parties' counsel. Was Attorney's conduct
+    proper?
+  options:
+    A: "Yes, because complying with an order of the court is a permitted disclosure."
+    B: "No, because the file went out before any consultation about an appeal."
+    C: >-
+      No, because an appellate court would have reversed the production order on the objection about
+      legal advice.
+    D: "No, because the folder of advice memoranda was privileged material."
+  answer: B
+  why_right: >-
+    Rule 1.6(b)(6) permits a lawyer to reveal information to comply with other law or a court order.
+    Before anything is turned over the lawyer should, absent the client's informed consent to do
+    otherwise, assert every nonfrivolous objection available, and after an adverse ruling the lawyer
+    must consult the client about an appeal; if the client declines to appeal, the lawyer may comply.
+    Attorney did the first half and skipped the second. The file went out the same afternoon, and
+    the chance to weigh a review was gone before Client knew there had been a ruling. Attorney's
+    conduct was not proper. (Chapter 7, section 7.2.3)
+  why_wrong:
+    A: >-
+      Compliance with a court order is indeed a permitted disclosure, which is why Attorney could
+      lawfully have handed the file over at the end of the process. The permission arrives with steps
+      attached. Once a ruling goes against the client the lawyer must consult the client about an
+      appeal, and reciting the permission while skipping that step leaves out the very thing Client
+      never got.
+    C: >-
+      Propriety does not wait on how an appeal would have come out. What a client is owed after an
+      adverse ruling is the consultation, not a victory; a client who is told, appeals and loses
+      has received everything the rule secures. Measuring the outcome rather than the conduct tests
+      the wrong thing.
+    D: >-
+      Privileged content is not the trigger. One objection did concern confidential legal advice,
+      but the duty to consult the client about review follows any adverse ruling and covers information
+      relating to the representation whether or not a privilege attaches. Narrowing the duty to privileged
+      material shrinks it to a fraction of its reach.
+- id: bank-0020
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(2)"
+  rules:
+  - "1.6(b)(2)"
+  - "1.6(a)"
+  - "4.1(b)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney wrote an opinion letter for Client, a solar-panel installer, confirming that a block
+    of sixty installation contracts was signed and enforceable. Client handed the letter to Lender,
+    which advances money against those contracts each month. Since the spring, forty-four of the
+    sixty contracts have been canceled. Client keeps sending the same letter with every new draw
+    request and reads Lender's monthly advances as proof that the letter still works. Lender will
+    advance $900,000 this week against contracts that have lapsed. Asked to correct the letter, Client
+    answered, "The letter is accurate as of its date, and it stays in the file." Client has instructed
+    Attorney to stay silent. Must Attorney disclose the cancellations to Lender?
+  options:
+    A: "Yes, if Lender demands written confirmation that the contracts remain in force."
+    B: "Yes, because speaking is necessary to avoid assisting the client's ongoing fraud."
+    C: "No, because every exception in the confidentiality rule is permissive."
+    D: >-
+      No, unless a court orders Attorney to produce the opinion letter and the current contract list.
+  answer: B
+  why_right: >-
+    Rule 1.6(b)(2) permits a lawyer to reveal information to prevent a client's fraud that is reasonably
+    certain to cause substantial injury to another's financial interests, where the client is using
+    the lawyer's services in furtherance of it. Client sends Attorney's own opinion letter with each
+    draw request to pull money Lender will not recover, which supplies both the fraud and the services
+    nexus, so Rule 1.6 no longer prohibits disclosure. Rule 4.1(b) then forbids a lawyer to fail
+    to disclose a material fact to a third person where disclosure is necessary to avoid assisting
+    a client's criminal or fraudulent act, unless Rule 1.6 prohibits it. That repeated use of the
+    letter turns a permission into a duty. Attorney must disclose. (Chapter 7, section 7.2.2)
+  why_wrong:
+    A: >-
+      A demand from the deceived party is not what creates the duty. What creates it is that speaking
+      is necessary to avoid assisting the client's fraud, and a lender still relying on a stale opinion
+      letter is the last party likely to think of asking for a fresh one. Right result, invented
+      trigger.
+    C: >-
+      Every permission in paragraph (b) is optional as against Rule 1.6 itself, and that much is
+      exactly right. Its effect here runs the other way: once a permission applies, Rule 1.6 no longer
+      prohibits the disclosure, and a different rule is then free to require it. The duty comes from
+      that other rule.
+    D: >-
+      An order from a court is a permission of its own, and no tribunal is involved in these facts.
+      A lawyer whose work is being used month after month to draw money from a lender does not wait
+      for a judge before acting on it.
+- id: bank-0021
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(7)"
+  rules:
+  - "1.6(b)(7)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    For six weeks Attorney and another firm have worked through an offer to move Attorney's practice
+    across, down to the compensation and the start date. The hiring firm asked for a matter list
+    so its conflicts staff could run a check, and Attorney sent one over on a Monday. Alongside the
+    ordinary entries, a road-widening arbitration, two employment claims and a will, one line recorded
+    that a named client is assembling $200 million in financing for a bid to buy a listed competitor,
+    a plan the client has carried in a sealed folder since January. The hiring firm's conflicts staff
+    logged the list, ran the check, and filed it in a locked drawer. Was it proper for Attorney to
+    send the list?
+  options:
+    A: "Yes, because substantive discussions about the move had already begun."
+    B: "Yes, unless the conflicts staff put the list to another use."
+    C: "No, because the entry described a takeover the market has yet to see."
+    D: "No, only if the client had asked Attorney to keep the plan quiet."
+  answer: C
+  why_right: >-
+    Rule 1.6(b)(7) permits a lawyer to reveal limited information to detect and resolve conflicts
+    arising from a change of employment, but only where the disclosure would not compromise the attorney-client
+    privilege or otherwise prejudice the client. Comment [13] holds the content down to what conflict
+    detection requires, ordinarily the identity of the persons and entities involved, a brief summary
+    of the general issues, and whether the matter has terminated; an unannounced corporate takeover
+    sits outside what this exception reaches. The line told the hiring firm about a bid the client
+    has kept from the market, when the client's identity and a brief description of the general issue
+    were all the check required. Sending the list was not proper. (Chapter 7, section 7.2.3)
+  why_wrong:
+    A: >-
+      Substantive discussions must indeed be under way before anything is disclosed, and weeks of
+      talk about compensation and a start date clear that bar comfortably. The condition is a gate,
+      not a license. Past it the disclosure must still stay inside what conflict detection needs
+      and must still not prejudice the client, and an unannounced takeover fails on both counts.
+    B: >-
+      Material shared for a conflicts check may be deployed only so far as the analysis requires,
+      and the hiring firm respected that. Careful handling by a recipient does not repair a disclosure
+      the exception never authorized. The breach was complete when the line left Attorney's hands.
+    D: >-
+      Prejudice is measured by what a disclosure does to the client, not by whether the client thought
+      to ask for silence. A bid the market has not seen is damaged by being described whether or
+      not anyone gave instructions about it, and no instruction is needed to make the limit bite.
+- id: bank-0023
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(4)"
+  rules:
+  - "1.6(b)(4)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney holds $75,000 in settlement money for Client and doubts whether a proposed disbursement
+    is allowed. The state bar runs an ethics helpline. Attorney plans to telephone it, put the problem
+    as a hypothetical describing the shape of the transaction and the competing claims, keep the
+    client's name out of it, and ask only about Attorney's own obligations. Is it proper for Attorney
+    to make that call?
+  options:
+    A: "Yes, if the ethics counsel promises to keep the inquiry confidential."
+    B: "Yes, because a lawyer may reveal information to get ethics advice."
+    C: "No, because sharing without consent stops at the walls of the firm."
+    D: "No, unless Client agrees to the inquiry beforehand."
+  answer: B
+  why_right: >-
+    Rule 1.6(b)(4) permits a lawyer to reveal information relating to the representation to secure
+    legal advice about the lawyer's own compliance with the rules governing lawyers, to the extent
+    the lawyer reasonably believes necessary. A lawyer using it should frame the problem as a hypothetical
+    and should not reveal the client's identity beyond what is needed. Attorney plans to describe
+    the shape of the disbursement problem, to keep the client's name out of it, and to ask only about
+    Attorney's own obligations. That is the permission operating as written, and it works without
+    asking the client. Telephoning the helpline on those terms would be proper. (Chapter 7, section
+    7.2.3)
+  why_wrong:
+    A: >-
+      An undertaking from the person answering is no part of this permission. What allows the inquiry
+      is the exception for advice about the lawyer's own compliance, together with the hypothetical
+      framing that keeps the disclosure small. A promise of secrecy would be welcome and changes
+      nothing.
+    C: >-
+      Lawyers in a firm may share a client's information in the normal course of practice, and that
+      is genuine implied authority. It describes one lawful route without closing the others. A separate
+      exception lets a lawyer look outside the firm for advice about the lawyer's own compliance,
+      which is the route Attorney proposes to take.
+    D: >-
+      Asking the client first is not a precondition. Consent is one doorway to a permitted disclosure
+      and this exception is another, running independently of it. That independence matters most
+      where the lawyer does not yet know whether the step contemplated is allowed at all.
+- id: bank-0024
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(2)"
+  rules:
+  - "1.6(b)(2)"
+  - "1.6(b)(3)"
+  - "1.6(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Client, a commercial pilot academy, hands every applicant an enrollment agreement and a guaranteed-placement
+    letter that Attorney drafted three years ago. The academy lost its training approval last spring,
+    and its graduates now leave with a certificate nine airlines have stopped recognizing. Attorney
+    found the lapse in the academy's own file, which also holds a lease renewal for the hangar, a
+    trademark application for the academy's crest, and a payroll audit covering two years of instructor
+    overtime. The hangar lease was renegotiated in 2022 after a storm took the roof off, and the
+    flying club that opposes the trademark shares the field on alternate weekends. The academy's
+    two simulators came second-hand from a regional carrier. The lease runs to 2034; the payroll
+    audit found $12,000 owing to two instructors. Nine applicants signed after the approval lapsed,
+    paid tuition of $46,000 each that the agreement makes non-returnable, and have lost it. Client
+    is booking new applicants this month on the same two documents. Asked about the letters, Client's
+    principal told Attorney, "They stay in use whatever anyone thinks." Everything the insurer and
+    the regulator know about the academy has come from the academy's own filings. Which of the following
+    states the most Attorney may reveal?
+  options:
+    A: "Reveal enough to stop the new signings, and nothing more."
+    B: "Reveal enough to stop the signings and to help the nine recover their tuition."
+    C: "Hand the academy's whole file to everyone who has paid tuition since the approval lapsed."
+    D: >-
+      Reveal nothing, because a lawyer must first try to persuade the client to correct the documents
+      and repay the tuition.
+  answer: B
+  why_right: >-
+    Rule 1.6(b)(2) permits a lawyer to reveal information to prevent a client's crime or fraud that
+    is reasonably certain to cause substantial injury to the financial interests or property of another,
+    where the client has used or is using the lawyer's services in furtherance of it. Rule 1.6(b)(3)
+    reaches that same injury once it has resulted, and Comment [8] carries it on even after the crime
+    or fraud is complete. Client is still signing applicants on documents Attorney drafted, and nine
+    applicants have already lost their tuition on those same documents, so both permissions are open.
+    Each runs only as far as Attorney reasonably believes necessary. Attorney may reveal enough to
+    stop the signings and to help the nine recover. (Chapter 7, section 7.2.2)
+  why_wrong:
+    A: >-
+      Prevention is only half of what these facts open. A second permission reaches financial injury
+      that has already resulted from a client's crime or fraud, and it keeps working after the wrongdoing
+      is finished. Stopping the new signings is permitted, but the nine applicants whose tuition
+      is gone sit inside the rule too, so this stops short of the reach these facts allow.
+    C: >-
+      This releases the file wholesale. A permission opens only what serves its purpose, and any
+      adverse disclosure must be no greater than the lawyer reasonably believes necessary. A lease
+      renewal, a trademark application and a payroll audit do nothing to halt the signings or to
+      return anyone's tuition, and they stay protected.
+    D: >-
+      Persuasion first is genuine law: whenever feasible a lawyer should try to convince the client
+      to act in a way that removes the need to reveal anything at all. It does not survive a client
+      who has already said the letters stay in use. That road is closed, and both permissions remain
+      open on facts where the wrongdoing continues.
+- id: bank-0025
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    At a hearing over a late boat-lift installation, the panel took the delivery date from a receipt
+    Client had signed and produced in the exhibit bundle. Both sides had listed the receipt, and
+    the installer's own delivery log carried the same date. Attorney told the panel the lift arrived
+    in June and asked to move to the workmanship evidence, where the dispute lay. The hearing ran
+    another two days on the quality of the winch housing. Reading the transcript afterward, Client
+    objected that the same date had come up in a private meeting in Attorney's office in the spring,
+    and wrote that the conversation had been meant for Attorney alone. Attorney's engagement letter
+    leaves the conduct of hearings to Attorney. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the duty covers matter information from every source."
+    B: "Yes, unless Client had approved the concession beforehand."
+    C: "No, because the admission was impliedly authorized to advance the representation."
+    D: "No, because the concession shortened the hearing."
+  answer: C
+  why_right: >-
+    Rule 1.6(a) permits a disclosure that is impliedly authorized in order to carry out the representation.
+    Except so far as the client's instructions or special circumstances cut that authority back,
+    a lawyer may make disclosures appropriate to carrying out the representation, and admitting a
+    fact that cannot properly be disputed is the standard illustration. The delivery date sat on
+    a receipt Client signed and produced, and nobody contested it. Conceding it to reach the contested
+    workmanship issue is that illustration exactly, and Client gave no instruction limiting Attorney's
+    authority. Attorney is not subject to discipline. (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      Breadth is stated correctly and then asked to do too much. Information relating to the representation
+      does reach anything connected to the matter from any origin, but the prohibition carries three
+      exits, and implied authority is one of them. Naming an uncontested date to move a hearing along
+      sits inside that exit, so the width of the duty settles nothing.
+    B: >-
+      Prior approval is not the baseline. Implied authority operates without asking, and what defeats
+      it is a client instruction limiting the lawyer's authority, which nobody gave before the panel
+      sat. Making advance permission the default would leave a lawyer unable to concede even a date
+      the client's own receipt records.
+    D: >-
+      A shorter hearing is the wrong measure. What permitted the admission is that it was appropriate
+      to carrying out the representation, judged when Attorney made it, and a concession that lengthened
+      the hearing would be analyzed the same way. Outcome neither creates implied authority nor withdraws
+      it.
+- id: bank-0026
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  - "1.9(c)(2)"
+  - "1.9(c)(1)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    An arbitration over a botched church steeple restoration ended against Client, a stonemason,
+    and the trade association posted the award in full on a website anyone may search. The award
+    page has drawn a dozen visits since May, when the representation ended. At a heritage conference
+    months later, Attorney presented the dispute as a case study and named Client. Client heard of
+    the talk from a former apprentice. Was it proper for Attorney to name Client at the conference?
+  options:
+    A: "Yes, because a former client's generally known information may be used."
+    B: "Yes, because the association had already published the award to the world."
+    C: "No, because the posted award named Client in its caption."
+    D: "No, because matter information stays protected when it is publicly accessible."
+  answer: D
+  why_right: >-
+    Rule 1.6(a) bars revealing information relating to the representation absent the client's informed
+    consent, implied authority, or an exception in paragraph (b), and that information covers anything
+    connected to the matter from any source, including material sitting on the public record. The
+    duty survives termination of the representation and is enforced against a former client through
+    Rule 1.9(c)(2). Publicly available is not the same as generally known, and Rule 1.6 carries no
+    generally-known exception of any kind. Attorney named Client to a room of strangers months after
+    the representation ended, on the strength of an award that anyone may search and nobody has mentioned.
+    The presentation was not proper. (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      A real carve-out is aimed at the wrong duty. Rule 1.9(c)(1) frees generally known information
+      for adverse use against a former client; nothing in it permits revealing, and Rule 1.6 has
+      no generally-known exception of its own. A searchable award and a sealed one are treated alike
+      for what a lawyer may volunteer.
+    B: >-
+      Publication by somebody else does not enlarge what a lawyer may say. Rule 1.6 forbids revealing
+      information relating to the representation, and it carries no exception for material an association
+      has posted on a website. Naming Client from the platform supplied the link between the stonemason
+      and the dispute, which is the very connection the duty withholds.
+    C: >-
+      A caption decides nothing. The duty reaches information relating to the matter whatever its
+      origin, so whether a public document happens to print the client's name does not control what
+      a lawyer may say out loud. Rule 1.6 carries no exception keyed to publication, and a lawyer
+      who volunteers the client's name supplies the link the duty exists to withhold.
+- id: bank-0027
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(c)"
+  rules:
+  - "1.6(c)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Client runs a bakery from a unit where the internet drops out most afternoons, and is in a dispute
+    with a flour supplier. Client asked Attorney to send drafts to the fax machine in the shared
+    office used by the building's other tenants. Attorney set out what that meant: other tenants
+    collect paper from that machine, a draft can sit in the tray for hours, and the firm's secure
+    portal is free to use. "The fax is the only thing that works here," Client answered, and asked
+    again. Attorney faxed a six-page draft on a Tuesday morning. A tenant read it that morning, before
+    Client came down for it. Is Attorney now subject to discipline?
+  options:
+    A: "Yes, because reasonable efforts to prevent unauthorized access are required."
+    B: "Yes, unless Attorney had encrypted the pages before sending them."
+    C: "No, because a lawyer is accountable only for a disclosure the lawyer makes deliberately."
+    D: "No, if Client chose the fax after hearing what the shared machine allowed."
+  answer: D
+  why_right: >-
+    Rule 1.6(c) requires a lawyer to make reasonable efforts to prevent inadvertent or unauthorized
+    disclosure of, or unauthorized access to, information relating to the representation. Comment
+    [19] adds that a client may give informed consent to a means of communication the rule would
+    otherwise prohibit. Attorney laid out the open tray, the other tenants and the free portal, and
+    Client took all of that in and asked for the fax again. That is consent to the means, and it
+    answers the safeguarding duty even though a tenant read the draft. Attorney is not subject to
+    discipline. (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      The safeguarding duty is stated accurately and then treated as unwaivable. Reasonable efforts
+      are indeed required, and a method affording no reasonable expectation of privacy ordinarily
+      calls for something better. A client who has heard what could go wrong may still consent to
+      a means the rule would otherwise close, and that consent governs here.
+    B: >-
+      Encryption is nowhere a fixed condition. Reasonableness turns on how sensitive the material
+      is against how burdensome the available protections would be, and scrambling a page destined
+      to print into an open tray would not touch the risk that materialized. Adding a formal requirement
+      invents a step the rule never imposed.
+    C: >-
+      Right outcome, false ground. The safeguarding duty is aimed at inadvertent disclosure and at
+      unauthorized access alike, so a lawyer whose precautions fall short answers for a leak she
+      never meant to cause. What excuses Attorney is Client's choice of the fax, made after hearing
+      what the shared machine allowed.
+- id: bank-0022
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(7)"
+  rules:
+  - "1.6(b)(7)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Two small firms opened merger talks in the autumn. By December the partners had settled the ratio,
+    the name and the lease of the combined office, and turned to conflicts. Attorney, who leads one
+    firm, prepared a schedule listing, for each of its 214 open and closed matters, the client, the
+    party on the other side, one line naming the general issue, and whether the matter had ended.
+    A typical line read: "Tenant against Landlord, service charge arrears, closed 2024." It went
+    by courier to the lawyer running the other firm's review, who checked it against her own list
+    and returned it the same week. Attorney's clients learned of the merger talks from a circular
+    in January. Was it proper for Attorney to send the schedule?
+  options:
+    A: "Yes, because the schedule carried only what a conflicts check needs."
+    B: "No, unless the two firms carry the merger through to completion."
+    C: "No, because naming a client reveals information relating to the representation."
+    D: "No, unless every client had consented to the schedule beforehand."
+  answer: A
+  why_right: >-
+    Rule 1.6(b)(7) permits a lawyer to reveal information to detect and resolve conflicts of interest
+    arising from changes in the composition or ownership of a firm, provided the disclosure would
+    not compromise the attorney-client privilege or otherwise prejudice the client. Nothing may be
+    disclosed until substantive discussions about the new relationship have begun, and Comment [13]
+    describes the permitted content as ordinarily no more than the identity of the persons and entities
+    involved, a brief summary of the general issues, and whether each matter is open or closed. The
+    schedule was confined to those items and went out after the merger terms were settled. The disclosure
+    was proper. (Chapter 7, section 7.2.3)
+  why_wrong:
+    B: >-
+      Whether the two firms end up merging has no bearing here. What the exception weighs is when
+      the disclosure was made and what it contained, and both were in order before anyone knew how
+      the negotiation would end. A deal that collapses does not turn a sound conflicts exchange into
+      a breach.
+    C: >-
+      A client's name is information relating to the representation, which is why a lawyer cannot
+      hand it out at will. This exception is the answer to that problem rather than a casualty of
+      it: identity is the first item the permitted content contemplates, because a conflicts check
+      cannot run without it.
+    D: >-
+      Written agreement from every client is not what this permission runs on. Consent is a separate
+      route to disclosure, not a condition on this one, and an exception that required every client's
+      blessing before two firms could check for conflicts would be unusable.
+- id: bank-0028
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  - "1.6(b)(6)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Client, a bus company, is defending a claim brought by a passenger hurt in a depot fire. Two
+    years ago Landlord, who owns the depot, telephoned Attorney about a lease renewal and mentioned
+    in passing, "That alarm panel has been dead since the spring, and everyone in the yard knows
+    it." A subpoena has brought Attorney to a deposition, where the claimant's counsel asked what
+    Landlord said about the panel. Attorney refused to answer. The judge has overruled Attorney's
+    objections. Must Attorney answer?
+  options:
+    A: "Yes, because Landlord's remark was never a communication between Attorney and Client."
+    B: "Yes, if the claimant's counsel first puts the same inquiry to Landlord."
+    C: "No, because the confidentiality duty reaches whatever a lawyer learns from any source."
+    D: >-
+      No, because a subpoena reaches nothing a lawyer learned in the course of acting for a client,
+      whoever happened to say it.
+  answer: A
+  why_right: >-
+    Two shields sit side by side. The attorney-client privilege is an evidentiary rule: it shields
+    what a client tells a lawyer in confidence to obtain legal assistance, and it blocks compelled
+    disclosure. Rule 1.6 is an ethics rule reaching any information relating to the representation
+    whatever its origin, and it bars voluntary revealing. Landlord owns the depot and is a stranger
+    to the representation, so the remark about the alarm panel is material Attorney may not repeat
+    at will, and no attorney-client communication ever took place. Privilege never attached.
+    Compulsion of law reaches what the ethics duty alone protects, and with the objections overruled
+    Attorney must answer. (Chapter 6, section 6.1)
+  why_wrong:
+    B: >-
+      Legal process runs in no fixed order among witnesses. Whether the claimant's counsel could put
+      the same point to Landlord directly has no bearing on whether Attorney may be made to answer
+      it now. What would excuse Attorney is a privilege, and the only one in sight covers a client's
+      own confidential communications with a lawyer.
+    C: >-
+      The ethics duty is described accurately and pointed at the wrong danger. Rule 1.6 does cover
+      information relating to the representation however the lawyer came by it, a landlord's volunteered
+      remark included, and it stops Attorney from repeating that remark at will. What it governs
+      is voluntary revealing. Compelled testimony is privilege's ground, and privilege protects only
+      what passed between lawyer and client.
+    D: >-
+      Compulsion does not work that way. A court order or other law overrides the ethics duty, which
+      is why that duty guards against a lawyer speaking of her own accord rather than against legal
+      process. What defeats compelled testimony is privilege, and privilege attaches to a client's
+      confidential request for legal advice, never to a remark a landlord dropped into a conversation
+      about a lease.
+- id: bank-0030
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A reporter covering a professional football league telephoned Attorney, who is handling a confidential
+    dispute over a player transfer for one of the clubs. The reporter asked which club was paying
+    Attorney and what the work was costing, adding that fees and clients are common knowledge in
+    the league. Attorney is minded to give the club's name, the hourly rate of $600 and the size
+    of the retainer. The club engaged Attorney by a two-page letter that runs to fees and scope,
+    and the transfer talks continue this week. Is it proper for Attorney to answer the reporter?
+  options:
+    A: "Yes, because client identity and fee arrangements fall outside the privilege."
+    B: "Yes, because the club has given Attorney no instruction about publicity."
+    C: "No, because the ethics duty reaches information that the privilege leaves outside it."
+    D: "No, because answering would harm the club."
+  answer: C
+  why_right: >-
+    Who the client is, and what the client pays, are generally outside the privilege, which makes
+    privilege a poor guide to what a lawyer may say out loud. Privilege is an evidentiary rule
+    blocking compelled disclosure of confidential attorney-client communications; Rule 1.6 is an
+    ethics rule covering any information relating to the representation regardless of how the lawyer
+    learned it, and it bars voluntary revealing. Answering would hand a reporter the club's
+    identity, the rate and the retainer with no consent, no implied authority and no exception open.
+    Material a court could compel is not thereby material a lawyer may volunteer. Answering the
+    reporter would not be proper. (Chapter 6, section 6.1)
+  why_wrong:
+    A: >-
+      Correct about one shield, silent about the other. Identity and fees generally sit outside the
+      evidentiary privilege, so a court could compel them; the ethics duty covers any information
+      relating to the representation and prohibits the lawyer from volunteering it. What a tribunal
+      may extract and what a lawyer may say are separate inquiries.
+    B: >-
+      Nothing turns on what the club left unsaid. Revealing is prohibited unless the client consents,
+      implied authority covers the disclosure, or an exception applies, so this is not a protection
+      the client has to switch on by giving instructions. A club that authorized nothing authorized
+      nothing.
+    D: >-
+      Damage is not an element. Revealing is the conduct forbidden, and the analysis stops there
+      without asking whether the transfer negotiation goes worse afterward. A disclosure that costs
+      the client nothing and one that costs it a great deal breach the duty alike.
+- id: bank-0031
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney advised Client for many years on the gift of a family orchard to a neighboring farm.
+    Client died last winter, three months after the deed was signed. A local historian writing about
+    the orchard asked Attorney why the gift had been made and who had objected to it, and Attorney
+    turned the historian away. A grandchild of Client has now put the same two questions to Attorney,
+    writing that Client is gone, the estate is settled, and whatever Client told Attorney now belongs
+    to the family. The grandchild is a stranger to any proceeding, and the probate court closed the
+    file in the spring. May Attorney tell the grandchild what Client said?
+  options:
+    A: "Yes, because privilege yields on a deceased client's intent."
+    B: "Yes, because the grandchild now holds the rights Client held."
+    C: "No, because the duty of confidentiality outlasts the death of the client."
+    D: "No, because the file was already closed."
+  answer: C
+  why_right: >-
+    Rule 1.6(a) bars a lawyer from revealing information relating to the representation unless the
+    client gives informed consent, the disclosure is impliedly authorized to carry out the representation,
+    or an exception in paragraph (b) applies. That duty runs to current and former clients and survives
+    the death of client and lawyer alike. Client is dead, nobody has consented, no exception is open,
+    and no tribunal has ordered anything. What Client said in the orchard meetings stays protected,
+    and a relative's wish to hear it is none of the three routes out. Attorney may not tell the grandchild.
+    (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      A genuine privilege exception is being asked to license a private conversation. Privilege does
+      give way where a lawyer can give evidence of a deceased client's competency or intent in a
+      dispute over a will or a lifetime gift among people who all claim through that client.
+      Privilege is an evidentiary rule about what a court may compel, though, and lifting it leaves
+      the ethics bar on voluntary revealing exactly where it stood.
+    B: >-
+      Rights in an estate are not authority over a lawyer's confidences. The three routes out of
+      the prohibition are the client's informed consent, implied authority to carry out the representation,
+      and an exception in paragraph (b); a grandchild's wish to know is none of them. Client consented
+      to nothing before dying.
+    D: >-
+      Closing a file changes nothing that matters. The duty survives termination of the representation
+      and survives the client as well, so an open file and a closed one leave the same protection
+      standing. What keeps the orchard meetings out of this conversation is that continuing duty,
+      not the state of Attorney's paperwork.
+- id: bank-0032
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represents Client, a company that refills medical oxygen cylinders, in a trademark opposition.
+    Gathering exhibits, Attorney found a report by Client's own technician: one batch had been filled
+    from a line that had carried an industrial solvent, and a patient breathing from those cylinders
+    will suffer fatal lung damage. The six hundred cylinders in that batch sit in a warehouse and
+    go out to home-care patients from October onward. Client intends to ship them on schedule and
+    told Attorney to stay with the trademark and leave the warehouse alone. Attorney telephoned the
+    health regulator, identified the contaminated batch and the solvent, and rang off. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because the financial-harm exceptions require use of the lawyer's services."
+    B: "Yes, unless the contamination had been proved beyond doubt."
+    C: "No, if the batch had already injured a home-care patient."
+    D: "No, because death need not be imminent under this exception."
+  answer: D
+  why_right: >-
+    Rule 1.6(b)(1) permits a lawyer to reveal information to the extent the lawyer reasonably believes
+    necessary to prevent reasonably certain death or substantial bodily harm. Reasonably certain
+    does not mean imminent; the permission reaches future as well as ongoing threats, and the threat
+    may come from any source. A contaminated batch is heading for home-care patients over the coming
+    months, and the technician's own report makes fatal lung damage reasonably certain. That the
+    first exposure is weeks away does not shut the door. Attorney named the batch and the contamination
+    and nothing further, which respects the limit that any adverse disclosure be no greater than
+    reasonably necessary. Attorney is not subject to discipline. (Chapter 7, section 7.2.1)
+  why_wrong:
+    A: >-
+      That nexus belongs to the other exceptions. Disclosure to prevent or rectify a client's crime
+      or fraud does require that the client used or is using the lawyer's services, and nothing Attorney
+      drafted put solvent in a fill line. The physical-harm permission carries no services requirement
+      at all, and a threat from any source opens it.
+    B: >-
+      Certainty is set too high. What matters is whether death or substantial bodily harm is reasonably
+      certain, and a technician's report of a solvent-carrying line supplies that much without eliminating
+      every doubt. A lawyer made to rule out all doubt would reach the permission only after the
+      harm.
+    C: >-
+      Past casualties are not what opens this door. The permission covers future or ongoing threats
+      and does not reach disclosure aimed at harm that can no longer be prevented, so an earlier
+      injury would supply no ground. What supplies one is the untouched batch still on its way to
+      patients.
+- id: bank-0033
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    A bar association evening class covers the financing of grain storage, and Attorney has agreed
+    to teach a two-hour session on security interests that fail. Attorney plans to work through a
+    former client's file with the region, the crop, the size of the facility and the year all replaced,
+    and with every name kept out of it. The class of thirty lawyers meets in March. Must Attorney
+    obtain the client's consent before giving the talk?
+  options:
+    A: "Yes, because teaching is not among the permitted grounds for disclosure."
+    B: "Yes, because a former client's information stays protected after the matter ends."
+    C: "No, if the changed details leave the client unidentifiable."
+    D: "No, if the class promises confidentiality."
+  answer: C
+  why_right: >-
+    A lawyer may draw on client matters when teaching, lecturing or presenting without breaching
+    confidentiality, provided there is no reasonable likelihood that listeners could work out who
+    the client is or what the situation was. That is not one of the exceptions in Rule 1.6(b); it
+    works because nothing protected is revealed. Rule 1.6(a) prohibits revealing information
+    relating to the representation, and the prohibition also reaches disclosures that could
+    reasonably lead a third person to discover it. Region, crop, size and year are all changed,
+    leaving a listener nothing to work from. No consent is needed. (Chapter 7, section 7.2.3)
+  why_wrong:
+    A: >-
+      Reaching for an exception skips the prior inquiry. Paragraph (b) matters only once protected
+      information would otherwise be revealed, and an account identifying nobody reveals none. Teaching
+      needs no permission slip where there is nothing to permit.
+    B: >-
+      The duty does survive termination and is enforced against a former client through Rule 1.9(c)(2),
+      so this states real law. It settles nothing here, because what the duty protects is information
+      relating to the representation, and a talk stripped of region, crop, size, year and name discloses
+      none. A surviving duty still needs something to bite on.
+    D: >-
+      Promises collected from the audience fix the wrong problem. What keeps this talk outside the
+      prohibition is that no protected information reaches anyone, since the client cannot be worked
+      out from the account. Undertakings would not rescue a talk that identified the client, and
+      they add nothing to one that does not.
+- id: bank-0034
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  - "1.8(b)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    While representing Client on the renewal of a warehouse lease, Attorney heard from a clerk at
+    the county roads office that an interchange has been approved two miles from a vacant lot on
+    the far side of town, and that the approval will lift the lot's value by nearly half. Client
+    walked that lot in the spring with a broker, measured the distance to the loading routes, and
+    turned it down in a signed memorandum in April, six weeks before the roads office said anything
+    to Attorney. The memorandum calls the lot twenty minutes the wrong way from every dock the business
+    uses. The lease renewal turns on a rent review clause settled long before the interchange decision,
+    and Client's landlord owns property elsewhere in the county. The lot is listed with an agent
+    at the market price. The clerk's news has stayed in Attorney's own notebook. May Attorney buy
+    the lot?
+  options:
+    A: >-
+      Yes, because the confidentiality rule forbids a lawyer from revealing information relating
+      to the representation rather than from using it.
+    B: "Yes, because the purchase takes nothing away from what Client holds."
+    C: "No, because using a client's information to the client's disadvantage is barred."
+    D: "No, unless the interchange has already been announced to the public."
+  answer: B
+  why_right: >-
+    Rule 1.6 prohibits revealing information relating to the representation. The prohibition on using
+    such information to a current client's disadvantage is a separate one, carried by Rule 1.8(b),
+    and a lawyer contemplating a purchase must clear both. The clerk's news has stayed in Attorney's
+    notebook, so nothing is revealed. Client walked the lot, judged it useless to the business and
+    turned it down in a signed memorandum before the roads office said a word to Attorney, so buying
+    it takes nothing away from Client. Rule 1.8(b) needs a disadvantage, and there is none. Attorney
+    may buy the lot. (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      True, and it stops one step short. Rule 1.6's prohibition is on revealing, which a silent purchase
+      does not do. Rules 1.8(b), 1.9(c)(1) and 1.18(b) separately prohibit using information relating
+      to the representation to the client's disadvantage, so a lawyer who has revealed nothing still
+      has that second prohibition to clear. What clears it here is that Client rejected the lot in
+      writing first.
+    C: >-
+      Stated as law this is right: Rule 1.8(b) forbids using information relating to the representation
+      to a current client's disadvantage without the client's consent. That prohibition needs a disadvantage.
+      Client examined the lot, judged it useless to the business and refused it in a signed memorandum
+      before Attorney heard of the interchange, so the ground Attorney would buy is ground Client
+      had already let go.
+    D: >-
+      Publicity would matter if Attorney were repeating something. Attorney repeats nothing: the
+      clerk's news has gone no further than a notebook. Whether the plan has been announced leaves
+      the analysis where it stood, because a silent purchase reveals nothing to anyone.

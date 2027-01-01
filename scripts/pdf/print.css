@@ -1,0 +1,641 @@
+/*
+ * Print stylesheet for the MPRE PDF pipeline.
+ *
+ * Body type is Charis SIL (the free cut of Charter's design), headings and
+ * labels are Instrument Sans, and every h1 and the cover title are Bricolage
+ * Grotesque at 800, the website's own display face. The @font-face rules for
+ * all three are not in this file: scripts/pdf/fonts.ts builds them from the
+ * font files in scripts/pdf/assets/fonts/ and layout.tsx puts them in front
+ * of this stylesheet, so every machine prints the same type. The box grammar
+ * (rule / example / trap / tip / mnemonic) is carried over from
+ * src/app/styles/reader.css and src/app/styles/tokens.css -- same borders,
+ * same colour tokens -- because that is the house style the site already
+ * settled on; only the fonts and the page geometry are print specific.
+ */
+
+:root {
+  --paper: #ffffff;
+  --ink: #111111;
+  --g900: #1c1c1c;
+  --g700: #4d4d4d;
+  --g600: #666666;
+  --g500: #808080;
+  --g400: #a3a3a3;
+  --g300: #cfcfcf;
+  --g200: #e4e4e4;
+  --g150: #ededed;
+  --g100: #f4f4f4;
+  /* --accent, --accent-tint, --mark and --mark-deep are NOT declared here. They
+     come from scripts/pdf/brand.ts, which injects a second :root block after
+     this stylesheet (see layout.tsx htmlDocument), so the brand lives in one
+     TypeScript constant rather than in two places that can drift apart. */
+  /* Charis SIL second in the two sans stacks: it carries the few characters
+     the sans files lack (the non-breaking hyphen in "anti‑contact", "≤"), so
+     a heading never reaches for a font the machine happens to have. */
+  --font-body: "Charis SIL", serif;
+  --font-display: "Instrument Sans", "Charis SIL", sans-serif;
+  --font-title: "Bricolage Grotesque", "Charis SIL", sans-serif;
+  --font-mono: "Menlo", ui-monospace, monospace;
+}
+
+@page {
+  size: Letter;
+  margin: 0.75in 0.8in 0.8in 0.8in;
+}
+
+* { box-sizing: border-box; }
+html, body { padding: 0; margin: 0; background: var(--paper); color: var(--ink); }
+body {
+  font-family: var(--font-body);
+  /* The shipped PDFs run body Charter at about 10.5pt (measured by hand
+     against a printed page at Letter size); this was 10.6pt, close enough
+     to have been an accident rather than a choice. */
+  font-size: 10.5pt;
+  /* 1.45 until 24 Dec 2026. The shorter layout ("tidy") keeps every type size
+     and takes the air from the leading, the margins and the space around
+     paragraphs, headings and boxes. */
+  line-height: 1.4;
+  font-variant-ligatures: none;
+  /* Exact letter widths, not ones rounded to the screen's pixel grid. With
+     the static Instrument Sans files, the rounded widths left gaps inside
+     spaced capitals that a PDF reader takes for word spaces: copy or search
+     a rule-box label and it came out "A L AWYER SHAL L" (5 Nov 2026, fix
+     round 1). */
+  text-rendering: geometricPrecision;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ── page-break control ──────────────────────────────────────────────── */
+.pdf-page-break { break-before: page; }
+.pdf-avoid-break { break-inside: avoid; }
+/* A heading stays with the text under it, and is never split itself. */
+h1, h2, h3, h4 { break-after: avoid; break-inside: avoid; }
+/* A paragraph or list item that has to run over a page edge leaves at least
+   two of its lines on each side (three until 24 Dec 2026), so no page starts
+   or ends on a single line of it. printer.ts keeps the shortest ones whole
+   (keepShortParagraphsWhole). */
+.doc p, .doc li { orphans: 2; widows: 2; }
+/* The last three rows of the list that closes a chapter (its night-before
+   checklist, or the review sheet's last one) travel together, and so do the
+   last two notes of the answer that closes a round: no part ends on a page
+   with one or two lines. */
+:is(.doc .pdf-page-break, .doc.checklist-body) > :is(ul, ol):last-child > li:nth-last-child(3),
+:is(.doc .pdf-page-break, .doc.checklist-body) > :is(ul, ol):last-child > li:nth-last-child(2) { break-after: avoid; }
+.doc .ans-item:last-child .ans-why:nth-last-child(-n + 2) { break-inside: avoid; }
+.doc .ans-item:last-child .ans-why:last-child { break-before: avoid; }
+/* A line that introduces a list ("Two points on impermissible
+   requirements:") stays with the list; a group label ("ROUND 3") and a
+   chapter opener stay with what they open; a contents row is never split. */
+.doc p:has(+ ul), .doc p:has(+ ol) { break-after: avoid; }
+.doc .group-kicker, .doc .ch-open { break-after: avoid; }
+.doc .ch-open, .toc-row { break-inside: avoid; }
+/* The small capital label over a rule-box line ("MINIMUM DISCLOSURE") is a
+   line of its own, and stays with the words it labels. */
+.doc .rb-list .lead, .doc .deflist .lead { break-after: avoid; }
+/* Fix round 1: a list item whose own words introduce a list inside it ("No
+   protection for clear violations:") keeps them with that list, and a table
+   row is never split across two pages (the study schedules' day rows were).
+   A bold label paragraph over a table, a box or a paragraph is held to it
+   in printer.ts (keepLeadInsWithNext). The one-sheet's two columns are one
+   table row two sides long, so its row is let go. */
+.doc li > :is(ul, ol) { break-before: avoid; }
+.doc tr { break-inside: avoid; }
+.doc.compact-sheet tr { break-inside: auto; }
+
+/* ── headings ─────────────────────────────────────────────────────────── */
+h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 700; color: var(--ink); }
+/* The big titles (a chapter's, a product's, the contents page's) are the
+   website's own display face at its heaviest weight. */
+h1 { font-family: var(--font-title); font-weight: 800; }
+.doc h1 { font-size: 19pt; margin: 0 0 6pt; line-height: 1.25; }
+/* A title partway down a page (the schedules' plans, a title after a short
+   contents list). At the top of a page the space falls away. */
+.doc * + h1 { margin-top: 20pt; }
+.doc h2 { font-size: 14.5pt; margin: 18pt 0 7pt; padding-top: 8pt; border-top: 1px solid var(--g200); }
+.doc h2:first-of-type { border-top: none; padding-top: 0; }
+/* Left at round one's size and spacing on purpose. The one-sheet's section
+   headings are h3 as well (its cells render at topLevel 2, so its own `##`
+   lands here), and it is a two-sided sheet with no room to give: three extra
+   points of margin on this rule alone pushed it onto a third side. */
+.doc h3 { font-size: 12pt; margin: 12pt 0 5pt; }
+.doc h4 { font-size: 10.6pt; margin: 10pt 0 3pt; }
+
+/* ── chapter opener ───────────────────────────────────────────────────────
+   The first page of a chapter, which gets room the rest of the book does
+   not: a big accent numeral, a thin accent rule under it, the title, then
+   the NCBE topic line as a small accent label, then a gap before the first
+   section starts.
+
+   The topic line keeps the book's own sentence case. Spaced small caps would
+   look more like a label, but text-transform changes the glyphs Chromium
+   writes into the PDF, and this one line is quoted verbatim in the shipped
+   book -- so it is set small and in the accent instead, and the words come
+   back out of the PDF exactly as they went in. */
+.doc .ch-open { margin: 0 0 16pt; }
+.doc .ch-folio {
+  font-family: var(--font-display);
+  font-size: 48pt;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.03em;
+  color: var(--mark);
+  margin: 0 0 7pt;
+}
+/* The rule runs the full measure and sits between the numeral and the title,
+   which is what makes the top of the page read as a chapter opening rather
+   than as a page that happens to start with a big number. */
+.doc .ch-open h1 { font-size: 22pt; line-height: 1.16; max-width: 5.6in; border-top: 1.5pt solid var(--accent); padding-top: 10pt; margin: 0 0 6pt; }
+/* The chapter's old hook title, kept as a grey line under the new one. */
+.ch-subtitle { font-family: var(--font-body); font-size: 12pt; font-style: italic; color: var(--g600); margin: 0 0 8pt; }
+.doc .ch-lead { margin: 0 0 14pt; }
+.doc .ch-lead p { font-size: 11.4pt; line-height: 1.45; }
+.topic-line { font-family: var(--font-display); font-size: 9pt; font-weight: 700; font-style: normal; letter-spacing: .02em; color: var(--accent); margin: 0; }
+/* A chapter's first section heading sits under the opener's own space, so it
+   does not also carry the 22pt top margin and the hairline every later
+   section heading gets. */
+.doc .ch-open + h2, .doc .ch-lead + h2 { margin-top: 0; padding-top: 0; border-top: none; }
+/* The "1.6" in front of a heading. chapter.tsx wraps it in this span so the
+   number can carry the amber while the title itself stays black. */
+.doc h2 .h-no, .doc h3 .h-no { color: var(--mark-deep); }
+
+/* ── body text ────────────────────────────────────────────────────────── */
+.doc p { margin: 0 0 6.5pt; }
+.doc > :last-child { margin-bottom: 0; }
+.doc ul, .doc ol { margin: 0 0 6.5pt; padding-left: 18pt; }
+.doc li { margin-bottom: 2.5pt; }
+.doc em { font-style: italic; }
+.doc strong { font-weight: 700; }
+.doc a { color: inherit; text-decoration: underline; }
+
+.doc table { width: 100%; border-collapse: collapse; font-size: 9.4pt; margin: 0 0 10pt; }
+.doc th {
+  font-family: var(--font-display);
+  font-size: 8.6pt;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--g600);
+  font-weight: 700;
+  text-align: left;
+  border-bottom: 1px solid var(--ink);
+  padding: 0 8pt 4pt 0;
+  vertical-align: bottom;
+}
+.doc td { border-top: 1px solid var(--g200); padding: 3.5pt 8pt 3.5pt 0; vertical-align: top; }
+
+/* ── diagrams ──────────────────────────────────────────────────────────── */
+/* A chapter's drawing, inlined as SVG source by scripts/pdf/chapter.tsx
+   (Chromium prints from a string and cannot fetch a site path). The drawings
+   are about 600 units wide and are drawn to be read at 5.5in, which is a
+   shade wider than the 5.3in measure the body type runs on, so they sit a
+   little proud of the column rather than shrinking into it. The caption under
+   a drawing is the markdown line's alt sentence, set small. */
+figure.diagram { margin: 8pt 0; break-inside: avoid; }
+figure svg { width: 100%; max-width: 5.5in; height: auto; display: block; margin: 8pt auto; }
+/* The drawings name Helvetica Neue and Arial for their labels (they are the
+   site's own files, public/diagrams/); in print they take the display face
+   from the font files like every other label, so no machine font is used. */
+figure.diagram svg text { font-family: var(--font-display); }
+figure.diagram figcaption {
+  font-family: var(--font-display);
+  font-size: 8.4pt;
+  line-height: 1.35;
+  color: var(--g600);
+  text-align: center;
+  max-width: 5.5in;
+  margin: 0 auto;
+}
+
+/* ── callout boxes: same grammar as reader.css, print colours ──────────── */
+/* A rule box and a mnemonic stay whole, unless that would leave a hole in the
+   page before: then box-gaps.ts splits them, with the label said again. The
+   other three are plain sentences and may run over a page edge; the label
+   stays with the first of them. */
+.doc .rule, .doc .example, .doc .trap, .doc .tip, .doc .mnem { margin: 8pt 0; }
+.doc .rule, .doc .mnem { break-inside: avoid; }
+.doc .label, .doc .ex-no, .doc .mnem-word { break-after: avoid; }
+/* The last line of a box, a row or a definition carries no gap of its own:
+   the box's padding is the gap. */
+.doc :is(.rule, .example, .trap, .tip, .mnem, .rb-body) > :last-child { margin-bottom: 0; }
+.doc .label { font-family: var(--font-display); font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0 0 4pt; font-weight: 700; }
+
+/* A tinted panel, not just a top rule: the shipped PDFs' own front matter
+   calls this "the rule itself, in a gray box" (courses/mpre/products/01-front-matter.md),
+   and a bare hairline read as "a paragraph with a line over it" rather than
+   a box on the page next to it. */
+.doc .rule { background: var(--accent-tint); border-top: 2pt solid var(--accent); padding: 7pt 10pt 7pt; }
+.doc .rule .rb-list { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--g200); }
+.doc .rule .rb-list > li {
+  display: block;
+  border-top: 1px solid var(--g200);
+  padding: 3.5pt 0;
+  margin: 0;
+  font-size: 9.6pt;
+  line-height: 1.4;
+}
+.doc .rule .rb-list .lead {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 8pt;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 1pt;
+}
+.doc .rule .rb-list .lead:empty { display: none; }
+.doc .rule p { font-size: 9.6pt; line-height: 1.4; }
+.doc .rule :is(ul, ol) + p { margin-top: 5pt; }
+.doc .deflist { margin: 0 0 6.5pt; border-bottom: 1px solid var(--g200); font-size: 9.6pt; }
+.doc .deflist-row { display: block; border-top: 1px solid var(--g200); padding: 3.5pt 0; }
+.doc .deflist .lead { font-family: var(--font-display); font-size: 8pt; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); font-weight: 700; display: block; margin-bottom: 1pt; }
+
+/* A worked example is not a box. It is the body text with a rule over it and
+   its number in the margin above, which is as much furniture as it needs
+   beside a tinted rule box on the same page. The rule is the accent at a
+   hairline, so the page carries one colour and not a second heavy black
+   line competing with the headings. */
+.doc .example { border-top: 1pt solid var(--accent); padding-top: 5pt; }
+.doc .example .ex-no { font-family: var(--font-display); font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin-bottom: 3pt; }
+.doc .example p { font-size: 9.6pt; line-height: 1.4; color: var(--g900); }
+
+/* The three callouts, told apart at arm's length:
+ *
+ *   rule box   a filled panel in the accent tint, under a 2pt accent rule
+ *   trap       a 3pt amber bar on bare paper, the words in black
+ *   tip        a 1.5pt accent bar on bare paper, the words in grey
+ *
+ * The trap used to carry the accent tint as well, which made it read as a
+ * second rule box on any page that had both. The tint now means one thing.
+ * The label stays bold Instrument Sans in spaced caps, wide enough that
+ * pdftotext reads it back as "T R A P." the way it reads the shipped PDF's
+ * own trap label. */
+.doc .trap { border-left: 3pt solid var(--mark); padding: 2pt 0 2pt 12pt; }
+.doc .trap .label { color: var(--mark-deep); letter-spacing: .3em; font-size: 8.5pt; }
+.doc .trap p { font-size: 9.6pt; line-height: 1.4; }
+
+.doc .tip { border-left: 1.5pt solid var(--accent); padding: 2pt 0 2pt 12pt; }
+.doc .tip .label { letter-spacing: .18em; }
+.doc .tip p, .doc .tip li { font-size: 9.6pt; line-height: 1.4; color: var(--g700); }
+
+.doc .mnem { background: var(--g100); border: 1px solid var(--g300); padding: 7pt 10pt; }
+.doc .mnem .label { color: var(--accent); }
+.doc .mnem .mnem-word { font-family: var(--font-display); font-size: 13pt; font-weight: 700; letter-spacing: .04em; color: var(--accent); margin-bottom: 4pt; }
+.doc .mnem ul, .doc .mnem ol { list-style: none; padding-left: 0; margin-bottom: 0; }
+.doc .mnem li { border-top: 1px solid var(--g300); padding: 3.5pt 0; margin-bottom: 0; font-size: 9.6pt; }
+
+/* ── cover page ───────────────────────────────────────────────────────── */
+/*
+ * Cover B (the owner's pick, 5 Nov 2026): a black stripe down the left
+ * edge, and beside it a page laid out to fixed positions, so every one of
+ * the products' covers puts each part in the same place. The cover prints on
+ * a page of its own with no margin (`@page cover`), so the stripe runs to the
+ * paper's edge and the illustration can run off the right edge; the body
+ * pages keep the margins in the plain @page block above. The cover box is
+ * the paper's own size, which is what keeps it to exactly one page (the
+ * build stops if it ever prints two).
+ *
+ * Everything coloured here takes var(--accent), var(--mark),
+ * var(--mark-deep) or var(--paper) from brand.ts. The logo and the four illustrations are drawn
+ * in currentColor (scripts/pdf/assets/), so setting `color` on their wrapper
+ * is all it takes to move the whole cover to a new brand colour.
+ */
+@page cover { margin: 0; }
+.cover {
+  page: cover;
+  position: relative;
+  display: flex;
+  width: 8.5in;
+  height: 11in;
+  overflow: hidden;
+}
+
+/* The stripe, with the house and the course reading bottom to top. */
+.cover .spine {
+  flex: 0 0 48pt;
+  background: var(--accent);
+  color: var(--paper);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 54pt;
+}
+.cover .spine span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: var(--font-display);
+  font-size: 8.25pt;
+  font-weight: 700;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.cover .cover-body { flex: 1; position: relative; padding: 48pt 51pt 42pt 45pt; }
+
+.cover .mark { display: flex; align-items: center; gap: 7.5pt; color: var(--accent); }
+.cover .mark .logo { display: block; width: 21pt; height: 21pt; }
+.cover .mark .logo svg { display: block; width: 21pt; height: 21pt; }
+.cover .house {
+  font-family: var(--font-display);
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0;
+}
+
+/* The product's set number, "01" to "10", large and amber in the top
+   right corner. It sits above the title's line, so the two never meet. */
+.cover .set-no {
+  position: absolute;
+  top: 30pt;
+  right: 45pt;
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 112pt;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.04em;
+  color: var(--mark);
+}
+
+/* The course title: the house's display face at its heaviest. Narrow enough
+   that "The MPRE, Complete" breaks after its comma. */
+.cover .course {
+  position: relative;
+  font-family: var(--font-title);
+  font-size: 49.5pt;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--ink);
+  margin: 112pt 0 0;
+  max-width: 4.6in;
+}
+.cover .product {
+  font-family: var(--font-display);
+  font-size: 13.5pt;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--accent);
+  margin: 12pt 0 0;
+  max-width: 3.6in;
+}
+
+/* Large, and cut off by the paper's right edge. */
+.cover .art { position: absolute; top: 270pt; right: -82.5pt; color: var(--accent); }
+.cover .art svg { display: block; width: 352.5pt; height: 285pt; }
+
+.cover .tagline {
+  position: absolute;
+  top: 577.5pt;
+  left: 45pt;
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 14.25pt;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* The foot: the whole set, five to a row, this product in amber. */
+.cover .foot {
+  position: absolute;
+  left: 45pt;
+  right: 51pt;
+  bottom: 39pt;
+  border-top: 1.5pt solid var(--accent);
+  padding-top: 9pt;
+  font-family: var(--font-display);
+}
+.cover .set-label {
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 4.5pt;
+}
+.doc .cover .set-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 3pt 7.5pt;
+  margin: 0 0 9pt;
+  padding: 0;
+  font-size: 8.25pt;
+  line-height: 1.3;
+  color: var(--g600);
+}
+/* The review sheet's body puts a checkbox before every list row; the cover
+   shares its document, so the set list says no to it here. */
+.doc .cover .set-list li { margin: 0; padding: 0; }
+.doc .cover .set-list li::before { content: none; }
+.cover .set-list b { font-weight: 700; color: var(--g500); margin-right: 2pt; }
+.cover .set-list li.this, .cover .set-list li.this b { font-weight: 700; color: var(--mark-deep); }
+.cover .edition { font-size: 8.25pt; color: var(--g600); margin: 0 0 3.75pt; }
+/* The swappable footer line. Its words live in SITE_LINE in brand.ts. */
+.cover .siteline { font-size: 9pt; font-weight: 700; letter-spacing: .04em; color: var(--accent); margin: 0; }
+
+/* ── contents / TOC ───────────────────────────────────────────────────── */
+/*
+ * Two levels, told apart by face rather than by size alone: a chapter row is
+ * the display face, a section row under it is body type, indented and a shade
+ * grey. Dotted leaders carry the eye across to a right-aligned page number.
+ */
+.toc h1 { margin-bottom: 14pt; }
+/* A short contents page shares its sheet with what comes before or after it. */
+.doc p + .toc { margin-top: 20pt; }
+.toc-list { list-style: none; margin: 0; padding: 0; }
+.toc-row { display: flex; align-items: baseline; gap: 6pt; font-size: 10pt; margin-bottom: 5pt; }
+/* A chapter row. The extra space above it is what groups the section rows
+   under the chapter they belong to; the first row on the page has nothing to
+   be separated from, so it does not take it. */
+.toc-row:not(.indent-1) { font-family: var(--font-display); font-weight: 700; font-size: 10pt; margin-top: 13pt; }
+.toc-row:first-child { margin-top: 0; }
+.toc-row:not(.indent-1) .t-page { color: var(--accent); }
+.toc-row.indent-1 { padding-left: 18pt; font-size: 9.4pt; color: var(--g700); }
+/* Most section titles are short, but a few run past 100 characters (a chapter
+   subheading with a long rule list in it) -- nowrap on the whole row let those
+   run off the page edge instead of wrapping onto a second line. The label
+   wraps now; only the page number (and the leader's own baseline) stays on
+   one line, since that is the part a reader's eye is scanning down. */
+.toc-row .t-label { min-width: 0; }
+.toc-row .t-leader { flex: 1; border-bottom: 1px dotted var(--g400); position: relative; top: -2pt; align-self: flex-end; margin-bottom: 3pt; }
+.toc-row .t-page { white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* A row that is a link (toc.ts) is laid out exactly like one that is not: the
+   link takes the row's own flex line, and none of the body's link underline. */
+.toc-row .toc-link { display: flex; align-items: baseline; gap: 6pt; flex: 1; min-width: 0; color: inherit; text-decoration: none; }
+/* Charis SIL draws a little outside its own line box, and Chromium counts
+   that in a link's clickable area: a row pushed to the top of a new page
+   left a 1pt sliver of its link at the foot of the page before, which the
+   build's contents check reads as an extra row with no page number (5 Nov
+   2026). Clipping the link to its own box keeps every row one link. */
+.toc-row .toc-link { overflow: hidden; }
+
+/* ── flashcards ───────────────────────────────────────────────────────── */
+/* Review sheet: every bullet is a night-before checklist item, so it gets an
+   empty checkbox instead of a dot. It is drawn as a small square rather than
+   printed as the "☐" character, which none of the three font files has (5 Nov
+   2026): the character made each machine pick a box from its own fonts. */
+.doc.checklist-body ul { list-style: none; padding-left: 0; }
+.doc.checklist-body li { padding-left: 18pt; position: relative; }
+.doc.checklist-body li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .3em;
+  width: .72em;
+  height: .72em;
+  border: .8pt solid currentColor;
+}
+
+/*
+ * Prompts on one page, their answers on the next, each in the same place: a
+ * row is as tall on one page as on the other (card-pages.ts measures both
+ * sides and sets the height). One column, not two, so an answer printed on
+ * the back of its prompt lands behind it whichever way the sheet is turned
+ * over its long edge.
+ */
+.doc .card-page { break-inside: avoid; }
+.doc .card-head { display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; padding: 0 0 5pt; }
+.doc .card-head :is(h2, h3) { font-size: 12.5pt; line-height: 1.25; margin: 0; padding: 0; border: none; }
+.doc .card-row {
+  display: flex;
+  align-items: center;
+  border: .75pt solid var(--g300);
+  border-top-width: 0;
+  padding: 0 11pt;
+  break-inside: avoid;
+}
+.doc .card-row.first { border-top-width: .75pt; }
+.doc .card-row p { margin: 0; padding: 6pt 0; }
+.doc .card-row.prompt { font-family: var(--font-display); font-size: 9.6pt; line-height: 1.4; }
+.doc .card-row.answer { font-size: 10pt; line-height: 1.4; }
+.doc .card-row .c-no { font-family: var(--font-display); font-weight: 700; color: var(--accent); }
+
+/* ── questions ────────────────────────────────────────────────────────── */
+/*
+ * One question is one block: its number in the accent, the stem, the four
+ * choices indented under it, and a hairline closing it off from the next.
+ * The hairline is the only furniture -- a boxed question at four hundred
+ * repeats reads as a form to fill in rather than a page to work through.
+ */
+.doc .q-item { margin-bottom: 8pt; padding-bottom: 8pt; border-bottom: 1px solid var(--g200); break-inside: avoid; }
+.doc .q-item:last-child { border-bottom: none; }
+/* The question number. It is the first bold run of the stem's first
+   paragraph, folded into the markdown text rather than set beside it (see
+   `withLeadIn` in questions.tsx for why it has to be), so this is how the
+   stylesheet reaches it without a wrapper element that would break the line
+   pdftotext reads back. */
+.doc .q-stem > p:first-child > strong:first-child { color: var(--accent); }
+/* `q-stem` is a div (see questions.tsx) so a multi-paragraph stem keeps its
+   paragraph breaks; the leading number is folded into the markdown text
+   itself (bold, via `withLeadIn`) rather than a separately styled element,
+   so it stays part of the same paragraph pdftotext reads back as one line. */
+.doc .q-stem { font-size: 9.8pt; line-height: 1.4; margin-bottom: 4.5pt; }
+.doc .q-stem p { margin: 0 0 5pt; }
+.doc .q-stem p:last-child { margin-bottom: 0; }
+.doc .q-opts { list-style: none; margin: 0 0 0 20pt; padding: 0; font-size: 9.6pt; }
+.doc .q-opts li { margin-bottom: 2.5pt; }
+.doc .q-opts li:last-child { margin-bottom: 0; }
+/* Fix 8 (pre-beta audit): `break-inside: avoid` on the WHOLE answer used to
+   push a long explanation whole onto the next sheet rather than let it
+   split, which is what left 03 p299/p300/p309/p477 and 04 p99/p211 at 40 to
+   55 percent white. Only the head is kept whole now -- the number-and-letter
+   line glued to the first paragraph of the explanation, via `break-after` on
+   one and `break-inside` on the other, the standard pair for keeping two
+   separate boxes from being parted at a page edge. Every paragraph after
+   that, and the wrong-answer notes below it, may break wherever the page
+   ends; a reader who turns the page mid-explanation is no worse off than one
+   who turns it mid-paragraph in the book itself. */
+.doc .ans-item { margin-bottom: 6pt; padding-bottom: 6pt; border-bottom: 1px solid var(--g200); font-size: 9.6pt; line-height: 1.4; }
+.doc .ans-item:last-child { border-bottom: none; }
+.doc .ans-item .ans-head {
+  font-family: var(--font-display);
+  font-size: 9pt;
+  font-weight: 700;
+  margin-bottom: 3pt;
+  break-after: avoid;
+}
+.doc .ans-item .ans-head .a-no { color: var(--accent); }
+/* The letter that was right. The one thing on the page a reader looks for. */
+.doc .ans-item .ans-head .a-letter { color: var(--accent); }
+/* The head's partner in the pair above: the first paragraph of the first
+   `.ans-why` (why_right; the wrong-answer notes are the `.ans-why`s after
+   it, and none of those are held to the head). */
+.doc .ans-item .ans-why:first-of-type > p:first-child { break-inside: avoid; }
+/* The "(A)", "(C)" lead-ins on the wrong answers, set back in grey so the
+   accent on the line above keeps meaning "this is the one". */
+.doc .ans-item .ans-why > p:first-child > strong:first-child { color: var(--g600); }
+/* Same reasoning as `q-stem`: the "(A)" lead-in is folded into the markdown
+   text (see `withLeadIn` in questions.tsx), not a separately floated element. */
+.doc .ans-item .ans-why { margin: 0 0 3pt 14pt; }
+.doc .ans-item .ans-why p { margin: 0 0 3pt; }
+.doc .ans-item .ans-why p:last-child { margin-bottom: 0; }
+/* The small label that opens a group of questions -- "ROUND 3", "CHAPTER 7"
+   -- above the heading that names the group in full. It tells a reader who
+   has opened the PDF in the middle of a round where they are. */
+.doc .group-kicker {
+  font-family: var(--font-display);
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6pt;
+}
+.doc .group-kicker + h2, .doc .group-kicker + h3 { margin-top: 0; padding-top: 0; border-top: none; }
+
+.doc .answer-key { font-size: 9.4pt; columns: 5; column-gap: 12pt; margin-bottom: 10pt; }
+.doc .answer-key div { break-inside: avoid; margin-bottom: 3pt; }
+.doc .score-table { width: 60%; }
+
+/* ── compact two-column sheet (one-sheet) ────────────────────────────────
+   The shipped one-sheet packs twelve subjects onto two sides by running two
+   columns and a much smaller size than the rest of the set -- it is a
+   cheat-sheet, meant to be scanned, not read line by line. */
+/* Leading 1.2, down from 1.22 (Stage 6, Part 2): the Stage 5 law fixes
+   added lines to the sheet (the consent ladder, competent and diligent, and
+   more), and at 1.22 its last bullet ran onto a third side. 1.16 from 5 Nov
+   2026: Charis SIL sets a shade wider than Charter, more lines wrapped, and
+   three bullets ran onto a third side at 1.2. (A smaller size alone did not
+   fix it: at 7pt the side break fell in a worse place.) */
+.doc.compact-sheet { font-size: 7.1pt; line-height: 1.16; }
+/* The masthead: title and both intro lines reversed out of a solid accent
+   band, so the two sides of the sheet are recognisable face down on a desk.
+   printBackground is already on (see printer.ts) and body sets
+   print-color-adjust: exact, so the band survives the print pipeline. */
+/* The band is deliberately tight. The shipped one-sheet is two sides, and a
+   band set at comfortable book spacing pushed the last bullet onto a third
+   page; these paddings leave the sheet at two sides with a few points to
+   spare. Check with --check's page count before loosening any of them. */
+.doc.compact-sheet .sheet-band { background: var(--accent); color: var(--paper); padding: 5pt 12pt 6pt; margin: 0 0 5pt; }
+.doc.compact-sheet .sheet-band h1 { font-size: 15pt; color: var(--paper); margin: 0 0 2pt; }
+.doc.compact-sheet .sheet-band p { font-size: 8.4pt; color: var(--paper); margin: 0 0 2pt; }
+.doc.compact-sheet .sheet-band p:last-child { font-size: 8pt; margin-bottom: 0; }
+/* Two clean, non-overlapping regions for pdftotext -- see build06's comment. */
+.doc.compact-sheet table.sheet-cols { width: 100%; border-collapse: separate; table-layout: fixed; }
+.doc.compact-sheet table.sheet-cols td { vertical-align: top; width: 50%; padding: 0; }
+.doc.compact-sheet table.sheet-cols td:first-child { padding-right: 14pt; }
+.doc.compact-sheet table.sheet-cols td:last-child { padding-left: 14pt; border-left: 1px solid var(--accent-tint); }
+.doc.compact-sheet h2 {
+  font-family: var(--font-display);
+  font-size: 8.4pt;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 5pt 0 2pt;
+  padding-top: 3pt;
+  border-top: 1px solid var(--g300);
+  break-after: avoid;
+}
+.doc.compact-sheet ul { margin: 0 0 2pt; padding-left: 12pt; }
+.doc.compact-sheet li { margin-bottom: 1.5pt; }
+.doc.compact-sheet p { margin: 0 0 2pt; }
+/* The keep-together rules at the top of this file are for pages that read
+   top to bottom. The sheet has two sides and no room to give: holding three
+   lines together pushed its last bullet onto a third side. Here a line may
+   go wherever it fits. */
+.doc.compact-sheet p, .doc.compact-sheet li { orphans: 1; widows: 1; }
+.doc.compact-sheet p:has(+ ul), .doc.compact-sheet p:has(+ ol) { break-after: auto; }

@@ -1,0 +1,1427 @@
+questions:
+- id: bank-0348
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.2.1"
+  primary_rule: "5.5(c)(2)"
+  rules:
+  - "5.5(c)(2)"
+  - "5.5(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A community orchestra in State Two sued its former conductor over a canceled concert season,
+    and the conductor counterclaimed. The orchestra's board asked Attorney, admitted and practicing
+    in State One, to lead the defense of the counterclaim, telling Attorney at the first meeting
+    that the board wanted Attorney in front of the jury. Attorney agreed, engaged a State Two firm
+    to sponsor an application for admission in this one case, and filed the application three weeks
+    before the first hearing date. While the application sat with the State Two court, Attorney traveled
+    to State Two, interviewed four witnesses at the concert hall, drafted the answer that the State
+    Two firm signed and filed, and prepared a motion to strike. Attorney holds an active State One
+    license and a clean disciplinary record. Is it proper for Attorney to build the case this way?
+  options:
+    A: >-
+      Yes, because temporary services related to a potential proceeding are permitted where the lawyer
+      reasonably expects to be authorized in it.
+    B: "Yes, unless the State Two firm itself conducts the interviews and the drafting."
+    C: "No, because preparation must wait until the State Two court grants the application."
+    D: >-
+      No, because a lawyer the state has not admitted may not establish an office or other continuous
+      presence there for practice.
+  answer: A
+  why_right: >-
+    A lawyer admitted in another United States jurisdiction, and disbarred or suspended nowhere,
+    may provide legal services on a temporary basis in or reasonably related to a pending or potential
+    proceeding, if the lawyer, or a person the lawyer is assisting, is authorized by law or order
+    to appear or reasonably expects to be so authorized. Rule 5.5(c)(2). The door opens on a potential
+    proceeding, so preparation carried out while a case-specific application waits with the court
+    is covered; what the door withholds is the appearance itself before admission is granted. Attorney
+    holds an active license elsewhere, has a sponsored application on file, and kept the work to
+    interviews, drafting and motion preparation that local counsel signed. (Chapter 2, section 2.2.1)
+  why_wrong:
+    B: >-
+      Sponsorship is a courthouse formality rather than a reassignment of the work. The temporary-practice
+      doors let the visiting lawyer do the visiting lawyer's own preparation once a case-specific
+      application is on file; handing interviews and drafting back to the local firm would empty
+      the door of content. Local counsel's signature on the answer satisfies that court's filing
+      rules and nothing more is asked.
+    C: >-
+      Waiting for the grant is where this goes wrong. Admission for a single case is discretionary
+      and courts take weeks to rule, so a rule that waited for the grant would idle every visiting
+      lawyer during the period when the case has to be built. Preparation while the application is
+      pending is permitted; appearing before the tribunal without the grant is the line.
+    D: >-
+      A continuous local presence is genuinely closed to a lawyer the state has not admitted, and
+      a State Two office would raise the problem. Attorney traveled for interviews tied to one matter
+      and went home. Trips of that kind are the definition of temporary practice, so the bar on an
+      established presence has nothing to grip.
+- id: bank-0349
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(a)(3)"
+  rules:
+  - "5.4(a)(3)"
+  - "5.4(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Partner manages a four-lawyer firm that handles water-rights disputes for irrigation districts.
+    The firm set up a retirement plan for its five nonlawyer staff. Each December it pays into the
+    plan a slice of the firm's total profits for the year, divided by years of service. In a lean
+    year it pays nothing. Is Partner subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not pay a nonlawyer a percentage of a client matter fee."
+    B: >-
+      Yes, because a share of the firm's profits paid to a nonlawyer is a share of the firm's legal
+      fees.
+    C: >-
+      No, because a firm may include nonlawyer employees in a retirement plan based on profit
+      sharing.
+    D: "No, because a salaried nonlawyer owes the firm's clients the duties its lawyers owe."
+  answer: C
+  why_right: >-
+    Rule 5.4(a) bars sharing legal fees with a nonlawyer, and its third exception lets a lawyer or
+    law firm include nonlawyer employees in a compensation or retirement plan even where the plan
+    rests in whole or in part on a profit-sharing arrangement. The dividing line is the source of
+    the money. A share of the firm's overall profits may go into the staff's plan; a cut of the fee
+    in a named matter is fee sharing, whatever the label on it. This plan payment is computed on the
+    firm's total profits for the year and covers the nonlawyer staff, which puts it inside the
+    exception. (Chapter 3, section 3.1)
+  why_wrong:
+    A: >-
+      Tying a nonlawyer's pay to the fee in one client's matter is indeed forbidden, and no plan
+      document rescues it. That prohibition answers a different arrangement. The plan payment tracks
+      the firm's whole year across every client, so it never attaches to a particular fee.
+    B: >-
+      Calling overall profits a disguised fee share would erase the exception the rule writes out.
+      Firm profits are what remains after the firm pays its costs, and a firm may spread them to
+      the staff who help earn them. Only compensation keyed to an identified matter falls back under
+      the prohibition.
+    D: >-
+      Nonlawyer employees carry no professional duties to clients at all, which is precisely why
+      the fee-sharing bar exists: the profession keeps the money on the side of the people who owe
+      the duties. The employing lawyer absorbs the responsibility for what the staff do.
+- id: bank-0350
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.2.1"
+  primary_rule: "5.1(b)"
+  rules:
+  - "5.1(b)"
+  - "5.1(c)(2)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha supervises the two newest lawyers at a firm that represents family fish hatcheries in permit
+    appeals. In June Alpha gave Beta, admitted five weeks earlier, six permit files, walked Beta
+    through the twenty-day period the statute allows for challenging a denial, entered every file
+    on the firm's central docketing system, and said, "These are yours; bring me each denial letter
+    the day it lands." Alpha met Beta every Thursday through the summer and read the outgoing work.
+    Beta had spent two summers clerking in the same practice and had drafted eleven challenges before
+    admission. In September a hatchery manager emailed Beta a denial letter the morning it arrived.
+    Beta set the email aside for a month, and the appeal was dismissed as untimely, a lapse for which
+    Beta is subject to discipline. Alpha learned of the dismissal that week, told the client the
+    same afternoon and engaged appellate counsel to seek reinstatement. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because a partner answers for a violation by a supervised lawyer."
+    B: "Yes, unless Alpha reviewed each file monthly."
+    C: >-
+      No, because a lawyer who takes reasonable remedial action escapes responsibility for the misconduct.
+    D: >-
+      No, because a supervising lawyer owes reasonable efforts rather than a guarantee of compliance.
+  answer: D
+  why_right: >-
+    A lawyer having direct supervisory authority over another lawyer shall make reasonable efforts
+    to ensure that the other lawyer conforms to the Rules of Professional Conduct. Rule 5.1(b). The
+    duty measures effort rather than result, so a supervisor who builds sound habits and watches
+    the work does not become answerable because a supervised lawyer went on to err. Alpha handed
+    Beta six files, explained the twenty-day period, docketed each matter centrally, asked for every
+    denial letter on arrival and met Beta weekly through the summer. Beta's month of silence over
+    an emailed denial is Beta's own lapse, and the efforts that preceded it were reasonable ones.
+    (Chapter 3, section 3.2.1)
+  why_wrong:
+    A: >-
+      No rule spreads a junior lawyer's violation across the partners by force of status alone. Rule
+      5.1(c) fixes a lawyer with another lawyer's violation along two tracks: ordering or ratifying
+      the conduct, and managerial or supervisory standing coupled with knowledge while there is still
+      time to act. Alpha ordered nothing and ratified nothing, and moved the week the dismissal came
+      to light. Supervision is judged by what the supervisor did, and a violation downstream is evidence
+      rather than proof.
+    B: >-
+      Monthly review of every file is one way to watch a junior lawyer's work and it is not the measure
+      the Rules set. What is asked for is reasonable effort suited to the lawyer and the practice,
+      and weekly meetings with a former clerk carrying six files supply it as surely as a monthly
+      file audit would.
+    C: >-
+      Reasonable remedial action does defeat the separate charge of being responsible for another
+      lawyer's violation, and Alpha's call to appellate counsel would answer that charge. It arrives
+      after the event and therefore says nothing about the supervision that preceded it. What clears
+      Alpha is the June arrangement and the Thursday meetings.
+- id: bank-0351
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.3"
+  primary_rule: "5.7(a)(1)"
+  rules:
+  - "5.7(a)(1)"
+  - "5.7(b)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney advises six small museums on nonprofit governance and, for the same clients under the
+    same engagement letter, prepares their applications for state cultural grants. The grant work
+    happens in Attorney's law office, Attorney's own staff do it, and one monthly bill covers both
+    kinds of work. A curator handed Attorney the museum's donor totals and its plan to sell two paintings,
+    so that the grant application could show a funding gap. At a regional conference on museum funding,
+    Attorney used the museum by name as an illustration and described the donor totals and the planned
+    sale. A trustee who attended the talk repeated it to the curator. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because work a nonlawyer may lawfully perform falls outside the Rules."
+    B: >-
+      No, because a lawyer who provides services of two kinds to one client must bill them separately.
+    C: >-
+      No, because revealing a client's financial affairs takes the client's written authorization.
+    D: >-
+      No, because services folded into the law practice itself carry the Rules of Professional Conduct
+      with them.
+  answer: D
+  why_right: >-
+    Law-related services are services that might reasonably be performed in conjunction with, and
+    are in substance related to, legal services, and that a nonlawyer could provide without practicing
+    law. Rule 5.7(b). A lawyer is subject to the Rules with respect to them when they are provided
+    in circumstances that are not distinct from the lawyer's provision of legal services. Rule 5.7(a)(1).
+    Grant preparation for a governance client, run out of the law office by the law office's staff
+    under one engagement letter and one bill, is as undistinct as the arrangement gets. The Rules
+    therefore governed the grant work, confidentiality with them, and naming the museum's donor totals
+    and painting sale from a conference platform breached it. (Chapter 3, section 3.3.3)
+  why_wrong:
+    A: >-
+      That a nonlawyer could do the work is not an escape hatch; it is half the definition of the
+      very category the rule was written for. Services outside the practice of law are what makes
+      them law-related in the first place. What matters next is how they were delivered, and these
+      arrived inside the legal engagement.
+    B: >-
+      Separate invoices are a housekeeping choice, and a firm that sends two bills has not thereby
+      stepped outside the Rules. The single bill matters as evidence of how the two services blended
+      together, and it would have counted for little on its own against the shared office, staff
+      and engagement letter.
+    C: >-
+      Written authorization is an element grafted on from somewhere else. Client information may
+      be revealed with the client's informed consent, or under one of the stated exceptions, and
+      a signature is not the currency of that consent. The defect here is that Attorney had no permission
+      of any kind before naming the museum.
+- id: bank-0352
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.1.1"
+  primary_rule: "5.5(a)"
+  rules:
+  - "5.5(a)"
+  - "5.3(b)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney practices alone in a state that lets property owners challenge municipal special assessments
+    before a board of review. The practice takes about 200 of these matters a year at a flat fee
+    of 750 dollars. Attorney employs a case manager, a nonlawyer with twelve years in county assessment
+    offices and a certificate from a paralegal program. The case manager takes the first call, drives
+    to the property, compares the assessment with sales of nearby parcels, and tells the owner whether
+    a challenge is worth bringing and what reduction to expect. The case manager quotes the fee,
+    signs the engagement letter on the firm's line, and prepares the petition. Attorney's signature
+    goes on the petition and Attorney appears at the board hearing. Attorney reviews the open files
+    on the last Friday of each month and has spoken with about one owner in ten. The case manager
+    draws a fixed salary reviewed each January. Last year the board granted reductions in four of
+    every five matters the office brought, the best record of any office appearing before it. Owners
+    pay the flat fee whether the board grants a reduction or refuses one. The board gives an unrepresented
+    owner the same hearing time it gives Attorney, and the case manager keeps the firm's mileage
+    records and orders its supplies. Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless the case manager meets what the board requires of a representative."
+    B: >-
+      Yes, because advising an owner whether a challenge is worth bringing is the practice of law,
+      and that advice went unsupervised.
+    C: "No, because a lawyer may delegate preparatory work and stays responsible for it."
+    D: >-
+      No, because a nonlawyer with long experience in a field may evaluate a claim that a lawyer
+      then carries to the tribunal.
+  answer: B
+  why_right: >-
+    A lawyer shall not practice law in violation of the regulation of the profession in that jurisdiction,
+    or assist another in doing so. Rule 5.5(a). Practice of law covers any activity requiring legal
+    knowledge and skill, or traditionally performed by lawyers, or amounting to legal advice, and
+    any one branch suffices. Telling an owner whether a challenge is worth bringing and what reduction
+    to expect is legal advice on all three branches. Delegation survives only with supervision, the
+    lawyer's ultimate responsibility, and actual client contact; monthly file review and contact
+    with one owner in ten supply none of it. Attorney has lent a license to an unsupervised practice.
+    (Chapter 2, section 2.1.1)
+  why_wrong:
+    A: >-
+      Experience and a certificate change what a nonlawyer is good at, never what a nonlawyer is
+      licensed to do. A board that admits nonlawyer representatives would be a different case, since
+      agencies may authorize such appearances, but the assessment board hears Attorney. The advice
+      given at the property is the conduct in issue and no credential authorizes it.
+    C: >-
+      Delegation is genuinely permitted, and a lawyer who keeps ultimate responsibility may put a
+      great deal of work in a nonlawyer's hands. The permission runs to preparatory work under supervision
+      with the lawyer in contact with the client. Here the nonlawyer decided which owners had claims
+      worth bringing and met them alone.
+    D: >-
+      Splitting the matter so that the nonlawyer evaluates and the lawyer files describes the arrangement
+      exactly and states no defense. A signature at the end does not convert advice given at the
+      beginning into someone else's work. The rule looks at who advised the owner, not at who walked
+      into the hearing room.
+- id: bank-0353
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.2.2"
+  primary_rule: "5.2(b)"
+  rules:
+  - "5.2(b)"
+  - "5.2(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Alpha heads a firm's water-law group and studied whether the firm could bring a permit challenge
+    against a former client the firm had advised nine years earlier on a pipeline easement. Alpha
+    researched the point for two days, wrote a memorandum concluding that the firm was free to proceed,
+    and told Associate, "That memorandum is the answer. File it." Associate read the memorandum,
+    thought it debatable, and filed the challenge. A disciplinary complaint followed. Is Associate
+    subject to discipline?
+  options:
+    A: "Yes, because a lawyer stays bound by the Rules when acting at another's direction."
+    B: "Yes, unless every partner read the memorandum."
+    C: >-
+      No, because a subordinate lawyer may follow a supervisor's reasonable resolution of an arguable
+      question of duty.
+    D: "No, because Associate formed a good-faith belief that filing was permitted."
+  answer: C
+  why_right: >-
+    A subordinate lawyer does not violate the Rules of Professional Conduct by acting in accordance
+    with a supervisory lawyer's reasonable resolution of an arguable question of professional duty.
+    Rule 5.2(b). Where a question of ethical duty is genuinely open, someone has to choose a course,
+    and that authority ordinarily sits with the supervisor. Whether a nine-year-old easement engagement
+    blocks a permit challenge is the kind of question that admits reasonable professional debate,
+    and Alpha resolved it after two days of research in a written memorandum. Associate acted on
+    that resolution, which is what the safe harbor protects. (Chapter 3, section 3.2.2)
+  why_wrong:
+    A: >-
+      Personal responsibility for compliance does survive an instruction from above, and that principle
+      sits in the same rule. It states the baseline against which the safe harbor is the exception.
+      Where the underlying question is genuinely arguable and the supervisor's answer is reasonable,
+      the exception is the operative half.
+    B: >-
+      Circulating the memorandum more widely would change who else knew, not whether the resolution
+      was reasonable. The safe harbor asks about the quality of the supervisor's answer and the openness
+      of the point at issue, and a partnership-wide reading is no part of either.
+    D: >-
+      Associate's own belief is the wrong thing to measure. A subordinate who trusts a supervisor's
+      plainly wrong instruction is still exposed, and a subordinate who doubts a sound one is still
+      protected. What decides it is that the point was arguable and the resolution reasonable.
+- id: bank-0354
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(c)"
+  rules:
+  - "5.4(c)"
+  - "1.8(f)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A rowing club retained Attorney to defend Employee, one of its staff, in a proceeding to revoke
+    Employee's safety certification, and the club pays the fee under its bylaws. Employee agreed
+    to that arrangement at the outset. Six weeks before the hearing Attorney identified a former
+    club treasurer whose testimony would establish that the club's own equipment logs were altered,
+    which would go a long way toward saving the certification. The club's director then wrote to
+    Attorney: "We are paying for this defense. Leave the treasurer out of it." Employee wants every
+    available defense put forward. May Attorney follow the instruction?
+  options:
+    A: >-
+      Yes, because a lawyer may accept compensation from someone other than the client where the
+      client agrees to the arrangement.
+    B: "Yes, if the remaining defenses give Employee a fair chance at the hearing."
+    C: "No, unless Employee ratifies the club's instruction in a signed writing."
+    D: >-
+      No, because the person who pays the fee may not direct the lawyer's professional judgment in
+      the matter.
+  answer: D
+  why_right: >-
+    A lawyer shall not permit a person who recommends, employs, or pays the lawyer to render legal
+    services for another to direct or regulate the lawyer's professional judgment in rendering those
+    services. Rule 5.4(c). Choosing which witness to call in a contested hearing is the core of that
+    judgment, and an instruction that removes a witness removes a choice the lawyer would otherwise
+    make for the client. The club's letter does exactly that, and the club's status as payer is what
+    it offers as the reason. Attorney must decline the instruction, tell Employee about the constraint,
+    and withdraw if the club holds to it. (Chapter 3, section 3.1)
+  why_wrong:
+    A: >-
+      Third-party payment is lawful, and this club may keep writing the checks. The permission covers
+      who funds the defense and stops there. Once the payer starts choosing the evidence, a different
+      prohibition applies, and it carries no consent exception for the client to waive.
+    B: >-
+      A lawyer's assessment that the case survives even without the treasurer would be a professional
+      judgment made under someone else's veto. The rule protects the making of the judgment rather
+      than its outcome, so an instruction that narrows the field stays improper even where the narrower
+      field might win.
+    C: >-
+      Client approval, in writing or otherwise, will not cure this. The prohibition on payer control
+      contains no consent exception, and a signature from Employee would simply record that Employee
+      was told the club had taken over a decision the rule reserves to the lawyer.
+- id: bank-0355
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.2.1"
+  primary_rule: "5.5(b)(1)"
+  rules:
+  - "5.5(b)(1)"
+  - "5.5(c)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Beta is admitted in State One and practices equine liability there. Last spring Beta leased a
+    storefront in State Two, forty miles across the border, hung a sign reading "attorney at law",
+    staffed it three days a week with a receptionist, and began advising State Two horse owners on
+    boarding contracts and injury claims arising at their barns. Beta has practiced for eleven years
+    and has been disciplined nowhere. Is Beta subject to discipline?
+  options:
+    A: "Yes, unless Beta told each State Two client that Beta is admitted only in State One."
+    B: "Yes, because a lawyer may not open an office in a state that has not admitted the lawyer."
+    C: >-
+      No, because a lawyer admitted in one United States jurisdiction and suspended in none may practice
+      temporarily in another.
+    D: >-
+      No, because the work covers boarding contracts and injury claims rather than court appearances.
+  answer: B
+  why_right: >-
+    A lawyer who is not admitted in a jurisdiction shall not establish an office or other systematic
+    and continuous presence there for the practice of law, except as authorized by the Rules or other
+    law. Rule 5.5(b)(1). A leased storefront with a sign, a receptionist and a three-day-a-week schedule
+    is the paradigm of an established presence, and advising local owners on local claims is the
+    practice of law. The narrow permanent-presence exceptions run to in-house and government counsel
+    serving their employer and to practice that federal or other law authorizes, and an equine liability
+    practice for the public is neither. (Chapter 2, section 2.2.1)
+  why_wrong:
+    A: >-
+      Telling clients where the license sits meets a worry about misleading impressions and leaves
+      the office standing. What the paragraph forbids is establishing the presence, and a lawyer
+      who explained the position to every caller would still be running an equine liability practice
+      from a State Two storefront three days a week.
+    C: >-
+      Admission in one jurisdiction and a clean record everywhere are the gate conditions a visiting
+      lawyer must satisfy before any temporary door can open, so the proposition is sound as far
+      as it goes. It describes an entry ticket rather than a destination. Beta has established a
+      standing office, which is the opposite of temporary.
+    D: >-
+      Courtroom work is one branch of the practice of law and not its boundary. Advising on the legal
+      effect of a boarding contract, or on liability for an injury, requires legal knowledge and
+      skill and is the sort of work lawyers have always done. Staying out of court leaves the office
+      exactly where it was.
+- id: bank-0356
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.3"
+  primary_rule: "5.7(a)(2)"
+  rules:
+  - "5.7(a)(2)"
+  - "5.7(b)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney owns all of the shares of a company that prepares residential property-tax abatement
+    filings. The company works from its own office across town, with its own staff and
+    letterhead, and its invoices name Attorney as the owner. Customers sign
+    a one-page order form that describes the company as a filing service and states that the fee
+    covers preparation and delivery of the paperwork. Homeowner hired the company for an abatement
+    filing and, while the paperwork was assembled, told the staff about four years of rental income
+    that had gone unreported to the county. Attorney repeated that at a neighborhood barbecue, where
+    a member of the county board of review heard it. Homeowner's dealings with Attorney began and
+    ended at the company. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, unless the order form told Homeowner that the protections of a client-lawyer relationship
+      were absent.
+    B: "Yes, because Attorney owns the company entirely."
+    C: >-
+      No, because Homeowner bought paperwork from a filing service and engaged Attorney for no legal
+      advice.
+    D: "No, because confidentiality reaches what a lawyer learns in representing a client."
+  answer: A
+  why_right: >-
+    The Rules govern a lawyer's law-related services provided by an entity the lawyer controls unless
+    the lawyer takes reasonable measures to assure that the person obtaining them knows the services
+    are not legal services and that the protections of the client-lawyer relationship do not exist.
+    Rule 5.7(a)(2). Both halves must be present. The entity is wholly owned by Attorney and runs
+    apart from the law practice, so everything turns on the notice. The order form names the
+    service and describes the fee, which
+    tells a customer what is being bought and stays silent on what is being given up. Without that
+    warning the Rules reached the engagement, confidentiality with them, and the barbecue conversation
+    breached it. (Chapter 3, section 3.3.3)
+  why_wrong:
+    B: >-
+      Ownership alone decides nothing. The rule couples control of the entity with a failure to warn,
+      and a lawyer who owns a law-related business outright may keep it outside the Rules by telling
+      customers plainly where the protections stop. Attorney lost on the second half of that pairing
+      rather than the first.
+    C: >-
+      Buying paperwork instead of advice is what the customer thought was happening, and it is the
+      confusion the rule was written to prevent rather than an answer to it. A separate office
+      and staff do not take the company outside the Rules while Attorney controls it and has
+      not said where the protections stop.
+    D: >-
+      Confidentiality does attach to information relating to the representation of a client, which
+      is why the trigger matters so much. Once the Rules follow law-related services into the company,
+      the customer is treated as within their protection, and every Rule applies, confidentiality
+      included.
+- id: bank-0357
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.2.1"
+  primary_rule: "5.1(a)"
+  rules:
+  - "5.1(a)"
+  - "5.1(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha and Beta are the only partners of a firm that represents volunteer fire districts across
+    a six-county region. The firm has grown from four lawyers to twelve in three years, and each
+    lawyer opens new matters directly: whoever takes the call sets the fee, dictates an engagement
+    letter and starts work. The firm's conflict procedure is a standing item at Monday lunch, where
+    Alpha reads out the week's new client names and waits to see whether anyone recognizes one. Deadlines
+    live in each lawyer's own calendar. Client funds pass through a single account that Beta reconciles
+    when the bank statement arrives. In February an associate hired eight months earlier sued a contractor
+    for one fire district while another lawyer in the firm was defending that same contractor in
+    a wage case, an overlap that surfaced when the contractor's counsel telephoned. The firm settled
+    its own exposure and the associate withdrew. Alpha and Beta have attended the state bar's annual
+    ethics program every year. Are Alpha and Beta subject to discipline?
+  options:
+    A: "Yes, because the associate's conflict is a violation the partners answer for."
+    B: "Yes, because the firm's growth outran the measures its partners put in place."
+    C: >-
+      No, because answering for another lawyer's violation takes an order, a ratification, or a failure
+      to act on knowledge in time.
+    D: "No, because the firm has a clean record and both partners attend ethics training."
+  answer: B
+  why_right: >-
+    A partner in a law firm, and a lawyer with comparable managerial authority, shall make reasonable
+    efforts to ensure that the firm has in effect measures giving reasonable assurance that all its
+    lawyers conform to the Rules. Rule 5.1(a). Those measures are the ordinary machinery of a practice:
+    a system to detect and resolve conflicts, dates by which action must be taken, an account of
+    client funds, and supervision of inexperienced lawyers. Formality scales with size, and a firm
+    that tripled to twelve lawyers while relying on a lunchtime recital of names, personal calendars
+    and a reconciliation timed to the post has outgrown what it built. (Chapter 3, section 3.2.1)
+  why_wrong:
+    A: >-
+      Partnership alone fixes no one with another lawyer's violation. A partner answers for a colleague's
+      breach only on the grounds Rule 5.1(c) names, and holding a share of the firm is not among
+      them. What Alpha and Beta answer for is the absence of the machinery a firm of twelve needs,
+      which is their own failure rather than the associate's.
+    C: >-
+      The two tracks named are how Rule 5.1(c) fixes a lawyer with another lawyer's violation, and
+      Rule 8.4(a) supplies a further ground outside it for knowingly assisting or inducing one. Either
+      way that is a separate charge from the one that lands here. The managerial duty is breached
+      by the absence of measures, whether or not any lawyer in the firm ever goes on to violate a
+      Rule.
+    D: >-
+      A record without complaints tells you what has not yet happened. The duty is to build the system,
+      and its absence is the violation; a firm that has been lucky is in the same position as a firm
+      that has been caught. Annual seminars are one useful measure among several, never a substitute
+      for the rest.
+- id: bank-0358
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.2.1"
+  primary_rule: "5.5(c)(1)"
+  rules:
+  - "5.5(c)(1)"
+  - "5.5(c)"
+  - "5.5(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Beta is admitted in State One and handles farmland sales there. A cheese creamery in
+    State Two, which read about Beta in a trade magazine, asked Beta to negotiate a dispute with
+    a State Two distributor under a contract governed by State Two law. Beta asked Alpha, admitted
+    in State Two, to serve as local counsel. Alpha agreed for a flat 500 dollars, added Beta's name
+    to Alpha's letterhead, and told Beta, "That works for me. Send copies and I will stay clear of
+    your way." Beta then ran four months of negotiation meetings at the creamery in State Two and
+    drafted the settlement. Alpha read the copies as they arrived. Is it proper for Beta to handle
+    the negotiation on these terms?
+  options:
+    A: >-
+      Yes, because a lawyer admitted elsewhere may provide temporary legal services in State Two.
+    B: >-
+      Yes, if Beta's fee agreement with the creamery names Alpha as counsel of record for the dispute.
+    C: "No, because a court of that state must first authorize the visiting lawyer's work."
+    D: >-
+      No, because the local lawyer must actively participate in the matter for the association door
+      to open.
+  answer: D
+  why_right: >-
+    A lawyer admitted elsewhere may provide temporary legal services in this jurisdiction where they
+    are undertaken in association with a lawyer admitted here who actively participates in the matter.
+    Rule 5.5(c)(1). Active participation is the price of the door, and a name on letterhead plus
+    copies of the correspondence is passive name-lending rather than participation. The other doors
+    are shut on these facts: the creamery is a State Two client with a State Two dispute, so the
+    work grows out of no practice of Beta's at home, and no proceeding or arbitration is in view.
+    Beta ran four months of negotiation in a state that has not admitted Beta. (Chapter 2, section
+    2.2.1)
+  why_wrong:
+    A: >-
+      Temporary services by a lawyer admitted elsewhere are indeed permitted, and that sentence opens
+      the paragraph the answer lives in. It states the gate rather than the door. A visiting lawyer
+      must still land inside one of the four listed categories, and brevity of the visit is not itself
+      a category.
+    B: >-
+      Naming Alpha as counsel of record would tidy the paperwork and leave the substance untouched.
+      What the door asks is what the local lawyer does, and a designation in a fee agreement records
+      no work. Alpha would still be reading copies after the fact.
+    C: >-
+      A court order is one route among several and the rule names four. Association with an active
+      local lawyer, an arbitration or mediation tied to the visiting lawyer's home practice, and
+      work arising out of that home practice all operate without any judge being asked. Requiring
+      an order in every case would close doors the rule leaves open.
+- id: bank-0359
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.1.4"
+  primary_rule: "4.4(b)"
+  rules:
+  - "4.4(b)"
+  call_family: which
+  difficulty: 1
+  stem: >-
+    In a dispute over a canceled hot-air-balloon festival, opposing counsel emailed Attorney a set
+    of vendor invoices and, in the same message, a 9-minute audio file of a strategy call with the
+    festival's board. The covering line reads, "These are the invoices for production." Attorney
+    recognized the audio file for what it was at once. Which of the following describes Attorney's
+    obligation with respect to the recording?
+  options:
+    A: "Attorney must sequester the recording and ask the court."
+    B: "Attorney must notify the sender and then delete the recording."
+    C: "Attorney must return or destroy the recording promptly."
+    D: "Attorney must promptly notify the sender."
+  answer: D
+  why_right: >-
+    A lawyer who receives a document or electronically stored information relating to the representation
+    of the lawyer's client, and knows or reasonably should know that it was inadvertently sent, shall
+    promptly notify the sender. Rule 4.4(b). Electronically stored information covers email and audio
+    and other electronic forms, embedded data included. The standard is objective, and an audio file
+    of the other side's strategy call arriving under a covering line about invoices meets it. Notification
+    is the whole of the duty: the sender may then go to the court for a protective order or other
+    relief, and any decision to return or delete voluntarily is a matter of professional judgment.
+    (Chapter 14, section 14.1.4)
+  why_wrong:
+    A: >-
+      Sequestration and a motion belong to whichever party wants relief, and that party is the sender.
+      Nothing obliges the receiving lawyer to open a court file about the accident; the obligation
+      is to tell the sender, who can then decide whether the recording is worth a motion.
+    B: >-
+      Deletion has an obvious appeal and the Rule stops short of it. A receiving lawyer who deletes
+      may be destroying material the client is entitled to keep and that a court may later rule on,
+      which is why the choice was left to judgment rather than commanded.
+    C: >-
+      Return or destruction is the overcorrection the Rule deliberately declines to require. The
+      two instincts about a document arriving by accident proved irreconcilable, so the Rule settles
+      on notice and leaves everything beyond it to the sender's application and the receiving lawyer's
+      discretion.
+- id: bank-0360
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(a)(1)"
+  rules:
+  - "5.4(a)(1)"
+  - "5.4(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Firm has seven lawyers and handles cemetery-trust and probate work. A partner of Firm died in
+    March. Under the partnership agreement each partner may name in writing who receives that partner's
+    share, and Firm pays the named recipient a fixed sum each quarter for four years after the death.
+    The partner who died had named a former college roommate, a nonlawyer whose working life has
+    been spent in landscape architecture. The roommate has never worked at Firm, holds no interest
+    in it, and first heard of the arrangement from the executor of the estate. The quarterly sums
+    come out of Firm's general receipts, which consist almost entirely of legal fees. Firm's managing
+    partner asks whether the payments may go out. Is it proper for Firm to make the payments?
+  options:
+    A: "Yes, if the recipient is the partner's estate."
+    B: >-
+      Yes, if the quarterly payments run over a reasonable period of time after the lawyer's death.
+    C: "No, because a lawyer may not share legal fees with a nonlawyer."
+    D: >-
+      No, because fees shared with a nonlawyer must be court-awarded fees paid to a qualifying nonprofit.
+  answer: B
+  why_right: >-
+    Rule 5.4(a)(1) permits an agreement by a lawyer with the lawyer's firm, partner or associate
+    providing for the payment of money, over a reasonable period of time after the lawyer's death,
+    to the lawyer's estate or to one or more specified persons. Two features of the exception decide
+    this. The payee need not be family, or an heir, or anyone with a claim on the practice; a specified
+    person is whoever the agreement specifies. And the limit that does bite is duration, since the
+    money must be paid over a reasonable period after the death. Quarterly installments across four
+    years fit comfortably inside that. (Chapter 3, section 3.1)
+  why_wrong:
+    A: >-
+      An estate is one permitted destination and not a required one. Money may be paid after a lawyer's
+      death to that lawyer's estate or to one or more specified persons, so a former roommate named
+      in the partnership agreement qualifies on the second branch. Routing the quarterly sums through
+      the executor would add nothing the exception asks for.
+    C: >-
+      The prohibition on sharing legal fees with a nonlawyer is real and it is the general rule,
+      which is why the payments look troubling at first. It carries four exceptions on its face,
+      and death benefits under a partnership agreement are the first of them.
+    D: >-
+      Court-awarded fees shared with a qualifying nonprofit are one of the four exceptions rather
+      than the only one. Treating that narrow route as exclusive would delete the death-benefit provision,
+      the practice-purchase provision and the compensation-plan provision from the same paragraph.
+- id: bank-0361
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.2.2"
+  primary_rule: "5.2(a)"
+  rules:
+  - "5.2(a)"
+  - "5.2(b)"
+  - "3.4(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Associate joined a firm ten months ago and works under Partner, who runs its transportation practice.
+    The firm defends an ambulance service in a suit over a crash, and the plaintiff has served a
+    request for the vehicle's maintenance logs. Reviewing the logs, Associate found three entries
+    recording a brake repair deferred twice in the month before the crash. Partner read the entries
+    and told Associate to take those three pages out, produce the rest, and leave the call to Partner.
+    Associate copied the logs with the three pages removed and produced them as the complete maintenance
+    record. Plaintiff's counsel found the gap four months later. Is Associate subject to discipline?
+  options:
+    A: "Yes, because the direction of another person leaves a lawyer bound by the Rules."
+    B: "Yes, because no instruction shelters a subordinate."
+    C: "No, because a subordinate may act on a supervisor's resolution of a professional duty."
+    D: >-
+      No, because responsibility for a production made on a partner's direct instruction rests with
+      the partner.
+  answer: A
+  why_right: >-
+    A lawyer is bound by the Rules of Professional Conduct notwithstanding that the lawyer acted
+    at the direction of another person. Rule 5.2(a). The license is personal, and an instruction
+    from above changes who suggested the conduct rather than who is answerable for it. The narrow
+    safe harbor that follows covers a supervisor's reasonable resolution of an arguable question,
+    and it never reaches a clear violation such as destroying or concealing documents. Producing
+    a maintenance log stripped of the three pages that record the deferred brake repair, and presenting
+    it as the complete record, admits no reasonable professional debate. (Chapter 3, section 3.2.2)
+  why_wrong:
+    B: >-
+      Sweeping the safe harbor away entirely goes further than the Rules do. A subordinate who follows
+      a supervisor's reasonable resolution of a genuinely arguable question is protected, and that
+      protection is written into the same rule. What defeats it here is the character of the instruction
+      rather than the existence of the shelter.
+    C: >-
+      Deference to a supervisor on a question of professional duty is a real principle and it has
+      a boundary drawn around the word arguable. Concealing responsive pages sits outside any boundary;
+      there is no professional debate in which removing the brake entries is one of two defensible
+      answers.
+    D: >-
+      Passing responsibility up the chain is what the rule refuses to allow. Partner is exposed for
+      ordering the conduct, and that exposure runs alongside Associate's rather than instead of it.
+      The lawyer who copied the logs and produced them made the production.
+- id: bank-0362
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.2.1"
+  primary_rule: "5.5(c)(3)"
+  rules:
+  - "5.5(c)(3)"
+  - "5.5(c)"
+  - "5.5(a)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney is admitted in State One and has represented a seed-testing laboratory there for nine
+    years, drafting its distributor agreements. One of those agreements sends disputes to a three-member
+    arbitration panel seated in State Two, and a distributor has demanded arbitration over two rejected
+    lots of clover seed. The laboratory asked Attorney to try the arbitration. Attorney flew to State
+    Two twice for scheduling conferences, took four depositions there and prepared the case across
+    five months. The rules of the arbitral forum provide that a lawyer admitted elsewhere who represents
+    a party at a merits hearing in State Two shall first obtain admission for the case from the State
+    Two court, on motion by a member of the State Two bar. Attorney read that provision, concluded
+    it was written for courtroom proceedings, and filed nothing. The merits hearing opens Monday.
+    The laboratory's president has offered to sign a statement that the laboratory wants Attorney
+    and nobody else, and the distributor's counsel says the panel will hear whoever the parties send.
+    Attorney's State One admission has run uninterrupted for twenty-two years. May Attorney appear
+    at the arbitration?
+  options:
+    A: >-
+      Yes, because the arbitration grows out of the distributor agreements Attorney drafted in the
+      practice Attorney conducts at home.
+    B: "Yes, unless the panel or the opposing party objects to Attorney's appearance."
+    C: >-
+      No, because a lawyer admitted in one state may take part in an arbitration seated in another
+      only as a client's nonlawyer representative.
+    D: >-
+      No, because the alternative-resolution door closes on services for which the forum requires
+      admission for the case.
+  answer: D
+  why_right: >-
+    A lawyer admitted elsewhere may provide temporary services in or reasonably related to a pending
+    or potential arbitration, mediation or other alternative resolution proceeding, if the services
+    arise out of or are reasonably related to the lawyer's home-state practice and are not services
+    for which the forum requires pro hac vice admission. Rule 5.5(c)(3). Two conditions, and the
+    second is a carve-out. The home-practice link is satisfied, since Attorney drafted the agreements
+    that sent the dispute to the panel. The forum's own rules require a lawyer admitted elsewhere
+    to obtain case-specific admission before representing a party at a merits hearing, which removes
+    that hearing from the door. (Chapter 2, section 2.2.1)
+  why_wrong:
+    A: >-
+      The tie to the home practice is genuine and it satisfies the first half of what this door asks.
+      A door with two conditions opens on both. The forum's admission requirement is the second condition,
+      and it subtracts precisely the service Attorney proposes to render on Monday.
+    B: >-
+      Consent from the panel or the other side would smooth the hearing and settle nothing about
+      authority to practice. The requirement belongs to the forum's rules and to the regulation of
+      the profession in State Two, and a party's willingness to be opposed by an unadmitted lawyer
+      is no waiver of either.
+    C: >-
+      Representation at arbitration is not confined to nonlawyer status; the whole point of this
+      door is that lawyers appear at arbitrations across state lines every day. What the rule withholds
+      is the subset of appearances for which the forum has demanded admission for the case, and this
+      merits hearing is one of them.
+- id: bank-0363
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.3"
+  primary_rule: "5.7(a)(1)"
+  rules:
+  - "5.7(a)(1)"
+  - "5.7(b)"
+  - "5.4(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney practices probate law from a storefront office. With two nonlawyer partners Attorney
+    also owns a workshop three blocks away that restores and resells antique pipe organs; the workshop
+    keeps its own name, books, staff and bank account. Attorney spends about six hours a week there,
+    mostly on payroll and insurance. A church bought a restored 1912 organ from the workshop for
+    84,000 dollars under a written sales contract, and Attorney handled the negotiation for the workshop.
+    The church's only dealing with Attorney was the organ purchase. Months later, at a dinner for
+    organ builders, Attorney named the church and the price it paid, and a rival builder used the
+    figure to underbid the workshop on the church's next project. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because the church signed a sales contract rather than an engagement letter."
+    B: "Yes, unless the workshop supplies law-related services to the people who buy from it."
+    C: >-
+      No, because a lawyer who controls a business must warn its customers about the missing protections.
+    D: "No, because a lawyer may not co-own a business with nonlawyers."
+  answer: B
+  why_right: >-
+    The Rules of Professional Conduct travel into a lawyer's law-related services on either of two
+    triggers, and a venture whose services are not law-related sits outside Rule 5.7 altogether.
+    Law-related services are the adjacent work that sits beside legal practice in many offices: title
+    work, financial planning, accounting and their like. Restoring and reselling musical instruments
+    belongs with none of it. A lawyer may co-own and operate a business with nonlawyers so long as
+    none of its activities is the practice of law, which is the position of this workshop. No professional
+    duty traveled into the sale of the organ, and the dinner conversation breached none. (Chapter
+    3, section 3.3.3)
+  why_wrong:
+    A: >-
+      The form of the paperwork is weak evidence and would decide nothing on its own. A lawyer who
+      sold financial planning or title work under a sales contract would still face the inquiry Rule
+      5.7 sets up. What keeps this arrangement outside is the subject matter of the workshop, not
+      the heading on the document the church signed.
+    C: >-
+      Warning customers is exactly what a lawyer must do when a controlled entity supplies law-related
+      services, and that duty is stated accurately. It presupposes the category. Because organ restoration
+      is not law-related, no warning was ever owed and its absence costs Attorney nothing.
+    D: >-
+      Co-ownership with nonlawyers is affirmatively permitted. The prohibition is on a partnership
+      with a nonlawyer where any activity of the arrangement is the practice of law, and a workshop
+      that rebuilds instruments carries on no such activity.
+- id: bank-0364
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.2.1"
+  primary_rule: "5.3(c)(2)"
+  rules:
+  - "5.3(c)(2)"
+  - "5.3(b)"
+  - "4.1(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    The firm retains an investigator, a nonlawyer, for its nuisance cases, and Alpha directs his
+    work. In a suit against a rendering plant, the investigator interviewed eleven neighbors and,
+    on each doorstep, introduced himself as an inspector from the county health department. He wrote
+    the interviews up the same week. Alpha read the memoranda on a Tuesday, saw the introduction
+    described in each of them, and filed them for use at a hearing six weeks away. The firm's other
+    partners heard about the interviews after the hearing. Is Alpha subject to discipline?
+  options:
+    A: >-
+      Yes, because the investigator's statements on the doorstep broke the Rules and the firm had
+      retained him.
+    B: >-
+      Yes, because Alpha supervised the investigator and let the conduct stand while its consequences
+      could be avoided.
+    C: "No, because the Rules bind lawyers and reach a nonlawyer investigator nowhere."
+    D: >-
+      No, because answering for a nonlawyer's conduct takes an order, or a ratification made knowing
+      the specifics.
+  answer: B
+  why_right: >-
+    A lawyer is responsible for a nonlawyer's conduct that would violate the Rules if a lawyer engaged
+    in it where the lawyer has direct supervisory authority over that person and knows of the conduct
+    at a time when its consequences can be avoided or mitigated, but fails to take reasonable remedial
+    action. Rule 5.3(c)(2). A lawyer who told eleven householders he was a county inspector would
+    be making a false statement of material fact to a third person. Alpha directs this investigator,
+    read the description on Tuesday, and had six weeks before the hearing in which the interviews
+    could have been disclosed, corrected or set aside. Filing them was the failure to act. (Chapter
+    3, section 3.2.1)
+  why_wrong:
+    A: >-
+      The retainer and the misstatements are both real, and together they still fall short. Responsibility
+      for a nonlawyer's conduct runs along two defined tracks, one built on ordering or ratifying
+      and the other on status plus knowledge in time. Employment alone belongs to neither, which
+      is why the moment Alpha read the memoranda matters so much.
+    C: >-
+      Nonlawyers are indeed outside the disciplinary system, and that is the reason the responsibility
+      provisions exist rather than an escape from them. The rules bind the lawyer who employs, retains
+      or supervises the nonlawyer, and they measure what that lawyer did about conduct the lawyer
+      could reach.
+    D: >-
+      Ordering or ratifying with knowledge of the specific conduct is the first of the two tracks,
+      and treating it as the whole subject deletes the second. Filing memoranda that set out the
+      false introduction may itself be ratification, which would add a second exposure rather than
+      remove the first. What decides the charge either way is supervisory authority coupled with
+      knowledge while the hearing was still six weeks off.
+- id: bank-0365
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.1.1"
+  primary_rule: "5.5(a)"
+  rules:
+  - "5.5(a)"
+  - "5.3(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Alpha was suspended from practice for eighteen months, and the suspension is a matter of public
+    record in the county. Partner, who runs a five-lawyer firm, then hired Alpha as a research clerk
+    at an hourly wage. Alpha drafts summary-judgment briefs, telephones clients each week to explain
+    where their cases stand, and advises them on settlement ranges. Partner signs and files everything
+    Alpha drafts. Is Partner subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not assist a suspended lawyer to practice law."
+    B: "Yes, if Alpha's hourly wage exceeds what the firm pays its paralegals."
+    C: "No, because Partner signs every filing."
+    D: "No, because a lawyer may delegate drafting to a nonlawyer assistant under supervision."
+  answer: A
+  why_right: >-
+    A lawyer shall not practice law in a jurisdiction in violation of the regulation of the profession
+    there, or assist another in doing so. Rule 5.5(a). Assisting a suspended or disbarred lawyer
+    to practice is an absolute prohibition, and a suspended lawyer who counsels the firm's clients
+    each week on where their cases stand and what to accept is giving legal advice, which is the
+    practice of law on its own branch. Partner arranged the employment, knew of the suspension and
+    takes the benefit of the advice. The hourly wage and the research-clerk title describe the packaging
+    rather than the work. (Chapter 2, section 2.1.1)
+  why_wrong:
+    B: >-
+      Pay scales sort out what the firm values and settle nothing about what the law permits. A suspended
+      lawyer paid less than a paralegal who advised clients on settlement ranges would be practicing
+      just the same, and one paid more who confined the work to library research would not.
+    C: >-
+      A signature at the end tells the court who is responsible for the filing. It does not travel
+      backwards through weekly client calls in which settlement ranges were discussed. Those conversations
+      were the practice of law when they happened, and Partner made them possible.
+    D: >-
+      Delegation of drafting to a supervised assistant is permitted and firms rely on it constantly.
+      Alpha's brief-writing is the part of this arrangement that causes no trouble. The advice given
+      directly to clients is what the suspension forbids, and no supervision converts it into someone
+      else's permitted work.
+- id: bank-0366
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(b)"
+  rules:
+  - "5.4(b)"
+  - "5.4(c)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney handles zoning variance petitions for homeowners. An architect has proposed that the
+    two of them form a general partnership offering a single package: the architect prepares drawings
+    and site plans, Attorney files the variance petition and argues it before the board of appeals,
+    and the partners split the profits evenly. Each would keep a separate practice for other work.
+    The architect holds a state license, carries her own insurance, and has agreed in writing that
+    Attorney alone decides how each petition is argued. Homeowners would sign one contract with the
+    partnership and pay one fee. May Attorney form the venture?
+  options:
+    A: "Yes, because a lawyer may co-own and operate a business with nonlawyers."
+    B: "Yes, because each homeowner would sign a single contract disclosing what the fee covers."
+    C: >-
+      No, because a partnership with a nonlawyer is barred where any activity of it is the practice
+      of law.
+    D: "No, because a lawyer may not co-own any business with a person holding no license."
+  answer: C
+  why_right: >-
+    A lawyer shall not form a partnership with a nonlawyer if any of the activities of the partnership
+    consist of the practice of law. Rule 5.4(b). The test looks at the activities of the arrangement
+    rather than at how the partners divide their days, so separate lanes save nothing once one lane
+    is legal work. Filing a variance petition and arguing it before a board of appeals is legal work
+    by any measure. The architect's written promise about professional judgment addresses a different
+    prohibition, and Rule 5.4 carries no consent exception in any event. (Chapter 3, section 3.1)
+  why_wrong:
+    A: >-
+      Co-ownership with nonlawyers is affirmatively permitted, and a lawyer may run a restaurant
+      or a consultancy with anyone. The permission is conditioned on none of the venture's activities
+      being legal practice. This partnership's whole selling point is that one partner takes the
+      petition to the board.
+    B: >-
+      Disclosure of what the fee buys is good practice and irrelevant to the structural bar. The
+      prohibition operates on the shape of the entity rather than on what its customers understand,
+      and a homeowner who read every line would still be buying legal services from a partnership
+      a nonlawyer half owns.
+    D: >-
+      Reading the rule as a blanket ban on shared ownership would forbid arrangements the Rules expressly
+      allow. A lawyer and an accountant may own a bookshop together. What they may not do is put
+      the practice of law inside the same partnership.
+- id: bank-0367
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.3"
+  primary_rule: "5.7(a)(2)"
+  rules:
+  - "5.7(a)(2)"
+  - "5.7(a)(1)"
+  - "5.7(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney practices elder law from an office on the courthouse square. Attorney also owns all
+    of a company two miles away that helps families find residential placements for aging relatives
+    and assembles the paperwork for public benefits. The company has six employees, one of whom has
+    legal training, charges a flat 400 dollars, and has placed 260 residents in four years.
+
+    Every customer signs a one-page notice at intake, which the intake worker reads aloud: "This
+    company is a placement service, staffed by people who are not lawyers. The confidentiality and
+    other protections of a lawyer-client relationship are absent here." The company's website and
+    printed brochure carry the same paragraph. The company keeps its own files, its own telephone
+    number and its own name, and its staff send legal questions to lawyers the customer chooses.
+
+    Daughter hired the company to place her father and, in the course of the paperwork, described
+    his savings, his three rental properties and a family quarrel about them. Attorney later testified
+    at a county council hearing on nursing-home funding and used the father by name as an example,
+    describing the savings and the properties. Daughter engaged the placement company alone and dealt
+    only with its staff. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because law-related services provided in circumstances not distinct from a lawyer's legal
+      services carry the Rules with them.
+    B: "Yes, unless Daughter signed the intake notice before she described her father's finances."
+    C: "No, because the duty of confidentiality ends with the representation."
+    D: >-
+      No, because Attorney took reasonable measures to let each customer know that the client-lawyer
+      protections were absent.
+  answer: D
+  why_right: >-
+    Where a lawyer provides law-related services through an entity the lawyer controls, the Rules
+    follow only if the lawyer fails to take reasonable measures to assure that the person obtaining
+    the services knows they are not legal services and that the protections of the client-lawyer
+    relationship do not exist. Rule 5.7(a)(2). Attorney controls the company, so the measures decide
+    it. Every customer signs a plain-language notice read aloud at intake, the website and brochure
+    repeat it, and the company keeps its own premises, name, files and telephone. The circumstances
+    are distinct from the law practice and the warning was given, so the Rules never reached the
+    placement engagement. (Chapter 3, section 3.3.3)
+  why_wrong:
+    A: >-
+      Undistinct circumstances are the other trigger, and it is stated correctly. Everything about
+      this company points the other way: a separate address, separate files, a separate name, a staff
+      of six with one legally trained person, and referrals of legal questions out to counsel the
+      customer picks.
+    B: >-
+      Daughter did sign the notice at intake, which is where the company puts it, and the sequence
+      adds nothing. What the measures must accomplish is knowledge before the customer relies on
+      the service; a notice read aloud at the start of the engagement accomplishes it.
+    C: >-
+      Confidentiality outlives the representation that created it, so the proposition is wrong on
+      its own terms. It also answers a question that never arises here, because no representation
+      of Daughter or her father was ever opened.
+- id: bank-0368
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.2.1"
+  primary_rule: "5.5(b)(2)"
+  rules:
+  - "5.5(b)(2)"
+  - "5.5(c)(1)"
+  - "7.1"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Alpha is admitted in State One. Each month Alpha buys the back page of a magazine circulated
+    in a State Two county. The advertisement prints Alpha's name, a State Two mailing address that
+    forwards to Alpha's State One office, the practice areas "estate planning and probate", and the
+    line "trusted here for 22 years". Alpha handles every State Two matter jointly with State Two
+    co-counsel. Nine readers in ten live in that county. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because advertising is confined to the jurisdictions where a lawyer holds a license."
+    B: >-
+      Yes, because the advertisement tells an ordinary reader that Alpha is admitted where the magazine
+      circulates.
+    C: >-
+      No, because services undertaken with an actively participating local lawyer are permitted in
+      a state that has not admitted the visitor.
+    D: "No, because an advertisement is a communication rather than the practice of law."
+  answer: B
+  why_right: >-
+    A lawyer not admitted in a jurisdiction shall not hold out to the public or otherwise represent
+    that the lawyer is admitted to practice law there. Rule 5.5(b)(2). The phrase reaches an implied
+    representation as squarely as an express one. A monthly advertisement in a county magazine that
+    gives a local mailing address, names two practice areas and says Alpha has been "trusted
+    here for 22 years" tells an ordinary reader that this lawyer practices in that county. Both
+    the advertising
+    state and the home state may discipline for it, and the same communication is measured against
+    the rule on false or misleading statements as well. (Chapter 2, section 2.2.1)
+  why_wrong:
+    A: >-
+      Advertising across state lines is lawful, and lawyers do it routinely in border markets and
+      on the internet. What the rules police is the impression the advertisement leaves about where
+      the lawyer may practice. An advertisement that said plainly that Alpha is admitted in State
+      One and works with local counsel would run in the same magazine without trouble.
+    C: >-
+      Association with an actively participating local lawyer really does authorize the services,
+      and Alpha's handling of State Two matters is protected by it. Authority to do the work and
+      authority to claim admission are separate questions. The advertisement makes the second claim,
+      which no door supplies.
+    D: >-
+      Treating advertising as something apart from practice misses what this prohibition guards.
+      The paragraph forbids holding out or otherwise representing admission, which is a statement
+      rather than an act of practice, and it is breached by the advertisement whatever legal work
+      follows it.
+- id: bank-0369
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.2.2"
+  primary_rule: "5.2(b)"
+  rules:
+  - "5.2(b)"
+  - "5.2(a)"
+  - "4.2"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Beta, seven months into practice, works at a three-lawyer firm that handles roof-warranty claims.
+    The firm's office manager, a nonlawyer who has run its files for twenty years, brought Beta a
+    claim against a roofing contractor and said, "Their lawyer never answers. Telephone the contractor
+    and settle it yourself. That is how we do it here." Beta called the contractor and discussed
+    the claim. Is Beta subject to discipline?
+  options:
+    A: >-
+      Yes, because the protection covers a supervising lawyer's resolution and the office manager
+      is not one.
+    B: "Yes, unless a partner had approved the practice of calling contractors directly."
+    C: >-
+      No, because a supervisor's reasonable answer to an arguable question of duty protects the lawyer
+      who follows it.
+    D: "No, because a nonlawyer's instruction binds the firm rather than the lawyer."
+  answer: A
+  why_right: >-
+    A subordinate lawyer escapes discipline by acting in accordance with a supervisory lawyer's reasonable
+    resolution of an arguable question of professional duty. Rule 5.2(b). The resolution has to come
+    from a supervisory lawyer, and an office manager holds no license and resolves no question of
+    professional duty, however long the manager has kept the files. Behind the shelter stands the
+    baseline: a lawyer is bound by the Rules notwithstanding that the lawyer acted at the direction
+    of another person. Rule 5.2(a). In representing a client a lawyer may speak to a person known
+    to be represented in the matter only with that lawyer's consent, or as law or a court order allows.
+    Beta telephoned a contractor who had counsel. (Chapter 3, section 3.2.2)
+  why_wrong:
+    B: >-
+      A partner's blessing would put a lawyer behind the instruction and still leave it where it
+      stands. Protection depends on the point being open to argument, and whether a lawyer may ring
+      an opposing party because that party's lawyer is slow to return calls admits one answer only.
+    C: >-
+      Deference of that kind is a genuine principle and it runs to a supervising lawyer's answer
+      on a point that admits debate. Neither half is present here. The direction came from the person
+      who keeps the files, and the bar on contacting a represented party leaves no room for a second
+      view.
+    D: >-
+      Instructions do not travel up to the firm and away from the lawyer who followed them. A license
+      is personal, and where a direction came from is a fact about the office rather than a defense.
+      Beta dialled the number, and the manager's standing in the firm adds nothing to Beta's side
+      of it.
+- id: bank-0370
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.1"
+  primary_rule: "5.6(b)"
+  rules:
+  - "5.6(b)"
+  - "5.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha represents nine former residents of a mobile-home park suing its owner over water quality.
+    Beta represents the owner. At a settlement conference Beta offered 1.2 million dollars on one
+    additional term: Alpha would agree to decline any future case against the owner or its affiliated
+    parks. Alpha explained the term to all nine clients, who told Alpha to take the money. Alpha
+    signed the agreement, which recites that Alpha accepted the term freely and that the clients
+    approved it in writing. Alpha has since turned away two inquiries from residents of another park
+    the owner runs. Are Alpha and Beta subject to discipline?
+  options:
+    A: "Yes, unless the agreement concerns retirement benefits."
+    B: >-
+      Yes, because a settlement may not be conditioned on restricting a lawyer's right to practice.
+    C: "No, because the clients approved the term in writing after Alpha explained it."
+    D: "No, because the lawyer who proposed the term carries the exposure."
+  answer: B
+  why_right: >-
+    A lawyer shall not participate in offering or making an agreement in which a restriction on the
+    lawyer's right to practice is part of the settlement of a client controversy. Rule 5.6(b). Whom
+    a client may hire later belongs to that client and to the public, so it is not a chip the parties
+    before the court are entitled to spend. A promise to decline any future case against the owner
+    or its affiliated parks is a restriction of exactly that kind, and two residents of another park
+    have already felt it. Beta offered the term and Alpha made it, and the rule reaches both sides
+    of that transaction. (Chapter 3, section 3.3.1)
+  why_wrong:
+    A: >-
+      Retirement-benefit conditions are excepted from the neighboring paragraph, the one on partnership,
+      shareholder, employment and similar agreements between a lawyer and a firm. Beta's term sits
+      instead in the settlement of a client controversy, and a settlement may not be conditioned
+      on a restriction of a lawyer's right to practice. No retirement benefit is in play here.
+    C: >-
+      Client approval is beside the point because the clients are not the ones being restricted.
+      Their interest is in the 1.2 million dollars, which is precisely why a restriction offered
+      alongside the money puts the lawyer's future clients up for sale to buy this settlement.
+    D: >-
+      Both lawyers are exposed. The prohibition is on participating in offering or making such an
+      agreement, which catches the lawyer who inserts the term and the lawyer who signs it. Alpha's
+      signature is participation in the making.
+- id: bank-0371
+  tier: bank
+  chapter: "04-ch02.md"
+  section: "2.2.1"
+  primary_rule: "5.5(c)(4)"
+  rules:
+  - "5.5(c)(4)"
+  - "5.5(c)"
+  - "5.5(b)(1)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney has practiced in State One for nineteen years and has served as outside counsel to a
+    family-owned tugboat company there for most of them, handling its charters, its vessel financing
+    and its dealings with marine insurers.
+
+    The company decided to buy a marina in State Two, ninety miles up the coast, to berth its fleet
+    closer to a new customer. Across seven months Attorney worked on the purchase: Attorney negotiated
+    the price and the environmental covenants with the seller's counsel in State Two, drafted the
+    purchase agreement and the transition services agreement, worked through three rounds of diligence
+    on the marina's leases, and attended the closing. Attorney also engaged a State Two firm, which
+    delivered the title opinion, the local-law opinion and the zoning analysis, and a lawyer from
+    that firm appeared for the company at the one hearing the county held on transfer of the marina's
+    dock permit.
+
+    For three weeks around the closing Attorney worked from a hotel room in the State Two town. Attorney
+    also registered the company to do business in State Two, a filing that state accepts from any
+    authorized representative. Attorney remains a member in good standing of the State One bar, and
+    the company has asked Attorney to keep handling the marina's contracts from State One. May Attorney
+    do this work in State Two?
+  options:
+    A: >-
+      Yes, because the work is reasonably related to the practice Attorney conducts in State One.
+    B: "Yes, if the State Two firm actively participated in the negotiation as well."
+    C: >-
+      No, because seven months of work and three weeks in a hotel amount to a continuous presence
+      in State Two.
+    D: >-
+      No, because a lawyer without admission in a state may go there for a tribunal proceeding and
+      nothing else.
+  answer: A
+  why_right: >-
+    A lawyer admitted in another United States jurisdiction, and disbarred or suspended nowhere,
+    may provide legal services on a temporary basis in this jurisdiction that arise out of or are
+    reasonably related to the lawyer's practice in a jurisdiction where the lawyer is admitted, so
+    long as they fall outside the proceeding and alternative-resolution doors. Rule 5.5(c)(4). The
+    buyer is a State One client of nineteen years standing, the marina is bought to serve its State
+    One fleet, and the work is the same charter and financing practice carried across a state line.
+    Nothing here belongs to a proceeding or an arbitration, and a State Two lawyer took the one county
+    hearing. (Chapter 2, section 2.2.1)
+  why_wrong:
+    B: >-
+      Association with an actively participating local lawyer is its own door, and a lawyer who has
+      walked through this one need not also satisfy that one. The State Two firm's opinions were
+      bought as local expertise, which is prudent rather than required, and the depth of its involvement
+      changes nothing about Attorney's authority.
+    C: >-
+      An office or other systematic and continuous presence is genuinely forbidden to a lawyer the
+      state has not admitted, and the phrase is quoted accurately. A hotel room used across a single
+      closing, on trips tied to one transaction that ends when the transaction ends, is the temporary
+      presence the doors were built to accommodate.
+    D: >-
+      Tribunal work is one of the four doors and the narrowest of them. The others cover association
+      with local counsel, alternative-resolution proceedings, and work reasonably related to the
+      lawyer's home practice, none of which involves a court. Reading the rule that way would leave
+      transactional lawyers unable to close a deal across a state line.
+- id: bank-0372
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.2.1"
+  primary_rule: "5.1(c)(2)"
+  rules:
+  - "5.1(c)(2)"
+  - "5.1(c)(1)"
+  - "8.3(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Partner heads a six-lawyer firm and rents office space in a suite shared with a solo practitioner
+    who belongs to no firm. Over coffee in the shared kitchen in March, the solo practitioner described
+    a probate matter in which a filing deadline had come and gone unnoticed, a lapse that violates
+    the Rules. The court would have accepted a late filing for another three weeks, and a word to
+    the client would have let her choose what to do about it. Partner said the matter sounded difficult
+    and went back to the firm's own work. The period for a late filing then expired. Is Partner subject
+    to discipline?
+  options:
+    A: >-
+      Yes, because Partner learned of the lapse while its consequences could still be avoided and
+      let it stand.
+    B: "Yes, unless the solo practitioner's client already knew the deadline had passed."
+    C: >-
+      No, because responsibility for another lawyer's violation requires managerial or supervisory
+      standing over that lawyer.
+    D: >-
+      No, because a lawyer must report another lawyer's misconduct only where it raises a substantial
+      question as to honesty, trustworthiness or fitness.
+  answer: C
+  why_right: >-
+    A lawyer is responsible for another lawyer's violation under the second track only where the
+    lawyer is a partner or has comparable managerial authority in the law firm in which the other
+    lawyer practices, or has direct supervisory authority over that lawyer, and knows of the conduct
+    at a time when its consequences can be avoided or mitigated but fails to take reasonable remedial
+    action. Rule 5.1(c)(2). Knowledge in time is the second half of that sentence, and the status
+    limb has to be satisfied first. A solo practitioner who rents a room off the same corridor practices
+    in no firm of Partner's and answers to Partner in nothing at all. (Chapter 3, section 3.2.1)
+  why_wrong:
+    A: >-
+      Knowing while something can still be fixed is a necessary condition rather than a sufficient
+      one. It sits in the same sentence as the requirement of partnership, comparable managerial
+      authority or direct supervision, joined to it. Move the solo practitioner into Partner's firm
+      and leave the coffee conversation exactly where it is, and the answer changes.
+    B: >-
+      What the client had been told bears on the seriousness of the underlying lapse and leaves Partner's
+      position untouched. The responsibility provisions ask what standing the second lawyer had over
+      the first, and no state of the client's knowledge can supply standing that shared rent never
+      created.
+    D: >-
+      Reporting is a real and separate duty, and it is described accurately: it reaches a violation
+      raising a substantial question as to another lawyer's honesty, trustworthiness or fitness.
+      That duty asks what Partner owes the disciplinary authority about somebody else's lapse. Whether
+      Partner is answerable for the lapse itself belongs to the responsibility provisions, and those
+      run on standing.
+- id: bank-0373
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.3"
+  primary_rule: "5.7(a)(1)"
+  rules:
+  - "5.7(a)(1)"
+  - "5.7(a)(2)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Firm has three lawyers and plans farm estates in a county of grain and orchard land. From the
+    same suite, with the same two paralegals and the same reception desk, Firm also keeps the books
+    for the trusts its estate clients create: the annual accounts, the trustees' tax filings and
+    the yearly statements the beneficiaries receive. One monthly statement covers both kinds of work.
+    Every family that takes the bookkeeping signs a one-page notice, which a paralegal reads aloud:
+    "The bookkeeping is not legal work. The protections of a lawyer-client relationship do not apply
+    to it." Attorney, the partner who runs both sides of the practice, prepared six years of accounts
+    for a family that has taken no legal work from Firm. A neighbor negotiating to buy that family's
+    orchard has asked Attorney for the last two annual accounts, and Attorney is willing to send
+    them. Is it proper for Attorney to send the accounts?
+  options:
+    A: "Yes, because each customer was told the bookkeeping is not legal work."
+    B: "Yes, unless the family objects to the disclosure before the accounts leave the office."
+    C: >-
+      No, because the bookkeeping was not kept distinct from the firm's legal work, and the notice
+      answers a different condition.
+    D: >-
+      No, because a lawyer may not reveal a client's financial affairs to a prospective purchaser
+      under any circumstances.
+  answer: C
+  why_right: >-
+    The Rules of Professional Conduct govern a lawyer's law-related services when either of two conditions
+    is met: the services come in circumstances not distinct from the lawyer's provision of legal
+    services, or they come through an entity the lawyer controls and the lawyer has not taken reasonable
+    measures to tell recipients that the services are not legal services and carry no client-lawyer
+    protections. Rule 5.7(a). A notice, however plainly worded, answers the second condition alone.
+    Bookkeeping for trusts the firm drafted, done in the firm's suite by the firm's paralegals and
+    billed on the firm's monthly statement, is not distinct from the legal work. The Rules reached
+    that engagement and confidentiality with them, so the accounts stay where they are. (Chapter
+    3, section 3.3.3)
+  why_wrong:
+    A: >-
+      A notice of that kind is what a lawyer needs when law-related work comes through a controlled
+      entity, and this one is plainly written and read aloud. It does its work on that condition
+      and no other. Services delivered inside the law office itself are caught by the first condition,
+      where no warning is offered as a cure.
+    B: >-
+      Silence from the family is not permission. Information relating to a representation may be
+      revealed with the client's consent or under one of the stated exceptions, and a buyer's request
+      for the accounts supplies neither. Waiting to see whether anybody objects puts the burden on
+      the wrong side.
+    D: >-
+      Confidentiality does not run in absolute terms. A client may consent to a disclosure, and the
+      Rules set out the circumstances in which a lawyer may reveal information without consent. What
+      is missing is any permission at all, which is a narrower failing than a flat bar on ever speaking
+      to a buyer.
+- id: bank-0374
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(d)(1)"
+  rules:
+  - "5.4(d)(1)"
+  - "5.4(d)"
+  - "5.4(a)(1)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Firm is a professional corporation with nine lawyer shareholders and practices oil-and-gas title
+    work for profit. A shareholder died in April, and the shares passed to an estate whose executor,
+    a trust officer, holds no law license. The executor wrote to Firm that the shares would stay
+    until the estate closed. The administration is expected to end within eight months. Must Firm
+    redeem the shares at once?
+  options:
+    A: "Yes, because a nonlawyer may hold no interest in a for-profit law corporation."
+    B: "Yes, if the executor holds no license."
+    C: >-
+      No, because a representative of a deceased lawyer's estate may hold the interest during administration.
+    D: "No, because a firm may pay a deceased partner's nominee for a reasonable period."
+  answer: C
+  why_right: >-
+    A lawyer shall not practice in the form of a professional corporation or association authorized
+    to practice law for a profit if a nonlawyer owns any interest in it. Rule 5.4(d)(1). The prohibition
+    carries one exception on its face: a fiduciary representative of the estate of a lawyer may hold
+    the stock or interest of that lawyer for a reasonable time during administration. An executor
+    administering the estate holds in exactly that capacity, and an administration expected to close
+    within eight months runs no longer than the exception allows. Firm may leave the shares where
+    they sit until the estate is wound up. (Chapter 3, section 3.1)
+  why_wrong:
+    A: >-
+      Nonlawyer ownership is barred as a general matter, which is why the shares look like trouble
+      at first sight. The bar is written with its exception attached, and a fiduciary holding a dead
+      lawyer's interest through the administration is that exception. Read without it, the paragraph
+      would force every shareholder's family into a sale on the day of the funeral.
+    B: >-
+      What the exception describes is the capacity in which the interest is held rather than the
+      qualifications of the holder. An executor winding up a lawyer's estate is a fiduciary representative
+      whether or not the executor ever sat a bar examination, and a licensed executor would raise
+      no question at all.
+    D: >-
+      Money paid over a reasonable period after a lawyer's death to a specified person is a permitted
+      way of sharing fees, and the proposition is stated correctly. That exception governs cash going
+      out of the firm. What sits in this estate is an ownership interest in the corporation itself,
+      which the professional-corporation paragraph governs.

@@ -1,0 +1,1 @@
+CREATE INDEX "question_attempts_user_course_at" ON "app"."question_attempts" USING btree ("user_id","course_id","at" DESC NULLS LAST);

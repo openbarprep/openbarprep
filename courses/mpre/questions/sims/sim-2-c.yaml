@@ -1,0 +1,452 @@
+questions:
+- id: sim2-51
+  tier: sim
+  chapter: "11-ch09.md"
+  section: "9.3.2"
+  primary_rule: "3.7(a)"
+  rules:
+  - "3.7(a)"
+  - "3.7(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney negotiated a commercial lease now in suit and is likely to be a necessary witness
+    about what was said at the signing, a fact both sides contest. Attorney's law partner, who had
+    no role in the lease negotiations, proposes to serve as trial advocate in the case while
+    attorney testifies as a witness. Is it proper for the partner to serve as trial advocate?
+  options:
+    A: >-
+      No, because the advocate witness bar disqualifies every lawyer in attorney's firm from trial
+      advocacy in the case.
+    B: "No, unless the client waives the conflict in writing before trial begins."
+    C: >-
+      Yes, because the advocate witness bar is personal to attorney and does not spread to the
+      partner.
+    D: "Yes, if attorney's testimony will be limited to an uncontested issue in the case."
+  answer: C
+  why_right: >-
+    The bar on serving as trial advocate while also being a necessary witness is personal to the
+    lawyer who will testify. It does not spread to the rest of the firm unless an independent
+    conflict, such as one arising under the current or former client rules, separately applies to
+    another lawyer there. Nothing here suggests the partner has any such independent conflict, so
+    the partner may serve as trial advocate while attorney testifies. (Chapter 9, section 9.3.2)
+  why_wrong:
+    A: >-
+      The bar is personal rather than firm wide. Treating it as automatically disqualifying every
+      lawyer in the firm ignores the rule's own limit, which lets an unconflicted colleague step in
+      as advocate.
+    B: >-
+      No client waiver is called for here, because the bar never reached the partner in the first
+      place. A waiver is relevant to conflicts that actually exist for a given lawyer, not to a
+      personal bar that was never the partner's problem.
+    D: >-
+      Whether attorney's own testimony fits one of the exceptions to the bar has nothing to do with
+      whether the partner may serve as trial advocate, since the partner's ability to do so does
+      not depend on which exception, if any, covers attorney's testimony.
+- id: sim2-52
+  tier: sim
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(g)(2)"
+  rules:
+  - "1.8(g)(2)"
+  - "1.8(g)(1)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents four tenants who sued over a failed boiler. The landlord offers a single sum
+    for all four. Attorney gives each tenant a sheet with all four names and all four amounts, and
+    each tenant signs it. The sheet does not say, and Attorney does not mention, that one tenant's
+    amount also pays for a separate injury claim that the deal would release. Is it proper for
+    Attorney to go ahead with the settlement?
+  options:
+    A: "Yes, because each tenant signed a sheet showing every person's amount."
+    B: >-
+      No, because Attorney must also disclose the existence and nature of all the claims.
+    C: "No, unless the landlord agrees that the injury claim may be mentioned."
+    D: "Yes, if the total is reasonable for all four tenants."
+  answer: B
+  why_right: >-
+    A lawyer representing two or more clients may not take part in an aggregate settlement unless
+    each client gives informed consent in a writing signed by the client, and the lawyer's
+    disclosure must cover two things: the existence and nature of all the claims, and the
+    participation of each person in the settlement. Rule 1.8(g). The sheet covers the second. It is
+    silent on the first, because three tenants do not know that the deal also pays for and releases
+    an injury claim. Four signatures on an incomplete disclosure are not informed consent. (Chapter
+    10, section 10.2)
+  why_wrong:
+    A: >-
+      Names, amounts and signatures are most of what the rule asks for, which is what makes this
+      tempting. What is missing is the injury claim. A tenant who sees that one share is larger, and
+      is not told why, cannot judge the deal.
+    C: >-
+      The landlord's agreement has no role here. The disclosure duty runs from Attorney to each of
+      the four clients, and nothing the other side says can shorten it.
+    D: >-
+      A reasonable total does not mend the disclosure. The clients decide whether the deal is good
+      enough, and the rule makes sure they decide with all the claims in front of them.
+- id: sim2-53
+  tier: sim
+  chapter: "06-ch04.md"
+  section: "4.2.3"
+  primary_rule: "2.1"
+  rules:
+  - "2.1"
+  - "1.2(d)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A client planning to shut down a struggling side business asked her attorney whether creditors
+    would ever find out if she quietly moved the business's remaining equipment into her own garage
+    before filing for dissolution. Attorney explained in detail the fraudulent transfer exposure
+    such a move would create, the potential criminal exposure, and how creditors typically uncover
+    this kind of transfer. When the client then asked, "So should I just do it quietly," attorney
+    answered, "That's your call, and most small transfers like this never get noticed." Was
+    attorney's response proper?
+  options:
+    A: "Yes, because attorney fully and accurately explained the fraudulent transfer risk before answering."
+    B: "Yes, if each individual sentence attorney spoke was independently true."
+    C: "No, because a lawyer may never discuss how likely it is that illegal conduct will be detected."
+    D: >-
+      No, unless the overall message conveyed did not amount to advising the client to make the
+      transfer.
+  answer: D
+  why_right: >-
+    Candid advice is judged by the overall conclusion a client would draw from it, not sentence by
+    sentence, and a lawyer may not counsel a client to engage in conduct the lawyer knows is
+    fraudulent. Explaining the risk and then following it with "that's your call" alongside a
+    comment on how rarely such transfers get noticed functions as encouragement to go forward, even
+    though each individual statement may be accurate. Whether attorney's response was proper turns
+    on whether the message as a whole stopped short of steering the client toward making the
+    transfer. (Chapter 4, section 4.2.3)
+  why_wrong:
+    A: >-
+      A thorough, accurate explanation of the risk does not immunize what came after it. The later
+      comment about low odds of detection, offered right after the client asked whether to go
+      ahead, can turn an otherwise proper explanation into something closer to a green light.
+    B: >-
+      Auditing each sentence for accuracy misses the point. A series of individually true
+      statements can still combine into a misleading overall message, and candor is measured by
+      that combined message rather than by any one sentence in isolation.
+    C: >-
+      Describing detection risk is a permitted, and sometimes necessary, part of explaining legal
+      consequences. What crosses the line is not mentioning detection odds but doing so in a way
+      that functions as advice to go ahead with conduct the lawyer knows is fraudulent.
+- id: sim2-54
+  tier: sim
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(a)(2)"
+  rules:
+  - "1.5(a)(2)"
+  - "1.5(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A lawyer accepted a routine contract review matter for a client and billed the client at the
+    full hourly rate for every hour worked, including several hours of legal research on a question
+    closely resembling one the lawyer had researched the month before for a different client. The
+    notes from that earlier research answered most of the question. The client paid the bill without
+    complaint. Several months later a bar auditor questioned whether the fee was proper given the
+    duplicated research. Is the lawyer subject to discipline?
+  options:
+    A: "Yes, unless the time actually spent was still reasonable given what the research required."
+    B: "Yes, because a lawyer may never bill for research that turns out to have been unnecessary."
+    C: "No, unless the client objects to the bill within a reasonable time after paying it."
+    D: "No, because a fee is reasonable whenever the client agreed to be billed by the hour."
+  answer: A
+  why_right: >-
+    Reasonableness under the fee rule turns on the time and labor a matter actually required, among
+    other factors, and client payment does not answer that question one way or the other. Whether
+    the lawyer is subject to discipline depends on whether the hours billed, including the research
+    time, were reasonable in light of what a competent lawyer handling this matter needed to do,
+    not on whether a more efficient lawyer might have reached the same answer in less time.
+    (Chapter 5, section 5.1.1)
+  why_wrong:
+    B: >-
+      The fee rule does not bar billing for research merely because it later turns out to have been
+      avoidable. The question is whether the time spent was reasonable under the circumstances, not
+      whether a shortcut existed that the lawyer failed to use.
+    C: >-
+      Nothing in the reasonableness standard turns on whether the client objects, or on when. A fee
+      that was unreasonable when charged stays unreasonable however long the client waits, and
+      payment without complaint does not cure it.
+    D: >-
+      An hourly billing arrangement does not by itself guarantee reasonableness. The total charged
+      must still satisfy the objective reasonableness factors regardless of the billing method the
+      client agreed to.
+- id: sim2-55
+  tier: sim
+  chapter: "14-ch12.md"
+  section: "12.2.3"
+  primary_rule: "litigation privilege"
+  rules:
+  - "litigation privilege"
+  - "defamation"
+  call_family: civil
+  difficulty: 2
+  stem: >-
+    During a deposition in a contract case she is litigating, an attorney stated on the record that
+    the opposing party's warehouse manager had been fired from an earlier job for falsifying
+    inventory counts. The attorney believed the claim but could not prove it. The following week,
+    at a neighborhood barbecue, the attorney repeated the same claim to two guests with no
+    connection to the case. The manager sued the attorney for defamation over both statements. Is
+    the attorney protected?
+  options:
+    A: "Protected as to both statements, because a lawyer's statements about her own case are always privileged."
+    B: "Protected as to the deposition statement only, if that statement related to the pending proceeding."
+    C: "Protected as to neither statement, unless the attorney can prove the falsification claim was true."
+    D: "Protected as to both statements, since the attorney honestly believed the claim when she made it."
+  answer: B
+  why_right: >-
+    A lawyer's statements made in connection with a judicial proceeding in which the lawyer is
+    counsel are absolutely privileged against defamation, even when false and harmful, provided the
+    statement relates to the proceeding. A deposition in the case the attorney is litigating sits
+    inside that protection, and whether the claim is provable makes no difference to it. The
+    barbecue remark was made outside litigation and receives no special protection at all, so it is
+    judged on ordinary defamation principles. (Chapter 12, section 12.2.3)
+  why_wrong:
+    A: >-
+      The privilege is not a general shield for whatever a lawyer says about a case. It covers only
+      statements related to a proceeding in which the lawyer is counsel, which leaves a remark made
+      to guests at a barbecue outside its edges entirely.
+    C: >-
+      Truth is a defense to defamation, but the litigation privilege is absolute and does not
+      depend on it. The attorney's inability to prove the falsification claim costs her nothing as
+      to the deposition statement, whatever it may cost her as to the barbecue.
+    D: >-
+      Honest belief does not carry the privilege past the courthouse door. The protection is
+      absolute inside the proceeding and absent outside it, and the speaker's own state of mind
+      does not move that boundary in either direction.
+- id: sim2-56
+  tier: sim
+  chapter: "13-ch11.md"
+  section: "11.3.1"
+  primary_rule: "discipline vs malpractice"
+  rules:
+  - "discipline vs malpractice"
+  call_family: which
+  difficulty: 1
+  stem: >-
+    A lawyer handling a zoning appeal ignored the client's letters for five months and never filed
+    the reply brief. The appeal was lost on a point no reply could have touched. The state bar
+    opened an inquiry, and the client sued the lawyer for malpractice. Which of the following best
+    describes the likely outcome?
+  options:
+    A: "The lawyer will avoid discipline because the appeal would have been lost anyway."
+    B: "The malpractice suit will succeed because the missing brief is itself proof of a breach."
+    C: >-
+      The lawyer may face discipline for the neglect even though the malpractice suit fails.
+    D: "Both proceedings must reach the same outcome, since they arise from the same neglect."
+  answer: C
+  why_right: >-
+    Discipline requires no showing of harm, so five months of silence and a brief never filed can
+    support discipline whatever would have become of the appeal. Malpractice is different: the
+    client must show that careful work would have changed the result, and a point no reply could
+    have touched means no recoverable loss and no malpractice liability. The two proceedings are
+    independent, and this is exactly the pattern where they diverge. (Chapter 11, section 11.3.1)
+  why_wrong:
+    A: >-
+      Discipline does not depend on the strength of the appeal. The bar may proceed against the
+      neglect itself without any showing that the client lost something of value.
+    B: >-
+      A missing brief may show breach but not the rest of what a malpractice plaintiff must prove.
+      Where the appeal was lost whatever the lawyer did, there is no recoverable loss, so the
+      malpractice suit fails regardless of the breach.
+    D: >-
+      The two systems are independent, with different burdens, different purposes, and different
+      results possible on the very same conduct. Nothing requires them to reach the same outcome.
+- id: sim2-57
+  tier: sim
+  chapter: "16-ch14.md"
+  section: "14.1.1"
+  primary_rule: "3.4(a)"
+  rules:
+  - "3.4(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    A manufacturer's outside counsel learned that a customer had been seriously injured by one of
+    the manufacturer's machines and that a lawsuit was likely within weeks. Before any suit was
+    filed, counsel advised the manufacturer's operations manager to continue running the company's
+    routine, pre-existing policy of recycling defective units off the assembly line after thirty
+    days, a policy the company had followed for a decade before this incident. Several defective
+    units from the same production run as the one involved in the injury were recycled under that
+    policy after counsel's advice. Is counsel subject to discipline?
+  options:
+    A: >-
+      Yes, unless the units recycled had no connection to the claim counsel knew was likely to be
+      filed.
+    B: >-
+      Yes, because any document or physical evidence destroyed after a lawyer becomes involved is
+      automatically a violation.
+    C: "No, because the recycling followed a routine policy the company had used for a decade."
+    D: >-
+      No, unless the manufacturer's operations manager personally destroyed the units rather than a
+      lower level employee.
+  answer: A
+  why_right: >-
+    Advising a client on a lawful, pre-existing retention or disposal policy is permitted only
+    until litigation is reasonably anticipated, and once counsel knows a suit over a specific injury
+    is likely, destroying material with potential evidentiary value connected to that injury becomes
+    unlawful regardless of how long the underlying policy predates the incident. Whether counsel is
+    subject to discipline turns on whether the specific units recycled had potential evidentiary
+    value connected to the anticipated claim, since a policy applied to unrelated units within the
+    same general practice would not implicate the same units at all. (Chapter 14, section 14.1.1)
+  why_wrong:
+    B: >-
+      The rule is not that broad. Destruction under a genuine, unrelated routine policy remains
+      permissible; what changes the analysis is whether the specific material destroyed has
+      potential evidentiary value connected to litigation counsel knows is reasonably anticipated.
+    C: >-
+      A decade of consistent practice does not immunize the policy once litigation over a specific
+      injury becomes reasonably anticipated. The duty to preserve material connected to that
+      anticipated claim overrides the routine schedule from that point forward.
+    D: >-
+      Who physically carried out the recycling does not answer the question. Counseling or
+      assisting the destruction is treated the same as doing it personally, so the operations
+      manager's role does not shield counsel who advised continuing the policy.
+- id: sim2-58
+  tier: sim
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(b)"
+  rules:
+  - "5.4(b)"
+  - "5.4(d)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    An attorney and a financial planner who is not a lawyer form a single company that sells
+    retirement planning packages to small business owners. Each package bundles the planner's
+    investment advice with estate planning documents the attorney drafts, and the two split the
+    company's profits equally. Every customer is told in writing which partner handles which part
+    of the package, and the planner never touches the documents. Is the attorney subject to
+    discipline?
+  options:
+    A: "Yes, unless the attorney alone controls how the estate planning documents get drafted."
+    B: "No, because every customer is told in writing which partner handles which part."
+    C: "No, if the planner takes no part in preparing any estate planning document."
+    D: "Yes, because part of what the joint company sells is the practice of law."
+  answer: D
+  why_right: >-
+    A lawyer may not form a partnership with a nonlawyer if any of the partnership's activities
+    consist of the practice of law. Drafting estate planning documents for the company's customers
+    is legal practice, so the venture is barred no matter how cleanly the two divide the labor or
+    how fully customers are told about the division. Co-owning a business with a nonlawyer is
+    permitted only where none of the business's activities is the practice of law. (Chapter 3,
+    section 3.1)
+  why_wrong:
+    A: >-
+      Who controls the drafting is not what the prohibition asks about. The bar turns on whether
+      any activity of the partnership is the practice of law, and the attorney's exclusive control
+      over the documents leaves that activity inside the venture rather than outside it.
+    B: >-
+      Disclosure has no role here. The bar on partnering with a nonlawyer in an enterprise that
+      practices law carries no consent or notice exception, so telling every customer which partner
+      does what changes nothing about the arrangement.
+    C: >-
+      Staying in separate lanes is exactly the separation the rule refuses to credit. The company
+      still sells legal work as part of what it offers, and keeping the planner away from the
+      drafting does not take that activity out of the partnership.
+- id: sim2-59
+  tier: sim
+  chapter: "08-ch06.md"
+  section: "6.3.1"
+  primary_rule: "ordinary work product"
+  rules:
+  - "ordinary work product"
+  - "opinion work product"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    In a product liability suit, an attorney's retained investigator interviewed several witnesses
+    and produced summary memoranda of what each witness said, prepared solely because litigation
+    was anticipated. The attorney separately kept a private notebook analyzing the case's
+    weaknesses and outlining trial strategy. Opposing counsel moves to compel both sets of
+    material, showing that the witnesses have since become unavailable and that the information
+    cannot be gathered any other way. Which of the following best describes the result?
+  options:
+    A: >-
+      Both sets of material must be produced, because the substantial need and undue hardship
+      showing overcomes all work product.
+    B: >-
+      The investigator's memoranda may be ordered produced, but the attorney's private notebook
+      remains protected.
+    C: "Neither set of material must be produced, because both were prepared in anticipation of litigation."
+    D: >-
+      Only the attorney's own notebook must be produced, because material created by a non-lawyer
+      investigator is never protected at all.
+  answer: B
+  why_right: >-
+    The investigator's witness summaries are ordinary work product, prepared in anticipation of
+    litigation by an agent working on the client's behalf, and ordinary work product yields once the
+    opposing party shows both substantial need and no way to get its substantial equivalent without
+    undue hardship, which opposing counsel has done here with the witnesses now unavailable. The
+    attorney's private notebook analyzing weaknesses and outlining strategy is opinion work product,
+    the lawyer's own mental impressions and theories, which is protected and cannot be reached even
+    by that same combined showing. (Chapter 6, section 6.3.1)
+  why_wrong:
+    A: >-
+      The combined substantial need and undue hardship test opens only the ordinary tier; a lawyer's
+      mental impressions, opinions, and theories remain protected and must be redacted from any
+      production.
+    C: >-
+      Ordinary work product gives way once the opposing party makes the required showing, which is
+      exactly what happened here with the unavailable witnesses, so the investigator's memoranda do
+      not stay protected.
+    D: >-
+      Work product does not depend on who created the material. An investigator working on the
+      client's behalf in anticipation of litigation produces material entitled to the same ordinary
+      work product protection a lawyer's own preparation would receive, so the identity of the
+      preparer is not what separates the two documents here.
+- id: sim2-60
+  tier: sim
+  chapter: "23-ch21.md"
+  section: "21.2.1"
+  primary_rule: "7.2"
+  rules:
+  - "7.2"
+  - "7.2(d)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A state bar adopts a rule barring lawyers from sending targeted advertising letters to
+    residents of a town within thirty days of a widely publicized chemical plant explosion there,
+    after compiling survey data showing the letters caused significant public resentment toward the
+    profession following earlier disasters. An attorney wants to send targeted letters to residents
+    on day five after the explosion. Is the state's restriction constitutional as applied to the
+    attorney's letters?
+  options:
+    A: >-
+      No, because any restriction aimed at a specific kind of advertising content is invalid
+      regardless of the evidence behind it.
+    B: >-
+      No, unless the state can show that every resident who received a similar letter in the past
+      actually complained.
+    C: >-
+      Yes, if the restriction is narrowly tailored and time limited and rests on real evidence of
+      harm to public trust.
+    D: "Yes, because states may ban lawyer advertising entirely whenever a local disaster has just occurred."
+  answer: C
+  why_right: >-
+    Lawyer advertising is commercial speech, and a state may restrict it only where the restriction
+    serves a substantial government interest, directly and materially advances that interest, and
+    is narrowly tailored, which courts apply as intermediate scrutiny. A narrow, time limited
+    restriction on targeted outreach supported by real survey evidence of harm to public trust has
+    been upheld even though it targets specific advertising content, while a complete ban on such
+    advertising has not. Whether this thirty day rule survives depends on whether it in fact meets
+    that narrow, evidence supported, time limited standard. (Chapter 21, section 21.2.1)
+  why_wrong:
+    A: >-
+      Content specific restrictions are not automatically invalid. Courts apply intermediate
+      scrutiny rather than a per se rule, and a narrowly drawn, time limited restriction backed by
+      real evidence can survive even though it targets a specific kind of advertising.
+    B: >-
+      Individual complaints from every past recipient is not the standard courts apply. General
+      survey evidence documenting harm to public trust is the kind of evidentiary support that has
+      been found sufficient, without requiring proof that each affected person personally objected.
+    D: >-
+      A complete ban on advertising is the kind of restriction that has been struck down, not
+      upheld. The narrow, time limited restriction described here is different from an outright
+      ban, and it is the narrow version that stands a chance of surviving scrutiny.

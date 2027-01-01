@@ -1,0 +1,1255 @@
+questions:
+- id: bank-0401
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  primary_rule: "1.7(a)(1)"
+  rules:
+  - "1.7(a)(1)"
+  - "1.7(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A law firm has represented an equipment leasing company for two years on unrelated collections
+    work. A separate business, blaming a warehouse fire on the leasing company's forklifts, asks
+    the same firm to sue the leasing company for the fire damage. The two matters share no facts,
+    and the collections work continues on its normal schedule. May the firm take the fire damage
+    case?
+  options:
+    A: "No, because a law firm may never sue a business it currently represents."
+    B: "Yes, unless the leasing company can show the fire suit will damage its collections defense."
+    C: "Yes, because economic adversity between businesses in unrelated matters does not create a conflict."
+    D: "No, unless both clients give informed consent confirmed in writing."
+  answer: D
+  why_right: >-
+    Direct adversity exists when one current client is literally on the opposing side of another
+    current client, even in an unrelated matter, and suing a current client is the paradigm case.
+    That conflict is not automatically fatal: it can be waived where the lawyer reasonably
+    believes competent and diligent representation remains possible, the representation is not
+    otherwise unlawful, no client is asserting a claim against another client the firm represents
+    in the same proceeding, and each affected client gives informed consent confirmed in writing.
+    Nothing here is unconsentable, so the firm may proceed only once both the leasing company and
+    the new business have given that consent. (Chapter 8, section 8.1.2)
+  why_wrong:
+    A: >-
+      The rule bars unconsented adversity, not adversity as such. A properly waived conflict lets
+      the firm proceed, so an absolute prohibition overstates what the concurrent-conflict rule
+      actually forbids.
+    B: >-
+      Whether the collections work would actually suffer measures a different conflict, material
+      limitation, and direct adversity does not wait on that showing. Suing a current client is
+      adversity in itself, whatever effect it has on the unrelated matter.
+    C: >-
+      Mere economic competition between two businesses in separate matters is not what is
+      happening here. The new client wants to sue the leasing company outright, which is direct
+      opposition, not parallel competition in an unrelated market.
+
+- id: bank-0402
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(3)"
+  rules:
+  - "1.7(b)(3)"
+  - "1.7(b)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Two individuals jointly retained a single lawyer to negotiate the purchase of a duplex, each
+    paying half the fee. The deal collapsed after an inspection dispute, and one buyer has now sued
+    the other buyer over it, claiming the other used forged inspection reports to force the deal
+    apart before closing. The lawyer still represents both buyers in the lawsuit. Must the lawyer
+    withdraw from representing both buyers?
+  options:
+    A: "Yes, because one client is now suing another client the lawyer represents in the same case."
+    B: "No, if both buyers signed a written waiver at intake naming this exact risk of suing each other."
+    C: "No, because the dispute arose only after the joint representation had already begun."
+    D: "Yes, unless the forged-report allegation is eventually shown to have no factual basis."
+  answer: A
+  why_right: >-
+    Waiver of a concurrent conflict requires four conditions together, and one of them is that the
+    representation not involve a claim by one client against another client the lawyer represents
+    in the same litigation or other proceeding before a tribunal. That condition is never
+    waivable, whatever both clients sign. One buyer is now suing the other in the very case the
+    lawyer still handles for both, so the lawyer must withdraw regardless of who forged what.
+    (Chapter 8, section 8.1.1)
+  why_wrong:
+    B: >-
+      A signed waiver cannot reach this particular condition. The bar on litigating one client
+      against another the lawyer represents in the same proceeding is unconsentable, so no waiver
+      language written at intake could have authorized it.
+    C: >-
+      Timing does not matter to this condition. A conflict that ripens mid-matter, whenever it
+      surfaces, still triggers the same unconsentable bar once one client sues the other in the
+      pending case.
+    D: >-
+      Whether the forgery claim eventually proves out is irrelevant. The bar attaches the moment
+      one client asserts a claim against the other in the same proceeding, not once the claim is
+      later vindicated or disproved.
+
+- id: bank-0403
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A lawyer jointly represents two co-investors sued together by a lender over a defaulted
+    business loan. At intake the lawyer warned both that information would be shared between them.
+    One investor now privately tells the lawyer that he quietly paid down part of that same loan
+    on his own, a fact that would change how the remaining loss falls between the two investors,
+    and asks the lawyer to keep the payment from the other investor. Is it proper for the lawyer
+    to continue representing both investors while honoring that request?
+  options:
+    A: "Yes, unless a court later finds the withheld payment irrelevant to the joint defense strategy."
+    B: "Yes, unless the second investor specifically asks the lawyer whether any such payment was made."
+    C: "No, unless the withheld information is a trade secret both co-clients agreed may be kept separate."
+    D: "No, unless the lawyer reports the withheld payment to the court instead of the other investor."
+  answer: C
+  why_right: >-
+    Each co-client is owed an equal duty of loyalty and has a right to be informed of anything
+    bearing on the representation, so continued common representation is almost certainly
+    inadequate once one co-client insists that material information be kept from the other, and
+    the lawyer will have to withdraw. The one narrow carve-out lets a lawyer keep a co-client's
+    trade secret from the other, and only with both clients' informed consent. A partial payment
+    that shifts the loss between these two co-investors is material to the representation and is
+    no trade secret, so that carve-out does not save this arrangement. (Chapter 8, section 8.1.3)
+  why_wrong:
+    A: >-
+      Relevance to strategy is not the test. The duty to share runs to anything bearing on the
+      representation, and a court's later view of relevance does not retroactively excuse
+      withholding it from a co-client in the meantime.
+    B: >-
+      Each co-client's right to be informed does not depend on asking. A lawyer told to keep a
+      material fact from one co-client cannot go on representing both, so silence from the second
+      investor changes nothing.
+    D: >-
+      Sending the information to a judge instead of to the co-client answers no part of this duty.
+      What the rule requires is candor between the co-clients themselves, not a report filed
+      elsewhere.
+
+- id: bank-0404
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A lawyer represented a small bakery for eight months in a dispute with its flour supplier over
+    delayed shipments, learning the bakery's minimum order thresholds and its walk-away price for
+    switching suppliers. The dispute settled and the file closed. A rival flour supplier has now
+    approached the same lawyer to represent it in future price negotiations against that same
+    bakery. May the lawyer take the new engagement without more?
+  options:
+    A: "Yes, because the earlier dispute and the new negotiation involve entirely different transactions."
+    B: "No, because a lawyer may never negotiate against a former client under any circumstances."
+    C: "No, unless the bakery gives informed consent confirmed in writing."
+    D: "Yes, if the rival supplier promises not to use anything the lawyer learned."
+  answer: C
+  why_right: >-
+    A matter is substantially related to a former representation if there is a substantial risk
+    that confidential factual information normally obtained in the prior matter would materially
+    advance the new client's position, and that prong stands on its own even where the
+    transactions themselves differ. The bakery's order thresholds and walk-away price would
+    materially advance a rival supplier's negotiating position, and the new client's interests are
+    materially adverse, so the lawyer needs the bakery's informed consent confirmed in writing
+    before proceeding. (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      Differing transactions defeat only one of the two ways a matter can be substantially
+      related. The separate prong, about confidential information that would materially advance
+      the new client, is satisfied here regardless of the transaction question.
+    B: >-
+      Former-client conflicts are consentable, not absolute. The former client's informed consent,
+      confirmed in writing, can clear the way, so a flat ban overstates the rule.
+    D: >-
+      A promise from the new client is not the safeguard the rule requires. Consent must come from
+      the former client whose confidences are at risk, and nothing the rival supplier promises
+      substitutes for that.
+
+- id: bank-0405
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(b)"
+  rules:
+  - "1.9(b)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    For three years a lawyer at a firm handled tax filings for the firm's restaurant clients. A
+    different team at that same firm defended a construction company's zoning permit applications.
+    The lawyer never saw the zoning file, attended no meetings about it, and learned nothing about
+    the construction company or its zoning strategy. After moving to a new firm, the lawyer is
+    asked to represent a neighbor challenging one of those same permits. Is the lawyer subject to
+    discipline for taking the new matter?
+  options:
+    A: "Yes, because the lawyer's former firm represented the construction company in this same zoning matter."
+    B: "Yes, unless the former firm screens the lawyer and gives the company written notice."
+    C: "No, unless the lawyer actually acquired confidential information material to the zoning matter there."
+    D: "Yes, if the neighbor's challenge turns out to rely on information drawn from the tax filings."
+  answer: C
+  why_right: >-
+    A lateral lawyer is disqualified from a matter a former firm handled only where the matter is
+    the same or substantially related, the new client's interests are materially adverse to the
+    former firm's client, and the lawyer actually acquired confidential information material to
+    the matter while at that firm. Working elsewhere in the same building does not by itself
+    satisfy that third element. This lawyer never touched the zoning file and acquired nothing
+    about the company, so no actual acquisition occurred and the lawyer is not subject to
+    discipline. (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      The former firm's representation supplies only part of the test. Material adversity and the
+      lawyer's own actual acquisition of confidential information both still have to be shown, and
+      the facts rule out the second.
+    B: >-
+      Screening answers a firm's imputed disqualification once a lawyer is personally
+      disqualified, and it is the new firm that would screen, not the old one. This lawyer was
+      never personally disqualified in the first place, so screening is not what protects the
+      lawyer.
+    D: >-
+      What the new matter relies on is not the test. The question is what this lawyer personally
+      acquired at the former firm, and the facts show nothing was acquired regardless of what the
+      neighbor's challenge later turns on.
+
+- id: bank-0406
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(c)"
+  rules:
+  - "1.18(c)"
+  - "1.18(d)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A tenant telephoned a law firm's intake line and, over twenty minutes, described a defective
+    lease clause, the settlement figure already demanded from the landlord, and financial records
+    showing the tenant could not withstand a long fight. The lawyer on the line let the tenant
+    talk throughout. The firm then decided the case was not a good fit and declined it. Two months
+    later, the landlord named in that call asks the same firm to defend against the tenant's
+    claim. May the firm take the landlord's case without more?
+  options:
+    A: "Yes, because the tenant never became a client of the firm."
+    B: "Yes, if the firm never opened an intake file for the tenant's call."
+    C: "No, unless both the tenant and the landlord give informed consent confirmed in writing."
+    D: "Yes, if the firm timely screens the lawyer who took the call and notifies the tenant."
+  answer: C
+  why_right: >-
+    A person who consults a lawyer about the possibility of representation is a prospective client
+    even if no representation follows, and a lawyer may not take a materially adverse matter that
+    is the same or substantially related if the lawyer received information that could be
+    significantly harmful. The settlement figure and the hardship records are significantly
+    harmful information about this exact dispute. Screening is unavailable on these facts, so the
+    firm needs informed consent confirmed in writing from both the tenant and the landlord.
+    (Chapter 8, section 8.2.2)
+  why_wrong:
+    A: >-
+      Prospective-client status does not require that a representation ever form. A real
+      consultation, which this twenty-minute call was, is enough to trigger the protection on its
+      own.
+    B: >-
+      Whether the firm's own paperwork opened a file has no bearing on whether a consultation
+      occurred. The protection turns on the circumstances of the conversation itself, not on
+      internal recordkeeping.
+    D: >-
+      Screening cures the firm's imputed disqualification only where the consulting lawyer first
+      took reasonable measures to avoid exposure to more disqualifying information than was needed
+      to decide whether to take the matter. This lawyer let the caller run for twenty minutes
+      through the settlement figure and the financial records, so that condition fails and
+      screening is not available.
+
+- id: bank-0407
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)(2)"
+  rules:
+  - "1.10(a)(2)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A lawyer who represented a supplier in a payment dispute joined a new firm that represents the
+    buyer in that very dispute. The new firm walled the lawyer off from the file the same day it
+    learned of the move, withheld any fee from that matter, and mailed the supplier's prior
+    counsel a description of the screening steps, a statement that the firm was complying with
+    them, and an offer to answer questions and certify compliance on request. The lawyer's regular
+    salary and previously set partnership share continued unchanged. Is it proper for the new firm
+    to keep representing the buyer?
+  options:
+    A: "No, because the lawyer's mere presence at the new firm disqualifies it regardless of screening."
+    B: "No, unless the supplier separately consents in writing to the firm's continued representation."
+    C: "Yes, because the screen was timely and every other screening condition was satisfied."
+    D: "No, unless the lawyer also gives up regular salary and the previously established partnership share."
+  answer: C
+  why_right: >-
+    Because the conflict arose at the lawyer's prior firm rather than the current one, the new
+    firm may continue if the lawyer is timely screened, receives no part of the fee from the
+    matter, written notice is promptly given to the affected former client, and certifications of
+    compliance are available on request. All of that happened here, and continuing a regular
+    salary and a previously set partnership share does not violate the fee condition. The screen
+    removes the imputation to the firm, so the firm's continued representation is proper even
+    though the lawyer personally stays out. (Chapter 9, section 9.1)
+  why_wrong:
+    A: >-
+      A conflict that arose at a prior firm can be cured by a proper screen; presence alone does
+      not disqualify the firm. Treating presence as automatically disqualifying ignores the very
+      exception this screen satisfies.
+    B: >-
+      Screening under this exception does not require the former client's consent at all; notice
+      is what the rule calls for, and that notice was given. Demanding separate consent adds a
+      requirement the rule does not impose.
+    D: >-
+      Only the specific fee from the conflicted matter must be withheld. Ordinary salary and a
+      previously established partnership share may continue, so giving up salary entirely is not
+      what the screen requires.
+
+- id: bank-0408
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(b)"
+  rules:
+  - "1.10(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A lawyer who advised a produce distributor on a supply contract left a firm, and the
+    distributor took its business with the departing lawyer to a new firm entirely. A different
+    remaining lawyer at the old firm, who had sat in on strategy meetings about that same
+    contract, still holds confidential pricing information from the engagement. A grocery chain
+    now asks the old firm to sue the distributor over a related delivery dispute. Is it proper for
+    the old firm to take the grocery chain's case?
+  options:
+    A: "Yes, because the distributor no longer has any relationship with the old firm."
+    B: "No, because the matter is substantially related and a remaining lawyer holds material confidential information."
+    C: "Yes, unless the departing lawyer personally objects to the new engagement."
+    D: "No, unless the grocery chain agrees to bring in separate counsel to review the old firm's file."
+  answer: B
+  why_right: >-
+    Once a lawyer departs and the former client leaves with that lawyer, the remaining firm may
+    take on adverse work against that former client unless the new matter is the same or
+    substantially related to the departed lawyer's prior matter and at least one remaining lawyer
+    holds confidential information material to it. Both conditions are met here: the delivery
+    dispute grows out of the same supply contract, and a remaining lawyer who sat in on strategy
+    meetings still holds the pricing information. The old firm may not take the case. (Chapter 9,
+    section 9.1)
+  why_wrong:
+    A: >-
+      Losing the distributor as a client is necessary but not sufficient. The rule still asks
+      whether the new matter is substantially related and whether a remaining lawyer holds
+      material confidential information, and both answers favor the distributor here.
+    C: >-
+      The departed lawyer's own view carries no weight in this analysis. What matters is the
+      relationship between the two matters and what a remaining lawyer at the firm still knows.
+    D: >-
+      Bringing in separate counsel for the grocery chain does nothing to address the confidential
+      pricing information a remaining lawyer at the old firm already holds about the distributor.
+
+- id: bank-0409
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(a)"
+  rules:
+  - "1.11(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A lawyer served as a city zoning inspector and in that role personally reviewed and signed the
+    denial of a warehouse permit application. After leaving government service and joining a
+    private firm, the lawyer is asked to represent the developer in challenging that identical
+    denial before the zoning board. The city has not been asked for consent. Is the lawyer subject
+    to discipline for taking the challenge?
+  options:
+    A: "No, if the developer was unaware of the inspector's earlier role in the denial."
+    B: "Yes, because a former government lawyer may never work opposite the government afterward."
+    C: "No, because signing a permit denial is administrative rather than substantive participation."
+    D: "Yes, unless the appropriate government agency gives informed consent confirmed in writing."
+  answer: D
+  why_right: >-
+    A former government lawyer may not represent a client in a matter in which the lawyer
+    participated personally and substantially while in government service, unless the appropriate
+    government agency gives informed consent confirmed in writing. Personally reviewing and
+    signing the very permit denial now being challenged is meaningful, substantive participation
+    in that specific matter, not a passing or ministerial act. Absent the city's informed consent,
+    taking the challenge exposes the lawyer to discipline. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      The developer's own awareness of the lawyer's history has no bearing on whether the lawyer
+      personally and substantially participated in the matter, which is what triggers the rule.
+    B: >-
+      The rule is not an absolute bar. It yields to the appropriate government agency's informed
+      consent, confirmed in writing, so an unqualified never misstates the permission the rule
+      actually allows.
+    C: >-
+      Administrative acts like reassigning a file or signing a routine docket entry do not count
+      as personal and substantial participation, but reviewing and signing the actual permit
+      denial on its merits is a different kind of act entirely.
+
+- id: bank-0410
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    A lawyer served as the mediator in a three-way mediation among three co-owners of a family
+    bakery chain over splitting its stores, running every session and drafting the proposed terms.
+    After returning to practice, the lawyer is asked to represent one of the three co-owners in
+    litigation over that same split. No one has yet been asked to consent to the new
+    representation. Is disqualification required?
+  options:
+    A: "Yes, because a former mediator may never represent a party to a matter she once mediated."
+    B: "Yes, unless all three original co-owners give informed consent confirmed in writing."
+    C: "No, if the co-owner retaining the lawyer gives informed consent confirmed in writing."
+    D: "No, because the lawyer acted as a neutral rather than as anyone's advocate."
+  answer: B
+  why_right: >-
+    A former neutral may not represent anyone in connection with a matter the lawyer participated
+    in personally and substantially as a mediator, unless all parties to the original proceeding
+    give informed consent confirmed in writing. Running every session and drafting the terms is
+    personal and substantial participation. All three co-owners were parties to that mediation, so
+    every one of them must consent before the lawyer may take the new representation. (Chapter 9,
+    section 9.2.2)
+  why_wrong:
+    A: >-
+      The bar is not absolute. Informed consent confirmed in writing from all parties to the
+      original proceeding lifts it, so a flat never overstates the rule.
+    C: >-
+      The new client's own consent is not enough. The rule looks to all parties to the original
+      proceeding, which here means the other two co-owners as well.
+    D: >-
+      Serving as a neutral is precisely what triggers this rule rather than what escapes it. The
+      bar exists because the lawyer held the neutral role, not in spite of it.
+
+- id: bank-0411
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.3.1"
+  primary_rule: "1.13(b)"
+  rules:
+  - "1.13(b)"
+  - "1.13(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A logistics company's in-house lawyer discovered that a regional manager was falsifying
+    vehicle safety inspection logs, a practice likely to cause the company substantial injury in
+    regulatory penalties. The lawyer confronted the manager, who refused to stop. The lawyer then
+    took the matter to the company's board, the highest authority that could act, and the board
+    ordered an immediate audit and ended the practice within a week. The lawyer disclosed nothing
+    outside the company. Was the lawyer's conduct proper?
+  options:
+    A: "Yes, because referral to the board satisfied the duty once the board acted promptly."
+    B: "No, because the lawyer was required to notify the regulator once the manager refused to stop."
+    C: "No, unless the lawyer first obtained the falsifying manager's consent to escalate."
+    D: "Yes, if the board had ratified the manager's conduct instead of ending the practice."
+  answer: A
+  why_right: >-
+    When a lawyer for an organization knows a constituent's conduct is likely to cause the
+    organization substantial injury, the lawyer must proceed as is reasonably necessary in the
+    organization's best interest, with referral to higher authority the default. Disclosure
+    outside the organization is permissive at most, and it opens only after the highest authority
+    insists on or fails to address a clear violation. The lawyer here escalated to the board,
+    which acted immediately, so the duty was satisfied without ever reaching the permissive
+    outside-disclosure step. (Chapter 9, section 9.3.1)
+  why_wrong:
+    B: >-
+      A single manager's refusal does not itself trigger outside notification. Escalation runs to
+      the organization's highest authority first, and only that authority's own failure to act
+      opens the door to any outside disclosure, which even then is permitted rather than required.
+    C: >-
+      Nothing conditions the lawyer's escalation on the wrongdoing constituent's own agreement.
+      Referral to higher authority may proceed even if the lawyer never asks the constituent to
+      reconsider at all.
+    D: >-
+      A board that ratified the falsification would be the highest authority insisting on a clear
+      violation, which is what opens the permissive outside-disclosure step. That scenario would
+      make the lawyer's silence harder to defend, not easier.
+
+- id: bank-0412
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.3.2"
+  primary_rule: "3.7"
+  rules:
+  - "3.7"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    A lawyer negotiated an easement agreement now at the center of litigation and personally
+    observed where the survey crew placed the boundary stake, a fact the opposing side disputes.
+    The lawyer's firm has no other conflict in the matter. The lawyer wants a partner at the firm
+    to serve as trial advocate while the lawyer stays on the case to run pretrial discovery and
+    depositions. May the partner serve as trial advocate under these facts?
+  options:
+    A: "Yes, because the advocate-witness bar is personal and does not spread to the firm."
+    B: "No, because the whole firm is disqualified once one of its lawyers becomes a necessary trial witness."
+    C: "Yes, unless the lawyer's testimony concerns a contested rather than an uncontested issue."
+    D: "No, if the lawyer plans to conduct any pretrial depositions in this same case."
+  answer: A
+  why_right: >-
+    The advocate-witness bar keeps a lawyer likely to be a necessary witness from also serving as
+    trial advocate in that case, but the bar is personal to that lawyer and does not spread to the
+    firm absent an independent conflict. The partner may try the case even though the lawyer
+    personally could not, since no other conflict is present. The lawyer may also continue running
+    depositions and other pretrial work, because the bar reaches trial advocacy only. (Chapter 9,
+    section 9.3.2)
+  why_wrong:
+    B: >-
+      Firm-wide disqualification is not how this bar works. It disables only the witness-lawyer
+      from trial advocacy, leaving every other lawyer at the firm free to serve absent a separate
+      conflict.
+    C: >-
+      Testimony on an uncontested issue is one of the exceptions that could excuse the lawyer
+      personally from the bar, but it has nothing to do with whether the partner, who is not the
+      witness, may serve as trial advocate.
+    D: >-
+      Depositions and other pretrial work fall outside this bar entirely, since it governs trial
+      advocacy only. Continuing to handle them does not affect who may serve as trial advocate.
+
+- id: bank-0413
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  primary_rule: "1.8(a)"
+  rules:
+  - "1.8(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    While representing a client in an estate dispute, a lawyer learned the client wanted to sell a
+    vacation cabin and offered to buy it personally. The lawyer sent a written memo disclosing a
+    price and terms that were fair and reasonable to the client, advised the client in writing to
+    consult another lawyer, and gave the client three weeks to do so. The client instead signed a
+    one-line note stating that the client agreed to sell the cabin to the lawyer for the stated
+    price, and the sale closed. Was the transaction proper?
+  options:
+    A: "Yes, because the price and terms were fair and fully disclosed in writing."
+    B: "No, unless the note also recorded the client's consent to the lawyer's role as buyer."
+    C: "Yes, if an independent appraisal shows the stated price was at or above fair market value."
+    D: "No, unless the client had waited the full three weeks before signing the note."
+  answer: B
+  why_right: >-
+    A business deal between lawyer and client requires the transaction's terms to be fair and
+    fully disclosed in writing, the client advised in writing to seek independent counsel, a
+    reasonable opportunity to do so, and the client's informed consent in a writing signed by the
+    client to the essential terms and to the lawyer's role in the transaction. The one-line note
+    here records only the client's agreement to the deal terms; it says nothing about the client's
+    consent to the lawyer acting as the buyer. That missing condition keeps the transaction
+    improper regardless of the other three. (Chapter 10, section 10.1.1)
+  why_wrong:
+    A: >-
+      Fair terms disclosed in writing satisfy only one of the four required conditions. The
+      client's signed consent to the lawyer's own role in the purchase is a separate condition
+      that the note never addresses.
+    C: >-
+      The fairness of the price was never the missing piece in this analysis; the note's silence
+      about the lawyer's role is. A fair market price does not supply that missing consent.
+    D: >-
+      The reasonable-opportunity condition is satisfied by giving the client the chance to seek
+      independent counsel, which the lawyer did. A client who chooses to sign sooner has still
+      been given the opportunity.
+
+- id: bank-0414
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(e)(3)"
+  rules:
+  - "1.8(e)(3)"
+  - "1.8(e)(1)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A lawyer represents an injured worker on a contingent fee in a workplace injury claim; the
+    client holds a steady job and is not indigent, and the representation is not pro bono. The
+    lawyer advances the cost of a medical expert's report, to be repaid only if the case succeeds,
+    and separately pays the client a monthly grocery stipend out of the lawyer's own pocket with
+    no repayment expected. Is the lawyer subject to discipline for the stipend?
+  options:
+    A: "No, because the contingent advance for the expert report is available to any client regardless of income."
+    B: "Yes, unless the client is both indigent and represented on a pro bono basis."
+    C: "Yes, unless the client can later show real financial hardship during the case."
+    D: "No, if the stipend amount stays within what the rule would call modest."
+  answer: B
+  why_right: >-
+    Modest gifts for basic living expenses such as food may be given only to an indigent client
+    whom the lawyer is representing pro bono. This client is neither indigent nor a pro bono
+    client, so the grocery stipend falls outside the only tier that would permit it. The separate
+    expert-report advance sits in a different, permitted tier, available to any client with
+    repayment contingent on the outcome, and it does not excuse the stipend. (Chapter 10, section
+    10.1.2)
+  why_wrong:
+    A: >-
+      The expert-report advance is indeed available to any client, but that permitted tier is
+      distinct from the modest-gifts tier and does not carry over to excuse a living stipend to a
+      client who is neither indigent nor represented pro bono.
+    C: >-
+      Hardship shown later is not the standard, and financial hardship alone would not be enough
+      in any event. The tier requires indigency together with pro bono representation, and this
+      retained contingent-fee client has neither.
+    D: >-
+      Keeping the amount modest addresses only one requirement of this tier. Indigency and pro
+      bono status are independent requirements that remain unmet here regardless of the dollar
+      amount.
+
+- id: bank-0415
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(g)"
+  rules:
+  - "1.8(g)"
+  call_family: which
+  difficulty: 1
+  stem: >-
+    A lawyer represents a potter, a weaver and a glassblower whose shared studio burned because of a
+    landlord's wiring. The landlord offers one sum for all three claims. The lawyer gathers all
+    three clients, explains every claim, and writes each person's share on a board. All three say
+    yes aloud. The lawyer accepts the offer by email that afternoon. Which of the following best
+    describes what the lawyer did?
+  options:
+    A: "Proper, because each client knew every share before agreeing."
+    B: "Improper, unless the landlord also told all three clients the total."
+    C: "Improper, because each client had to consent in a writing that client signed."
+    D: "Proper, unless a client later claims the division was unfair."
+  answer: C
+  why_right: >-
+    An aggregate settlement of several clients' claims requires each client's informed consent in a
+    writing signed by that client, plus disclosure of the existence and nature of all the claims and
+    the participation of each person in the settlement. Rule 1.8(g). The disclosure here was
+    complete: every claim explained, every share on the board. The consent was spoken, and this rule
+    does not accept a spoken yes. The lawyer needed three signatures before accepting. (Chapter 10,
+    section 10.2)
+  why_wrong:
+    A: >-
+      Full knowledge answers half of the rule. The other half is the form of the consent, and it
+      asks for a writing that each client signs.
+    B: >-
+      The disclosure duty is the lawyer's, not the landlord's, and the lawyer met it. Who announced
+      the total changes nothing about the missing signatures.
+    D: >-
+      A later complaint about fairness is not what makes this a violation. The defect was there when
+      the lawyer accepted the offer on three spoken answers.
+
+- id: bank-0416
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(f)"
+  rules:
+  - "1.8(f)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    An insurer is paying for a lawyer to defend its insured driver in an injury lawsuit, and the
+    driver has given informed consent to that arrangement. The insurer's standard claims manual
+    requires the lawyer to obtain the insurer's written approval before filing any motion and
+    before taking any deposition, whatever the lawyer's own judgment. Is it proper for the
+    lawyer to take the defense on those terms?
+  options:
+    A: "Yes, because the driver already consented to having the insurer pay for defense counsel."
+    B: "Yes, unless the insurer's approval requirement is shown to have actually changed the case's outcome."
+    C: "No, unless the driver is separately informed of every motion before it is filed."
+    D: "No, because the driver's consent cannot let the insurer run the lawyer's work on the case."
+  answer: D
+  why_right: >-
+    Accepting compensation from someone other than the client requires the client's informed
+    consent, no interference with the lawyer's independent professional judgment or the
+    client-lawyer relationship, and protection of client confidentiality. Consent to being paid by a
+    third party never authorizes that payor to control the lawyer's legal actions. Ceding approval
+    over motions and depositions to the insurer crosses a line that no client consent can fix.
+    (Chapter 10, section 10.2)
+  why_wrong:
+    A: >-
+      Consent to who pays the bill is not consent to who runs the case. The lawyer's work
+      on the case stays out of the payer's hands whatever the driver agreed to about the money.
+    B: >-
+      Whether the arrangement changed any particular outcome is not the test. The control itself
+      is the violation, independent of whether it can be shown to have altered how any motion or
+      deposition actually turned out.
+    C: >-
+      Telling the driver about each motion in advance does not touch the real problem, which is
+      that the insurer, not the lawyer or the driver, holds veto power over the motions and the
+      depositions.
+
+- id: bank-0417
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.1.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    In a contract dispute, a lawyer interviewed a subcontractor who was a witness and not a party,
+    learning facts about a delayed shipment. Neither the client nor anyone acting for the client
+    was present or involved in that interview. The court has now ordered the lawyer to testify
+    about what the subcontractor said, and the lawyer wants to refuse. May the lawyer refuse on
+    the ground of attorney-client privilege?
+  options:
+    A: "Yes, if the client instructs the lawyer to withhold the subcontractor's statement from the court."
+    B: "Yes, because information relating to the representation is privileged whatever its source."
+    C: "No, unless the lawyer wrote the subcontractor's statement into a memo prepared for the client."
+    D: "No, because a third-party witness's statement to a lawyer is not an attorney-client communication."
+  answer: D
+  why_right: >-
+    Privilege blocks compelled disclosure only of confidential communications between attorney and
+    client made for the purpose of legal assistance. A statement from a third-party witness who is
+    not the client and not acting for the client is not such a communication, so privilege never
+    attached and gives the lawyer no ground to refuse. The duty of confidentiality does reach the
+    information, but that duty bars voluntary disclosure and yields to a valid court order.
+    (Chapter 6, section 6.1.1)
+  why_wrong:
+    A: >-
+      A client's instruction cannot create privilege where none exists, and it cannot override a
+      valid court order. What the client wants does not change whether the communication was
+      between attorney and client.
+    B: >-
+      That describes the duty of confidentiality, which does cover information from any source,
+      not privilege. Confusing the two shields is the error here, because only privilege can block
+      compelled testimony.
+    C: >-
+      Writing a witness's account into a memo does not convert it into an attorney-client
+      communication. The form the lawyer puts it in does not change who made the statement or to
+      whom.
+
+- id: bank-0418
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.1.2"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    A corporation's outside counsel held a call about a shipping discrepancy that fell squarely
+    within a warehouse floor employee's job duties. No supervisor asked the employee to join;
+    overhearing that the call concerned legal advice, the employee dialed in out of curiosity and
+    spoke about the discrepancy. Which of the following best explains whether the employee's
+    statement is privileged?
+  options:
+    A: "It is privileged, because the subject matter fell within the employee's own job duties."
+    B: "It is not privileged, because the employee was not directed by a superior to communicate."
+    C: "It is privileged, because the employee understood the call concerned obtaining legal advice."
+    D: "It is not privileged, unless a supervisor afterward ratifies the employee's decision to join the call."
+  answer: B
+  why_right: >-
+    On the usual exam test, a lower-level corporate employee's communication is privileged only if
+    the employee communicated at a superior's direction, knew the communication was made so the
+    corporation could receive legal advice, and the subject matter fell within the employee's
+    duties. All three conditions must be present together. This employee joined on personal
+    initiative rather than at any superior's direction, so the direction element is missing even
+    though the other two are satisfied, and privilege does not attach. (Chapter 6, section 6.1.2)
+  why_wrong:
+    A: >-
+      Matching subject matter to job duties satisfies only one of three required conditions. The
+      missing direction from a superior is enough by itself to defeat privilege.
+    C: >-
+      Understanding that the call concerned legal advice is a second satisfied condition, but it
+      does not supply the missing direction from a superior that the test also requires.
+    D: >-
+      Nothing in the three-condition test allows a later ratification to substitute for direction
+      given before the communication. The condition asks whether the employee acted at a
+      superior's direction, not whether one later approves of it.
+
+- id: bank-0419
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.2.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    During one meeting a client told a lawyer about underreporting income on a tax return filed
+    three years ago, a matter long closed, and separately asked the lawyer to help set up a shell
+    entity to hide next year's income from an anticipated audit. Which of the two communications
+    is not protected by privilege?
+  options:
+    A: "Neither, because both statements were made confidentially to counsel in the same private meeting."
+    B: "The account of the completed tax filing, because past wrongdoing is never privileged."
+    C: "The request for help hiding next year's income, because it sought assistance with a future crime."
+    D: "Both, unless the client later abandons the plan to hide next year's income."
+  answer: C
+  why_right: >-
+    A client who asks for a lawyer's help with a crime or fraud that is planned or still going on
+    has no privilege in that request; what a client says about a crime already committed stays fully
+    privileged. The account of the three-year-old filing describes completed conduct and stays
+    protected, while the request for help concealing next year's income seeks assistance with a
+    scheme not yet carried out, which strips that communication of privilege. (Chapter 6, section
+    6.2.1)
+  why_wrong:
+    A: >-
+      Confidentiality and a private setting are necessary for privilege but not sufficient. The
+      future-crime exception strips privilege from a communication that otherwise satisfies every
+      element, which is exactly what happened to the second request.
+    B: >-
+      Past wrongdoing is exactly what stays privileged under this exception. Calling the completed
+      filing unprotected gets the timing rule backwards.
+    D: >-
+      What controls is the purpose of the communication when it was made, not whether the client
+      later changes course. A later abandonment does not retroactively restore privilege to a
+      communication made to enable a future fraud.
+
+- id: bank-0420
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.3.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    In a product liability suit, a defense paralegal built a chart summarizing what several fact
+    witnesses have said so far, and defense counsel separately wrote a memo naming which witnesses
+    counsel believes are lying and outlining trial strategy around that belief. The plaintiff
+    shows both a substantial need for the witness chart and an inability to gather the same
+    information any other way. Which of the following best states what a court should order
+    produced?
+  options:
+    A: "Both documents, because the same litigation produced them under the same showing."
+    B: "The witness chart only, because the strategy memo holds counsel's mental impressions."
+    C: "Neither document, because material a non-lawyer paralegal prepares is not work product at all."
+    D: "The strategy memo only, because it best reflects what actually happened with the witnesses."
+  answer: B
+  why_right: >-
+    Ordinary work product yields once the opposing party shows both substantial need and no way to
+    get its substantial equivalent without undue hardship, and that showing has been made for the
+    witness chart. Opinion work product, meaning the lawyer's own mental impressions, opinions, and
+    trial theories, stays protected even after such a showing and must be redacted from any
+    production. Counsel's strategy memo falls squarely in that protected category and stays back.
+    (Chapter 6, section 6.3.1)
+  why_wrong:
+    A: >-
+      The showing that unlocks ordinary work product does not reach opinion work product.
+      Substantial need and undue hardship leave the strategy memo protected.
+    C: >-
+      Work product protects material prepared by any agent working on the client's behalf, lawyer
+      or not, so a paralegal's chart is protected exactly as if a lawyer had built it.
+    D: >-
+      The strategy memo is exactly the kind of material that stays protected after such a showing;
+      ordering only that document produced gets the two categories backwards.
+
+- id: bank-0421
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    At the start of the engagement, a client wrote to the lawyer stating that the medical records
+    supporting a disability claim were to be seen by the lawyer alone and by no one else in the
+    firm. Facing a filing deadline, the lawyer had an associate at the same firm review the
+    medical records to help finish the brief, without telling the client. Is the lawyer subject to
+    discipline?
+  options:
+    A: "Yes, because the client's instruction switched off the ordinary within-firm sharing permission."
+    B: "No, because lawyers in the same firm may always share a client's file in the ordinary course of practice."
+    C: "Yes, unless the associate's review helped the client meet the filing deadline."
+    D: "No, if the associate signed a confidentiality agreement before reviewing the file."
+  answer: A
+  why_right: >-
+    A lawyer is impliedly authorized to make disclosures appropriate to carrying out the
+    representation, including sharing client information with other lawyers in the firm in the
+    normal course of practice, except to the extent the client's instructions limit that
+    authority. The client's written instruction confining the medical records to the lawyer alone
+    switched off that ordinary within-firm permission, so sharing the file with the associate
+    without the client's consent breached the duty. (Chapter 7, section 7.1)
+  why_wrong:
+    B: >-
+      The within-firm sharing permission is a default, not an absolute rule, and it expressly
+      gives way once a client instructs that particular information be confined to specified
+      lawyers, exactly as happened here.
+    C: >-
+      Whether the associate's review helped meet the deadline does not restore a permission the
+      client's own instruction removed. Even a helpful disclosure is still a disclosure the client
+      forbade.
+    D: >-
+      An internal confidentiality agreement between firm lawyers does not substitute for the
+      client's own consent to lift a restriction the client imposed at the outset.
+
+- id: bank-0422
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    A lawyer representing a landlord in a rent collection case was told by a plumber, a stranger
+    to that case, that a corroded gas line under the building will fail within the week, and that
+    an explosion killing or seriously injuring the building's occupants is reasonably certain if
+    it does. The landlord, worried a report might slow the rent case, told the lawyer to stay
+    quiet. Must the lawyer warn the building's occupants or the gas utility?
+  options:
+    A: "Yes, because reasonably certain death or substantial bodily harm opens a mandatory duty to warn."
+    B: "No, because the exception permits disclosure to prevent the harm without ever requiring it."
+    C: "Yes, unless the landlord promises to have the line repaired within the week."
+    D: "No, because the threat comes from a source outside the lawyer's own case."
+  answer: B
+  why_right: >-
+    A lawyer may reveal information to prevent reasonably certain death or substantial bodily
+    harm, and that permission is discretionary rather than mandatory; a lawyer who chooses not to
+    speak violates nothing. The threat here plainly qualifies, since the harm is reasonably
+    certain and the source of the threat, a plumber unconnected to the case, does not matter for
+    this exception. But because the rule only permits and never compels disclosure, the lawyer
+    need not warn anyone. (Chapter 7, section 7.2.1)
+  why_wrong:
+    A: >-
+      Meeting the reasonably-certain-harm standard makes disclosure available, not required. Every
+      exception in this list is permissive as to the confidentiality duty itself, however grave
+      the threatened harm.
+    C: >-
+      A promise from the landlord to fix the line does not change whether the lawyer must speak,
+      because the lawyer was never under a duty to speak in the first place, promise or no
+      promise.
+    D: >-
+      This exception reaches threats from any source, including strangers to the case, so the
+      plumber's outside status is not why the lawyer may stay silent; the true reason is that the
+      permission was never mandatory.
+
+- id: bank-0423
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(2)"
+  rules:
+  - "1.6(b)(2)"
+  - "1.6(b)(3)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A lawyer drafted the investor disclosure documents for a client's investment fund. The lawyer
+    later discovers that the client has been using those exact documents to solicit new investors
+    with fabricated performance figures. Several investors have already wired money based on the
+    fabricated numbers, and more solicitations are scheduled for next week. May the lawyer reveal
+    the fabrication to protect both the investors who already wired money and those being
+    solicited next week?
+  options:
+    A: "Yes, because the client used the lawyer's own documents to advance the fraud."
+    B: "No, unless the lawyer first withdraws from representing the fund."
+    C: "Yes, if the investors who already lost money agree to let the lawyer speak for them."
+    D: "No, because the exception for financial harm reaches only harm that has not yet occurred."
+  answer: A
+  why_right: >-
+    A lawyer may reveal information to prevent a client's ongoing fraud reasonably certain to
+    cause substantial financial injury, and may separately reveal information to prevent,
+    mitigate, or rectify such injury that has already resulted, in each case where the client used
+    the lawyer's services to further the wrongdoing. The client's use of the lawyer's own
+    disclosure documents to solicit both the earlier and the upcoming investors satisfies the
+    services element for both prongs at once, so the lawyer may speak to protect both groups.
+    (Chapter 7, section 7.2.2)
+  why_wrong:
+    B: >-
+      Withdrawal is not a precondition to using either exception. The lawyer should try to
+      persuade the client first where feasible, but the permission to reveal stands on its own
+      once the services element and the harm element are met.
+    C: >-
+      Consent from the investors who already lost money plays no role in this permission. The
+      decision to reveal belongs to the lawyer's own judgment under the rule, not to the injured
+      third parties.
+    D: >-
+      One of the two prongs reaches harm that has already resulted, not only harm still to come,
+      so limiting the exception to future harm misstates what the rectify prong covers.
+
+- id: bank-0424
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(6)"
+  rules:
+  - "1.6(b)(6)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A subpoena reached the complete file a lawyer kept for a landscaping company client, sought in
+    litigation between two neighbors over a boundary fence the company had installed. The lawyer
+    raised two nonfrivolous objections, that part of the file held privileged legal advice and
+    that the court lacked authority over documents held out of state, and both were argued and
+    then overruled on a Wednesday. That same afternoon, without telling the client about the
+    ruling, the lawyer had the file copied and delivered. Was the lawyer's conduct proper?
+  options:
+    A: "Yes, because complying with a valid court order is itself a permitted disclosure under the rules."
+    B: "No, unless an appellate court would have agreed with the privilege objection."
+    C: "Yes, if the lawyer reasonably believed an appeal of the discovery ruling would fail."
+    D: "No, unless the lawyer consulted the client about an appeal before producing the file."
+  answer: D
+  why_right: >-
+    Compliance with a court order is a permitted disclosure, but only after the lawyer first
+    asserts every nonfrivolous objection available and, following an adverse ruling, consults the
+    client about an appeal. If the client then declines to appeal, the lawyer may comply. This
+    lawyer raised proper objections and lost, which was correct so far, but then produced the file
+    the same afternoon without ever consulting the client about pursuing an appeal. Skipping that
+    step made the production improper. (Chapter 7, section 7.2.3)
+  why_wrong:
+    A: >-
+      Compliance is permitted only once the required objections and the consultation about appeal
+      are complete. Naming the general permission does not excuse skipping the step that came
+      before production here.
+    B: >-
+      Whether an appeal would have succeeded is beside the point. What makes the production
+      improper is that the client was never consulted about pursuing one, regardless of how that
+      appeal might have turned out.
+    C: >-
+      The lawyer's own prediction about the appeal is not a substitute for consulting the client.
+      The choice whether to appeal belongs to the client, who never got the chance to make it.
+
+- id: bank-0425
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.3.2"
+  primary_rule: "3.4(a)"
+  rules:
+  - "3.4(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A client under investigation for embezzlement handed a lawyer a company laptop the client had
+    taken from the employer's office. The lawyer examined the laptop for a week to see what it
+    showed. When the lawyer asked the client to take it back, the client refused. The lawyer then
+    locked the laptop in a desk drawer, where it stayed for the next four months with no further
+    action. Is the lawyer subject to discipline?
+  options:
+    A: "No, if the lawyer never altered anything on the laptop while holding it."
+    B: "No, because the client, rather than the lawyer, refused to take the laptop back."
+    C: "Yes, unless the client eventually agrees to accept the laptop's return."
+    D: "Yes, because the lawyer kept the laptop indefinitely rather than delivering it to the authorities."
+  answer: D
+  why_right: >-
+    Under the majority approach, a lawyer who receives physical evidence from a client may hold it
+    only as long as it takes to examine it for the case, and then must move it on. Most courts that
+    have ruled send the fruits and tools of a crime to the proper authorities. The lawyer may not
+    keep such an item indefinitely. The laptop was taken from the employer, so handing it back to the
+    client was no answer even before the client refused it. The lawyer's obligation was to deliver
+    it to the authorities, not to lock it away for months with no further action. (Chapter 7, section 7.3.2)
+  why_wrong:
+    A: >-
+      Not altering the laptop satisfies a separate requirement, but it does not answer the
+      independent prohibition on keeping evidence indefinitely.
+    B: >-
+      The client's refusal to take the laptop back does not permit indefinite retention. A laptop
+      taken from the employer could not go back to the client either way; most courts send it to the
+      authorities.
+    C: >-
+      A later change of heart by the client does not erase four months of indefinite retention
+      that already violated the rule the moment it became indefinite.
+
+- id: bank-0426
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  primary_rule: "1.15(a)"
+  rules:
+  - "1.15(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Facing a lease payment due at noon, a lawyer transferred a sum from the client trust account
+    into the firm's operating account, intending to replace it that afternoon once an expected
+    client payment arrived. The client payment arrived on schedule, and the lawyer restored the
+    full amount before the bank closed. Is the lawyer subject to discipline?
+  options:
+    A: "Yes, because the violation is complete the moment client funds are transferred out of trust."
+    B: "No, because the lawyer replaced the entire amount the same day."
+    C: "Yes, unless no client's balance ever fell below what was owed to that client."
+    D: "No, if the transfer was clearly marked as temporary in the firm's books."
+  answer: A
+  why_right: >-
+    A lawyer must hold client property separately from the lawyer's own property, and commingling
+    is complete the moment funds move between the two, regardless of how quickly the lawyer
+    restores the balance. The lawyer's intent to repay, the brief duration of the borrowing, and
+    the fact that the money was in fact replaced the same day are all irrelevant to whether the
+    violation occurred. (Chapter 20, section 20.1.1)
+  why_wrong:
+    B: >-
+      Same-day repayment does not undo a violation that was already complete at the moment of
+      transfer. The clock on the violation runs from the transfer, not from the repayment.
+    C: >-
+      Even a transfer that never drops any client's balance below what is owed is still
+      commingling at the instant it happens, because the wall between the two accounts is what the
+      rule protects.
+    D: >-
+      Labeling a transfer temporary in the firm's own books changes nothing about its character;
+      it is still client money moved out of trust for a purpose the rule does not allow.
+
+- id: bank-0427
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.2"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A client paid a lawyer a lump sum at signing. The engagement letter labeled the payment a flat
+    availability fee earned immediately, but also stated that the fee covered all filings and
+    hearings through trial. The lawyer deposited the full amount directly into the operating
+    account the same day. Is the lawyer subject to discipline?
+  options:
+    A: "No, because the engagement letter labeled the payment as earned immediately."
+    B: "No, unless the lawyer completes all the promised filings and hearings before trial."
+    C: "Yes, unless the payment bought availability alone and was tied to no future work."
+    D: "No, if the client agreed in writing that the whole fee was nonrefundable."
+  answer: C
+  why_right: >-
+    Money paid before work is performed belongs to the client until earned and must go into trust,
+    while only a payment solely for availability, with no connection to future work, is earned on
+    receipt and may go straight to the operating account. A contractual label does not control;
+    substance does. Because the engagement letter ties the payment to filings and hearings still
+    to come, it is an advance fee rather than a true retainer, so depositing it directly into the
+    operating account was a violation. (Chapter 20, section 20.1.2)
+  why_wrong:
+    A: >-
+      A label calling the payment earned immediately does not settle the question when the same
+      letter ties the payment to future work; substance controls over the label the parties chose.
+    B: >-
+      Whether the work is eventually completed has no bearing on where the payment should have
+      been deposited when it was received. The violation is fixed at the moment of deposit.
+    D: >-
+      A written agreement that the fee is nonrefundable does not change whether the payment funds
+      future services, which is what actually determines whether it belongs in trust.
+
+- id: bank-0428
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.2"
+  primary_rule: "1.15(d)"
+  rules:
+  - "1.15(d)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    A settlement check for a client arrived at a lawyer's office on a Monday. The lawyer deposited
+    it the next day but waited until the following Monday to tell the client, wanting to have the
+    exact net figure ready before saying anything. The client never asked for a breakdown of the
+    numbers, and the lawyer never volunteered one. Which of the following best describes the
+    lawyer's duties here?
+  options:
+    A: "The lawyer breached the notification duty by waiting, but owed no accounting since none was requested."
+    B: "The lawyer breached both the notification duty and the duty to render an accounting."
+    C: "The lawyer breached neither duty, unless the client suffered an actual financial loss from the delay."
+    D: "The lawyer breached only the accounting duty, since notification may wait until the final figures are ready."
+  answer: A
+  why_right: >-
+    Notification and delivery arise automatically upon receiving funds, with no request needed and
+    no waiting for figures to be finalized, while the duty to render an accounting arises only
+    upon the client's request. The lawyer here delayed telling the client for a week to have final
+    numbers ready, which breaches the prompt-notification duty, but since the client never
+    requested an accounting, no accounting duty ever arose to be breached. (Chapter 20, section
+    20.2.2)
+  why_wrong:
+    B: >-
+      No accounting duty arose at all in this scenario, since the client never requested one; that
+      duty becomes operative only upon request, which never happened here.
+    C: >-
+      The notification duty is breached by the delay itself, regardless of whether the client can
+      point to any resulting financial loss. Prompt notification has no harm requirement built
+      into it.
+    D: >-
+      Notification is not permitted to wait for final figures; it must happen promptly upon
+      receipt. This option also wrongly excuses the true violation, the delay in notifying.
+
+- id: bank-0429
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.3"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A client paid a lawyer an advance fee for a project the lawyer expected to finish in about six
+    weeks. The lawyer withdrew the entire fee from the trust account on day one. The project did
+    finish on schedule six weeks later, and the full fee was, in the end, entirely earned. Is the
+    lawyer subject to discipline?
+  options:
+    A: "No, if the client had approved an upfront lump-sum withdrawal in the fee agreement."
+    B: "No, because the fee was earned in full by the time the project finished."
+    C: "Yes, unless the lawyer can show the entire project was completed within a single day."
+    D: "Yes, unless the withdrawal amount corresponded to work already performed or expenses already incurred."
+  answer: D
+  why_right: >-
+    A lawyer may withdraw funds from the trust account only as fees are earned or expenses
+    incurred, and a premature withdrawal is a violation even if the full amount is ultimately
+    earned. The lawyer withdrew the entire fee on day one, before any of the six weeks of work had
+    been performed, so the withdrawal was premature the moment it happened regardless of how the
+    project later turned out. (Chapter 20, section 20.2.3)
+  why_wrong:
+    A: >-
+      A client's advance approval of a lump-sum withdrawal does not override the rule tying
+      withdrawal to work actually performed or expenses actually incurred.
+    B: >-
+      Eventual earning of the full fee does not cure a withdrawal that was premature at the time
+      it was made. The timing of the withdrawal, not the final outcome, is what the rule measures.
+    C: >-
+      Nothing in the rule turns on whether the project could have been finished in a single day;
+      the question is simply whether the work had been performed at the time of the withdrawal,
+      and it had not.
+
+- id: bank-0430
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.3.2"
+  primary_rule: "1.15(e)"
+  rules:
+  - "1.15(e)"
+  call_family: which
+  difficulty: 3
+  stem: >-
+    A lawyer recovers a settlement of ninety thousand dollars for a client under a one-third
+    contingent fee. The client disputes nine thousand dollars of that fee as excessive. A
+    physician separately sends a lien notice for five thousand dollars in unpaid treatment costs
+    tied to the same recovery, a claim that is not frivolous and that applicable law requires the
+    lawyer to protect. The client instructs the lawyer to disregard the physician's lien entirely.
+    Which of the following distributions would be proper?
+  options:
+    A: "Release the entire ninety thousand to the client immediately, since it is the client's own recovery."
+    B: "Release fifty-five thousand to the client and twenty-one thousand to the operating account now, holding fourteen thousand in trust."
+    C: "Hold the full ninety thousand in trust until both the fee dispute and the lien are resolved."
+    D: "Release sixty thousand to the client and twenty-one thousand to the operating account now, keeping only the disputed fee in trust."
+  answer: B
+  why_right: >-
+    When two or more people claim an interest in funds a lawyer holds, the undisputed portions
+    must be distributed promptly, while only the genuinely disputed portion stays in trust until
+    resolved. Of the thirty thousand dollar fee, nine thousand is disputed and twenty-one thousand
+    is not, so the twenty-one thousand goes to the operating account now. Of the client's sixty
+    thousand dollar share, the physician's non-frivolous five thousand dollar lien must stay in
+    trust despite the client's instruction to ignore it, leaving fifty-five thousand for the
+    client now and fourteen thousand held in trust for the two claims. (Chapter 20, section
+    20.3.2)
+  why_wrong:
+    A: >-
+      Releasing the entire sum ignores both the disputed portion of the fee and the physician's
+      non-frivolous lien, either of which independently requires part of the recovery to stay in
+      trust.
+    C: >-
+      Freezing the entire recovery overholds the fifty-five thousand the client is undisputedly
+      owed and the twenty-one thousand of fee nobody contests, both of which the rule requires to
+      be distributed promptly rather than held hostage to the two genuine disputes.
+    D: >-
+      This distribution accounts for the fee dispute but ignores the physician's non-frivolous
+      lien entirely; the client's instruction to disregard that lien does not relieve the lawyer
+      of the duty to protect it.

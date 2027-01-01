@@ -1,0 +1,1 @@
+ALTER TABLE "app"."entitlements" ADD CONSTRAINT "entitlements_user_id_course_id_unique" UNIQUE("user_id","course_id");

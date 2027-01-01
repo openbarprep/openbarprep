@@ -1,0 +1,424 @@
+questions:
+- id: ch23-e01
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.1.2"
+  primary_rule: "CJC 1.3"
+  rules:
+  - "CJC 1.3"
+  - "CJC 1.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Judge sits on a state trial court. A close friend of Judge runs a catering business and applied
+    to lease a storefront owned by Landlord. Judge wrote to Landlord on the court's official stationery,
+    described the friend as reliable, and urged that the space be leased to the friend on favorable
+    terms. The letter identified Judge by judicial title and said nothing about being written in
+    a personal capacity. Landlord later stated that she felt no pressure from the letter and leased
+    the storefront to a different applicant. No matter involving Landlord or the friend has ever
+    come before Judge. Is Judge subject to discipline?
+  options:
+    A: "Yes, because a judge may never write letters about private business matters."
+    B: "Yes, because official letterhead was used to advance a friend's economic interests."
+    C: "No, because the landlord felt no pressure and chose a different tenant."
+    D: "No, because the prohibition reaches only the judge's own personal interests."
+  answer: B
+  why_right: >-
+    A judge must not abuse the prestige of judicial office to advance the economic or personal interests
+    of the judge or of anyone else. CJC 1.3. A reference based on personal knowledge may go on official
+    letterhead, but only if marked personal and free of any perception of judicial pressure. Here
+    the title appeared and the disclaimer did not. Judge is subject to discipline. (Chapter 23, section 23.1.2)
+  why_wrong:
+    A: >-
+      The bar is not that broad. A judge may give a reference based on personal knowledge, on official
+      letterhead, where it is clearly marked personal and no perception of judicial pressure would
+      result. What condemns this letter is the missing disclaimer, not its subject.
+    C: >-
+      The test is objective: whether a reasonable person would perceive an attempt to exert pressure
+      by reason of the office. What the recipient felt, and whom she finally chose, do not answer
+      that. No showing of harm is needed.
+    D: >-
+      That is half the rule. The prohibition reaches the economic or personal interests of the judge
+      or of a third party. A letter advancing a friend's interests is covered even though the judge
+      gains nothing.
+- id: ch23-e02
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.1.2"
+  primary_rule: "CJC 1.2"
+  rules:
+  - "CJC 1.2"
+  - "CJC 1.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Judge presides in a county trial court. On a weekend, Judge attended a youth soccer tournament
+    in which a relative was playing. After a disputed call, Judge shouted obscenities at the teenage
+    referee from the sideline, followed him to the parking lot, and kept berating him until tournament
+    staff stepped in. Several spectators recognized Judge, and a local newspaper reported the episode
+    with a photograph. Judge was acting in no judicial capacity, no case involving anyone present
+    was on the docket, and the outburst broke no statute or court rule. Is Judge subject to discipline?
+  options:
+    A: "Yes, because the conduct would reasonably be seen as reflecting on judicial temperament."
+    B: "No, because the outburst occurred off duty and outside any judicial proceeding."
+    C: "No, because a lawyer behaving the same way would not be disciplined."
+    D: "No, because no law or specific provision of the judicial code was broken."
+  answer: A
+  why_right: >-
+    A judge must avoid impropriety and the appearance of impropriety, off duty as well as on. CJC
+    1.2. Conduct offends that standard when a reasonable observer would read it as reflecting adversely
+    on the judge's honesty, impartiality, temperament, or fitness; no other violation need be shown.
+    Screaming obscenities at a teenage referee, recognized and reported, reflects on temperament.
+    Judge is subject to discipline. (Chapter 23, section 23.1.2)
+  why_wrong:
+    B: >-
+      Compliance runs off duty as well as on. The appearance standard asks what a reasonable observer
+      would conclude about the judge, not where the judge was standing. A weekend sideline is not
+      ground the Code leaves ungoverned.
+    C: >-
+      The comparison decides nothing. The appearance standard reaches judges only, and lawyers are
+      not measured by it. Whether a lawyer would escape discipline for the same outburst therefore
+      says nothing about this judge.
+    D: >-
+      No separate broken provision is required. The test is objective and no actual violation need
+      be shown: conduct reflecting adversely on fitness, temperament, impartiality, or honesty is
+      itself the violation.
+- id: ch23-e03
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.2.1"
+  primary_rule: "CJC 2.3"
+  rules:
+  - "CJC 2.3"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Judge presides over a busy small-claims docket. Plaintiff, who was born abroad and testified
+    through an interpreter, brought a claim against a used-car dealer. Each time Plaintiff answered
+    a question, Judge exhaled loudly, rolled her eyes, and turned her chair toward the wall. Twice
+    Judge mimicked the cadence of the interpreter's speech to the courtroom clerk, who laughed. Judge
+    said nothing about where Plaintiff came from and used no slur. Judge ultimately ruled for Plaintiff
+    and awarded the full amount claimed. A spectator complained about the judge's demeanor during
+    the hearing. Is Judge subject to discipline?
+  options:
+    A: "Yes, because nonverbal conduct that conveys bias on a prohibited basis violates the rule."
+    B: "No, because the judge used no slur and said nothing about national origin."
+    C: "No, because the ruling favored the plaintiff, so no party was harmed."
+    D: "No, because gestures during a hearing go to decorum rather than to bias."
+  answer: A
+  why_right: >-
+    The bias rule covers words and conduct that show bias or hostility on a prohibited basis,
+    national origin among them, and even facial expressions and body language can convey bias. CJC
+    2.3. No slur is required, and a favorable ruling does not cure the violation. Here
+    the eye-rolling, the turning away, and the mimicry targeted Plaintiff's origin. Judge is subject
+    to discipline. (Chapter 23, section 23.2.1)
+  why_wrong:
+    B: >-
+      Explicit words are not required. Sighs, gestures, and expressions showing hostility on a prohibited
+      basis fall inside the rule. Mimicking an interpreter's cadence targets national origin as surely
+      as a statement about it would.
+    C: >-
+      A correct outcome does not cure a bias violation. The rule turns on how the judge behaved rather
+      than on how the ruling came out, and proof of harm to a party is no element of it.
+    D: >-
+      Decorum is a separate obligation. The bias rule reaches conduct showing hostility on a listed
+      basis and applies to all of the judge's duties, administrative ones included. Recasting sustained
+      hostility as bad manners picks the wrong rule.
+- id: ch23-e04
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.2.2"
+  primary_rule: "CJC 2.15"
+  rules:
+  - "CJC 2.15"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Judge presides over a probate matter in which Attorney has petitioned for approval of fees. The
+    time records Attorney filed show several entries duplicated across two unrelated matters, and
+    one entry falls on a day the courthouse was closed. The pattern suggests to Judge that the hours
+    may have been padded, but nothing in the record establishes that they were, and Attorney has
+    not yet been asked to explain. Judge is weighing whether to raise the discrepancies with Attorney
+    directly, to refer the matter to disciplinary counsel, or to order a detailed accounting before
+    ruling on the petition. Must Judge report Attorney to the disciplinary authority?
+  options:
+    A: >-
+      Yes, because credible information about a lawyer's honesty always requires a formal report.
+    B: "Yes, because a judge who suspects misconduct must refer it to the authority."
+    C: "No, because information short of knowledge calls for appropriate action, not a report."
+    D: "No, because no duty arises until the judge has actual knowledge of a violation."
+  answer: C
+  why_right: >-
+    Two thresholds govern. Knowledge that a lawyer committed a violation raising a substantial question
+    of honesty, trustworthiness, or fitness requires informing the appropriate authority. Information
+    indicating a substantial likelihood requires appropriate action instead, and the judge chooses
+    the form. CJC 2.15. Irregular time records that establish nothing are information, not knowledge,
+    and each course Judge is weighing satisfies the duty. Judge need not report. (Chapter 23, section 23.2.2)
+  why_wrong:
+    A: >-
+      This collapses two separate thresholds. A mandatory report is triggered by knowledge of a violation
+      raising a substantial question of honesty, trustworthiness, or fitness. Information falling
+      short of knowledge triggers the appropriate-action duty, whose form the judge chooses.
+    B: >-
+      Mere suspicion triggers no duty at all. Judge has more than suspicion here, so some response
+      is owed, but a referral is one of the forms the discretionary duty may take, not the required
+      one.
+    D: >-
+      This is the opposite error. Actual knowledge triggers the mandatory report, not every duty
+      whatever. Duplicated entries plus a billing entry on a day the courthouse was shut sit above
+      mere suspicion, so an appropriate response is owed.
+- id: ch23-e05
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.2.2"
+  primary_rule: "CJC 2.16"
+  rules:
+  - "CJC 2.16"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Judge supervises a courthouse in which a disciplinary agency has been investigating another judge
+    on the same bench. A deputy clerk assigned to Judge's courtroom was seen leaving the room the
+    investigators were using, and Judge assumed she had answered their questions, although nobody
+    confirmed that she had. Within a week Judge removed the clerk from jury trials, reassigned her
+    to overnight filing work, and told the court administrator that she could no longer be relied
+    upon. The investigation had nothing to do with Judge, and the clerk was in fact never interviewed.
+    Is Judge subject to discipline?
+  options:
+    A: "Yes, because retaliating against a person suspected of cooperating is prohibited."
+    B: "No, because assigning court staff is an administrative decision left to the judge."
+    C: "No, because the clerk never actually assisted the investigators in any way."
+    D: "No, because the investigation concerned another judge rather than Judge's own conduct."
+  answer: A
+  why_right: >-
+    A judge must cooperate with judicial and lawyer disciplinary agencies and must not retaliate,
+    directly or indirectly, against a person known or suspected to have assisted or cooperated with
+    an investigation of a judge or a lawyer. CJC 2.16. Suspicion alone brings the person within the
+    protection. Judge stripped the clerk of jury work and disparaged her on that assumption. Judge
+    is subject to discipline. (Chapter 23, section 23.2.2)
+  why_wrong:
+    B: >-
+      Calling the reassignment administrative does not take it outside the rule. The prohibition
+      covers retaliation direct or indirect, and a sudden move to overnight filing is an indirect
+      reprisal when the assumption of cooperation triggered it.
+    C: >-
+      The protection covers a person known or suspected to have assisted or cooperated. Whether the
+      clerk actually spoke to the investigators is beside the point. Judge suspected that she had
+      and acted on that suspicion.
+    D: >-
+      Cooperation with an investigation of any judge or lawyer is protected, with no limit to investigations
+      of the retaliating judge. Reading in that limit would leave every judge free to punish staff
+      for helping an inquiry into a colleague.
+- id: ch23-e06
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.4.1"
+  primary_rule: "CJC 2.9(A)(2)"
+  rules:
+  - "CJC 2.9(A)(2)"
+  - "CJC 2.9"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Judge is deciding a bench trial that turns on an unsettled question of insurance law that neither
+    side briefed well. Judge telephoned a former teacher who now writes about insurance law and who
+    has no connection to the parties, the lawyers, or the case, and spent an hour discussing how
+    the question should be analyzed. The teacher gave that guidance over the telephone and sent nothing
+    in writing. The next morning Judge described the call on the record, named the person consulted,
+    summarized what was said, and offered both sides a chance to respond before ruling. May Judge
+    consider the guidance received in that call?
+  options:
+    A: "Yes, because the teacher had no interest in the outcome of the case."
+    B: "Yes, because the judge disclosed the call and invited both sides to respond."
+    C: "No, because a judge may never consult anyone outside the courtroom about a case."
+    D: "No, unless the advice is written and the parties are notified beforehand."
+  answer: D
+  why_right: >-
+    A judge may not initiate, permit, or consider an ex parte communication on a matter pending or
+    impending. CJC 2.9(A). The expert exception permits written advice from a disinterested expert
+    on the law, and only on advance notice of the expert's identity and subject matter with a chance
+    to object and respond. Telephone advice is not written, and notice the next morning comes too
+    late. Judge may not consider it. (Chapter 23, section 23.4.1)
+  why_wrong:
+    A: >-
+      Disinterest is one condition of the exception, not the whole of it. The advice must also be
+      written, and the parties must learn in advance who will be consulted and about what, with a
+      real opportunity to object.
+    B: >-
+      Disclosure after the fact answers a different problem. Prompt notice and an opportunity to
+      respond cure an unauthorized ex parte communication that reaches a judge inadvertently. Judge
+      sought this one out, and the exception requires notice beforehand.
+    C: >-
+      The bar is not that absolute. Carve-outs cover court staff and other judges assisting adjudicative
+      responsibilities, non-substantive scheduling and emergency contacts on conditions, settlement
+      conferences with consent, and communications expressly authorized by law. This consultation
+      fell outside them.
+- id: ch23-e07
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.2.3"
+  primary_rule: "CJC 2.13"
+  rules:
+  - "CJC 2.13"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Judge sits in a court that keeps a standing list of lawyers qualified to serve as guardians for
+    minors. The court administrator compiles the list without reference to political activity, and
+    appointments are made from it in strict rotation. A contested custody matter required such an
+    appointment, and the next name in the rotation was Attorney. Judge knows that Attorney gave more
+    than the jurisdictional amount to Judge's election campaign eight months earlier, inside the
+    period the jurisdiction designates. The post pays an hourly fee out of court funds, and other
+    qualified lawyers were available. Judge appointed Attorney. Was it proper for Judge to make the
+    appointment?
+  options:
+    A: "Yes, because the post carries no pay beyond reimbursement of the guardian's expenses."
+    B: >-
+      Yes, because the selection came in rotation from a list compiled without regard to contributions.
+    C: "No, because the judge knew of a contribution above the jurisdictional amount."
+    D: "No, because nobody found that no other lawyer was willing and able to serve."
+  answer: B
+  why_right: >-
+    Appointments must be impartial and merit-based, and one is barred when the judge knows that the
+    lawyer, or that lawyer's spouse or domestic partner, contributed above the jurisdictional amount
+    inside the designated window. CJC 2.13. Three carve-outs release the bar, and one covers a pick
+    made in rotation off a qualified list drawn up independent of contributions. That fits here.
+    The appointment was proper. (Chapter 23, section 23.2.3)
+  why_wrong:
+    A: >-
+      Right list of carve-outs, wrong entry on it. The first covers a post that carries little or
+      no pay. This guardian is paid an hourly fee out of court funds, so that exit is closed. The
+      rotation carve-out is what saves it.
+    C: >-
+      This states the general bar accurately and stops there. The bar comes with three carve-outs
+      attached, and an appointment made in rotation off a list compiled without regard to contributions
+      is released from it.
+    D: >-
+      The three carve-outs are alternatives, not requirements that stack. An affirmative finding
+      that no other lawyer is willing, competent, and able is the third route out, needed only when
+      neither of the others applies.
+- id: ch23-e08
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.4.2"
+  primary_rule: "CJC 2.10"
+  rules:
+  - "CJC 2.10"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Judge presided over a jury trial in a wrongful-termination suit and entered judgment on the verdict.
+    The losing party filed a notice of appeal the following week, and briefing in the appellate court
+    is now under way. A month later Judge accepted an invitation to speak at a bar-association luncheon
+    that was open to reporters. Judge walked the audience through the evidence, defended the rulings
+    on the disputed jury instructions, and said that the appeal had no substance and was certain
+    to fail. Judge is not a party to the case in any capacity. Is Judge subject to discipline?
+  options:
+    A: "Yes, because a matter stays pending through the appeal until final disposition."
+    B: "Yes, because a judge may never discuss a case the judge personally decided."
+    C: "No, because the judge had entered judgment and was finished with the case."
+    D: "No, because explaining the reasoning behind a decided ruling is an official duty."
+  answer: A
+  why_right: >-
+    A judge must not make any public statement that might reasonably be expected to affect the outcome
+    or impair the fairness of a matter pending or impending in any court. CJC 2.10. Pending outlasts
+    the judgment: a matter runs through any appellate process until final disposition. Here the appeal
+    is briefed, and Judge reargued the evidence and forecast its failure to a room open to reporters.
+    Judge is subject to discipline. (Chapter 23, section 23.4.2)
+  why_wrong:
+    B: >-
+      The restriction is not that wide. Once the matter is finally disposed of, a judge may give
+      speeches, write articles, and comment on the reasoning. The bar tracks pendency rather than
+      the judge's involvement in the case.
+    C: >-
+      This is the timing error. A matter does not stop being pending when judgment issues; it runs
+      through any appellate process until final disposition. Judgment ended Judge's work on the file
+      but not the restriction.
+    D: >-
+      The permission covers statements made in the course of official duties and explanations of
+      how the court's procedures work. A luncheon talk that reargues the evidence and forecasts the
+      outcome of a live appeal is neither.
+- id: ch23-e09
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.4.2"
+  primary_rule: "CJC 2.6"
+  rules:
+  - "CJC 2.6"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Judge conducted a settlement conference in a construction-payment dispute with the written consent
+    of both sides. In a private caucus, the contractor's lawyer handed Judge an internal memorandum
+    setting out the true profit margin on the project and the sum the contractor would in fact accept.
+    The memorandum was never offered in evidence. The case did not settle, and it is set for a bench
+    trial before Judge, who will decide the disputed value of the work. The owner moved to have Judge
+    step aside. Judge denied the motion, reasoning that both sides had consented to the conference.
+    Was Judge's ruling on the motion proper?
+  options:
+    A: "Yes, because both parties consented in writing to the settlement conference."
+    B: "Yes, because stepping aside is required only where the judge relies on the memorandum."
+    C: "No, unless Judge returns the memorandum and puts its contents out of mind."
+    D: "No, because consent to settlement talks is not consent to continued adjudication."
+  answer: D
+  why_right: >-
+    Settlement discussions can expose a judge to off-record factual information, and the judge should
+    consider disqualification when that information could influence trial decisions. CJC 2.6. Consent
+    to settlement participation is not consent to continued adjudication once off-record facts arrive.
+    The memorandum gave Judge the contractor's real margin and bottom line, and Judge must now find
+    the value of the work. The ruling was not proper. (Chapter 23, section 23.4.2)
+  why_wrong:
+    A: >-
+      Consent covered the conference and nothing beyond it. Judge was entitled to hold the caucus
+      on that consent, but it gives no answer to what happens once untested facts sit in front of
+      the trier of fact.
+    B: >-
+      What matters is whether the off-record information could influence trial decisions, not whether
+      the judge ends up leaning on it. Waiting for reliance would leave the judge assessing his own
+      use of facts he cannot unlearn.
+    C: >-
+      Returning the paper undoes nothing. The concern is the judge's exposure to off-record factual
+      information and the influence it could have on trial decisions. What is called for is that
+      Judge consider disqualification.
+- id: ch23-e10
+  tier: chapter-end
+  chapter: "25-ch23.md"
+  section: "23.2.1"
+  primary_rule: "CJC 2.8"
+  rules:
+  - "CJC 2.8"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Judge presided over a six-week products trial that ended in a defense verdict. Before discharging
+    the jury, Judge told the jurors from the bench that their verdict had ignored the weight of the
+    evidence and would trouble the court for a long time. Two jurors asked to remain afterward and
+    met Judge in chambers, where Judge thanked them for their service and turned the conversation
+    away from the evidence each time a juror raised it. The losing party later moved for a new trial,
+    and Judge wrote in the order granting that motion that the verdict ran against the record. Was
+    Judge's conduct proper?
+  options:
+    A: "Yes, because the same criticism appeared in the written order granting a new trial."
+    B: "Yes, because a judge may address the jurors at any time before discharge."
+    C: "No, because a judge may not meet privately with jurors after a trial."
+    D: "No, because criticism of a verdict is barred except in a court order."
+  answer: D
+  why_right: >-
+    A judge must be patient, dignified, and courteous, and must not praise or find fault with a jury's
+    verdict except in a court order or opinion. CJC 2.8. Unless other law prohibits it, a judge may
+    meet with jurors who choose to stay after trial, but should be careful not to discuss the
+    merits. The written order and the chambers meeting
+    were permitted; faulting the jurors from the bench was not. Judge's conduct was not proper. (Chapter 23, section 23.2.1)
+  why_wrong:
+    A: >-
+      The written order is permitted because of where it appears. That permission does not travel
+      backwards to license the same words spoken from the bench. Fault-finding about a verdict belongs
+      in an order or opinion.
+    B: >-
+      When the judge spoke is not the distinction the rule draws. What is barred is praise or fault-finding
+      directed at the verdict outside a court order or opinion, discharged jury or not.
+    C: >-
+      The meeting was permitted. Jurors who choose to remain after trial may meet with the judge,
+      as long as the judge is careful not to discuss the merits, and Judge steered away from the
+      evidence
+      each time.

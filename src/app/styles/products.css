@@ -1,0 +1,525 @@
+/* The five product pages: the exam strategy, the study schedules, the
+   one-sheet, the review sheet and the rule index.
+
+   The column and the rail are the section screen's, at the section screen's
+   breakpoint, because a product page is a reading screen — what differs is
+   what the rail holds (the sections of this file, as links) and the masthead
+   above the text.
+
+   THE MASTHEAD IS PER PRODUCT, AND THE TITLE LEADS IT. Each product opens
+   on its own content (`open-*`, one block per product), and since December
+   2026 the page's title comes first, at the 42px Chapters and Practice use
+   (33px on a phone, like a section's), with its figure smaller under it.
+   `24` at 66px over a 26px name made the page's own name the smallest heading
+   on it (report 07, item 12). The rule index already had its name first.
+
+     product        H1     figure under it
+     strategy       42px   none, it is an essay
+     schedules      42px   7 14 30 at 33px
+     one-sheet      42px   28 at 33px, then the amber band
+     review sheet   42px   24 at 33px
+     rule index     33px   95 at 42px, beside the name on its baseline
+
+   SEPARATORS. A middot belongs to the item BEFORE it and a line never opens
+   with one. A pair is glued with a non-breaking space on each side of the dot
+   — the separator touches neither line edge, and a long tail (a rail entry is
+   a forty-character chapter title) still wraps at its own spaces; a run that
+   must wrap — the rule index's hundred numbers — keeps the dot at the end of
+   the line it was on, held there by `.nodot`. See
+   `src/components/ui/DotRun.tsx`, which is the one place that rule is
+   written down.
+
+   THE GREY RAMP, MEASURED. Every ratio below is against `--paper` (#ffffff)
+   on the light page; the dark page's own values are looser than these in
+   every case, so light is the binding one.
+
+     --ink   #111111   18.88:1   headings, hovers, the mark
+     --g700  #4d4d4d    8.45:1   MONO LABEL VOICE — the house default for a
+                                 10-12px uppercase label, and the reason it
+                                 is g700 and not g500 is that it passes AA
+                                 for small text, which g500 does not
+     --g600  #666666    5.74:1   numerals, second-rank prose, row facts
+     --g500  #808080    3.95:1   NOTHING in a text run. It was the colour of
+                                 every middle dot on the site, on the
+                                 argument that punctuation nobody reads only
+                                 has to clear the 3:1 non-text bar. But a
+                                 separator sits INSIDE a run of words and is
+                                 read with them, at 11px, and 3.95:1 is under
+                                 the AA bar for that. Every separator is
+                                 --g600 now
+     --g400  #a3a3a3    2.52:1   no text, ever. Hairline-adjacent marks only
+     --g300  #cfcfcf    1.56:1   rules and borders
+     --g200  #e4e4e4             hairlines
+     --g150  #ededed             row hairlines
+
+   The 10-12px mono label used to sit at --g500 across these three sheets,
+   which is 3.95:1 — under the 4.5:1 AA bar for text that size. It is --g700
+   now, everywhere, and the ramp above is the note that keeps it there. The
+   separators followed it up to --g600 for the same reason: `aria-hidden`
+   describes what a screen reader does with a character, not what a sighted
+   reader's eye does with it in the middle of a line. */
+
+.prod-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(256px, 22vw, 300px);
+  gap: clamp(40px, 4vw, 60px);
+  max-width: 1200px;
+}
+/* A product with one section has no rail (see `ProductPage`), so the grid is
+   one column and the gap beside it would be 60px of nothing. */
+.prod-grid-norail { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.prod-col { min-width: 0; max-width: var(--read); }
+@media (min-width: 1180px) {
+  .prod-col { max-width: calc(104px + 24px + var(--read)); }
+}
+
+.prod-rail {
+  border-left: 1px solid var(--g200);
+  padding-left: 24px;
+  align-self: stretch;
+}
+.prod-rail > .prod-rail-body {
+  position: sticky;
+  top: 88px;
+  /* The review sheet lists 24 sections and the schedules six: a rail longer
+     than the window scrolls on its own, or its foot is unreachable. */
+  max-height: calc(100vh - 112px);
+  overflow-y: auto;
+}
+.prod-fold { display: none; }
+
+/* The contents list: `Rail`'s own mono rules list, with links in it. The
+   numbers keep the list honest on the review sheet, where 24 chapter titles
+   with no marks in front of them read as a wall. */
+.prod-toc { counter-reset: toc; }
+.prod-toc li {
+  display: flex;
+  gap: 10px;
+  /* The slug's channel, carried by every row so that marking one does not
+     move the other twenty-three sideways. */
+  border-left: 3px solid transparent;
+  margin-left: -12px;
+  padding-left: 9px;
+}
+.prod-toc li::before {
+  counter-increment: toc;
+  content: counter(toc, decimal-leading-zero);
+  color: var(--g600); /* 5.74:1 — a numeral is text */
+  flex: 0 0 auto;
+}
+.prod-toc a { color: inherit; min-width: 0; }
+.prod-toc a:hover { color: var(--ink); }
+
+/* The section the reader is inside, marked by `ContentsSpy`. The practice
+   runner's grammar for the row you chose — a `--sig` slug at the left edge —
+   and the only amber on a public page. The colour is a MARK and not text:
+   3.18:1 on paper, which is the non-text bar, and the word beside it goes to
+   ink so the line is legible without reading the colour at all. */
+.prod-toc li[data-here] { border-left-color: var(--sig); }
+.prod-toc li[data-here] > a { color: var(--ink); }
+.prod-toc li[data-here]::before { color: var(--sig-deep); } /* 4.86:1 */
+@media (prefers-reduced-motion: no-preference) {
+  .prod-toc li { transition: border-color .14s ease, color .14s ease; }
+}
+
+/* The label line, and the offer of the PDF this page is the text of. */
+.prod-lab {
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--g200);
+  padding: 8px 0;
+  margin-bottom: 32px;
+  color: var(--g700);
+}
+.prod-lab-sep { color: var(--g600); }
+.prod-pdf {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500: 3.95:1 at 11px */
+  margin: -20px 0 32px;
+}
+.prod-pdf a { color: var(--g700); border-bottom: 1px solid var(--g300); padding-bottom: 2px; }
+.prod-pdf a:hover { color: var(--ink); border-bottom-color: var(--ink); }
+
+/* ── the five mastheads ────────────────────────────────────────────────── */
+
+/* What the five share: a 2px ink rule under the whole opening, the same rule
+   the section screen files a title on, and 32px of air under that. Everything
+   above the rule is the product's own. */
+.open-sheet, .open-index, .open-plans, .open-one, .open-dates {
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 14px;
+  margin: 0 0 32px;
+}
+
+/* The figure voice: the display face, tight, at whatever size the product
+   calls for. Tabular figures so 7 / 14 / 30 line up as a column of numbers
+   and not as three words. */
+.open-sheet-fig, .open-index-fig, .open-plans-fig, .open-one-fig {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 800;
+  line-height: .92;
+  letter-spacing: -.05em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+/* The mono line that says what the figure counts. */
+.open-sheet-of, .open-index-of, .open-plans-hours, .open-one-of, .open-one-name {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--g700);
+}
+.open-sep { color: var(--g600); }
+
+/* The title that leads three of the five, set like `.sec-h1` but for its
+   bottom margin: the figure under it belongs to it. */
+.open-h1 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -.036em;
+  margin: 0 0 18px;
+}
+
+/* THE EXAM DATES: the title, then what is next in a sentence. The word beside
+   a row of its table is mono and outlined, so it reads without a colour. */
+.open-dates p { margin: 0 0 6px; max-width: var(--read); line-height: 1.55; }
+.dates-tag {
+  display: inline-block;
+  margin-left: 8px;
+  border: 1px solid var(--g400);
+  padding: 2px 5px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.2;
+  color: var(--g700);
+}
+
+/* THE REVIEW SHEET — the size of the job: `24`, with CHAPTERS · 164 LINES on
+   its baseline. */
+.open-sheet-top {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 0;
+}
+.open-sheet-fig { font-size: 33px; }
+
+/* THE RULE INDEX — an instrument.
+   The name and the count share a baseline, and the run of numbers that is the
+   whole reason to open this page rather than the PDF sits directly under
+   them, above the PDF line. */
+.open-index-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px 24px;
+  flex-wrap: wrap;
+}
+/* 700 and not 800: this is the name of an instrument, printed beside the
+   instrument's own number. */
+.open-index-h1 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 33px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -.028em;
+  margin: 0;
+}
+.open-index-fig { font-size: 42px; margin: 0; display: flex; align-items: baseline; gap: 10px; }
+.open-index .ri-jump { margin-top: 14px; }
+
+/* THE SCHEDULES — a choice between three.
+   Three figures across three columns, the hours each plan charges under it,
+   the whole column a link down to that plan's table. */
+.open-plans-lab { color: var(--g700); margin: 0; }
+.open-plans-cols {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 24px;
+  margin: 12px 0 0;
+  padding: 0;
+}
+.open-plans-col { min-width: 0; border-top: 1px solid var(--g200); }
+.open-plans-link { display: block; padding: 10px 0 0; }
+.open-plans-fig { display: block; font-size: 33px; }
+.open-plans-unit {
+  display: block;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -.016em;
+  color: var(--g900);
+  margin-top: 6px;
+}
+.open-plans-hours { display: block; margin-top: 4px; }
+.open-plans-col:hover .open-plans-unit { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+/* THE ONE-SHEET — one number, and the worst of the twelve bands drawn to its
+   own length.
+   The bar is a hairline of amber whose WIDTH is the top subject's share of
+   the exam, read off the heading the file wrote. A mark, never text — see the
+   amber rule in tokens.css — and the only amber in any of the five openings,
+   which is what makes it mean anything. */
+.open-one-top { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin: 0; }
+.open-one-fig { font-size: 33px; }
+.open-one-band { margin: 14px 0 0; }
+.open-one-bar {
+  display: block;
+  height: 1px;
+  min-width: 2ch;
+  background: var(--sig);
+  margin-bottom: 7px;
+}
+.open-one-name { display: block; color: var(--g600); }
+
+/* An anchor lands under the shell's sticky 64px header otherwise. */
+.prod-sec, .ri-list > li { scroll-margin-top: 88px; }
+.prod-sec + .prod-sec { margin-top: 8px; }
+
+/* A running head: the name of the band you are in, held at the top of the
+   window while the band goes past. The rule index's two codes take it, and
+   the one-sheet's twelve subjects, because on paper those are bands down a
+   sheet rather than the titles of twelve essays. `--paper` behind it, or the
+   text it is holding still over runs through it. */
+.prod-body .prod-run-head,
+.prod-running .prod-sec > h2 {
+  position: sticky;
+  top: 64px;
+  z-index: 1;
+  background: var(--paper);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g700);
+  border-bottom: 1px solid var(--ink);
+  padding: 12px 0 8px;
+  margin: 0 0 4px;
+}
+/* The band's own list should start under its head, not 24px under it. */
+.prod-running .prod-sec > h2 + * { margin-top: 12px; }
+
+/* ── the lists in these bodies ─────────────────────────────────────────── */
+
+/* THE READER'S LIST GRAMMAR, on the product pages.
+ *
+ * `.reader ul` sets a bullet list as grey discs at a 22px indent, and these
+ * five bodies took it because `.prod-body` IS `.reader`. But a bullet inside
+ * a chapter is not drawn that way: a rule box's sub-list hangs an 8px
+ * hairline in the margin (`.rule li ul li::before` in reader.css), and that
+ * hairline is the house's mark for "one of several". A reader who walks from
+ * chapter 7 to the exam strategy should not meet two different bullets for
+ * the same idea, in a house whose whole grammar is hairlines.
+ *
+ * So the same mark, at the same offsets, from the same token. Ordered lists
+ * keep their numerals: a numbered step is a sequence, and the reader numbers
+ * those too.
+ */
+.prod-body ul { list-style: none; padding-left: 18px; }
+.prod-body ul > li { position: relative; padding-left: 14px; }
+.prod-body ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  /* On the first line's baseline-ish, not its top: a mark level with the x
+     height reads as part of the line rather than above it. */
+  top: 0.72em;
+  width: 8px;
+  height: 1px;
+  background: var(--g300);
+}
+
+/* ── the review sheet ──────────────────────────────────────────────────── */
+
+/* A list of controls, not a list of sentences: no indent and no mark. The box
+   is the mark. */
+.prod-body .ticks { list-style: none; padding-left: 0; margin: 0 0 8px; }
+.prod-body .ticks > li { margin-bottom: 0; padding-left: 0; }
+.prod-body .ticks > li::before { content: none; }
+
+/* ── the rule index ────────────────────────────────────────────────────── */
+
+/* A register of table rows, not a list of sentences: no indent and no mark,
+   at a selector that beats the bullet grammar above. Each row already carries
+   its own number in its own column and a hairline under it, which is three
+   marks too many to add a fourth to. */
+.prod-body .ri-list {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+}
+.prod-body .ri-list > li { margin-bottom: 0; padding-left: 0; }
+.prod-body .ri-list > li::before { content: none; }
+
+/* The jump: one plain mono line of numbers per code, middle dots between
+   them. It was a cloud of bordered chips — two hundred small boxes on a site
+   whose whole grammar is hairlines — and a line of numbers is the same
+   hundred targets with nothing drawn around any of them.
+
+   It sits in the masthead now, which already closes on a 2px ink rule, so the
+   last row of it carries no rule of its own. */
+.ri-jump { border-top: 1px solid var(--g200); margin: 0; }
+.ri-jump-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.ri-jump-row {
+  border-bottom: 1px solid var(--g150);
+  padding: 12px 0 14px;
+  margin: 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 2;
+  letter-spacing: .02em;
+}
+.ri-jump-head {
+  display: block;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500 */
+  margin-bottom: 4px;
+}
+/* Hit area without a box: the padding is the target, the line is what shows. */
+.ri-jump-row a {
+  display: inline-block;
+  color: var(--g700);
+  padding: 1px 3px;
+  margin: 0 -2px;
+}
+.ri-jump-row a:hover { color: var(--ink); background: var(--g100); }
+/* The dot travels with the number BEFORE it. A hundred numbers wrap many
+   times and this is the one binding under which no wrapped line ever OPENS
+   with a "·" pointing back at nothing; what it costs is a dot at the end of
+   the line it was on, which is how a continued list has always been set. The
+   pair is held together by `.nodot` — see `DotRun.tsx`. */
+.ri-jump-n { margin-right: 2px; }
+.ri-jump-dot { color: var(--g600); margin-left: 3px; }
+
+/* The register: the number in its own mono column so the hundred of them read
+   down the page, the file's own title and chapters beside it, a hairline
+   under each. */
+.ri-list { list-style: none; margin: 0; padding-left: 0; border-top: 1px solid var(--g200); }
+.ri-row {
+  display: grid;
+  /* Wide enough for the longest label the file carries, "CJC Rule 3.10",
+     and no wider: the column is an alignment, not a gutter. */
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 4px 16px;
+  align-items: baseline;
+  font-size: 15px;
+  line-height: 1.5;
+  border-bottom: 1px solid var(--g150);
+  padding: 10px 0;
+  margin: 0;
+}
+.ri-no {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g700);
+  white-space: nowrap;
+}
+.ri-txt { min-width: 0; }
+.ri-list > li:target { background: var(--sig-tint); box-shadow: -10px 0 0 var(--sig-tint), 10px 0 0 var(--sig-tint); }
+
+/* ── the schedules ─────────────────────────────────────────────────────── */
+
+.plan-tag { margin: -4px 0 16px; color: var(--g700); }
+.plan-tag-sep { color: var(--g600); }
+/* The day the reader is on, as a mark rather than a colour: the number in
+   the Day cell inverts. */
+.plan-slug {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 5px 7px;
+}
+/* Five columns of dense cells. Below about 620px they stop being columns and
+   start being slivers, so the table keeps its width and scrolls inside its
+   own box (`ScrollTable`'s `.tbl-scroll`, reader.css) rather than folding. */
+.plan-table { min-width: 620px; }
+.plan-table td:first-child { white-space: nowrap; }
+/* "498 min" is one number, not two lines. */
+.plan-table :is(th, td):last-child { white-space: nowrap; }
+
+/* ── the downloads page ────────────────────────────────────────────────── */
+
+/* A row whose file is also a page on the site says so, on its own line under
+   the row: the row itself is the download, and a link inside a link is not a
+   thing a browser can render. */
+.dlist li { border-bottom: 1px solid var(--g150); }
+.dlist .drow { border-bottom: 0; }
+.drow-read {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin: -8px 0 0;
+  padding: 0 0 14px 64px;
+}
+.drow-read a { color: var(--g700); } /* was --g500 */
+.drow-read a:hover { color: var(--ink); }
+/* The line starts where the row's name starts: the number column plus the
+   gap after it, at each of the row's widths (public.css). At 640 and under
+   it used to start at 0, out at the left edge under the number (F2-16). */
+@media (max-width: 1023px) { .drow-read { padding-left: 56px; } } /* 40 + 16 */
+@media (max-width: 780px) { .drow-read { padding-left: 48px; } } /* 34 + 14 */
+/* tap: room under the words, so the 44px box ends before the next row. */
+@media (max-width: 1023px) { .drow-read { padding-bottom: 20px; } }
+
+/* 1180 is where the reading screen begins — the same line the section screen
+   folds its rail at. Below it the contents become a closed disclosure above
+   the text, native, with the house's mono + and -. */
+@media (max-width: 1179px) {
+  .prod-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .prod-rail { display: none; }
+  .prod-fold {
+    display: block;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--g200);
+    margin-bottom: 32px;
+  }
+  .prod-fold > summary {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 10px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--g700); /* was --g500 */
+    padding: 10px 0;
+    cursor: pointer;
+    list-style: none;
+  }
+  .prod-fold > summary::-webkit-details-marker { display: none; }
+  .prod-fold > summary::before { content: "+"; color: var(--g600); margin-right: 10px; }
+  .prod-fold[open] > summary { color: var(--ink); }
+  .prod-fold[open] > summary::before { content: "\2212"; }
+  .prod-fold-body { padding-bottom: 20px; }
+  .prod-fold-body .rail-rules { margin-bottom: 0; }
+}
+
+@media (max-width: 640px) {
+  /* The mono line drops under the figure rather than squeezing beside it. */
+  .open-sheet-top, .open-one-top, .open-index-head { gap: 6px; }
+  .open-sheet-of, .open-one-of { flex-basis: 100%; }
+  /* The register's number goes above its line: 108px of number column and
+     40 characters of title is two words a line. */
+  .ri-row { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  /* Three columns of plan become three rows of plan, ruled apart: a 110px
+     column has no room for the words that say what a figure counts. */
+  .open-plans-cols { grid-template-columns: minmax(0, 1fr); }
+  .open-plans-link { padding: 12px 0; }
+  /* The titles drop to the section H1's phone size, the figures under them. */
+  .open-h1 { font-size: 33px; margin-bottom: 14px; }
+  .open-sheet-fig, .open-plans-fig, .open-one-fig { font-size: 26px; }
+  .open-index-fig { font-size: 33px; }
+}

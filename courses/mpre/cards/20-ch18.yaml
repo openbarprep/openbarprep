@@ -1,0 +1,163 @@
+cards:
+  - id: ch18-k01
+    chapter: "20-ch18.md"
+    section: "18.1.1"
+    rule: "2.1"
+    kind: trap
+    front: >-
+      A written opinion built only of accurate sentences leaves a misleading picture of the risk.
+      How does Rule 2.1 treat it?
+    back: >-
+      Candor runs to the overall conclusion, not just individual premises — a series of accurate
+      sentences that combine into a misleading picture of the risk still violates Rule 2.1 (the
+      book's reading of "candid"; Rule 8.4(c) may also apply). (Chapter 18, section 18.1.1)
+  - id: ch18-k02
+    chapter: "20-ch18.md"
+    section: "18.1.1"
+    rule: "2.1"
+    kind: condition
+    front: >-
+      Under Rule 2.1, when does advice the client did not ask for stop being merely permitted?
+    back: >-
+      The lawyer may volunteer advice the client did not request; where the lawyer knows the
+      client is contemplating action related to the representation that will likely produce
+      substantial adverse legal consequences, offering that advice may be required.
+      (Chapter 18, section 18.1.1)
+  - id: ch18-k03
+    chapter: "20-ch18.md"
+    section: "18.1.2"
+    rule: "2.3"
+    kind: condition
+    front: >-
+      What must a lawyer clear before providing an evaluation of a matter affecting a client for
+      a third party's use?
+    back: >-
+      Compatibility and adverse impact are sequential gates. The lawyer must reasonably believe
+      making the evaluation is compatible with other aspects of the lawyer's relationship with the
+      client; and where the lawyer knows or reasonably should know the evaluation is likely to
+      materially and adversely affect the client's interests, the lawyer shall not provide it
+      unless the client gives informed consent. Reasonable belief in compatibility does not
+      satisfy the informed-consent requirement. (Chapter 18, section 18.1.2)
+  - id: ch18-k04
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "2.4"
+    kind: condition
+    front: >-
+      What must a lawyer serving as a third-party neutral tell an unrepresented party who does not
+      understand the role?
+    back: >-
+      The lawyer shall inform unrepresented parties that the lawyer is not representing them, and
+      where the lawyer knows or reasonably should know that a party does not understand the role,
+      shall explain the difference between acting as neutral and acting as counsel.
+      (Chapter 18, section 18.3)
+  - id: ch18-k05
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: rule
+    front: >-
+      What later work does Rule 1.12(a) bar a lawyer who participated personally and substantially
+      as a judge, adjudicative officer, law clerk, or neutral from taking on?
+    back: >-
+      A lawyer who participated personally and substantially as a judge, other adjudicative
+      officer, law clerk to such a person, or third-party neutral must not thereafter represent
+      anyone in connection with the matter without informed consent from all parties, confirmed in
+      writing. (Chapter 18, section 18.3)
+  - id: ch18-k06
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: condition
+    front: >-
+      What lifts the former neutral's personal bar on representing someone in connection with the
+      matter?
+    back: >-
+      All parties to the proceeding give informed consent, confirmed in writing.
+      (Chapter 18, section 18.3)
+  - id: ch18-k07
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: rule
+    front: >-
+      Under Rule 1.12, what happens to the former neutral's conflict at the lawyer's firm?
+    back: >-
+      The conflict is imputed to other lawyers in the firm, but it may be cured by proper
+      screening. (Chapter 18, section 18.3)
+  - id: ch18-k08
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: rule
+    front: >-
+      While participating personally and substantially in a matter, what may a judge or neutral
+      not do with a party or a party's lawyer?
+    back: >-
+      A judge, adjudicative officer, arbitrator, mediator, or other neutral shall not negotiate for
+      employment with any person involved as a party or as lawyer for a party in a matter in which the lawyer is participating personally and substantially.
+      (Chapter 18, section 18.3)
+  - id: ch18-k09
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: exception
+    front: >-
+      What must a law clerk do before negotiating for employment with a party or counsel in the
+      matter?
+    back: >-
+      A law clerk may negotiate with a party or counsel in the matter, but only after notifying the
+      judge or officer for whom the clerk works. (Chapter 18, section 18.3)
+  - id: ch18-k10
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: condition
+    front: >-
+      How must the firm treat the disqualified former neutral for a screen to cure the imputed
+      conflict?
+    back: >-
+      The disqualified lawyer is timely screened and apportioned no fee.
+      (Chapter 18, section 18.3)
+  - id: ch18-k11
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: condition
+    front: >-
+      Under Rule 1.12, who must receive prompt written notice of the screen?
+    back: >-
+      Written notice is promptly given to the parties and any appropriate tribunal.
+      (Chapter 18, section 18.3)
+  - id: ch18-k12
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: trap
+    front: >-
+      What does screening leave uncured once a lawyer has served as the neutral in the matter?
+    back: >-
+      Screening cures the firm's imputed conflict but doesn't cure the former neutral's personal
+      disqualification. (Chapter 18, section 18.3)
+  - id: ch18-k13
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: exception
+    front: >-
+      Which arbitrator may afterward represent a party in that same matter?
+    back: >-
+      A lawyer selected as a partisan of a party in a multimember arbitration panel may thereafter
+      represent that party; no conflict arises because the role was never neutral.
+      (Chapter 18, section 18.3)
+  - id: ch18-k14
+    chapter: "20-ch18.md"
+    section: "18.3"
+    rule: "1.12"
+    kind: trap
+    front: >-
+      Which arbitrators fall outside the partisan arbitrator exception?
+    back: >-
+      A sole arbitrator, and a neutral arbitrator who appears to favor one side during proceedings.
+      The exception applies only to a party's partisan on a multimember arbitration panel, chosen
+      that way from the outset. (Chapter 18, section 18.3)

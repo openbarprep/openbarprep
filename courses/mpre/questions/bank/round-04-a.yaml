@@ -1,0 +1,1335 @@
+questions:
+- id: bank-0161
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Client, a ship chandlery on a working harbor, is owed $18,400 for rope, paint and diesel supplied
+    to a fishing boat across two seasons. The boat's owner has stopped answering letters, and Client
+    wants a maritime lien filed against the vessel itself. Attorney has done general commercial work
+    in the port town for 11 years and has yet to file a lien of any kind. "This would be my first,"
+    Attorney said at the opening meeting. The filing turns on a single statute and one court form,
+    and the clerk publishes completed samples of both. Attorney spent four days with the statute,
+    the leading practice manual and those samples, then lodged the papers with three months still
+    to run. The vessel has since been repainted and renamed. Is it proper for Attorney to act for
+    Client on the lien?
+  options:
+    A: "Yes, because reasonable preparation could supply the competence this matter needed."
+    B: >-
+      Yes, because a lawyer admitted last year can be as competent as one admitted thirty years ago.
+    C: "No, because a lawyer may not accept work in an unfamiliar field."
+    D: >-
+      No, unless a lawyer established in maritime work reviewed the papers before they were lodged.
+  answer: A
+  why_right: >-
+    Competent representation requires the legal knowledge, skill, thoroughness and preparation reasonably
+    necessary for the matter at hand. Rule 1.1 does not confine a lawyer to fields already worked.
+    Comment [2] allows adequate representation in a wholly novel field through necessary study, and
+    Comment [4] permits accepting a matter where the requisite level of competence can be achieved
+    by reasonable preparation. What counts is whether the preparation actually reaches the level
+    the matter demands. One statute, one court form, samples published by the clerk and three months
+    of runway put that level inside four days of study. Acting for Client on the lien is proper.
+    (Chapter 11, section 11.1.1)
+  why_wrong:
+    B: >-
+      A lawyer admitted last year can indeed be as competent as one admitted thirty years ago, and
+      prior experience is no precondition to taking an unfamiliar matter. Attorney has practiced
+      for eleven years, so the length of anyone's admission decides nothing here. Four days of study
+      measured against what this filing demanded is what settles it.
+    C: >-
+      Rule 1.1 does not bar unfamiliar work. It sets a level of knowledge, skill, thoroughness and
+      preparation and leaves open how a lawyer reaches it. Study is one of the routes and declining
+      is another, chosen when the level cannot be reached. Turning the standard into a subject-matter
+      license would keep every lawyer inside the fields already worked.
+    D: >-
+      Associating with, or consulting, a lawyer of established competence closes a competence gap
+      and is one route among several. Necessary study and reasonable preparation stand on their own
+      footing. Conditioning the filing on another lawyer's review converts an available route into
+      a requirement the rule never imposes.
+- id: bank-0162
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  - "1.2"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Client, a community radio station, is defending a claim by a former volunteer over a broadcast
+    credit. Client's manager wrote to Attorney that the object was to make the claim cost the volunteer
+    more than it cost the station. Client instructed Attorney to notice the volunteer for four days
+    of deposition, to subpoena the volunteer's therapist, and to send the pleadings to every station
+    in the region. Attorney declined all three, filed the answer on time, took one day of deposition,
+    closed discovery early, and has the matter set for trial on the original date. The station has
+    since sold its transmitter and moved to a smaller studio. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the objectives of a representation belong to the client."
+    B: "Yes, because a lawyer must take whatever lawful step a client directs in a civil case."
+    C: "No, because a lawyer may decline any step a client asks for."
+    D: >-
+      No, because diligence takes the lawful measures a client's cause requires and does not extend
+      to offensive tactics.
+  answer: D
+  why_right: >-
+    A lawyer shall act with reasonable diligence and promptness in representing a client, pursuing
+    the matter despite opposition, obstruction or personal inconvenience and taking whatever lawful
+    and ethical measures the client's cause requires. Comment [1] sets the outer edge in the same
+    passage: the duty does not require the use of offensive tactics, and it does not preclude treating
+    everyone involved in the legal process with courtesy and respect. Four days of deposition aimed
+    at cost, a subpoena to a treating therapist and a mailing to competing stations were pressure
+    rather than steps the cause required. Attorney answered on time, took the deposition the case
+    needed, closed discovery early and kept the trial date. Attorney is not subject to discipline.
+    (Chapter 11, section 11.2.1)
+  why_wrong:
+    A: >-
+      The objectives of a representation are the client's to set, and that much is sound. Technical,
+      legal and tactical decisions are the lawyer's, and a demand for four days of deposition and
+      a subpoena to a treating therapist is a demand about means. Accurate on the division of authority,
+      and aimed at the wrong half of it.
+    B: >-
+      An instruction is not a command. The duty runs to whatever lawful and ethical measures the
+      client's cause requires, which is owed to the cause rather than to every demand the client
+      makes, and the means of pursuing a matter rest with the lawyer's professional discretion. Lawful
+      and required are two different tests.
+    C: >-
+      Discretion over means is real and it stops short of a free hand. The objectives belong to the
+      client, so a step that genuinely serves an objective cannot simply be waved away. What protects
+      Attorney is narrower: four days of deposition aimed at cost, a subpoena to a therapist and
+      a mailing to competitors were pressure rather than measures the cause required.
+- id: bank-0163
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Client operates a hot-sauce bottling line and asked Attorney to defend a products claim brought
+    by a distributor over a batch that separated in the bottle. Whether the batch sat above ninety
+    degrees in a warehouse for seven weeks was the whole of the dispute. Attorney had handled products
+    work for the first time and said so at the opening meeting. Client's owner, who had bought and
+    sold three businesses and kept an in-house lawyer on a monthly retainer, wrote back the same
+    day: "The price is right and you know our people. Go ahead." Attorney opened every box of records
+    the distributor sent, took the bottling supervisor through two rehearsals, and cross-examined
+    the warehouse manager for a morning. The distributor served an engineer's report four months
+    before trial, built on one reading taken on one afternoon; Attorney asked no one what a single
+    reading could show and retained no expert. At trial Attorney answered the engineer with a passage
+    from a food-science treatise found the night before. The jury found for the distributor. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because a lawyer who loses a trial has fallen below the standard."
+    B: "Yes, because Client's approval cannot supply the competence Attorney lacked."
+    C: "No, because prior experience in a field is no precondition to taking the matter."
+    D: >-
+      No, because a client advised by its own in-house lawyer accepts the level of service that the
+      agreed price buys.
+  answer: B
+  why_right: >-
+    Competent representation requires the legal knowledge, skill, thoroughness and preparation
+    reasonably necessary for the representation, and competent handling of a particular matter
+    includes inquiry into and analysis of the factual and legal elements of the problem. The rule
+    looks at the work: a lawyer whose work falls short can be disciplined even if the client agreed
+    to it, lost no money, or would have lost anyway. This dispute was a question of storage science,
+    and an engineer's report served four months out drew no expert and no inquiry, leaving a passage
+    read aloud from a treatise as the whole of the answer to it. A sophisticated owner with a lawyer
+    on retainer wrote to say go ahead; that letter changed nothing about what the representation had
+    to contain. Attorney is subject to discipline. (Chapter 11, section 11.1.1)
+  why_wrong:
+    A: >-
+      Losing is not the measure. Competence asks whether the knowledge, skill, thoroughness and preparation
+      reasonably necessary were brought to the matter, so a lawyer who loses a well-prepared case
+      has met the standard and a lawyer who wins an unprepared one has still fallen short. A verdict
+      answers something else entirely.
+    C: >-
+      Neither special training nor earlier work in the area is a precondition to handling a matter
+      of an unfamiliar type, and a newly admitted lawyer can be as competent as one admitted thirty
+      years ago. Inexperience is not what fell short. Competence also demands the thoroughness and
+      preparation the matter reasonably requires, and a case about storage temperatures met with
+      a treatise passage found overnight did not receive it.
+    D: >-
+      A client cannot buy a lower standard of competence, however well advised the client is. Consent
+      cannot authorize incompetent representation, and in-house counsel on a retainer neither supplies
+      knowledge nor lowers the level the representation had to reach. Sophistication on the client's
+      side leaves the lawyer's duty exactly where it was.
+- id: bank-0164
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.0(e)"
+  rules:
+  - "1.0(e)"
+  - "1.0(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, a fossil preparation lab, is defending a claim that a mounted skeleton it assembled was
+    misdescribed in a museum catalog. Attorney proposed handing the file's technical work to a firm
+    two thousand miles away at half the hourly rate, and spent a long meeting on what could go wrong
+    if that firm mishandled it: the delay, the shipping of fragile casts, the risk of a second opinion
+    arriving after the pleadings closed. Two specialists in the same city could have done the work,
+    and the lab's own people could have done it in-house at a higher price. Attorney's account of
+    the arrangement stopped at the distant firm. Client told Attorney to go ahead. Is it proper for
+    Attorney to send the technical work out?
+  options:
+    A: "Yes, because Client agreed after the explanation."
+    B: "Yes, because a client's agreement to an arrangement of this kind may be given orally."
+    C: "No, because a lawyer must obtain a client's signature before work leaves the firm."
+    D: "No, because Attorney left out the alternatives reasonably available."
+  answer: D
+  why_right: >-
+    Consent is informed only where the lawyer has communicated adequate information and explanation
+    about the material risks of the proposed course of conduct and the reasonably available alternatives
+    to it. Rule 1.0(e) carries both halves, and risks alone are half the disclosure. Attorney described
+    what could go wrong with the distant firm and stopped there, while two local specialists and
+    the in-house route went unmentioned. Those alternatives were available and were never put to
+    Client. Sending the work out on that explanation is not proper. (Chapter 4, section 4.2.4)
+  why_wrong:
+    A: >-
+      Agreement is the last step, not the standard. A client who says yes after hearing only the
+      downside of a single option has not been given the material on which a choice rests. What is
+      measured is what the lawyer communicated before the answer came, and this measures the answer
+      instead.
+    B: >-
+      Oral consent does generally suffice, and a writing is required only where a particular rule
+      demands one, as the conflict waivers and the fee agreements do. Form is not the defect on these
+      facts. What went missing was content, and no amount of formality repairs a disclosure that
+      skipped the alternatives.
+    C: >-
+      No signature is called for. A writing signed by the client belongs to the contingent fee agreement,
+      the business transaction between lawyer and client, and the aggregate settlement; sending work
+      to another firm appears on none of those lists. A signature would also leave the disclosure
+      exactly as thin as it was.
+- id: bank-0165
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney agreed to draft an easement for Client, a cave-tour operator, over a neighboring landowner's
+    ground. It was Attorney's first easement. Attorney copied the form from a file closed ten years
+    ago and sent it to the recorder that afternoon. The recording statute stayed on the shelf. The
+    recorder accepted the document. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because the proficiency required is often that of a general practitioner."
+    B: "Yes, if Client knew of the inexperience."
+    C: "No, unless Client suffered a loss from the copied form."
+    D: "No, because the preparation fell short of what this matter required."
+  answer: D
+  why_right: >-
+    Competent handling of a particular matter includes inquiry into and analysis of the factual and
+    legal elements of the problem, use of methods and procedures meeting the standards of competent
+    practitioners, and adequate preparation. A recording statute that stayed on the shelf and a form
+    lifted unread from a ten-year-old file are the opposite of that inquiry. Rule 1.1 measures the
+    work against what the matter demanded, not against how it turned out, and a favorable result
+    does not retroactively supply missing competence. Attorney's conduct was not proper. (Chapter
+    11, section 11.1.1)
+  why_wrong:
+    A: >-
+      In many instances the required proficiency is indeed that of a general practitioner, and expertise
+      in a field may be required in some circumstances. That sets the level; it does not excuse work
+      below it. A general practitioner drafting an easement reads the recording statute, and Attorney
+      did not reach even the ordinary bar.
+    B: >-
+      A client's knowledge of thin experience changes nothing about what the representation must
+      contain. Rule 1.1 looks at the work. A lawyer who goes ahead without the knowledge and
+      preparation the matter demands can be disciplined, whatever the client agreed to and however
+      the case came out.
+    C: >-
+      Loss belongs to a civil claim. The bar reaches the shortfall in knowledge, thoroughness and
+      preparation without waiting for damage, and a lawyer who falls short and escapes consequences
+      has still fallen short. An acceptance at the registry answers nothing about the work behind
+      the document.
+- id: bank-0166
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  - "1.4(a)(3)"
+  - "8.4(c)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Alpha agreed in March to take an appeal from an insurance appraisal award for Client, a shop
+    that repairs wind instruments, after a fire destroyed part of its stock and the insurer's appraiser
+    valued 60 damaged clarinets at $9,000. Alpha filed the notice of appeal on time and turned to
+    other files. The transcript order form sat in a drawer from March to December, and the record
+    stayed in the boxes the trial clerk had returned. Client wrote in June and again in September
+    to ask how the appeal stood. Alpha replied both times: "The brief is in draft and the record
+    is nearly complete." Each letter described work that still lay ahead of it. The appellate court
+    set its briefing schedule in November, and in December Alpha assembled the record and filed a
+    brief the court accepted. Client's claim survives, the appeal is pending, and Alpha's 40 other
+    files moved on schedule throughout. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because the inaction and the false status letters each breach a duty."
+    B: "Yes, because misleading a client about progress is itself a diligence breach."
+    C: "No, because a malpractice claim requires actual harm and but-for causation."
+    D: >-
+      No, because the record was assembled and the brief filed before the court's schedule ever required
+      them.
+  answer: A
+  why_right: >-
+    A lawyer shall act with reasonable diligence and promptness in representing a client, and one
+    unreasonable delay can be enough; no pattern and no missed deadline are needed. Misleading
+    a client about the progress of the work is a separate wrong with a separate home. Rule 1.4(a)(3)
+    requires the lawyer to keep the client reasonably informed about the status of the matter, and
+    Rule 8.4(c) reaches conduct involving dishonesty, fraud, deceit or misrepresentation. One instance
+    of each suffices. Nine months in which the record stayed in its boxes, and two letters describing
+    a draft brief and a nearly complete record that lay ahead of the work, give the bar both grounds.
+    Alpha is subject to discipline. (Chapter 11, section 11.2.1)
+  why_wrong:
+    B: >-
+      Right result, wrong route. A false account of progress is disciplinable, but not as a failure
+      of diligence; its homes are the duty to keep the client reasonably informed about status and
+      the prohibition on dishonesty, fraud, deceit and misrepresentation. Filing both wrongs under
+      one rule loses the distinction the bar charges separately.
+    C: >-
+      Actual harm and but-for causation belong to a malpractice action, proved by a preponderance.
+      Discipline asks whether a duty was breached, on clear and convincing evidence, and no loss
+      to the client is required. An accurate proposition, offered in a forum where nobody has sued.
+    D: >-
+      A deadline is not the trigger. Neglect is measured by the months in which the matter stood
+      still, not by whether a court's schedule arrived in time to be met. Catching up in December
+      leaves the earlier drift, and the two letters, exactly where they were.
+- id: bank-0167
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  - "1.0(e)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    For six years a lighthouse restoration trust has used Attorney on leases and contractor disputes.
+    The trust now faces a revocation proceeding over its tax-exempt status, an area Attorney has
+    yet to work in. Attorney found a lawyer at another firm who has run twelve such proceedings,
+    checked that lawyer's standing with the bar, and spoke to three of that lawyer's former clients,
+    all of whom praised the work. Attorney plans to bring that lawyer in and tell the trust about
+    the arrangement once the first filing goes out. The trust's board meets quarterly
+    and its treasurer answers Attorney's letters within a day. May Attorney bring the outside lawyer
+    into the matter on that footing?
+  options:
+    A: "Yes, because Attorney has a sound basis for trusting the outside lawyer."
+    B: "Yes, because associating with a competent lawyer is a recognized route to competence."
+    C: "No, because the client's agreement should ordinarily come before the retention."
+    D: >-
+      No, because a lawyer may send work outside the firm only to a lawyer in the same jurisdiction.
+  answer: C
+  why_right: >-
+    Retaining or contracting with a lawyer outside your own firm is a separate step carrying two
+    duties. Before the retention the lawyer must reasonably believe that the other lawyer's services
+    will contribute to the competent and ethical representation of the client, and should ordinarily
+    obtain the client's informed consent to the arrangement. Attorney has done the first: twelve
+    comparable proceedings, standing checked, three former clients spoken to. The second is still
+    outstanding, and Attorney's plan puts the trust's word after the first filing rather than before
+    the retention. On that footing Attorney may not proceed. (Chapter 11, section 11.1.1)
+  why_wrong:
+    A: >-
+      The reasonable belief is there and it is half of what this step requires. Checking standing,
+      counting comparable matters and calling former clients satisfies the belief duty and leaves
+      the consent duty untouched. Stopping at the first prong keys the outcome on the work Attorney
+      has already finished.
+    B: >-
+      Association with a lawyer of established competence is a route to competence, and inside the
+      firm it needs no special consent. Reaching outside the firm to retain or contract with another
+      lawyer is a different step, and it is the one Attorney is taking. Sound law,
+      aimed past these facts.
+    D: >-
+      Geography does not bound the choice. Work may be sent outside the firm, and lawyers from more
+      than one firm may serve one client on a single matter, consulting with each other and the client
+      about the scope of their respective representations and the allocation of responsibility. What
+      the step requires is a reasonable belief in the other lawyer's contribution and, ordinarily,
+      the client's agreement.
+- id: bank-0168
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.0(b)"
+  rules:
+  - "1.0(b)"
+  - "1.0(e)"
+  - "1.7(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Two shareholders of a kite-surfing school want Attorney to act for both of them in buying out
+    a third at a price of $310,000. On a Thursday Attorney set out for each of them, across a two-hour
+    meeting, how their positions could pull apart on price and on the timing of the payments, what
+    each stood to lose if the deal collapsed, and that each could hire separate counsel instead.
+    Both said they would rather have one lawyer and one bill, and both told Attorney to proceed.
+    On Friday morning Attorney sent each of them a letter recording what had been explained and what
+    each had agreed to. Both letters remain in the shareholders' hands, unsigned. May Attorney act
+    on the consent each shareholder gave?
+  options:
+    A: "Yes, if each shareholder returns the letter signed within a week."
+    B: "Yes, because a writing the lawyer transmits confirms an oral agreement."
+    C: >-
+      No, because a conflict waiver takes a writing the client signs, whoever drafted the explanation
+      behind it.
+    D: "No, unless each shareholder had separate advice before agreeing."
+  answer: B
+  why_right: >-
+    A confirming writing may come from either side. Rule 1.0(b) treats consent as confirmed in writing
+    where the person gives it in writing, or where the lawyer promptly transmits to the person a
+    writing confirming an oral informed consent. A conflict waiver takes that form and no more; a
+    client's signature is demanded elsewhere. Attorney set out how the two positions could pull apart
+    on price and timing, what each shareholder stood to lose, and that separate counsel was available;
+    each said to proceed; and the letters went out the next morning. Attorney may act on the consent.
+    (Chapter 4, section 4.2.4)
+  why_wrong:
+    A: >-
+      A returned signature is welcome and is not what this waiver takes. The writing may be the lawyer's
+      own, promptly transmitted, and its effect does not wait on a countersignature. Conditioning
+      the representation on a signed reply borrows a formality other rules impose and this one does
+      not.
+    C: >-
+      A writing signed by the client is required for a contingent fee agreement, for a business transaction
+      between lawyer and client, and for an aggregate settlement. A conflict waiver is not among
+      them; it takes a writing confirming the consent, which the lawyer may supply. This moves the
+      waiver into the stricter column.
+    D: >-
+      Telling each shareholder that separate counsel was available is what the standard asks; taking
+      that advice is not. Consent is informed where the lawyer has communicated adequate information
+      and explanation about the material risks and the reasonably available alternatives, and Attorney
+      supplied both. Making the alternative compulsory turns a disclosure into a precondition.
+- id: bank-0169
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Client manufactures marching-band uniforms and has asked Attorney to challenge a customs ruling
+    that reclassified its braid trim at a higher duty rate, adding $47,000 a year across the shipments
+    Client sends. This is Attorney's first customs matter. In the same building, in a different firm,
+    sits Beta, who has run customs protests for 20 years. Beta talked the issue through with Attorney
+    for an hour over coffee, read the finished protest that evening, and returned it with two corrections
+    and a note: "It reads well. File it." Beta gave the hour and the reading as a favor, stayed off
+    the record, and worked from the draft alone. Attorney wrote the protest from the notes of that
+    hour, and the tariff schedule under which braid trim is classified stayed closed throughout.
+    The agency publishes and indexes its rulings, and the same trim has been through two other importers'
+    protests. The protest is due in three weeks. Must Attorney do more before the protest is filed?
+  options:
+    A: "Yes, because the conversation left the knowledge this matter needs unsupplied."
+    B: "Yes, unless the protest as drafted turns out to be correct."
+    C: >-
+      No, because consulting a lawyer of established competence in the field is one of the routes
+      the competence standard leaves open.
+    D: "No, if Attorney bills Client for no part of the hour Beta gave."
+  answer: A
+  why_right: >-
+    Competent representation requires the legal knowledge, skill, thoroughness and preparation reasonably
+    necessary for the representation. Where competence is missing at the outset, consulting or associating
+    with a lawyer of established competence in the field is one of the ways open, and a route counts
+    only so far as it delivers the level the matter demands. Competent handling of a particular matter
+    includes inquiry into and analysis of the factual and legal elements of the problem, and adequate
+    preparation. Beta's hour and evening reading sit outside the file, while the schedule that classifies
+    the trim stayed closed and two published protests on the same trim went unread by the lawyer
+    who signs the filing. Attorney must do more. (Chapter 11, section 11.1.1)
+  why_wrong:
+    B: >-
+      Correctness is a result, and the duty runs to the work behind it. Competent handling includes
+      inquiry into and analysis of the factual and legal elements of the problem and adequate preparation,
+      so a protest that happens to land on the right classification leaves the preparation where
+      it was. A favorable outcome supplies no missing competence.
+    C: >-
+      Consulting a lawyer of established competence is one of the ways an absent competence may be
+      supplied, and that proposition is accurate. A route is judged by where it arrives. An hour
+      of talk and an evening's reading that leave the tariff schedule closed and the agency's own
+      indexed protests unread have not carried Attorney to the level this matter demands.
+    D: >-
+      What Client may be billed for study time is a separate question, answered by the reasonableness
+      of the fee. A smaller bill adds no knowledge and repairs no preparation, and the schedule that
+      decides the classification stays closed either way.
+- id: bank-0170
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents Client, a curling club suing the contractor that installed a failing ice
+    plant. Six weeks before a routine scheduling conference, the contractor's lawyer telephoned to
+    ask that the conference be moved by a month, a wedding having been booked for that week since
+    the previous year. Everything due in that period had already been filed, and the trial date is
+    fixed by an order the court has twice declined to revisit. The club rents portable chillers for
+    every week the plant stays down. Attorney told Client, who was content, and agreed to the month.
+    Was it proper for Attorney to let the conference move?
+  options:
+    A: "Yes, because professional courtesy between opposing lawyers is part of diligence."
+    B: "Yes, unless the postponement set Client's position back."
+    C: "No, because promptness leaves no room for agreed delay."
+    D: "No, because a lawyer must press on despite opposition and inconvenience."
+  answer: B
+  why_right: >-
+    Reasonable diligence and promptness govern, and promptness does not preclude agreeing to a reasonable
+    request for a postponement that will not prejudice the client. Comment [3] draws the line at
+    prejudice rather than at delay: an agreed extension that costs the client nothing is permitted,
+    while agreeing to a delay that does damage the client's position can itself breach the duty.
+    Everything due in the month had been filed and the trial date did not move; the chillers the
+    club rents each week are a cost of the broken plant rather than of the conference date. Agreeing
+    was proper unless the month set Client's position back. (Chapter 11, section 11.2.1)
+  why_wrong:
+    A: >-
+      Courtesy between counsel is permitted and is not what protects the agreement. An agreed postponement
+      survives on what it does to the client's position, not on the goodwill behind it, and where
+      a delay would set the client back the same civility is no answer at all.
+    C: >-
+      Promptness has a safe harbor. A reasonable request for a postponement that will not prejudice
+      the client may be granted, and an absolute reading would force a lawyer to fight every scheduling
+      request whatever its consequence. What the delay does to the client is what decides it.
+    D: >-
+      A lawyer must indeed pursue a matter despite opposition, obstruction and personal inconvenience.
+      That duty speaks to the lawyer's own reluctance, not to a month that costs the client nothing.
+      Accurate about zeal, and pointed at the wrong side of the calendar.
+- id: bank-0171
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney practices only in trademark prosecution and has yet to appear in a contested proceeding.
+    On a Monday a client of nine years, which runs a falconry pest-control service at grain terminals,
+    learned that its permit would be suspended at a hearing set for the following Monday. Two lawyers
+    in the same building handle permit hearings weekly and both had the date free; a third, across
+    the street, telephoned to offer to take the file that afternoon. Attorney kept the file, appeared,
+    argued a licensing standard taken from a summary the state replaced in 2021, and the permit was
+    suspended for the rest of the harvest. Was it proper for Attorney to appear at the hearing?
+  options:
+    A: "Yes, because in an emergency a lawyer may act without the usual skill."
+    B: "Yes, because a lawyer must take whatever lawful measures a client's cause requires."
+    C: "No, unless the suspension was inevitable."
+    D: "No, because referral to a competent lawyer was entirely practical."
+  answer: D
+  why_right: >-
+    Emergency assistance has a condition attached. Comment [3] permits a lawyer to give advice or
+    assistance in a matter in which the lawyer does not have the skill ordinarily required only where
+    referral to, or consultation or association with, another lawyer would be impractical, and even
+    then the assistance should be limited to what is reasonably necessary in the circumstances. The
+    hearing was a week away, two lawyers in the same building were free, and a third offered to take
+    the file that afternoon. Referral was practical, so that route never opened, and the misread
+    standard shows the gap it was meant to cover. The appearance was not proper. (Chapter 11, section
+    11.1.1)
+  why_wrong:
+    A: >-
+      The emergency allowance is real and conditional. It runs only where referral to, or consultation
+      or association with, another lawyer would be impractical, and even then the assistance is limited
+      to what is reasonably necessary. Two lawyers in the building had the date free and a third
+      offered to take the file the same afternoon, so the condition failed before the allowance could
+      open.
+    B: >-
+      Diligence does ask for whatever lawful and ethical measures the client's cause requires, and
+      the proposition is sound. It answers a different duty. Whether Attorney could take this hearing
+      at all is a question of the knowledge and skill the matter demanded, and zeal supplies neither.
+    C: >-
+      Outcome is not the measure. Competence asks whether the knowledge, skill, thoroughness and
+      preparation reasonably necessary were brought to the representation, and discipline follows
+      the shortfall whether or not the result would have been the same. This imports a causation
+      test the standard does not carry.
+- id: bank-0172
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  - "1.0(e)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    For four years a heritage railway used Attorney on the lease of a branch line, and that work
+    ended in the spring. A cycling group now wants Attorney to sue the railway over the same lease,
+    arguing that the trackbed carries a public right of way. Attorney spent a long afternoon with
+    the group's committee, setting out what the claim would cost, what the railway would argue back,
+    and what use might be made of what Attorney had learned across the four years. The committee
+    agreed to all of it and signed a letter that evening in the terms Attorney had explained. The
+    railway's chair last spoke to Attorney in the spring, about a fence beside the halt. Attorney's
+    old lease file sits in the basement store at the office. The group has agreed a fee and wants
+    the claim issued before the summer timetable begins. May Attorney act for the cycling group?
+  options:
+    A: >-
+      Yes, because the committee's signed letter records everything Attorney explained to the group.
+    B: "Yes, if the lease file stays in the store and nothing out of it reaches the claim."
+    C: "No, because the consent that lifts this bar belongs to the railway."
+    D: >-
+      No, because a lawyer may never act against a former client on a matter once handled for it.
+  answer: C
+  why_right: >-
+    A lawyer who formerly acted for a client may not then act against that client in the same or
+    a substantially related matter on materially adverse interests, unless the former client gives
+    informed consent, confirmed in writing. The permission belongs to the client whose old matter
+    is now to be fought. Rule 1.9(a)'s test is objective, and the duty to a former client does not
+    expire. The branch-line lease Attorney worked for four years is the lease the cycling group wants
+    set aside, and the group's interests run against the railway's. The committee's letter is the
+    incoming client's agreement, and the railway's chair last heard from Attorney in the spring about
+    a fence. Attorney may not act. (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      The committee speaks for the incoming client, and its signature settles only that the cycling
+      group wants Attorney on the claim. Protection given to a former client cannot be surrendered
+      by the person suing it. Four years of lease work belongs to the railway, and the railway is
+      the one whose agreement lifts the bar.
+    B: >-
+      Using information relating to a former representation to that client's disadvantage, and revealing
+      it, are forbidden separately, and a file left shut escapes neither problem. Rule 1.9(a) turns
+      on the relationship between the two matters and on adverse interests, not on what the lawyer
+      actually opens or repeats. The same lease on both sides raises the bar by itself.
+    D: >-
+      The duty to a former client does not expire, and it is not absolute either. Rule 1.9(a) carries
+      its own way through: informed consent from the former client, confirmed in writing. Closing
+      every adverse matter against every former client for good would erase that clause and would
+      bar work the railway is free to allow.
+- id: bank-0173
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.2"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney dictates every client memorandum into a free transcription application. The vendor's
+    home page says in a single line that uploaded audio trains its models. A colleague sent Attorney
+    that page in March. Attorney read the vendor's service terms instead, found a clause promising
+    "bank-grade encryption in transit", and carried on, saying the application had saved four hours
+    a week for three years. Those terms are silent on how long recordings are held and on who inside
+    the vendor may listen to them. Attorney has met every continuing legal education requirement
+    the state imposes. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because competence reaches the risks of technology used in the representation."
+    B: "Yes, because a free service is beyond what a lawyer may use for client work."
+    C: "No, because the encryption promised in the terms Attorney read covers the recordings."
+    D: "No, because Attorney met every continuing education requirement the state imposes."
+  answer: A
+  why_right: >-
+    Competence is the legal knowledge, skill, thoroughness and preparation reasonably necessary for
+    the representation, and it reaches the tools the lawyer actually uses. Comment [8] says a lawyer
+    should keep abreast of changes in the law and its practice, including the benefits and risks
+    associated with relevant technology. The vendor's own page says uploaded audio trains its models,
+    and a colleague put that page in front of Attorney in March. What Attorney read instead promises
+    protection for material in transit and leaves retention and internal access unanswered. Running
+    every client memorandum through the application on that understanding is a gap in the preparation
+    the standard measures. Attorney is subject to discipline. (Chapter 11, section 11.1.2)
+  why_wrong:
+    B: >-
+      A price of zero is beside the point. Nothing bars a lawyer from using a free service; what
+      the standard asks is that the lawyer understand the benefits and risks of the technology actually
+      used in the representation. A paid application whose handling of recordings went unexamined
+      would sit in exactly the same place.
+    C: >-
+      Encryption in transit protects material while it travels. The risk the home page describes
+      arrives after the upload lands: audio that trains the models, held for an unstated time, reachable
+      by unstated people. A clause aimed at the journey leaves the destination unaddressed, and reading
+      that clause is what makes the gap a considered one.
+    D: >-
+      Continuing education requirements are real and Attorney met them. Comment [8] asks for three
+      things under one modal: keeping abreast of changes in the law and its practice, including the
+      benefits and risks of relevant technology; engaging in continuing study and education; and
+      complying with the education requirements the lawyer is subject to. Satisfying the third leaves
+      the first unanswered.
+- id: bank-0174
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Partner took on ninety new collection files in a single quarter while carrying a full trial docket
+    alone. Twenty of those files sat in the same stack for six months, and the claims in them are
+    still unfiled. "The volume made it impossible to reach every file," Partner told a bar investigator.
+    Every limitations period in the twenty still has a year to run. Is Partner subject to discipline?
+  options:
+    A: "Yes, if the untouched files caused a client a measurable loss."
+    B: "Yes, because a workload must be controlled so each matter is handled."
+    C: "No, because a compensable loss is what a client must show."
+    D: "No, unless Partner had been warned about the volume before."
+  answer: B
+  why_right: >-
+    A lawyer shall act with reasonable diligence and promptness in representing a client, and Comment
+    [2] states the working corollary: a lawyer's work load must be controlled so that each matter
+    can be handled competently. Volume is the explanation, not the excuse. Twenty files untouched
+    for six months with the claims still unfiled is neglect whatever the size of the intake that
+    produced it, and discipline follows the neglect itself, without a missed deadline and without
+    a showing of loss. Partner is subject to discipline. (Chapter 11, section 11.2.1)
+  why_wrong:
+    A: >-
+      Loss is not the trigger. Neglect is disciplinable on its own, and a client who happens to escape
+      consequences does not thereby restore the lawyer's diligence. Reading a damages element into
+      the duty gives every lucky outcome the force of a defense.
+    C: >-
+      Compensable loss is what a client must prove to recover in a civil court, on the preponderance
+      of the evidence. Bar discipline answers a different thing, whether a duty was breached, and
+      answers it on clear and convincing evidence with no loss shown at all. A true statement about
+      damages, offered where damages are not in issue.
+    D: >-
+      A warning changes nothing about the duty. Diligence is owed from the moment each file was accepted,
+      and six months of silence breached it before anyone could have complained. Making notice a
+      condition would put the client's vigilance ahead of the lawyer's obligation.
+- id: bank-0175
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    On a Friday evening a client telephoned Alpha from a hospital corridor: "The doctors give my
+    father hours, and his will is unsigned." Alpha drafts commercial leases and has never handled
+    an estate. The two estates lawyers in the county were away and neither answered the call. Alpha
+    talked the family through signing and witnessing, and left the trust the family wanted for Monday.
+    Is Alpha subject to discipline?
+  options:
+    A: "Yes, because a lawyer without training in a field may not advise in it."
+    B: >-
+      Yes, because competent handling includes inquiry into the elements of the problem and adequate
+      preparation.
+    C: "No, because the help was limited to what the emergency reasonably required."
+    D: "No, if the will was signed correctly."
+  answer: C
+  why_right: >-
+    Competence is the legal knowledge, skill, thoroughness and preparation reasonably necessary for
+    the representation, and a lawyer who lacks the skill a matter ordinarily requires reaches it
+    by study, by association or consultation, or declines the matter. Comment [3] opens one narrow
+    route besides: in an emergency a lawyer may give advice or assistance in a matter in which the
+    lawyer does not have the skill ordinarily required, where referral to or consultation or association
+    with another lawyer would be impractical. The same comment sets the limit, since ill-considered
+    action under emergency conditions can jeopardize the client's interest: assistance should be
+    limited to that reasonably necessary in the circumstances. A dying testator on a Friday evening,
+    with both estates lawyers in the county unreachable, is that emergency, and Alpha carried the
+    family through execution and no further. Alpha is not subject to discipline. (Chapter 11, section
+    11.1.1)
+  why_wrong:
+    A: >-
+      No special training or prior experience is needed to take on a legal problem of an unfamiliar
+      type, and a newly admitted lawyer can be as competent as a practitioner with long experience.
+      Unfamiliarity opens the competence inquiry rather than closing it. What is measured is the
+      knowledge and preparation this matter demanded against the work actually done.
+    B: >-
+      Inquiry into and analysis of the elements of the problem, and adequate preparation, are what
+      competent handling ordinarily includes, and the proposition is accurate. Emergency assistance
+      is measured against what the circumstances reasonably required, precisely because the ordinary
+      runway is gone. Holding a lawyer to the ordinary measure on a night when no other lawyer could
+      be reached asks the wrong thing of Comment [3].
+    D: >-
+      Whether the signing held up is a result, and results neither supply competence nor take it
+      away. A will that turned out flawless by luck would leave the duty exactly where it was, and
+      a will that failed would not make emergency assistance improper. What Comment [3] weighs is
+      what the circumstances reasonably required of a lawyer who had to act that night.
+- id: bank-0176
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.0(k)"
+  rules:
+  - "1.0(k)"
+  - "1.10(a)(2)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    In March a lawyer arrived at Firm from another practice, carrying a live conflict from a matter
+    left behind. On the day of arrival the managing partner sent all sixty lawyers an email: "The
+    new colleague is walled off from this file, and every question about it comes to me." The new
+    lawyer's login still opens the matter folder, and the team's weekly meeting stays open to the
+    whole floor, where the new lawyer has sat in twice since April. Written notice went to the former
+    client the same week, describing the wall the email announced. The matter itself is listed for
+    trial in November. Is Firm subject to disqualification?
+  options:
+    A: >-
+      Yes, because a conflict carried in from a prior firm can be cured only by the former client's
+      waiver.
+    B: "Yes, unless Firm's procedures went beyond the message it sent."
+    C: "No, because written notice reached the former client within the week."
+    D: >-
+      No, because a lawyer who is told to stay away from a matter and does so is screened from it.
+  answer: B
+  why_right: >-
+    Screening is the isolation of a lawyer from any participation in a matter through the timely
+    imposition of procedures within the firm that are reasonably adequate under the circumstances
+    to protect the information the isolated lawyer must protect. Rule 1.0(k) measures procedures,
+    not announcements. Comment [9] names measures that may fit: denial of access to firm files and
+    other information, including information in electronic form; written instructions to other firm
+    personnel forbidding communication with the screened lawyer about the matter; periodic reminders
+    of the screen. Firm's procedures stopped at the email. The login still opens the folder, and
+    the weekly meeting stayed open and was sat in twice. Firm is subject to disqualification. (Chapter
+    9, section 9.1)
+  why_wrong:
+    A: >-
+      Screening is the cure the rules supply for a conflict a lateral brings in from a prior firm,
+      and a waiver from the affected client is one route rather than the only one. Firm's difficulty
+      is not a missing waiver. It is that the procedures needed for the route Firm chose were never
+      put in place.
+    C: >-
+      Prompt written notice to the affected former client is a real element and it is one element.
+      The screen must also exist in fact, and this notice describes procedures the firm never put
+      in place. Sound law resting on a step that was skipped.
+    D: >-
+      Restraint by the screened lawyer is not the measure. Denial of access to firm files and information,
+      including information in electronic form, written instructions to other firm personnel, and
+      periodic reminders are among the measures that make a screen; obedience to an email is none
+      of them. A login that still opens the folder leaves the isolation undone.
+- id: bank-0177
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    A fence dispute between two landowners came to Attorney, whose practice is general civil work.
+    The matter turns on one recording statute, a survey and a half-day hearing set for Thursday.
+    The disputed strip runs to eleven feet along a hedge. Attorney read the statute, walked the boundary
+    with the surveyor, and has spent a week preparing the argument. Is it proper for Attorney to
+    conduct the hearing?
+  options:
+    A: "Yes, because the proficiency of a general practitioner met this matter."
+    B: "Yes, because a lawyer who reads the governing statute has done all competence asks."
+    C: "No, because expertise in a field may be required in some circumstances."
+    D: "No, because a boundary matter calls for a lawyer who has run one before."
+  answer: A
+  why_right: >-
+    Competent representation requires the legal knowledge, skill, thoroughness and preparation reasonably
+    necessary for the representation, and the level scales with the matter. Comment [1] puts the
+    ordinary bar where most matters sit: in many instances the required proficiency is that of a
+    general practitioner, and expertise in a particular field may be required in some circumstances.
+    Major litigation and complex transactions demand more, routine matters less. One recording statute,
+    a survey and a half-day hearing sit at the routine end, and Attorney read the statute, walked
+    the boundary and prepared for a week. Conducting the hearing is proper. (Chapter 11, section
+    11.1.1)
+  why_wrong:
+    B: >-
+      Reading the governing statute is part of the preparation and it is not the whole of it. Competent
+      handling includes inquiry into and analysis of the factual and legal elements of the problem,
+      use of methods and procedures meeting the standards of competent practitioners, and adequate
+      preparation. Attorney did more than read, and that is what carries this matter.
+    C: >-
+      Expertise is required in some circumstances, exactly as Comment [1] says. These are not those
+      circumstances. One recording statute, a survey and a half-day hearing describe a matter a general
+      practitioner handles, and an accurate proposition is being carried into a case it does not
+      fit.
+    D: >-
+      No field is closed to a lawyer who has yet to work in it. A lawyer need not have special training
+      or prior experience to handle a legal problem of an unfamiliar type, and a newly admitted lawyer
+      can be as competent as one long in practice. What was done on this matter settles it.
+- id: bank-0178
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  - "1.2"
+  - "1.4(a)(2)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney was engaged to defend Client, a soap works, against a claim that its packaging copied
+    a competitor's. The engagement letter described the work as the defense of the claim through
+    judgment. After a two-day trial the court found for the competitor and awarded $140,000. Attorney
+    closed the file that week, sent a final invoice, and moved to other matters. Client learned from
+    its accountant, 30 days after the time to appeal had run, that an appeal had been available all
+    along. Client had asked Attorney twice during the trial how far the case could be taken. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because a lawyer must keep the file open until the time to appeal has run."
+    B: >-
+      Yes, because responsibility for the matter was relinquished before Client was consulted about
+      what could follow the judgment.
+    C: "No, because whether an appeal is prosecuted depends on the agreed scope."
+    D: "No, if an appeal would have failed on the merits."
+  answer: B
+  why_right: >-
+    Whether to appeal is the client's decision, by settled practice rather than Rule 1.2's text,
+    and Rule 1.3 Comment [4] is the nearest textual support: after an adverse result in a court
+    or agency proceeding, if the two have not agreed that the lawyer will handle the appeal, the
+    lawyer must consult with the client about the possibility of appeal before relinquishing
+    responsibility
+    for the matter. The engagement letter described the defense of the claim through judgment, so
+    no agreement placed that decision anywhere else. Attorney closed the file and invoiced while
+    the time was still open, and it ran out. The consultation was owed, and Attorney is subject to
+    discipline. (Chapter 4, section 4.2.1)
+  why_wrong:
+    A: >-
+      Nothing holds a file open until an appeal period expires. What is owed after an adverse result
+      is a conversation with the client about the possibility of appeal, had before responsibility
+      for the matter is relinquished. Once that conversation happens, closing the file and invoicing
+      in the same week is unobjectionable.
+    C: >-
+      Whether the lawyer is obligated to prosecute an appeal does depend on the scope of the representation
+      agreed. The duty to raise the possibility with the client before walking away does not. Accurate
+      about who argues the appeal and silent about who mentions it.
+    D: >-
+      Merits are for the client to weigh once the options have been laid out. The lawyer's estimate
+      of an appeal's prospects is advice, and advice is exactly what the consultation exists to deliver,
+      so a private forecast is no license to close the file and let the time run.
+- id: bank-0179
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney has closed small commercial purchases for 15 years and was engaged to buy a working
+    slate quarry for Client at $6,200,000, four times the largest deal Attorney had handled. The
+    engagement ran four months from letter of intent to completion. Attorney drafted the purchase
+    agreement from the standard form the office uses for the town's shop and warehouse sales, adjusting
+    the price, the completion date and the schedule of fixtures. Attorney read the deed, checked
+    the title register, compared the survey against the fence line, confirmed the seller's corporate
+    authority through a company search, and obtained a certificate from the seller's accountant on
+    the last three years of turnover. The quarry's extraction permit had been under county review
+    since the spring, a fact the county prints on the first page of its planning bulletin. The operation
+    was also required to post a reclamation bond, and 20 years of blasting-complaint files sat in
+    an open county docket that any member of the public may read at the counter. Attorney's file
+    records the deed, the register, the survey, the company search and the accountant's certificate.
+    Client completed the purchase and learned within a month that the permit review would suspend
+    extraction for a year. Was it proper for Attorney to take the deal to completion?
+  options:
+    A: "Yes, because the title, the deed and the corporate authority were checked."
+    B: "Yes, because using the methods competent practitioners use satisfies the duty."
+    C: >-
+      No, because a lawyer must retain a specialist whenever a transaction exceeds the largest deal
+      previously handled.
+    D: "No, because the inquiry did not reach the elements this deal carried."
+  answer: D
+  why_right: >-
+    Competent handling of a particular matter includes inquiry into and analysis of the factual and
+    legal elements of the problem, use of methods and procedures meeting the standards of competent
+    practitioners, and adequate preparation. Comment [5] adds the scale: the required attention and
+    preparation are determined in part by what is at stake, and major transactions ordinarily require
+    more extensive treatment than matters of lesser complexity and consequence. A quarry whose extraction
+    permit sat under review on the first page of a county bulletin, whose reclamation bond went unexamined,
+    and whose blasting complaints filled a public docket, all reachable across four months, stayed
+    outside the file. Taking the deal to completion on that inquiry was not proper. (Chapter 11,
+    section 11.1.1)
+  why_wrong:
+    A: >-
+      Title, deed and corporate authority are the elements of a shop sale. They are not the elements
+      of this one. Inquiry into and analysis of the factual and legal elements means the problem
+      in hand, and the permit, the bond and the blasting docket were the parts of it that decided
+      what Client was buying.
+    B: >-
+      Methods meeting the standards of competent practitioners are part of what Comment [5] requires,
+      and the same comment sets the level by what is at stake. A form adequate for a warehouse is
+      not on its own adequate for the largest transaction the lawyer has run. Sound as far as it
+      goes, and it stops one sentence short.
+    C: >-
+      No such rule exists. Rule 1.1 sets a level of knowledge, skill, thoroughness and preparation
+      and leaves the routes to it open, and the required attention is determined in part by what
+      is at stake rather than by comparison with the lawyer's past files. A specialist is one way
+      to reach the level; the county's own bulletin and public docket were another.
+- id: bank-0180
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.0(k)"
+  rules:
+  - "1.0(k)"
+  - "1.10(a)(2)"
+  - "1.10(a)(1)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    A lawyer moved to Firm in January from a practice that had spent three years acting for the plaintiff
+    in a long-running dispute over a failed grain dryer. Firm defends the manufacturer in that same
+    dispute. At the intake interview in January the lawyer listed the dispute among past matters
+    on the standard form, and the conflicts partner initialled the list and filed it with the lawyer's
+    practicing certificate and insurance declarations. The form went into the personnel file, where
+    the annual audit would reach it in November. In April a paralegal preparing an exhibit index
+    recognized the former client's name on a caption and carried the index to the conflicts partner,
+    who retrieved the intake form from the personnel file the same day. Firm imposed a screen that
+    afternoon, cut off the lawyer's access to every document in the matter, withheld any share of
+    the fee from the lawyer, and sent written notice to the former client describing the procedures
+    and undertaking to answer questions about them. Between January and April the lawyer sat in two
+    case-strategy meetings on the dispute and read the defense expert report. The dispute is set
+    for trial in the spring, and Firm has acted for the manufacturer for eleven years. Is Firm subject
+    to disqualification?
+  options:
+    A: "Yes, unless the lawyer stayed silent about the former client in both meetings."
+    B: "Yes, because the screen came long after the need for it was known."
+    C: >-
+      No, because every element of the screen was in place by April, including the fee withholding
+      and the written notice.
+    D: "No, because a conflict resting solely on a lawyer's personal interest is not imputed."
+  answer: B
+  why_right: >-
+    Screening is the isolation of a lawyer from any participation in a matter through the timely
+    imposition of procedures reasonably adequate to protect the information the lawyer must protect.
+    Comment [10] fixes when the clock starts: screening measures must be implemented as soon as practical
+    after the firm knows or reasonably should know that a screen is needed. Firm knew in January,
+    because the intake list named the dispute and the conflicts partner initialled it. A screen imposed
+    in April, after two strategy meetings and the defense expert report, is not timely however complete
+    it is. Firm is subject to disqualification. (Chapter 9, section 9.1)
+  why_wrong:
+    A: >-
+      What the lawyer said in the meetings is not the test. Screening protects information by isolating
+      the lawyer from participation, and three months of participation is the failure whether or
+      not anything was repeated aloud. A screen exists to assure the affected party that protected
+      information stays protected, which an after-the-fact account cannot do.
+    C: >-
+      April was not the finish line, and it was not a complete screen either. Written notice must
+      also carry a statement of compliance and information about the availability of review, and
+      certifications of compliance are owed by the screened lawyer and a firm partner at reasonable
+      intervals on the former client's written request and when the screen ends. Timeliness ran from
+      January in any event.
+    D: >-
+      A conflict resting solely on a lawyer's personal interest escapes imputation where it poses
+      no significant risk of materially limiting the other lawyers' representation. That is not this
+      bar. The lawyer carried a former client's confidences into a firm on the other side of the
+      same dispute, which is the conflict imputation exists to spread.
+- id: bank-0181
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    A satellite-licensing arbitration abroad, conducted in a language Attorney reads only with a
+    dictionary, was offered to Attorney by a client of twelve years. Satellite licensing would be
+    new ground for Attorney, who approached the four lawyers in the state who do the work; each of
+    them declined. The record and the governing regulations exist in that language alone, and the
+    hearing is in six weeks. May Attorney accept the engagement?
+  options:
+    A: "Yes, because adequate representation in a novel field can come from study."
+    B: "Yes, if the client accepts the risk in advance."
+    C: "No, because the competence this matter requires cannot be reached."
+    D: "No, unless a translator is retained."
+  answer: C
+  why_right: >-
+    Competent representation requires the legal knowledge, skill, thoroughness and preparation reasonably
+    necessary for the representation. Where that competence is missing at the outset, Rule 1.1 leaves
+    the ways of supplying it open rather than listing or counting them: associating with or consulting
+    a lawyer of established competence; reaching the level through necessary study or reasonable
+    preparation; in an emergency, giving advice or assistance where referral, consultation and association
+    would all be impractical; declining or withdrawing where the required competence cannot be reached.
+    The lawyers who do this work have said no, six weeks stand between Attorney and a field learned
+    in an unreadable language, and no emergency is described. Attorney may not accept. (Chapter 11,
+    section 11.1.1)
+  why_wrong:
+    A: >-
+      Adequate representation in a wholly novel field can be provided through necessary study, and
+      a lawyer may accept a matter where the requisite level can be achieved by reasonable preparation.
+      Both propositions are sound and both are conditioned on reaching the level. Six weeks, a foreign
+      forum and an unreadable record put it out of reach.
+    B: >-
+      A client's willingness to bear the risk is no route to competence. Rule 1.1 looks at the work,
+      and the client's agreement adds no knowledge and no preparation to it.
+    D: >-
+      A translator supplies language and not law. The gap runs to the licensing field and the forum's
+      procedure as well as the record, and nothing on offer closes it. Repairing one part of a shortfall
+      leaves the rest of it standing.
+- id: bank-0182
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.2.2"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Alpha is one of four partners in a firm that shares files and a calendaring system, and every
+    matter is staffed by at least two lawyers. Alpha carries a heavy litigation docket with court
+    deadlines, and the question of who would step in on death or disability has stayed off the partnership's
+    agenda for years. A bar investigator reviewing an unrelated complaint asked Alpha about succession
+    planning. "We cover for each other," Alpha answered. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because every lawyer with court deadlines needs a succession plan."
+    B: "Yes, if no partner could take over Alpha's files quickly."
+    C: "No, because a partner's supervisory duties cover this instead."
+    D: "No, because a succession plan is a precaution for the sole practitioner."
+  answer: D
+  why_right: >-
+    Diligence may require a sole practitioner to prepare a plan, in conformity with applicable rules,
+    designating another competent lawyer to review client files, notify each client of the death
+    or disability, and determine whether there is a need for immediate protective action. Comment
+    [5] speaks to sole practitioners, and that is the whole of its reach. Alpha practices with three
+    partners in a firm that shares files and a calendaring system and staffs every matter with two
+    lawyers. The situation the comment addresses, a lawyer alone with nobody to step in, is absent.
+    Alpha is not subject to discipline. (Chapter 11, section 11.2.2)
+  why_wrong:
+    A: >-
+      No such general requirement exists. The succession-plan discussion is addressed to the lawyer
+      practicing alone, whose absence leaves nobody holding the files, and a court docket does not
+      extend it to every lawyer who keeps one. An absolute reading turns a targeted precaution into
+      a universal filing obligation.
+    B: >-
+      Speed of handover is neither the trigger nor the test. The duty Comment [5] discusses attaches
+      to the sole practitioner's situation before any crisis, not to a prediction about how fast
+      a partner could pick up a file. Four partners with shared files and shared staffing is the
+      situation the comment does not reach.
+    C: >-
+      Partners in a multi-lawyer firm do carry supervisory duties, and those duties live in other
+      rules. They are not what answers this. What answers it is that the succession-plan discussion
+      addresses sole practitioners and Alpha is one of four.
+- id: bank-0183
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  - "1.0(e)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Client, a mead brewery, was assessed $430,000 in excise duty after a state audit of its 2023
+    production records. Excise work would be new ground for Attorney, who has acted for the brewery
+    on leases and supply contracts for eight years. Before answering the brewery, Attorney approached
+    a lawyer who has litigated excise assessments for 18 years and agreed that the lawyer would come
+    on as co-counsel of record with responsibility for the tax argument, while Attorney would handle
+    the record and the witnesses. Attorney set all of that out for Client at a meeting, named the
+    co-counsel, described what each lawyer would do and what each would charge, and Client agreed
+    to the arrangement. The brewery wants the assessment answered before its autumn bottling run.
+    Is it proper for Attorney to take the excise defense on that footing?
+  options:
+    A: "Yes, because a lawyer may reach competence through necessary study."
+    B: "Yes, because association with a competent lawyer supplies the missing knowledge."
+    C: "No, because the size of the assessment puts this matter beyond a general practice."
+    D: "No, unless the co-counsel arrangement was recorded in a writing Client signs."
+  answer: B
+  why_right: >-
+    Where competence is missing at the outset, associating with or consulting a lawyer of established
+    competence in the field is one of the routes Rule 1.1 leaves open. Retaining or contracting with
+    a lawyer outside the firm is the step that carries its own two duties: believe reasonably that
+    the other lawyer's services will contribute to the competent and ethical representation, and
+    ordinarily obtain the client's informed consent to the arrangement. Attorney brought in a lawyer
+    with eighteen years of excise litigation, gave that lawyer responsibility for the tax argument,
+    explained who would do what and at what cost, and secured Client's agreement. Taking the excise
+    defense on that footing is proper. (Chapter 11, section 11.1.1)
+  why_wrong:
+    A: >-
+      Necessary study is a route and it is not the route taken. Nothing describes Attorney learning
+      excise, and the arrangement rests instead on a lawyer who already knows it. A correct proposition
+      attached to work nobody did leaves the actual arrangement untested.
+    C: >-
+      The amount at stake sets the level of attention rather than a bar on the engagement. Major
+      transactions and major litigation ordinarily demand more extensive treatment than matters of
+      lesser consequence, and Rule 1.1 leaves open how a lawyer reaches that level. Here it is reached
+      by bringing in a lawyer who has litigated these assessments for eighteen years.
+    D: >-
+      Recording the arrangement is prudent and is not what the rules demand here. A writing signed
+      by the client belongs to the contingent fee agreement, the business transaction between lawyer
+      and client, and the aggregate settlement. Bringing in co-counsel appears on none of those lists.
+- id: bank-0184
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.0(c)"
+  rules:
+  - "1.0(c)"
+  - "1.10(a)"
+  - "1.9(a)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    Alpha and Beta rent offices along the same corridor. Each bills on its own letterhead and keeps
+    files the other cannot open. They eat lunch together twice a month and trade a question or two.
+    Alpha spent four years drafting distribution contracts for a bagpipe maker, and that work ended
+    last spring. A distributor now asks Beta to sue the maker on those contracts. Is Beta subject
+    to disqualification?
+  options:
+    A: "Yes, because lawyers who conduct themselves as a firm are treated as one."
+    B: "Yes, if Alpha ever discussed the maker with Beta."
+    C: "No. The separate letterhead settles it."
+    D: "No, because shared space and an occasional consultation do not make a firm."
+  answer: D
+  why_right: >-
+    A lawyer who formerly acted for a client may not then act against that client in the same or
+    a substantially related matter without the former client's informed consent, confirmed in writing,
+    and that bar spreads only among lawyers associated in a firm. Whether two or more lawyers constitute
+    a firm can depend on the specific facts. Rule 1.0, Comment [2] treats two practitioners who share
+    office space and occasionally consult or assist each other as ordinarily not a firm, while lawyers
+    who present themselves to the public as a firm, or who conduct themselves as one, should be regarded
+    as a firm. In doubtful cases the underlying purpose of the Rule involved is relevant, so a group
+    may be a firm for one Rule and not for another. Separate letterhead and closed files leave nothing
+    for Rule 1.10(a) to reach. Beta is not subject to disqualification. (Chapter 9, section 9.1)
+  why_wrong:
+    A: >-
+      Lawyers who hold themselves out as one practice, or who conduct themselves as one, are treated
+      as a firm, and the proposition is sound. Two practitioners who share a corridor and swap an
+      occasional question sit on the other side of that line. Nothing here is billed, advertised
+      or filed jointly, and each set of files stays shut to the other lawyer.
+    B: >-
+      A conversation about the maker's contracts would raise a confidentiality problem of its own
+      without turning two practices into one firm. Imputation runs on firm membership, and membership
+      is what these facts leave absent.
+    C: >-
+      Letterhead is one item among several and settles nothing by itself. The inquiry looks at how
+      the lawyers present themselves, how they conduct themselves, what any formal agreement says,
+      and whether they have mutual access to information about the clients they serve. A single stationery
+      choice would be easy to arrange around, and closed files carry more weight than printed paper.
+- id: bank-0185
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha's spouse fell seriously ill in March, and for five months Alpha spent most days at the
+    hospital. Four client matters stopped moving: the pleadings, the discovery and the correspondence
+    in all of them sat where they had been in February. Alpha's colleagues learned of the illness
+    from a shared calendar and offered help twice; Alpha thanked them and kept the files. "I will
+    catch up in the autumn," Alpha told a partner in July. All four matters were brought current
+    in September, and every client's claim survives. Is Alpha subject to discipline?
+  options:
+    A: "Yes, if a filing date or a hearing fell inside the five months the matters stood still."
+    B: >-
+      Yes, because the four matters were left to languish while the illness lasted.
+    C: "No, because hardship of this kind bears on the sanction imposed."
+    D: "No, because every matter was brought current before a client lost anything."
+  answer: B
+  why_right: >-
+    A lawyer shall act with reasonable diligence and promptness in representing a client, and a client's
+    interests are often affected by the passage of time. Personal hardship bears on the severity
+    of the sanction rather than on whether a violation occurred, and the lawyer facing it must still
+    not let matters languish. Colleagues
+    offered to help twice and the four files stayed on Alpha's desk from March to September. Five
+    months of silence across four matters is the neglect the rule reaches, and a repair in September
+    does not undo it. (Chapter 11, section 11.2.1)
+  why_wrong:
+    A: >-
+      A deadline is not what makes the drift a violation. One unreasonable delay can breach the duty
+      on its own, with no missed filing date and no showing of loss, and five months across
+      four files is well past that line. Conditioning discipline on a calendar entry would leave
+      the quietest neglect untouched.
+    C: >-
+      Hardship is real and it lands at the sanction stage. It bears on how severely the lawyer is
+      treated, not on whether the duty was breached, and the lawyer facing it must still not let
+      matters languish. An accurate proposition asked to do the wrong job.
+    D: >-
+      Repair is welcome and comes too late to matter. Neglect is disciplinable without harm, and
+      a lawyer who procrastinates and puts things right before any damage occurs is disciplinable
+      while owing nothing in civil damages. Absence of loss answers a claim nobody has made.
+- id: bank-0186
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.3"
+  primary_rule: "1.0(d)"
+  rules:
+  - "1.0(d)"
+  - "1.2(d)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, a ship chandlery, asked Attorney to send a demand letter to a marina that had held back
+    payment for a season of moorings. Client's bookkeeper had entered one invoice twice, so the figure
+    Client handed Attorney, $14,300, ran $2,000 above the debt. Client told Attorney that the ledger
+    figure was the figure it wanted. Attorney took the number as given, sent the letter the same
+    day, and learned of the double entry a week later, when the marina's accountant pointed to the
+    invoice numbers. Attorney wrote again the next morning with the corrected sum. Was it proper
+    for Attorney to send the letter?
+  options:
+    A: "Yes, because a mistaken figure without a purpose to deceive is not fraud."
+    B: "Yes, if Attorney corrects the figure as soon as it is discovered."
+    C: "No, because fraud needs no reliance by anyone on the statement."
+    D: >-
+      No, because a lawyer who repeats a client's figure to an opponent adopts it as the lawyer's
+      own.
+  answer: A
+  why_right: >-
+    Fraud in these rules is conduct that is fraudulent under the substantive or procedural law of
+    the applicable jurisdiction and has a purpose to deceive. Rule 1.0(d) carries both halves, and
+    Comment [5] adds that merely negligent misrepresentation, or a negligent failure to apprise another
+    of relevant information, does not qualify. The bar on counseling or assisting a client runs only
+    where the lawyer knows the conduct is criminal or fraudulent; recklessness and negligence do
+    not trigger it. A bookkeeper's double entry that Client had missed carries no purpose to deceive,
+    and Attorney learned of it a week after the letter went. Sending the letter was proper. (Chapter
+    4, section 4.2.3)
+  why_wrong:
+    B: >-
+      Correcting the figure is the right thing to do and not what makes the sending proper. Whether
+      Attorney crossed the line was settled when the letter went out with no knowledge of any error
+      behind the number. A later correction cannot rescue conduct that was already sound.
+    C: >-
+      Nobody need have relied, and nobody need have suffered damage, for conduct to be fraudulent
+      under these rules. The element missing here is the other one. Without a purpose to deceive
+      the overstatement is a bookkeeping error, and an accurate observation about reliance supplies
+      no intent.
+    D: >-
+      Repeating a client's number does not convert negligence into knowledge. The bar on counseling
+      or assisting runs where the lawyer knows the conduct is criminal or fraudulent, and fraud under
+      these rules takes conduct fraudulent under the applicable law together with a purpose to deceive.
+      Attorney learned of the double entry a week after the letter went out.
+- id: bank-0187
+  tier: bank
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney represents Client in a wage claim and could have moved to strike the employer's late
+    answer, a motion likely to be granted that would have cost the employer a month. Attorney did
+    not file it and told Client so. The claim is proceeding on schedule. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because a lawyer need not press for every advantage a client might realize."
+    B: "Yes, if Client agreed to skip it."
+    C: "No, because diligence requires whatever lawful measures vindicate a client's cause."
+    D: "No, unless the motion would in fact have been denied."
+  answer: A
+  why_right: >-
+    A lawyer should pursue a matter despite opposition, obstruction or personal inconvenience, and
+    must act with commitment, dedication and zeal on the client's behalf. Comment [1] sets the other
+    edge in the same breath: a lawyer is not bound to press for every advantage that might be realized
+    for a client, and may exercise professional discretion in determining the means by which a matter
+    should be pursued. A motion to strike is a means, not an objective, and leaving one unfiled is
+    the discretion that comment describes. Attorney told Client what had been decided and the claim
+    is moving on schedule. The conduct was proper. (Chapter 11, section 11.2.1)
+  why_wrong:
+    B: >-
+      Client's agreement would settle it and none is described. Choice of means sits with the lawyer's
+      professional discretion in the first place, so the answer does not wait on a direction that
+      was never given.
+    C: >-
+      Comment [1] does say the lawyer takes whatever lawful and ethical measures are required to
+      vindicate the client's cause, and the same comment says the lawyer is not bound to press for
+      every advantage. Reading the first half alone converts diligence into an obligation to file
+      everything that might be granted.
+    D: >-
+      Whether the motion would have succeeded is no measure of diligence. A lawyer may decline a
+      tactic likely to be granted where it adds nothing to the merits, and a prediction about the
+      ruling cannot turn a discretionary choice of means into neglect.

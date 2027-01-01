@@ -1,0 +1,420 @@
+questions:
+- id: ch12-e01
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.1.1"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: civil
+  difficulty: 1
+  stem: >-
+    Attorney represented Client, a regional freight carrier, in a contract dispute with a fuel supplier.
+    Attorney read the supply agreement, researched the controlling case law, and retained an economist
+    to model the two remedies available. Choosing between an immediate suit for rescission and a
+    demand that the supplier perform, Attorney concluded that rescission left Client in the stronger
+    position and filed on that theory. The trial court ruled for the supplier. Evidence developed
+    afterward showed that a performance demand would probably have produced a larger recovery for
+    Client. Client then sued Attorney for the difference between the two figures. Is Attorney subject
+    to civil liability?
+  options:
+    A: "Yes, because Client lost money on the theory Attorney selected."
+    B: "Yes, because a lawyer must choose the strategy producing the best recovery."
+    C: "Yes, unless Client had approved the rescission theory before Attorney filed."
+    D: "No, because an informed choice among reasonable options is not a breach."
+  answer: D
+  why_right: >-
+    A judgment call reached on adequate information and within the range of reasonable choices is
+    not a breach, even when the outcome disappoints; the yardstick is reasonable attorney conduct,
+    not perfection. Attorney read the supply agreement, researched the controlling law, and paid
+    for an economic model before choosing between two remedies. The breach element fails. Attorney
+    is not subject to civil liability. (Chapter 12, section 12.1.1)
+  why_wrong:
+    A: >-
+      A disappointing result is not the measure of breach. The yardstick is reasonable attorney conduct,
+      not perfection, so a loss on the chosen theory shows damages at most, and damages without breach
+      make out no negligence claim.
+    B: >-
+      This asks for the best strategy rather than a reasonable one. The standard is what a reasonable
+      attorney would bring to a like matter, and a well-informed choice within the range of reasonable
+      choices is protected.
+    C: >-
+      Breach does not turn on client approval. The choice was defensible when Attorney made it on
+      adequate information, and it stays defensible whether or not Client had approved the theory
+      in advance.
+- id: ch12-e02
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.1.1"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: civil
+  difficulty: 2
+  stem: >-
+    Attorney holds a state board certification in appellate advocacy and prints it on the firm letterhead.
+    Client retained Attorney to negotiate the renewal of a franchise agreement, a matter with no
+    appellate component. At the opening meeting Attorney described the practice as covering sophisticated
+    franchise portfolios and promised Client the care of a seasoned franchise specialist. Attorney
+    then overlooked a territorial exclusivity term that a lawyer holding out such experience would
+    have caught, and Client lost a protected sales region worth a substantial sum. Client sued for
+    malpractice and urged the court to measure Attorney against a specialist standard. Is Attorney
+    subject to civil liability?
+  options:
+    A: "Yes, because Attorney promised Client the care of a seasoned franchise specialist."
+    B: "Yes, because the appellate certification sets a specialist standard for every matter."
+    C: "No, because the certification covers appellate advocacy rather than franchise work."
+    D: "No, unless Attorney had earned a franchise certification before the opening meeting."
+  answer: A
+  why_right: >-
+    A lawyer who claims special skill, or promises extra care, is measured by that claim. What was
+    said to the client sets the bar; a certificate alone does not. Attorney promised Client the care
+    of a seasoned specialist, then missed a term such a lawyer would have caught. Attorney is
+    subject to civil liability. (Chapter 12, section 12.1.1)
+  why_wrong:
+    B: >-
+      The certificate by itself does not move the standard. What the lawyer told the client does, so
+      a credential in one field does not raise the bar in an unrelated matter.
+    C: >-
+      The subject of the certificate is beside the point. What raised the standard was Attorney's
+      statement about handling sophisticated franchise portfolios, and a lawyer who makes that representation
+      is measured against it whatever the certificate names.
+    D: >-
+      Certification in the field is not required. The trigger lies in the lawyer's statements to
+      the client, so the absence of a franchise certificate does nothing to lower the standard Attorney
+      already promised.
+- id: ch12-e03
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.1.2"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: civil
+  difficulty: 2
+  stem: >-
+    Client retained Attorney to sue a former business associate for taking inventory from a warehouse
+    the two of them owned together. Attorney entered the wrong date on the office calendar, allowed
+    the limitations period to expire, and the suit was dismissed as untimely. Client then sued Attorney
+    to recover the value of the lost claim. At the malpractice trial the proof established that the
+    inventory had moved under a written consignment agreement Client signed years earlier, which
+    gave the associate a complete answer to the conversion claim. Client offered no evidence that
+    the underlying suit could have survived that agreement. Is Attorney subject to civil liability?
+  options:
+    A: "Yes, because the dismissal left Client with a claim that cannot be revived."
+    B: "Yes, because letting a limitations period expire is negligence in itself."
+    C: "No, unless a disciplinary complaint has been filed over the same neglect."
+    D: "No, because Client cannot show the underlying conversion claim would have succeeded."
+  answer: D
+  why_right: >-
+    To recover for a case the lawyer lost or failed to file, the malpractice plaintiff must prove
+    the underlying claim would have succeeded. If that claim was meritless, the breach caused no
+    recoverable harm. The signed consignment agreement gave the associate a complete answer, and
+    Client offered nothing to overcome it, so causation fails. Attorney is not subject to civil liability.
+    (Chapter 12, section 12.1.2)
+  why_wrong:
+    A: >-
+      The inability to refile is not the injury the law measures. Recovery requires proof that the
+      underlying claim would have succeeded, and a claim bound to fail on its merits had no value
+      to destroy.
+    B: >-
+      Careless calendaring may well be a breach, but causation stands separate and requires proof
+      that the underlying suit was winnable. Without that proof there is no recoverable harm.
+    C: >-
+      A bar complaint neither helps nor hurts the civil case. A client may file one regardless of
+      harm, while civil recovery still requires the underlying claim to have been meritorious.
+- id: ch12-e04
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.2.1"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: civil
+  difficulty: 1
+  stem: >-
+    Alpha, Beta, and Gamma practice together as a general partnership. Alpha administered an estate
+    for Client and approved a residuary distribution containing a drafting error, and the mistake
+    exposed the estate to a large avoidable tax. Beta never opened the estate file and had no authority
+    to review Alpha's work. Gamma handled only billing and office operations for the partnership
+    and took no client matters at all. Client sued all three partners in their personal capacities
+    for the whole loss. Beta answered that a partner who neither worked on the matter nor supervised
+    it carries no personal exposure. Is Beta subject to civil liability?
+  options:
+    A: "Yes, because Beta shared in the fees the estate matter produced."
+    B: >-
+      Yes, because every partner answers for a co-partner's negligence in ordinary firm business.
+    C: "No, because Beta neither opened the file nor supervised Alpha's work."
+    D: "No, unless Beta held a management role in the partnership."
+  answer: B
+  why_right: >-
+    In a general partnership every partner carries joint and several liability for a co-partner's
+    negligent act done in the ordinary course of partnership business, and a partner's role in management
+    does not shrink that exposure. Alpha's error came in an estate administration the partnership
+    was retained to handle. Beta is a partner, so Beta is subject to civil liability. (Chapter 12,
+    section 12.2.1)
+  why_wrong:
+    A: >-
+      Fee sharing is not the reason. Liability attaches to partnership status itself for a co-partner's
+      negligence in the ordinary course of firm business, whether or not the partner drew anything
+      from that matter.
+    C: >-
+      This states a limit the rule does not contain. Joint and several liability runs to every partner
+      in a general partnership for a co-partner's negligence in ordinary firm business, and involvement
+      and supervision are not the dividing line.
+    D: >-
+      Management role is exactly what does not matter. The partner who runs the firm and the partner
+      who runs nothing carry the same joint and several exposure for a co-partner's negligence in
+      ordinary firm business.
+- id: ch12-e05
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.2.1"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: civil
+  difficulty: 2
+  stem: >-
+    Two lawyers practice as members of a firm organized as a limited liability partnership. One of
+    them, Alpha, prepared a trademark filing for Client and made an error that cost Client priority
+    in the mark. The other, Beta, had no part in the trademark work, gave Alpha no direction on it,
+    and learned of the problem only when Client complained. Client sued both lawyers personally for
+    the loss. Alpha argued that the firm's limited liability form protects a partner from any personal
+    exposure for work done inside the firm. Beta argued that the same form protects a partner who
+    neither did nor supervised the work. Is Beta subject to civil liability?
+  options:
+    A: "Yes, because each member answers personally for negligence occurring inside the firm."
+    B: "Yes, unless Client agreed in writing to the firm's limited liability form."
+    C: "No, because the entity form cuts off exposure to another lawyer's wrongdoing."
+    D: "No, because the limited liability form protects both lawyers from this claim."
+  answer: C
+  why_right: >-
+    A limited liability entity can cut off a non-negligent partner or member's exposure to another
+    lawyer's wrongdoing; personal responsibility survives for one's own conduct and for conduct one
+    supervised. Beta took no part in the trademark filing and gave Alpha no direction on it, so neither
+    surviving category reaches Beta. Beta is not subject to civil liability. (Chapter 12, section
+    12.2.1)
+  why_wrong:
+    A: >-
+      This applies the general partnership rule to the wrong entity. Joint and several exposure for
+      a co-partner's negligence is what a limited liability form cuts off for a lawyer who neither
+      did nor supervised the work.
+    B: >-
+      Client's agreement has nothing to do with it. The entity form itself cuts off a non-negligent
+      member's exposure, and no consent from the client is needed to produce that effect.
+    D: >-
+      The form protects the wrong lawyer here. Personal responsibility survives for one's own conduct,
+      so Alpha remains liable for the trademark error despite the entity. Beta is protected; Alpha
+      is not.
+- id: ch12-e06
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.2.2"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Two clients retained Attorney to prepare wills leaving the whole of their property to their only
+    child. Attorney drafted the documents and, through a transcription mistake, named a charitable
+    foundation as the primary taker instead of the child. Neither client noticed the substitution,
+    and both signed. After both clients died, the estate passed under the wills to the foundation.
+    Child never met Attorney, signed no engagement letter, and paid Attorney nothing for the work.
+    Child now wishes to sue for the value of the lost inheritance, and Attorney answers that the
+    duty of care ran only to the two clients who paid for the wills. May Child maintain a malpractice
+    claim against Attorney?
+  options:
+    A: "Yes, if Attorney knew the size of the estate when drafting."
+    B: "Yes, because Child was an intended beneficiary of the legal services."
+    C: "No, because Child had no attorney-client relationship with Attorney."
+    D: "No, unless Child paid some part of the fee for the wills."
+  answer: B
+  why_right: >-
+    Someone who never hired the lawyer can still hold the lawyer to due care if the legal work was
+    meant to benefit that person, such as a named beneficiary of a will the lawyer was retained to
+    draft. These wills were meant to leave the property to the only child, so Child is that intended
+    beneficiary. Child may maintain the malpractice action. (Chapter 12, section 12.2.2)
+  why_wrong:
+    A: >-
+      Knowledge of the estate's size adds nothing. The duty turns on whether the non-client was an
+      intended beneficiary of the legal services, not on what the lawyer knew about the value.
+    C: >-
+      Privity is not required. Intended beneficiaries of the legal service, and persons the lawyer
+      invited to rely on the work, may sue without a client relationship.
+    D: >-
+      Paying part of the fee is not what creates the duty. What matters is whether the legal service
+      was meant to benefit the person suing, and these wills were drafted to pass the property to
+      the child.
+- id: ch12-e07
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.2.3"
+  primary_rule: "1.8"
+  rules:
+  - "1.8"
+  call_family: civil
+  difficulty: 3
+  stem: >-
+    Attorney filed a fraud action for Client against a rival bidder on a municipal contract, alleging
+    that the rival had rigged its bid. Before filing, Attorney reviewed accounting records Client
+    supplied and a written analysis from a retained forensic accountant, both of which supported
+    a coherent theory of intentional misrepresentation. At trial the accountant's method collapsed
+    under cross-examination and the jury found no fraud. The rival then sued Attorney personally
+    for malicious prosecution, pointing to the verdict and to the accountant's discredited work.
+    Attorney answered that the records, the analysis, and the theory were all in hand on the day
+    of filing. Is Attorney subject to civil liability?
+  options:
+    A: "Yes, because the jury rejected the fraud theory Attorney chose to plead."
+    B: "Yes, because the accountant's analysis proved unreliable when tested at trial."
+    C: "No, because probable cause existed when Attorney filed the fraud claim."
+    D: "No, unless Attorney knew the accountant's method was unsound before trial."
+  answer: C
+  why_right: >-
+    A lawyer who initiates a claim has a complete defense to malicious prosecution if probable cause
+    existed at filing; good-faith reliance on probable cause is a defense even if the claim ultimately
+    fails. At filing Attorney held accounting records, a forensic accountant's written analysis,
+    and a coherent theory of intentional misrepresentation. That combination is probable cause. Attorney
+    is not subject to civil liability. (Chapter 12, section 12.2.3)
+  why_wrong:
+    A: >-
+      A verdict against the claim is not malicious prosecution. Good-faith reliance on probable cause
+      is a defense even if the claim ultimately fails, so losing at trial is what the defense covers.
+    B: >-
+      The strength of the expert work is measured at filing, not after cross-examination. Attorney
+      held a written analysis supporting a coherent theory when the claim was filed, and probable
+      cause then is all the defense asks.
+    D: >-
+      Later knowledge does not matter. The inquiry fixes at the moment of filing, so whatever Attorney
+      came to learn about the accountant's method does not remove a defense already complete when
+      the claim was brought.
+- id: ch12-e08
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.3.1"
+  primary_rule: "1.8(h)(1)"
+  rules:
+  - "1.8(h)(1)"
+  - "1.8"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney was retained by Client to handle the purchase of a commercial building. The engagement
+    letter ran three pages, and near the end, in the same type as the rest of the document, a clause
+    capped any recovery against Attorney for professional negligence at fifteen thousand dollars.
+    Attorney did not mention the clause during the meeting and did not suggest that Client have another
+    lawyer look at the letter. Client read the letter, understood the cap, and signed it that week.
+    A year later Attorney missed a recorded easement, and Client suffered a loss far larger than
+    the cap. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may never limit liability for professional negligence."
+    B: "Yes, because Client had no independent representation in making that agreement."
+    C: "No, because Client read the cap and signed the letter anyway."
+    D: "No, unless the cap had been set in smaller type than the surrounding text."
+  answer: B
+  why_right: >-
+    Rule 1.8(h)(1) bars an agreement prospectively limiting malpractice liability to a client unless
+    the client is independently represented in making the agreement; the client's own consent is
+    not enough. The cap sat in the engagement letter, and Client had no other lawyer and was never
+    told to get one. A knowing signature does not supply independent representation. Attorney is
+    subject to discipline. (Chapter 12, section 12.3.1)
+  why_wrong:
+    A: >-
+      This states the prohibition too broadly. A prospective limitation is allowed where the client
+      is independently represented in making the agreement, so a cap is not forbidden outright, only
+      on these facts.
+    C: >-
+      Consent is not the test. Reading and signing shows agreement, but the rule asks for independent
+      representation in making the agreement, which is a different and stricter thing.
+    D: >-
+      Type size is not the trigger. A prospective cap in ordinary type is no more acceptable than
+      one in small print. The missing ingredient is the client's independent representation, and
+      no formatting supplies it.
+- id: ch12-e09
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.3.1"
+  primary_rule: "1.8(h)(1)"
+  rules:
+  - "1.8(h)(1)"
+  - "1.8"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney agreed to represent Client in an employment discrimination suit. The engagement letter
+    provided that any future claim by Client against Attorney for professional negligence would go
+    to arbitration rather than to court. Before Client signed, Attorney explained at length what
+    arbitration is, how it differs from a trial, which claims the clause reaches, and what Client
+    would give up by agreeing to it. Client understood the explanation and signed. Client did not
+    consult another lawyer about the clause, and Attorney did not urge Client to do so. The clause
+    is valid under the law of the governing jurisdiction. Was it proper for Attorney to include the
+    clause?
+  options:
+    A: "Yes, because the clause is lawful and Client understood its scope and operation."
+    B: "Yes, because Client signed the letter containing the arbitration provision."
+    C: "No, because Client had no independent representation in agreeing to arbitration."
+    D: "No, because a lawyer may not steer malpractice claims away from court."
+  answer: A
+  why_right: >-
+    A lawyer and client may agree in advance to send future malpractice claims to arbitration, provided
+    the clause is proper under the governing local law and the client grasps what it covers and how
+    it will operate. Independent representation is not required. The clause is valid where it was
+    made, and Attorney explained its scope and operation. Including it was proper. (Chapter 12, section
+    12.3.1)
+  why_wrong:
+    B: >-
+      Signature alone is not the test. The clause must be proper under the governing local law and
+      the client must understand its scope and effect. Attorney's explanation, not the signature,
+      makes it permissible.
+    C: >-
+      This borrows the requirement attached to a different clause. Independent representation is
+      what a prospective liability cap needs, and it is not required for an agreement to arbitrate
+      future malpractice claims.
+    D: >-
+      This states an absolute that does not exist. A lawyer and client may agree in advance to arbitrate
+      future malpractice claims, provided the clause is proper under the governing local law and
+      the client grasps how it will operate.
+- id: ch12-e10
+  tier: chapter-end
+  chapter: "14-ch12.md"
+  section: "12.3.2"
+  primary_rule: "1.8(h)(2)"
+  rules:
+  - "1.8(h)(2)"
+  - "1.8"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Client in a lease renewal and missed the deadline to exercise the renewal
+    option, which left Client paying a far higher market rent. Attorney telephoned Client, explained
+    what had gone wrong, and offered a credit against future fees. During the same call Attorney
+    told Client that talking to another lawyer about the offer would be a sensible step. Client,
+    who had no other lawyer, said none was needed and signed a release of all claims arising from
+    the lease matter two days later. Attorney sent Client nothing in writing about seeking independent
+    counsel. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the advice about independent counsel was never given in writing."
+    B: "Yes, because a lawyer may not settle a malpractice claim before suit is filed."
+    C: "No, because Attorney told Client to consider consulting another lawyer first."
+    D: "No, because Client waived the warning by declining to hire another lawyer."
+  answer: A
+  why_right: >-
+    Rule 1.8(h)(2) governs. Where the client or former client on the other side of a pending or potential
+    malpractice claim is unrepresented, no settlement may be concluded until the lawyer has warned
+    that person in writing that seeking independent counsel is advisable and extended a reasonable
+    opportunity to obtain it. Attorney gave that advice by telephone and sent nothing in writing.
+    Attorney is subject to discipline. (Chapter 12, section 12.3.2)
+  why_wrong:
+    B: >-
+      This states a bar that does not exist. A lawyer may settle a malpractice claim, pending or
+      merely potential, with an unrepresented client on those conditions. What went wrong here was
+      the missing writing.
+    C: >-
+      The substance of the advice was right and the form was wrong. The warning about independent
+      counsel must be in writing before any settlement is concluded, and an oral conversation fails
+      that requirement.
+    D: >-
+      The client cannot waive the warning by refusing counsel. The written warning and a reasonable
+      opportunity to seek advice are conditions on concluding the settlement at all, so declining
+      to hire anyone does not release the lawyer from sending it.

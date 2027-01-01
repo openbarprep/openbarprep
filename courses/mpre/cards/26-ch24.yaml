@@ -1,0 +1,73 @@
+cards:
+- id: "ch24-k01"
+  chapter: "26-ch24.md"
+  section: "24.1.1"
+  rule: "CJC 2.11(A)"
+  kind: rule
+  front: >-
+    How is disqualification set in motion when a ground under CJC Rule 2.11 exists?
+  back: >-
+    It is self-executing. Recusal is required — no motion needed — whenever a proceeding places the
+    judge in a posture where a reasonable observer could question impartiality, and any one ground
+    is enough. (Chapter 24, section 24.1.1)
+- id: "ch24-k02"
+  chapter: "26-ch24.md"
+  section: "24.1.1"
+  rule: "CJC 2.11(A)"
+  kind: trap
+  front: >-
+    How does a first cousin serving as counsel bear on a judge's duty to recuse?
+  back: >-
+    Cousins fall outside the third degree — the kinship band that fixes which relatives count — so
+    recusal is not triggered when a cousin appears as counsel or as a party. The band covers
+    parents, grandparents, great-grandparents, siblings, aunts, uncles, nieces, nephews, children,
+    grandchildren, and great-grandchildren. (Chapter 24, section 24.1.1)
+- id: "ch24-k03"
+  chapter: "26-ch24.md"
+  section: "24.1.1"
+  rule: "CJC 2.11(A)"
+  kind: exception
+  front: >-
+    When does a judge's individual holding inside a mutual or common investment fund count as an
+    economic interest?
+  back: >-
+    Only where the judge participates in managing the interest, or the outcome could substantially
+    affect it. Absent that, CJC Rule 2.11, Comment [6] carves the personal share out of "economic
+    interest" and no recusal follows. (Chapter 24, section 24.1.1)
+- id: "ch24-k04"
+  chapter: "26-ch24.md"
+  section: "24.1.2"
+  rule: "CJC 2.11(C)"
+  kind: condition
+  front: >-
+    Where must the parties and their lawyers confer when considering remittal of a judge's
+    disqualification?
+  back: >-
+    Outside the judge's presence and that of court personnel. The judge explains the potential
+    disqualifying basis on the record; parties and counsel confer with the judge and court staff
+    absent; they return with unanimous agreement, entered on the record. An in-court exchange with
+    the judge seated fails. (Chapter 24, section 24.1.2)
+- id: "ch24-k06"
+  chapter: "26-ch24.md"
+  section: "24.1.2"
+  rule: "CJC 2.11(C)"
+  kind: exception
+  front: >-
+    Which ground for disqualification can the parties never remit, even by unanimous consent?
+  back: >-
+    Bias or prejudice under paragraph (A)(1) — the one ground CJC Rule 2.11(C) names as outside
+    remittal, so consent does not cure it. Personal knowledge of disputed facts sits in the same
+    paragraph but is not in the carve-out, so that ground stays open to remittal.
+    (Chapter 24, section 24.1.2)
+- id: "ch24-k05"
+  chapter: "26-ch24.md"
+  section: "24.2"
+  rule: "CJC 3.10"
+  kind: exception
+  front: >-
+    What legal work may a full-time judge do for a member of the judge's family?
+  back: >-
+    Without compensation, the judge may give legal advice to and draft or review documents for a
+    family member, but cannot serve as that family member's lawyer in any forum. Beyond this
+    carve-out and appearing pro se, the practice of law is closed to full-time judges.
+    (Chapter 24, section 24.2)

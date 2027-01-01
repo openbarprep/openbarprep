@@ -1,0 +1,440 @@
+questions:
+- id: ch15-e01
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.1.1"
+  primary_rule: "3.6(b)(2)"
+  rules:
+  - "3.6(b)(2)"
+  - "3.6(b)"
+  - "3.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Plaintiff in a civil suit over a warehouse roof collapse, set for trial
+    before a jury in four months. Defendant had listed its site supervisor as a witness expected
+    to testify about the roof inspections. A local newspaper reporter asked Attorney about the strength
+    of the case during a break in a scheduling hearing. Attorney answered that the site supervisor
+    had been convicted of falsifying inspection logs six years earlier, and that the judgment of
+    conviction sat in the same courthouse's public files, open to anyone who asked for it. Attorney
+    said nothing else about the evidence or about the testimony either side expected. Attorney knew
+    the answer would run in the next morning's edition. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because a witness's criminal record is presumptively prejudicial in a pending civil matter.
+    B: "Yes, because Attorney knew the answer would be published by a newspaper."
+    C: "No, because the conviction was information already contained in a public record."
+    D: "No, because no jury had yet been selected when the statement was made."
+  answer: C
+  why_right: >-
+    Rule 3.6(a) bars an extrajudicial statement with a substantial likelihood of materially prejudicing
+    the proceeding. Rule 3.6(b) makes each listed subject permissible notwithstanding that prohibition,
+    and information already contained in a public record is on the list. Attorney went no further
+    than a judgment of conviction in the courthouse's own public files, so the safe harbor covers
+    it and Attorney is not subject to discipline. (Chapter 15, section 15.1.1)
+  why_wrong:
+    A: >-
+      This states half the rule. A witness's criminal record is presumptively prejudicial under the
+      general prohibition, but only unless the statement falls within a safe harbor, and the public-record
+      harbor operates notwithstanding that prohibition.
+    B: >-
+      Knowing that a statement will be publicly disseminated is one element of the general prohibition,
+      not a violation on its own. The prohibition also requires a substantial likelihood of material
+      prejudice, and it yields to the safe harbors.
+    D: >-
+      Jury selection is not the trigger. The test is a substantial likelihood of materially prejudicing
+      the proceeding, and a trial four months out is a pending proceeding. The public record, not
+      an empty jury box, is what protects Attorney.
+- id: ch15-e02
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.1.1"
+  primary_rule: "3.6(b)(7)"
+  rules:
+  - "3.6(b)(7)"
+  - "3.6(b)"
+  - "3.6(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney was retained to defend Defendant on a charge of stealing cargo from a rail yard. After
+    the first appearance, several reporters waiting on the courthouse steps asked Attorney for comment.
+    Attorney told them the arrest had happened at half past two in the morning at a truck stop off
+    the interstate, and named the two officers who made it. Attorney added nothing about the evidence,
+    the defense theory, or what Defendant had said to the police that night. A jury trial was expected
+    within the year, and no order restricted what counsel could say. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because the time and place of arrest and the officers may be stated."
+    B: "Yes, if Defendant gave informed consent to Attorney speaking with the waiting reporters."
+    C: "No, because defense counsel may not discuss a pending criminal case with any reporter."
+    D: "No, because the arrest-facts safe harbor is available only to the prosecutor's office."
+  answer: A
+  why_right: >-
+    Rule 3.6(b)(7) adds permissible facts for a criminal case, among them the fact, time, and place
+    of arrest and the identity of the investigating and arresting officers. Attorney gave the time
+    and place of the arrest and named the officers who made it, and stopped there. The remarks sat
+    inside the safe harbor, so the conduct was proper. (Chapter 15, section 15.1.1)
+  why_wrong:
+    B: >-
+      Consent is not what makes these remarks permissible, and it could not rescue remarks outside
+      the safe harbors. Rule 3.6 protects the fairness of the proceeding, so a client cannot license
+      a prejudicial statement.
+    C: >-
+      Comment about a pending criminal case is not banned across the board. A lawyer may state the
+      listed subjects notwithstanding the general prohibition, and the arrest facts in a criminal
+      case sit on that list.
+    D: >-
+      The criminal-case list is written for a lawyer, not for the prosecution alone. Defense counsel
+      and prosecutor alike may state the fact, time, and place of arrest and the identity of the
+      arresting officers.
+- id: ch15-e03
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.1.2"
+  primary_rule: "3.6(c)"
+  rules:
+  - "3.6(c)"
+  - "3.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represented Employer in a wrongful-termination suit brought by a former warehouse worker.
+    Two weeks before jury selection, Plaintiff's publicist held a televised press conference describing
+    Employer as a workplace bully that had driven three sick employees onto the street. Attorney
+    had said nothing public about the case up to that point, and neither had Employer. The next morning
+    Attorney issued a short written statement describing Employer's paid medical-leave policy and
+    its record of taking workers back after long absences. Attorney said nothing about Plaintiff,
+    the witnesses, or the merits of the claim. Was Attorney's conduct proper?
+  options:
+    A: "Yes, if Employer had first obtained the court's permission to answer the press conference."
+    B: >-
+      Yes, because the reply answered recent publicity that neither Attorney nor Employer set going.
+    C: "No, because a lawyer may not publicly discuss a client's character during a pending trial."
+    D: >-
+      No, because the reply provision covers only adverse publicity started by a government office.
+  answer: B
+  why_right: >-
+    Rule 3.6(c) gives a right of reply: a lawyer may make the statement a reasonable lawyer would
+    believe is required to protect a client from the substantial undue prejudicial effect of recent
+    publicity not initiated by the lawyer or the client, limited to the information necessary to
+    mitigate it. The other side's publicist set that publicity going, and Attorney's answer met the
+    bully charge and went no further. The conduct was proper. (Chapter 15, section 15.1.2)
+  why_wrong:
+    A: >-
+      Permission from the trial court is not a condition of the reply. What matters is who started
+      the publicity and whether the answer is held to the information necessary to mitigate it.
+    C: >-
+      A statement about a party's character is presumptively prejudicial under (a), not flatly barred:
+      a (b) safe harbor takes it out, and so does the reply provision, which carves a reply out of
+      (a). Attorney answered publicity the other side began, within the limit the provision sets.
+    D: >-
+      The provision reaches recent publicity not initiated by the lawyer or the client, whatever
+      its source. A publicist working for the opposing party counts as readily as a government office
+      would.
+- id: ch15-e04
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.1.2"
+  primary_rule: "3.6(d)"
+  rules:
+  - "3.6(d)"
+  - "3.6(c)"
+  - "3.6(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Alpha and Beta were the only partners in a storefront firm. Alpha alone handled the firm's defense
+    of Client in a pending suit over a failed grain contract. A farmers' trade newsletter, acting
+    on its own, published a piece calling Client a swindler who had starved its members of promised
+    payments. Neither Alpha, Beta, nor Client had said anything public about the case before that
+    piece appeared. Beta, who had never worked on the matter, gave a short interview setting out
+    Client's payment history with the same growers and nothing more. Alpha approved the interview
+    beforehand. Is Beta subject to discipline?
+  options:
+    A: "Yes, because every lawyer in a firm is barred once one lawyer is participating."
+    B: "Yes, because Beta never worked on the matter and had no knowledge of it."
+    C: "No, because the interview came from a lawyer with no personal role in the case."
+    D: "No, because the reply answered publicity that neither the firm nor Client began."
+  answer: D
+  why_right: >-
+    Rule 3.6(d) carries the prohibition across the firm: no lawyer associated in a firm or government
+    agency with a lawyer subject to the general prohibition may make a statement that prohibition
+    forbids. A qualifying reply is carved out of the general prohibition by the reply provision's
+    own notwithstanding clause. The newsletter began the publicity, the firm and Client had been
+    silent, and Beta kept to the payment history, so Beta is not subject to discipline. (Chapter
+    15, section 15.1.2)
+  why_wrong:
+    A: >-
+      The firm-wide reach is real but narrower than this. It carries only statements the general
+      prohibition forbids, and a qualifying reply is lifted out of that prohibition before the firm-wide
+      provision is reached.
+    B: >-
+      Distance from the file is not a defense. The prohibition reaches all associated lawyers, not
+      only lead trial counsel, so having done no work on the matter would not by itself protect Beta.
+    C: >-
+      This reaches the right result for a reason the rule rejects. The prohibition reaches all associated
+      lawyers regardless of personal involvement, so distance from the case is no shelter; what saves
+      the interview is the carve-out for a reply.
+- id: ch15-e05
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.1.2"
+  primary_rule: "3.8(f)"
+  rules:
+  - "3.8(f)"
+  - "3.6(b)"
+  - "3.6(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Prosecutor charged Defendant with embezzling money from a food-bank charity and called a briefing
+    to announce the case. Prosecutor named Defendant, stated the charge, and gave the date of the
+    arrest, each of which the office had already put on the public docket. Prosecutor then told the
+    assembled reporters that Defendant had preyed on people who gave what little they had and belonged
+    behind bars. Prosecutor added that donors should know their gifts were now protected. No court
+    order limited what the office could say about the case, and the trial was set for the following
+    spring. Is Prosecutor subject to discipline?
+  options:
+    A: >-
+      Yes, because the added remarks carried a substantial likelihood of heightening condemnation.
+    B: "Yes, because naming an accused before trial is itself forbidden to a prosecutor."
+    C: "No, because the charge and the arrest date were already on the public docket."
+    D: >-
+      No, because a briefing explaining a charging decision serves a legitimate law-enforcement purpose.
+  answer: A
+  why_right: >-
+    A prosecutor carries an obligation in addition to Rule 3.6. Rule 3.8(f) bars extrajudicial comments
+    with a substantial likelihood of heightening public condemnation of the accused, except statements
+    necessary to inform the public of the nature and extent of the prosecutor's action that serve
+    a legitimate law-enforcement purpose. Saying Defendant preyed on the poor and belongs behind
+    bars informs the public of nothing about the office's action, so Prosecutor is subject to discipline.
+    (Chapter 15, section 15.1.2)
+  why_wrong:
+    B: >-
+      Identifying the accused and stating the charge sit among the plain facts permissible in a
+      criminal case. The trouble is everything that came after, so this puts the violation in the
+      wrong sentence of the briefing.
+    C: >-
+      The docket facts were fine, but the briefing did not stop there. The condemning remarks are
+      measured on their own, and permissible material in the same briefing does not wash them out.
+    D: >-
+      The exception is narrower than this. It covers statements necessary to inform the public of
+      the nature and extent of the prosecutor's action that also serve a legitimate law-enforcement
+      purpose, and a verdict handed to the press is neither.
+- id: ch15-e06
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.2"
+  primary_rule: "3.7(a)"
+  rules:
+  - "3.7(a)"
+  - "3.7(a)(1)"
+  - "3.7(a)(2)"
+  - "3.7(a)(3)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney represented Landlord in a suit to enforce a commercial lease against Tenant. Tenant's
+    defense is that the parties orally agreed to cut the rent for one slow season, and the only person
+    present for that conversation besides the two of them was Attorney, who had walked in on it.
+    Tenant intends to call Attorney to describe what was said, and Landlord's account of the same
+    conversation is squarely disputed. No other witness can supply the account. Landlord wants Attorney
+    to try the case anyway and has said so in a signed letter, and replacement counsel is readily
+    available at similar cost. May Attorney serve as trial advocate?
+  options:
+    A: "Yes, because Landlord consented in writing to Attorney continuing as trial advocate."
+    B: "Yes, because the expected testimony concerns the value of Attorney's own legal services."
+    C: "Yes, if Attorney's testimony is offered by the opposing party rather than the client."
+    D: "No, because Attorney's testimony is necessary and the issue is sharply contested."
+  answer: D
+  why_right: >-
+    Rule 3.7(a) bars a lawyer who is likely to be a necessary witness from acting as advocate at
+    the trial, unless the testimony is uncontested or concerns the nature and value of legal services,
+    or disqualification would work substantial hardship. Attorney alone heard the disputed conversation,
+    so the testimony is necessary and contested. Replacement counsel is available at similar cost,
+    and consent is not an exception, so Attorney may not serve. (Chapter 15, section 15.2)
+  why_wrong:
+    A: >-
+      Client consent alone is not an exception. Informed consent does not lift the disqualification
+      unless one of the three listed conditions is independently satisfied, and none of them is met
+      here.
+    B: >-
+      The legal-services exception covers testimony about the nature and value of the work done in
+      the case. Attorney would be testifying about a conversation between Landlord and Tenant over
+      the rent, not about the worth of Attorney's services.
+    C: >-
+      The rule turns on whether the lawyer is likely to be a necessary witness at the trial, not
+      on which side calls the lawyer. Attorney's testimony is necessary and the issue is contested
+      either way.
+- id: ch15-e07
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.2"
+  primary_rule: "3.7(b)"
+  rules:
+  - "3.7(b)"
+  - "3.7(a)"
+  call_family: disqualified
+  difficulty: 1
+  stem: >-
+    Alpha and Beta belonged to the same four-lawyer partnership. Alpha had inspected a shipment of
+    roofing tile for Buyer before the sale closed, and is now likely to be a necessary witness at
+    the trial of Buyer's claim against Seller over the tile's quality. Alpha will not appear as an
+    advocate at that trial. Beta, who inspected nothing and has no other connection to either party,
+    will try the case for Buyer. No part of Alpha's expected testimony cuts against Buyer's position,
+    and no other conflict of interest touches the partnership. Seller moved to disqualify Beta as
+    trial counsel. Is Beta subject to disqualification?
+  options:
+    A: "Yes, because one lawyer's status as a necessary witness is imputed to the firm."
+    B: "Yes, unless Alpha withdraws from the partnership before the trial begins."
+    C: "No, because the bar on serving as advocate is personal to the testifying lawyer."
+    D: "No, if Buyer gives informed consent to Beta serving as the trial advocate."
+  answer: C
+  why_right: >-
+    Rule 3.7(b) makes the disqualification personal to the testifying lawyer: a colleague in the
+    same firm may still serve as trial advocate, unless a separate conflict of interest independently
+    bars that representation. Alpha is the likely necessary witness and will not act as advocate.
+    Beta inspected nothing, has no other connection to either party, and Alpha's expected testimony
+    does not cut against Buyer, so Beta may try the case. (Chapter 15, section 15.2)
+  why_wrong:
+    A: >-
+      This is the imputation the rule expressly rejects. The advocate-witness bar stops with the
+      lawyer likely to testify; a firm colleague is barred only where a separate conflict of interest
+      reaches that colleague, and none is present.
+    B: >-
+      Departure from the firm is not a condition the rule imposes. Because the disqualification does
+      not travel to colleagues, there is nothing for Alpha's exit to cure; Alpha simply may not serve
+      as trial advocate.
+    D: >-
+      Consent is not what makes Beta's role permissible and is not a missing piece. The bar never
+      reached Beta; consent would matter only if a separate conflict of interest touched the partnership,
+      and the facts rule that out.
+- id: ch15-e08
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  primary_rule: "3.8(a)"
+  rules:
+  - "3.8(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Prosecutor filed an illegal-dumping charge against Defendant on the strength of a single night-time
+    photograph said to show Defendant's tanker truck parked at a creek. The charge rested on solid
+    probable cause when it was filed. Four months later the county's own imaging technician reported
+    in writing that the plate in the photograph belonged to a truck sold out of state two years earlier,
+    and that no other frame showed Defendant or the truck. Prosecutor read the report, left the charge
+    on the calendar, and took the case to trial on the same photograph. The jury acquitted. Is Prosecutor
+    subject to discipline?
+  options:
+    A: "Yes, because Prosecutor knew the charge was no longer supported by probable cause."
+    B: "No, because probable cause is measured when the charge is first filed."
+    C: "No, because the acquittal shows Defendant suffered no lasting harm from the trial."
+    D: "No, because a jury rather than a prosecutor should weigh contested photographic evidence."
+  answer: A
+  why_right: >-
+    Rule 3.8(a) requires a prosecutor to refrain from prosecuting a charge the prosecutor knows is
+    not supported by probable cause, and knowing means actual knowledge rather than suspicion. The
+    technician's written report took away the one photograph the case rested on and put nothing in
+    its place, and Prosecutor read it. Trying the case on the same photograph is prosecuting a charge
+    the prosecutor knows probable cause does not support. (Chapter 15, section 15.3.1)
+  why_wrong:
+    B: >-
+      The duty does attach at filing, but that line closes an escape hatch for a bad filing rather
+      than capping the duty. A prosecutor who learns the basis is gone and presses on anyway violates
+      the bar.
+    C: >-
+      The verdict says nothing about the ethics of what Prosecutor did while the case was pending.
+      Discipline turns on what Prosecutor knew after reading the report and on the decision to try
+      the case anyway.
+    D: >-
+      Sending a doubtful case to the jury is what a prosecutor may not do once the prosecutor knows
+      probable cause is missing. Probable cause is a floor the prosecutor has to police, not a question
+      to hand off.
+- id: ch15-e09
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  primary_rule: "3.8(d)"
+  rules:
+  - "3.8(d)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Prosecutor tried Defendant for a stabbing outside a laundromat. A week before trial an investigator
+    handed Prosecutor a signed statement from the laundromat's night clerk, who described the attacker
+    as a foot shorter than Defendant and left-handed, while Defendant is right-handed. Prosecutor
+    thought the clerk had been drinking and doubted a judge would let the statement in, and Prosecutor
+    believed the eyewitnesses already lined up were far stronger. Prosecutor kept the statement in
+    the office file and told no one on the defense side about it. The trial went forward with no
+    mention of the clerk. Is Prosecutor subject to discipline?
+  options:
+    A: "Yes, because a prosecutor must hand over every statement taken during an investigation."
+    B: "Yes, because the clerk's account tends to negate the guilt of the accused."
+    C: "No, because the statement was unreliable and would likely have been inadmissible."
+    D: "No, because a diligent defense investigator could have located the clerk independently."
+  answer: B
+  why_right: >-
+    Rule 3.8(d) requires timely disclosure to the defense of all evidence or information known to
+    the prosecutor that tends to negate the guilt of the accused or mitigates the offense. The duty
+    runs whatever the prosecutor's own view of weight or admissibility, and believing the defendant
+    guilty does not authorize withholding. A signed statement putting the attacker at a different
+    height and handedness tends to negate Defendant's guilt, and Prosecutor kept it back. (Chapter
+    15, section 15.3.1)
+  why_wrong:
+    A: >-
+      This reaches the right result by overstating the rule. The duty is not a command to turn over
+      each statement an investigator collects; it reaches evidence or information that tends to negate
+      guilt or mitigate the offense.
+    C: >-
+      The duty runs whatever the prosecutor thinks of weight or admissibility, so an in-house judgment
+      that the clerk had been drinking and would be excluded is no reason to hold the statement back.
+      Admissibility is the court's question.
+    D: >-
+      What the defense might have turned up on its own is beside the point. The duty falls on the
+      prosecutor who knows of the information, and it is not conditioned on defense diligence or
+      on a request.
+- id: ch15-e10
+  tier: chapter-end
+  chapter: "17-ch15.md"
+  section: "15.3.2"
+  primary_rule: "3.8(g)"
+  rules:
+  - "3.8(g)"
+  - "3.8(h)"
+  call_family: which
+  difficulty: 3
+  stem: >-
+    Prosecutor works in a county district attorney's office. A state audit published last month established
+    that a laboratory analyst had falsified purity findings in drug cases for years. Prosecutor read
+    the audit and picked out one conviction that had rested entirely on the analyst's report, obtained
+    in a neighboring county by an office Prosecutor has never worked for and over which Prosecutor's
+    office holds no authority. The falsified findings make it reasonably likely that the person convicted
+    there did not commit the offense. Prosecutor had no role in that case and learned of it only
+    from the audit. Which of the following must Prosecutor do about the neighboring county's conviction?
+  options:
+    A: "Disclose the evidence to the convicted person and open a further investigation."
+    B: "Take no action, because the conviction came from an entirely separate office."
+    C: "Promptly disclose the evidence to an appropriate court or other authority."
+    D: "Move the neighboring county's court to vacate the conviction without any delay."
+  answer: C
+  why_right: >-
+    Under Rule 3.8(g), a prosecutor who knows of new, credible, and material evidence creating a
+    reasonable likelihood that a convicted defendant did not commit the offense must promptly disclose
+    that evidence to an appropriate court or authority. The further steps, telling the defendant
+    and causing further investigation, attach only to a conviction obtained in the prosecutor's own
+    jurisdiction. The conviction belongs to a neighboring county, so the duty stops at disclosure.
+    (Chapter 15, section 15.3.2)
+  why_wrong:
+    A: >-
+      Telling the convicted person and investigating further are the added steps that attach to a
+      conviction obtained in the prosecutor's own jurisdiction. This conviction came from a neighboring
+      county, so those steps are not owed.
+    B: >-
+      Silence is not on the menu. The duty falls on the prosecutor who knows, whether or not that
+      prosecutor handled the original case, and the disclosure duty is owed whichever jurisdiction
+      produced the conviction.
+    D: >-
+      Seeking to remedy a conviction is reserved for a defendant in the prosecutor's own jurisdiction
+      on knowledge by clear and convincing evidence. Neither holds here: the conviction is a neighboring
+      county's, and the audit makes wrongful conviction reasonably likely.

@@ -1,0 +1,428 @@
+questions:
+- id: ch16-e01
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Seller in the sale of a commercial bakery. At a due-diligence meeting,
+    Accountant, whom Seller had retained, told Buyer's lawyer that the delivery fleet had run for
+    six years without a single break in service. Attorney had read Seller's maintenance file that
+    morning and knew it recorded two long shutdowns in the past year. Buyer's lawyer then turned to
+    Attorney and asked whether the review of those records confirmed that history. Attorney answered
+    that it did. The parties signed nothing that day, and the sale later collapsed for unrelated
+    reasons. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer must correct the other side's mistaken beliefs."
+    B: >-
+      Yes, because endorsing another person's statement known to be false is a misrepresentation.
+    C: "No, because the false claim came from the accountant rather than from Attorney."
+    D: "No, because nothing was signed and nobody relied on it."
+  answer: B
+  why_right: >-
+    Rule 4.1(a) bars a lawyer from knowingly making a false statement of material fact or law to
+    a third person. The lie need not leave the lawyer's own mouth: endorsing what someone else has
+    said, knowing it to be untrue, is itself a breach. Attorney had read the maintenance file and,
+    asked directly, confirmed the opposite to Buyer's lawyer. That endorsement is the violation.
+    (Chapter 16, section 16.1)
+  why_wrong:
+    A: >-
+      Rule 4.1 imposes no general duty to correct the other side's mistaken assumptions. Where the
+      misapprehension traces back to something the lawyer or the client said or did, the duty to
+      correct it revives. Attorney did worse: confirmed a falsehood outright.
+    C: >-
+      Origin does not matter. Endorsing or adopting another person's statement while knowing it is
+      untrue is itself a breach. Attorney did not sit silently while Accountant spoke, but answered
+      a direct question and ratified the claim.
+    D: >-
+      Reliance, a signed contract, and actual harm are not elements. A knowing false statement of
+      material fact is disciplinable the moment it is made, so the sale's later collapse changes
+      nothing about Attorney's answer at the table.
+- id: ch16-e02
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented Owner in talks to sell a small chain of laundromats. Across the table sat
+    the lawyer for a prospective purchaser. Attorney said the equipment inside the stores was worth
+    about four hundred thousand dollars, though Attorney privately thought that figure generous.
+    Attorney also said Owner would not take a penny under two million dollars for the business, knowing
+    Owner had already agreed to accept one and a half million if pressed. Everything Attorney said
+    about the repair history of the machines was accurate, and the purchaser's lawyer checked none
+    of it. The talks ended without a deal. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney misstated what Owner would actually accept."
+    B: "Yes, because a value estimate becomes a factual claim when the lawyer doubts it."
+    C: >-
+      No, because value estimates and stated settlement positions are ordinarily not material facts.
+    D: "No, unless the purchaser's lawyer had asked Attorney to verify the equipment figure."
+  answer: C
+  why_right: >-
+    Rule 4.1 bars a knowing false statement of material fact or law to a third person. Puffery ordinarily
+    protects price or value estimates, a party's stated settlement intentions even when false, and
+    the existence of an undisclosed principal unless nondisclosure would itself be fraud. Attorney's
+    two statements sit in the first two categories, and the repair history was accurate. (Chapter
+    16, section 16.1)
+  why_wrong:
+    A: >-
+      A party's stated settlement intentions are a negotiating convention outside material fact even
+      when false. Saying Owner would take nothing under two million is that posture, so knowing it
+      was untrue does not make it a disciplinable false statement.
+    B: >-
+      An estimate of price or value is puffery, and a private doubt about the number does not convert
+      it into an assertion of fact. What forfeits the protection is a specific claim about a historical
+      fact or condition.
+    D: >-
+      Nothing turns on a request to verify. The puffery categories are fixed by the kind of statement
+      made, not by what the other lawyer asks for or checks, and the other side's failure to investigate
+      is beside the point.
+- id: ch16-e03
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented a franchisor negotiating a restaurant location with a prospective
+    franchisee who had no lawyer. The two sides had traded drafts for several weeks, and each
+    expected the other to describe the location in its best light. Attorney said the restaurant had
+    never been cited by the county health office. The compliance file the franchisor had handed
+    Attorney listed three citations in four years, two of which closed the restaurant for several
+    days, and Attorney had read that file the week before. No franchise agreement was signed, and
+    the franchisee walked away a month later without spending anything. Is Attorney subject to
+    discipline?
+  options:
+    A: >-
+      Yes, because a claim about past citations asserts historical fact, not a negotiating posture.
+    B: "No, because each side in a negotiation presents the location favorably."
+    C: "No, because nothing was signed and the franchisee lost no money at all."
+    D: "No, if the franchisee could have checked the county records."
+  answer: A
+  why_right: >-
+    Rule 4.1 bars a knowing false statement of material fact to a third person. Puffery ordinarily
+    protects price or value estimates, settlement intentions, and the existence of an undisclosed
+    principal; it does not protect specific assertions about historical facts or conditions. Whether
+    the restaurant was ever cited is a historical fact, and Attorney had read the file showing three
+    citations. (Chapter 16, section 16.1)
+  why_wrong:
+    B: >-
+      Bargaining is no safe harbor for knowing false statements about historical facts. The negotiating
+      conventions run to price or value estimates, settlement intentions, and the existence of an
+      undisclosed principal; a claim about a regulatory record belongs to none of them.
+    C: >-
+      Harm, reliance, and a completed agreement are not elements. The prohibition is broken when
+      the knowing false statement of material fact is made, not when a loss materializes. The franchisee's
+      walking away is a later event.
+    D: >-
+      There is no diligence excuse in the rule. The prohibition runs against the lawyer's own knowing
+      false statement, and what the other side might have discovered on its own does not release
+      the lawyer.
+- id: ch16-e04
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney represented Seller in the sale of a warehouse. Early in the talks Attorney told Buyer's
+    lawyer that the roof had been fully replaced two summers ago, which Attorney believed at the
+    time. A week later Seller sent over the roofing invoices, which showed the crew had stopped
+    halfway and that a third of the roof was original. Buyer's lawyer twice described the roof as
+    new in later drafts, plainly still working from what Attorney had said. Attorney decided that a
+    lawyer need not hand the other side bad facts and said nothing before the closing. Was
+    Attorney's conduct proper?
+  options:
+    A: "Yes, because a lawyer need not volunteer damaging facts."
+    B: "Yes, because the statement about the roof was true as far as Attorney knew."
+    C: "Yes, unless Buyer's lawyer asked Attorney directly about the condition of the roof."
+    D: "No, because the other side's mistaken belief came from Attorney's own earlier statement."
+  answer: D
+  why_right: >-
+    Rule 4.1 generally does not require a lawyer to disclose unfavorable facts. But when the opposing
+    party's misapprehension traces back to something the lawyer or the client has said or done, the
+    duty to correct it revives, and silence there can itself become a false statement. Buyer's lawyer's
+    belief came from Attorney's own sentence, and the invoices showed it was wrong. (Chapter 16,
+    section 16.1)
+  why_wrong:
+    A: >-
+      The no-duty-to-volunteer principle is the starting point, not the whole rule. It is carved
+      back where the lawyer or the client caused the other side's misapprehension. Attorney need
+      not hand over unrelated bad facts, only correct a belief Attorney planted.
+    B: >-
+      Honesty when the sentence was spoken does not end the analysis. Once the invoices arrived,
+      Attorney knew the other side was working from a false picture Attorney had supplied, and the
+      duty to correct revived then.
+    C: >-
+      A direct question is not what triggers the duty. What triggers it is that the misapprehension
+      traces back to the lawyer's own statement. Buyer's lawyer had no reason to ask again, having
+      repeated the description in the drafts without contradiction.
+- id: ch16-e05
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(b)"
+  rules:
+  - "4.1(b)"
+  - "4.1"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney wrote an opinion letter for Client, a closely held company, stating that its inventory
+    figures had been verified. Lender advanced funds on the strength of that letter and has scheduled
+    two further advances. Attorney later learned that the officer who supplied the figures had invented
+    them and that Client means to keep drawing on the loan. Attorney asked Client to correct the
+    letter, and Client refused outright. Attorney withdrew from the representation the next morning
+    without saying why. The letter is still circulating, and Lender is still relying on it. Must
+    Attorney do more than withdraw?
+  options:
+    A: "Yes, because notice of the withdrawal and disaffirmance of the letter may be needed."
+    B: "No, because a withdrawal always ends the lawyer's duty to a third person."
+    C: "No, because Client invented the figures, not Attorney."
+    D: "No, unless Lender asks Attorney to confirm the letter before the next advance."
+  answer: A
+  why_right: >-
+    Rule 4.1(b) reaches silence: failing to disclose a material fact to a third person where disclosure
+    is necessary to avoid assisting a client's crime or fraud. Ordinarily a lawyer avoids that assistance
+    by withdrawing; sometimes it is also necessary to give notice of the fact of withdrawal and to
+    disaffirm an opinion, document, affirmation or the like. Attorney's opinion letter is still circulating
+    and still being relied on. (Chapter 16, section 16.1)
+  why_wrong:
+    B: >-
+      Withdrawal is ordinarily enough, not always. Sometimes a lawyer must also give notice of the
+      fact of the withdrawal and disaffirm an opinion, document or affirmation, and a still-circulating
+      opinion letter is where that step is required.
+    C: >-
+      Who invented the numbers does not settle what Attorney must do now. Attorney's own letter keeps
+      working on Lender after Attorney has learned the truth, and the further step is measured by
+      whether that opinion is still being relied on.
+    D: >-
+      No request from Lender is required. The trigger is the continued circulation of and reliance
+      on the lawyer's own opinion. Waiting to be asked would let the letter support two more advances,
+      which is the assistance the rule aims at.
+- id: ch16-e06
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Employer in a suit filed by a former shipping clerk over an unpaid bonus.
+    Attorney telephoned Plaintiff at home to arrange a walk-through of the loading dock. Four minutes
+    into the call, Plaintiff mentioned having hired a lawyer for the case the previous week. Attorney
+    said only a few scheduling questions were left and kept the conversation going for another six
+    minutes, most of it about how the bonus was calculated and who had approved it. Plaintiff seemed
+    glad to talk and never asked to stop. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney kept discussing the case after learning a lawyer was hired."
+    B: "No, because Attorney did not know of the representation when the call began."
+    C: "No, because Plaintiff was willing to continue and never objected to the questions."
+    D: "No, unless the new lawyer had filed an appearance."
+  answer: A
+  why_right: >-
+    Rule 4.2 bars a lawyer representing a client from communicating about the subject of the representation
+    with a person the lawyer knows to be represented by another lawyer in the matter, absent the
+    other lawyer's consent, authorization by law, or a court order. Continuing after learning of
+    the representation is the violation; starting the conversation is not. The six minutes about
+    the bonus, after Plaintiff's disclosure, are the breach. (Chapter 16, section 16.2.1)
+  why_wrong:
+    B: >-
+      The rule does not ask when the telephone conversation began. The violation is continuing after
+      the lawyer learns of the representation, and starting without that knowledge is not itself
+      a breach. Attorney's first four minutes were clean.
+    C: >-
+      The represented person cannot lift the restriction. Only the other lawyer's consent, authorization
+      by law, or a court order releases the prohibition, and a represented person cannot authorize
+      direct contact even by inviting it.
+    D: >-
+      Nothing turns on a filed appearance. Actual knowledge may be inferred from the circumstances,
+      and a lawyer cannot escape the rule by closing her eyes to the obvious. Plaintiff's statement
+      supplied the knowledge the rule requires.
+- id: ch16-e07
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney represented Defendant in a contract dispute over a canceled supply order. Attorney knew
+    that Plaintiff had counsel of record in the case. One evening Plaintiff emailed Attorney directly,
+    wrote that the lawyers were making the fight ruinously expensive, and asked to settle the numbers
+    between the two of them without counsel involved. Plaintiff promised to tell nobody about the
+    exchange. Attorney has drafted a reply setting out a payment schedule and a release of all claims
+    in the case. Plaintiff's lawyer knows nothing of the email and has not been asked about it. May
+    Attorney send the reply?
+  options:
+    A: "Yes, because Plaintiff began the exchange and invited a reply."
+    B: "Yes, because a represented party may give up the protection the rule provides."
+    C: "No, unless Attorney copies opposing counsel on the reply."
+    D: "No, because only opposing counsel's consent, a law, or a court order permits it."
+  answer: D
+  why_right: >-
+    Rule 4.2 bars a lawyer representing a client from communicating about the subject of the representation
+    with a person the lawyer knows to be represented by another lawyer in the matter, absent the
+    other lawyer's consent, authorization by law, or a court order. The represented person cannot
+    waive the restriction, even by initiating the contact. Attorney knows Plaintiff has counsel,
+    and none of the three release routes is present. (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      Who wrote first does not matter. A represented party may send the opening email and ask to
+      negotiate without lawyers, and the lawyer's substantive reply is still a violation. Invitation
+      is not permission.
+    B: >-
+      The represented person's consent is not a release route. The releases are the other lawyer's
+      consent, authorization by law, and a court order. A promise of secrecy makes it worse, keeping
+      the other lawyer out of the conversation.
+    C: >-
+      Copying the other lawyer is not consent. The rule requires that lawyer's agreement before the
+      contact, not notice afterward. A reply sent with counsel copied is still a direct communication
+      with a represented person about the case.
+- id: ch16-e08
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represented Tenant in a dispute with a shopping center landlord over rent arrears. Landlord,
+    who has counsel in the matter, told Tenant at the property that the two of them should settle
+    the arrears themselves and leave the lawyers out of it. Tenant asked Attorney what to offer and
+    what to refuse. Attorney spent an hour preparing Tenant, listing the concessions worth making,
+    the figures to hold firm on, and the questions to expect. Tenant then met Landlord alone and
+    made the offers Attorney had suggested. Attorney sent nothing to Landlord and spoke to nobody
+    on the other side. Was it proper for Attorney to prepare Tenant in this way?
+  options:
+    A: "Yes, if the landlord's lawyer consents to the meeting."
+    B: "Yes, because parties may talk directly and a lawyer may advise about it."
+    C: "No, because Tenant became the instrument for a contact the rule forbids Attorney."
+    D: "No, because the coaching concerned the very subject of the representation."
+  answer: B
+  why_right: >-
+    The anti-contact rule binds the lawyer, not the client. Parties to a matter may communicate directly
+    with each other, and a lawyer may advise a client concerning a communication the client is legally
+    entitled to make. What the lawyer may not do is conduct that communication personally without
+    the other lawyer's consent, authorization by law, or a court order. Attorney contacted nobody
+    on the other side. (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      The other lawyer's consent is what Attorney would need before communicating with Landlord directly.
+      It is not needed for Tenant to speak with Landlord, and it is not needed for Attorney to advise
+      Tenant about that conversation.
+    C: >-
+      A lawyer may not accomplish a forbidden communication through another person, but that assumes
+      a communication the lawyer was barred from making. Party-to-party contact is not barred at
+      all, and Tenant made a contact Tenant had every right to make.
+    D: >-
+      The subject-matter limit narrows which lawyer-to-person conversations the rule reaches; it
+      does not stretch the rule to cover the client. Advice about the subject of the representation
+      is ordinary legal counsel, and this rule governs lawyers, not parties.
+- id: ch16-e09
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Plaintiff in a products case against a bottling company defended by outside
+    counsel. The complaint alleges that a packer on the night line failed to inspect a batch of seals,
+    and that the company must answer in damages for that failure. Without asking defense counsel,
+    Attorney arranged an interview with the packer, who still works on that line. The packer supervises
+    nobody, cannot commit the company to anything, and has never spoken with its lawyers about the
+    case. The packer has no lawyer of her own in the matter. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the packer's alleged failure is imputed to the company for liability."
+    B: "No, because the packer neither supervises the matter nor consults the company's lawyers."
+    C: "No, because the packer may agree to the interview herself."
+    D: "No, unless defense counsel had warned Attorney against approaching any employee."
+  answer: A
+  why_right: >-
+    For a represented organization a three-prong disjunctive test governs current constituents: one
+    who supervises, directs or regularly consults with the organization's lawyer about the matter;
+    one with authority to obligate it in the matter; or one whose act or omission in the matter may
+    be imputed to it for civil or criminal liability. Any one prong requires the organization's counsel's
+    consent. The complaint rests the company's liability on the packer's failure to inspect, the
+    third prong. (Chapter 16, section 16.2.2)
+  why_wrong:
+    B: >-
+      This states two prongs and stops. The prongs are disjunctive, so a current constituent who
+      satisfies the imputed-act prong is covered with no managerial role and no contact with company
+      counsel. Low rank does not matter.
+    C: >-
+      The constituent's own willingness is not what the rule looks to. Consent must come from the
+      organization's counsel, or from the constituent's own lawyer in the matter if she has one,
+      and the packer has none.
+    D: >-
+      No warning is needed to make the restriction operate. The organization's counsel does not have
+      to fence off employees in advance. Consent is required because the packer satisfies a prong,
+      and Attorney had to seek it before the interview.
+- id: ch16-e10
+  tier: chapter-end
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney represented several homeowners suing a mining company over well contamination. Attorney
+    contacted a former safety manager who had left the company a year and a half before the suit
+    began and who has no lawyer of her own in the matter. Attorney never asked the company's counsel
+    for consent. During the interview Attorney asked what she had seen at the site, and then asked
+    her to repeat everything she had told the company's in-house lawyers during the internal audit
+    that preceded the suit. She answered both questions willingly. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because a former employee falls outside the anti-contact rule altogether."
+    B: "Yes, because only the company itself may assert the company's attorney-client privilege."
+    C: "No, because Attorney sought what the former manager had told the company's lawyers."
+    D: "No, because the company's counsel never gave consent."
+  answer: C
+  why_right: >-
+    Consent of the organization's lawyer is not required for communication with a former constituent,
+    and this manager has no counsel of her own, so the interview was permitted. But even a permitted
+    conversation may not be used to seek information protected by the organization's attorney-client
+    privilege; asking what she disclosed to the organization's lawyers is forbidden. The privilege
+    belongs to the organization, so her willingness does not waive it. (Chapter 16, section 16.2.2)
+  why_wrong:
+    A: >-
+      The absence of a consent requirement settles only the organization's side. A former constituent
+      with her own counsel in the matter is still a represented person, and a permitted conversation
+      may still not reach the organization's privileged communications.
+    B: >-
+      The limit runs against the questioning lawyer, not only against the privilege holder. In communicating
+      with a current or former constituent a lawyer must not use methods of obtaining evidence that
+      violate the organization's legal rights.
+    D: >-
+      For a former constituent the consent of the organization's lawyer is not required, and this
+      manager left long before the suit and has no counsel of her own. The defect lies in the subject
+      of one inquiry.

@@ -1,0 +1,1289 @@
+questions:
+- id: bank-0136
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.3.1"
+  primary_rule: "8.3(a)"
+  rules:
+  - "8.3(a)"
+  - "8.3(c)"
+  - "1.6(a)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Beta and Attorney serve together on a county bar association's continuing-education committee
+    and have worked together on nothing else. Over lunch after a meeting Beta grinned and said, "The
+    title company sent $4,000 of escrow back for a landowner I had in a wind-farm easement fight,
+    and it went into my own account. She still thinks that file is closed." Beta then slid the escrow
+    statement and the deposit slip across the table, and Attorney read both. Attorney's practice
+    is municipal bond work; the landowner, the easement dispute and Beta himself sit outside all
+    of it. The committee meets again in six weeks. Must Attorney report Beta to the appropriate professional
+    authority?
+  options:
+    A: >-
+      Yes, because information a lawyer learns outside any representation of a client falls outside
+      the confidentiality duty.
+    B: "Yes, because Attorney knows of a violation raising a substantial question about honesty."
+    C: "No, because the injured client must agree before a report is made."
+    D: "No, because Beta can still repay the landowner before any complaint is filed."
+  answer: B
+  why_right: >-
+    A lawyer who knows that another lawyer has committed a violation raising a substantial question
+    as to that lawyer's honesty, trustworthiness or fitness must inform the appropriate professional
+    authority. Both prongs must be present: actual knowledge, which may be inferred from circumstances,
+    and a violation of clear and weighty importance. The duty yields only to information protected
+    by Rule 1.6 or gained in an approved lawyers assistance program. Beta admitted keeping a client's
+    escrow refund and Attorney has seen the paperwork, so the knowledge is actual and the misappropriation
+    goes to honesty. The landowner was Beta's client and never Attorney's, and the admission came
+    at a committee lunch. Attorney must report. (Chapter 1, section 1.3.1)
+  why_wrong:
+    A: >-
+      Confidentiality does bar a report built on information relating to a client's representation,
+      and none of that is present. Removing an exception does not create a duty. The obligation arises
+      from actual knowledge of a violation raising a substantial fitness question, and it is those
+      two prongs, not the absence of a privilege, that make this report mandatory.
+    C: >-
+      Permission from the injured client matters only where the information would otherwise be protected.
+      Attorney has never represented the landowner and heard the admission from Beta directly, so
+      no confidence of any client of Attorney's is in play. Making the duty wait on the injured client
+      adds a gate the reporting rule does not contain.
+    D: >-
+      Restitution changes nothing. Reporting turns on knowledge of a violation raising a substantial
+      question about honesty, trustworthiness or fitness, not on whether the injured client has been
+      made whole or whether anyone has complained. Repayment may bear on the sanction a disciplinary
+      authority chooses; the duty to inform that authority has already attached.
+- id: bank-0137
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.1"
+  primary_rule: "6.1"
+  rules:
+  - "6.1"
+  - "6.1(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Last year Attorney's solo practice ran at capacity, most of it for two long-running construction
+    clients billed at standard rates. Attorney chaired the county bar's golf tournament, taught a
+    paid seminar on lien priority, sat on a savings bank's advisory board for a quarterly fee, and
+    took a family trip in August. Every matter opened during the year was for a paying client, every
+    fee was collected in full, and Attorney's charitable giving that year went to a hospital building
+    fund. The legal aid office downstairs asked twice for volunteers to staff its weekend intake
+    desk, and Attorney sent regrets both times, citing the construction docket. A complaint filed
+    with the disciplinary authority sets out that record and rests on it alone. Is Attorney subject
+    to discipline?
+  options:
+    A: >-
+      Yes, because every lawyer owes fifty hours of service each year, and a year with none is a
+      violation.
+    B: "Yes, because the preferred tier belongs to persons of limited means."
+    C: "No, because discipline follows only where a client suffers harm."
+    D: >-
+      No, because the fifty-hour benchmark is an aspiration the disciplinary system leaves alone.
+  answer: D
+  why_right: >-
+    Every lawyer has a professional responsibility to provide legal services to those unable to pay,
+    and should aspire to at least fifty hours of pro bono publico service a year. A substantial majority
+    of those hours belongs in the preferred tier — work without fee or expectation of fee for persons
+    of limited means, or for charitable, religious, civic, community, governmental and educational
+    organizations in matters designed primarily to address the needs of persons of limited means.
+    The benchmark is aspirational. A lawyer who falls short of it is not subject to discipline, and
+    the complaint rests on the shortfall alone. (Chapter 22, section 22.1.1)
+  why_wrong:
+    A: >-
+      Fifty hours is a figure a lawyer should aspire to reach, not an obligation the disciplinary
+      system enforces. Treating the number as a debt owed each year converts an aspiration into a
+      floor. No sanction follows from missing it, however plainly the arithmetic shows the shortfall.
+    B: >-
+      A substantial majority of the fifty hours does belong to unpaid work for persons of limited
+      means or for organizations serving them, so this describes the preferred tier accurately. Where
+      hours should go says nothing about what happens when there are no hours at all. The consequence
+      of the shortfall, not the allocation, is what is being asked about.
+    C: >-
+      Harm to a client sits outside the analysis in either direction. This responsibility runs through
+      aspiration rather than through the disciplinary process, so no sanction follows for the missing
+      hours whether or not anyone was hurt by them. Building in an injury requirement would suggest
+      the benchmark bites once someone is injured, and it never bites at all.
+- id: bank-0138
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.2.2"
+  primary_rule: "8.4(c)"
+  rules:
+  - "8.4(c)"
+  - "8.4(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney ran for a seat on the board of a neighborhood historical society, an unpaid post that
+    meets four times a year. The campaign biography Attorney mailed to the society's members claimed
+    a federal appellate clerkship and a graduate degree in architectural history. Both claims were
+    invented. The society's work runs to plaques and walking tours, well away from anything in Attorney's
+    practice. Another candidate won the seat by eleven votes, and the members who read the biography
+    say it made no difference to their vote. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because dishonesty is misconduct outside law practice as well."
+    B: >-
+      Yes, because committing a criminal act that reflects on honesty is professional misconduct.
+    C: >-
+      No, because the members who read the biography lost nothing and the seat went to somebody else.
+    D: "No, because the false claims touched no client matter."
+  answer: A
+  why_right: >-
+    Conduct involving dishonesty, fraud, deceit or misrepresentation is professional misconduct,
+    and the violation is complete the moment the false statement is made. No reliance by anyone,
+    no resulting harm, and no connection to law practice is required; deceit is forbidden in every
+    setting a lawyer occupies. Attorney claimed a clerkship and a degree that never existed in order
+    to win a volunteer board seat. That another candidate won, and that the members made little of
+    the biography, removes none of the elements, because none of those things is an element. Attorney
+    is subject to discipline. (Chapter 1, section 1.2.2)
+  why_wrong:
+    B: >-
+      Committing a criminal act that reflects adversely on honesty, trustworthiness or fitness is
+      a separate head of misconduct, stated here accurately. Padding a biography in a neighborhood
+      election is no offense, and nothing in these facts describes one. The dishonesty provision
+      reaches the false claim on its own terms, with no criminal act needed underneath it.
+    C: >-
+      Loss to the listeners is not an element. Deceit is complete when the false statement is made,
+      and nothing turns on reliance or damage. Conditioning the violation on what an audience lost
+      would let a lawyer escape by lying where nothing of value was at stake.
+    D: >-
+      Nothing in the dishonesty provision limits it to conduct connected with a client or a matter.
+      A false claim on a neighborhood ballot is reached the same way as one made in a courtroom.
+      Requiring a link to a client matter reads a practice nexus into a paragraph that carries none.
+- id: bank-0139
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1(b)"
+  rules:
+  - "8.1(b)"
+  - "8.1"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Client hired Attorney to run the deaccession sale of a museum's textile collection, and the sale
+    is still under way. A former business partner of Client filed a grievance accusing Attorney of
+    steering the sale toward a favored buyer. The disciplinary authority opened a file and served
+    Attorney with a lawful written demand for the entire representation file: the closing documents,
+    Attorney's notes of every meeting with Client, and the three appraisals Client commissioned.
+    Attorney has drafted a reply, due Friday, enclosing the closing documents that sit in the public
+    record and setting out the ground on which the notes and the appraisals are held back. Told of
+    the demand, Client wrote the same day that the appraisals carry the bidding strategy and that
+    the notes and the appraisals alike are to stay in the office. The grievance came fourteen months
+    after the partner's own suit against Client was dismissed. The authority's cover letter says
+    a lawful demand overrides any objection a client raises. Is it proper for Attorney to send that
+    reply?
+  options:
+    A: >-
+      Yes, because the duty to respond to a lawful demand does not reach information the confidentiality
+      rule protects.
+    B: "Yes, only if Attorney openly invokes the privilege against self-incrimination."
+    C: >-
+      No, because knowingly failing to respond to a lawful demand from the authority is itself a
+      violation.
+    D: "No, unless Client refuses release in a signed writing."
+  answer: A
+  why_right: >-
+    In connection with a bar admission application or a disciplinary matter, a lawyer may not knowingly
+    make a false statement of material fact, may not stay silent in the face of a misapprehension
+    known to have arisen, and may not knowingly fail to respond to a lawful demand from an admissions
+    or disciplinary authority. That last duty carves out information Rule 1.6 protects. The reply
+    answers the demand inside the deadline and hands over the publicly filed closing documents. The
+    meeting notes and the commissioned appraisals relate to a representation still under way, and
+    the client has refused release, so the withheld material sits inside the carve-out. Sending it
+    is proper. (Chapter 1, section 1.1.2)
+  why_wrong:
+    B: >-
+      Openly invoking the privilege against self-incrimination is what a person relying on it must
+      do, rather than meeting a demand with silence. No self-incrimination issue arises on these
+      facts. What justifies withholding here is the confidentiality owed to a current client, an
+      exception written into the rule itself that needs no constitutional claim behind it.
+    C: >-
+      Knowingly failing to respond to a lawful demand is indeed a violation, and that head of the
+      rule is stated accurately. This reply does respond, inside the deadline and in writing, sending
+      part of the file and giving the ground for the rest. The obligation is to answer the demand,
+      not to surrender every document the authority names.
+    D: >-
+      No signed refusal is required. The carve-out turns on whether the material is protected by
+      the confidentiality rule, and Client instructed Attorney to release none of it. A signature
+      formality would invent a condition the rule does not impose and would strip protection from
+      a client who simply declined to sign.
+- id: bank-0140
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.3"
+  primary_rule: "6.2(b)"
+  rules:
+  - "6.2(b)"
+  - "6.2"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Three weeks after opening a solo office, Attorney received an order appointing counsel for an
+    indigent defendant in a capital post-conviction proceeding expected to run 18 months. Attorney
+    has handled two similar matters and has no conflict. The court's schedule pays appointed counsel
+    $65 an hour, roughly a fifth of what staffing the file would cost, and the work would take nearly
+    all of Attorney's hours for a year and a half. The accountant Attorney hired projects that the
+    practice folds inside six months on those numbers, with the bank loan on the new office running
+    at $9,400 a month. Attorney filed a motion attaching the projection and the fee schedule. The
+    defendant's family has offered to raise money for a lawyer of its own choosing, and the court
+    has set the motion for hearing next week. May Attorney seek to avoid the appointment?
+  options:
+    A: "Yes, because a lawyer ordinarily chooses which clients to accept."
+    B: "Yes, because an appointment that would fold the practice is an unreasonable burden."
+    C: >-
+      No, because Attorney is competent in the subject and clear of any conflict, and those are the
+      recognized grounds.
+    D: "No, unless another lawyer agrees to take the appointment."
+  answer: B
+  why_right: >-
+    A lawyer must not maneuver to duck an appointment by a tribunal absent good cause. The recognized
+    grounds are a likely breach of the Rules or other law, an unreasonable financial burden on the
+    lawyer, and repugnance strong enough that the client-lawyer relationship or the effectiveness
+    of the representation would likely suffer. Attorney is competent, free of any conflict, and voices
+    no repugnance, so two of the three are unavailable. What supports the request is arithmetic:
+    18 months of nearly full-time work at a fifth of what staffing it costs, against a loan that
+    folds a three-week-old practice inside six months. That is an unreasonable financial burden,
+    and Attorney may ask to be relieved. (Chapter 22, section 22.1.3)
+  why_wrong:
+    A: >-
+      Choosing one's own clients is ordinarily a lawyer's prerogative, and that much is accurate.
+      It stops at the courthouse door. Once a tribunal appoints counsel the lawyer must not maneuver
+      to duck the assignment absent good cause, so a general freedom to decline work decides nothing
+      about this order.
+    C: >-
+      Competence and the absence of a conflict answer only the first recognized ground, the one about
+      a likely breach of the Rules or other law. Two further grounds stand beside it, and one of
+      them is an unreasonable financial burden, which is what the figures before the court describe.
+      Ruling out a single ground leaves the others where they were.
+    D: >-
+      Nothing conditions relief on the availability of a substitute. Finding another lawyer is the
+      court's task once the appointed lawyer establishes good cause. Making the showing depend on
+      a replacement volunteering would tie a lawyer facing an unreasonable financial burden to the
+      case whenever nobody else stepped forward.
+- id: bank-0141
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.3.1"
+  primary_rule: "8.3(c)"
+  rules:
+  - "8.3(c)"
+  - "8.3(a)"
+  - "1.6(a)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney represents a hospice in a state licensing audit that opened after a former nurse wrote
+    to the health department about night-shift staffing, and the audit now reaches three years of
+    records. Working through those records, Attorney found a board resolution authorizing a $2.4
+    million transfer to a related company. The four director signatures on it match, line for line
+    and down to a broken loop in one of them, the signatures on a lease signed eight months earlier.
+    The minutes for the meeting the resolution recites run to a single page and record a discussion
+    of parking. Beta, the hospice's former lawyer, prepared the resolution and certified it to the
+    lender that funded the transfer. Everything Attorney knows about the document came from papers
+    gathered for the audit and from interviews with hospice staff conducted for the same purpose.
+    Attorney has twice asked the directors for permission to take the matter to the disciplinary
+    authority. At the second meeting the board chair said, "The license is what keeps ninety people
+    in beds. This stays in the room." Beta is a stranger to Attorney's practice and to every other
+    file in the office. The report to the health department is due in November. Must Attorney report
+    Beta to the disciplinary authority?
+  options:
+    A: >-
+      Yes, because a resolution forged to move $2.4 million and certified to a lender raises a substantial
+      question about honesty.
+    B: "Yes, because Beta has never been a client of Attorney's."
+    C: "No, because the confidentiality duty covers what Attorney learned for the audit."
+    D: "No, unless the directors are told that a report is required."
+  answer: C
+  why_right: >-
+    The reporting duty arises when a lawyer knows of another lawyer's violation raising a substantial
+    question as to honesty, trustworthiness or fitness. It does not require disclosure of information
+    otherwise protected by Rule 1.6, and that protection covers information relating to the representation
+    of any client of the reporting lawyer, not merely the offending lawyer. Everything Attorney knows
+    about the forged resolution came from documents and interviews gathered to defend the hospice
+    in its licensing audit, and the hospice will not permit disclosure. Both prongs of the reporting
+    rule are met and the carve-out still controls. No report may be made. (Chapter 1, section 1.3.1)
+  why_wrong:
+    A: >-
+      Forging a corporate resolution and certifying it to a lender does raise a substantial question
+      about honesty, so the second prong is plainly satisfied. Satisfying both prongs is where the
+      analysis starts rather than where it ends. The duty gives way to information the confidentiality
+      rule protects, and tracing the source of Attorney's knowledge is what decides this one.
+    B: >-
+      Whether the offending lawyer was ever the reporting lawyer's client is beside the point. Confidentiality
+      attaches to information relating to the representation of any client of the reporting lawyer,
+      and that client here is the hospice. Beta's status as a stranger to Attorney's practice frees
+      none of the audit material for disclosure.
+    D: >-
+      Notice to the directors is not a cure. They have already been asked and have refused, and the
+      refusal is what keeps the protected material sealed. Telling a client that a report would otherwise
+      be required does not convert protected information into reportable information; only the client's
+      permission would do that.
+- id: bank-0142
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.2"
+  primary_rule: "6.5"
+  rules:
+  - "6.5"
+  - "6.5(a)"
+  - "1.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney volunteered for one evening at a court-sponsored clinic where lawyers answer questions
+    from self-represented litigants and both sides understand that the help ends when the session
+    does. Attorney's own practice is corporate tax, and the evening's intake sheet listed the topics
+    as landlord-tenant, small claims and consumer debt. A litigant sat down and asked how long she
+    had to move against a default judgment a debt buyer had taken against her. "A year from the date
+    it was entered," Attorney answered, working from memory. The real period was thirty days. The
+    litigant came back to court four months later, and the judgment stood. The clinic runs on a single
+    sign-in sheet, and no conflicts search was run that evening. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because clinic volunteers are held to a relaxed standard."
+    B: "Yes, because no conflicts search is required in a clinic session."
+    C: "No, because the competence standard is unchanged in a clinic setting."
+    D: >-
+      No, unless the litigant relied on the wrong deadline and lost a defense she would otherwise
+      have raised at the hearing.
+  answer: C
+  why_right: >-
+    A lawyer who delivers short-term limited legal services under a nonprofit or court program, where
+    neither side expects continuing representation, answers to the conflict rules only on actual
+    knowledge, and imputation across the firm is largely switched off. That relaxation is confined
+    to conflicts. Competence is untouched, and confidentiality applies in full. Attorney, whose
+    practice is corporate tax, worked the limitation period from memory, and told the litigant
+    she had a year when she had thirty days. The conflicts question breaks nothing here, so what
+    is left is the advice itself. It was not proper. (Chapter 22, section 22.1.2)
+  why_wrong:
+    A: >-
+      There is no relaxed standard of care for volunteers. The short-term services rule loosens the
+      conflict-checking duty because a two-hour shift cannot support a firm-wide search, and it says
+      nothing about the quality of the advice delivered. Careless advice draws discipline whether
+      or not the client paid for it.
+    B: >-
+      Systematic conflict checking is indeed dispensed with in these programs, so the missing search
+      breaks nothing. That is the half of the analysis that comes out in Attorney's favor. The defect
+      lies elsewhere, in a limitation period Attorney had no basis to state and stated anyway.
+    D: >-
+      Reliance is not what makes the advice improper. The competence standard applies to clinic work
+      unchanged, and a limitation period given from memory breaches it at the moment it is spoken.
+      That the litigant acted on the wrong date and lost her chance describes the consequence rather
+      than the violation.
+- id: bank-0143
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1(a)"
+  rules:
+  - "8.1(a)"
+  - "8.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Applicant sat for the bar examination and filled in the character questionnaire herself. The
+    form asked whether an employer had ever discharged her for cause, and she wrote "No." A shipping
+    company had fired her two years earlier for taking inventory, and she had that firing in mind
+    as she wrote. She was admitted that autumn, and the discharge surfaced three years later. Is
+    Applicant subject to discipline?
+  options:
+    A: "Yes, if she knew the answer was false as she gave it."
+    B: "Yes, only if the admissions committee actually relied on what she wrote."
+    C: "No, because the answer was given before she was admitted to the bar."
+    D: "No, unless the discharge involved moral turpitude."
+  answer: A
+  why_right: >-
+    An applicant for admission to the bar, and a lawyer connected with a bar admission or disciplinary
+    matter, may not knowingly make a false statement of material fact. Rule 8.1 binds an applicant
+    and an admitted lawyer alike, so the character questionnaire an applicant fills in herself sits
+    squarely inside it. Applicant was asked whether an employer had discharged her for cause and
+    answered no with the shipping company's decision in mind. A discharge for taking inventory is
+    material to a character inquiry that reaches all past conduct bearing on honesty. What the violation
+    turns on is knowledge: the prohibition runs against the knowing falsehood, and Applicant had
+    the firing in mind as she wrote. (Chapter 1, section 1.1.2)
+  why_wrong:
+    B: >-
+      Reliance by the admissions committee is not required. The prohibition runs against the knowing
+      false statement of material fact and is complete when the answer is given. Whether anyone acted
+      on it may bear on the sanction chosen, but it adds nothing to and subtracts nothing from the
+      violation itself.
+    C: >-
+      When the answer was given is what makes the rule apply, not what puts it out of reach. Rule
+      8.1 names an applicant first and an admitted lawyer second, and the character questionnaire
+      is the very document it governs. A falsehood told on the way in is what the candor rule was
+      written for.
+    D: >-
+      Whether taking inventory from an employer involves moral turpitude bears on whether the underlying
+      conduct could support denial of admission, and character review does weigh conduct of that
+      kind. That is a separate inquiry. Concealment on the application stands on its own, however
+      the concealed act would have been graded.
+- id: bank-0144
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.1"
+  primary_rule: "6.1(a)"
+  rules:
+  - "6.1(a)"
+  - "6.1(b)"
+  - "6.1"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Attorney bills commercial clients at standard rates and is planning next year's public-service
+    work. The jurisdiction's rules on pro bono service track the model text word for word. Four projects
+    sit on the list, each of them about forty hours: an endowment policy for a symphony; benefits
+    intake at a shelter; a state committee revising the civil procedure rules; and a lease renegotiation
+    for a tenants' rights organization that can pay perhaps a fifth of the standard rate. Which project
+    belongs in the preferred tier?
+  options:
+    A: "Drafting the symphony's endowment policy free of charge, in a matter unrelated to poverty."
+    B: >-
+      Renegotiating the tenants' rights organization's lease at a fifth of the standard rate, its
+      budget being small.
+    C: "Serving without pay on the state committee that is revising the civil procedure rules."
+    D: >-
+      Preparing benefit applications, free of charge, for residents of the shelter whose only income
+      is a public assistance check.
+  answer: D
+  why_right: >-
+    Every lawyer should aim to deliver fifty hours of pro bono legal work a year, and a substantial
+    majority of those hours belongs in the preferred tier: services delivered without fee or expectation
+    of fee to persons of limited means, or to charitable, religious, civic, community, governmental
+    and educational organizations in matters designed primarily to address the needs of persons of
+    limited means. Benefit applications prepared free of charge for shelter residents living on public
+    assistance are unpaid work for persons of limited means. Those hours sit squarely in the preferred
+    tier; the other three qualify, if at all, through the secondary routes. (Chapter 22, section
+    22.1.1)
+  why_wrong:
+    A: >-
+      A symphony is a cultural organization and the work is free, which gets halfway there. The qualifier
+      attaches to the matter rather than to the organization: preferred-tier work for such an organization
+      must be in a matter designed primarily to address the needs of persons of limited means. An
+      endowment policy unrelated to poverty is not that matter.
+    B: >-
+      Legal services at a substantially reduced fee to a qualifying organization, in furtherance
+      of its purposes, where standard fees would significantly deplete its resources, are recognized
+      as secondary qualifying work. The preferred tier asks for more than a discount: the services
+      must come without fee or expectation of fee. A bill at a fifth of the standard rate is still
+      a bill, so these hours qualify one tier down.
+    C: >-
+      Participation in activities improving the law, the legal system or the profession is expressly
+      recognized, and rule-revision work is a standard example. It counts as secondary qualifying
+      work rather than preferred-tier service. Hours spent there advance the yearly aspiration but
+      do nothing for the substantial majority that belongs in the first tier.
+- id: bank-0145
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.2.2"
+  primary_rule: "8.4(b)"
+  rules:
+  - "8.4(b)"
+  - "8.4(c)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Three times in 30 months Attorney was convicted of driving while intoxicated, and once of leaving
+    the scene of a minor collision in a parking lot. Each offense was charged as a misdemeanor. The
+    first conviction brought a $500 fine and a 30-day license suspension; the second and third brought
+    larger fines, a 90-day suspension and a weekend in a county work program. The collision involved
+    a parked pickup truck and $1,200 in damage, and Attorney left a business card under its wiper
+    the next morning; the truck's owner accepted the repair estimate that week. All four incidents
+    happened on weekends, away from the office and away from every matter in the practice. Attorney's
+    clients have stayed, every filing deadline has been met, and two trial judges wrote to the disciplinary
+    authority that Attorney's courtroom work is careful and prepared. Attorney entered a private
+    treatment program after the last conviction and has held a license for 20 years with a clean
+    record. The disciplinary authority charges Attorney on the four convictions alone. Is Attorney
+    subject to discipline?
+  options:
+    A: >-
+      Yes, because a run of repeated minor offenses can reflect adversely on fitness to practice.
+    B: "Yes, because a criminal conviction involving deceit reflects on a lawyer's honesty."
+    C: >-
+      No, because misdemeanor convictions away from client work never bear on fitness to practice.
+    D: >-
+      No, because a pattern counts only where one offense would independently support discipline.
+  answer: A
+  why_right: >-
+    A criminal act that reflects adversely on a lawyer's honesty, trustworthiness or fitness is professional
+    misconduct. Some offenses carry no such implication, and a lawyer answers professionally only
+    for offenses bearing on characteristics relevant to law practice. A pattern of repeated offenses,
+    even ones of minor significance taken separately, can indicate indifference to legal obligation
+    and qualify where no single incident would. One conviction for driving while intoxicated is ordinarily
+    not disciplinable; three in thirty months, with a leaving-the-scene conviction beside them, is
+    a run rather than a lapse. Clean client work does not answer it. Attorney is subject to discipline.
+    (Chapter 1, section 1.2.2)
+  why_wrong:
+    B: >-
+      A conviction for an offense of deceit does reflect on a lawyer's honesty, and that provision
+      needs no client and no courtroom behind it. None of these convictions involves a false statement
+      or a deception of anybody. What carries the charge is the criminal-act provision and the pattern
+      that four convictions in thirty months form.
+    C: >-
+      Distance from client work is why one such conviction would ordinarily pass without discipline,
+      and it explains the clean record two judges describe. A pattern is a different animal, and
+      the flat proposition that off-duty misdemeanors can never bear on fitness is wrong. Repeated
+      offenses can indicate indifference to legal obligation, and that indifference reflects on fitness
+      whether or not a client ever noticed.
+    D: >-
+      This inverts the analysis. Repeated offenses can qualify precisely where no single incident
+      would, so demanding that one conviction carry the charge by itself reads the pattern out of
+      the rule. The four convictions are weighed together, and together they reach the standard.
+- id: bank-0146
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.3.1"
+  primary_rule: "8.3(a)"
+  rules:
+  - "8.3(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha shares a floor with Beta. Two clerks told Alpha over coffee that Beta had padded a client's
+    expense reimbursement, and one added, "They all do it in that group." Both clerks are first-year
+    hires on the bond desk who know the construction files only from lunchroom talk. Alpha spent
+    the rest of the month on a bond closing and let the matter rest. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because knowledge of a violation may be inferred from surrounding circumstances."
+    B: "Yes, because a lawyer must pass on any report of a colleague's dishonesty."
+    C: "No, because what the clerks repeated leaves Alpha short of knowing."
+    D: "No, if the two clerks turn out to be wrong about the charges."
+  answer: C
+  why_right: >-
+    The reporting duty has two prongs and both must be satisfied: the lawyer must know of another
+    lawyer's violation, and the violation must raise a substantial question as to honesty, trustworthiness
+    or fitness. Knowledge means actual knowledge, and it may be inferred from circumstances, so the
+    circumstances have to supply it. What reached Alpha was lunchroom talk from two clerks on another
+    desk, whose acquaintance with the construction files runs no deeper than the talk itself. The
+    knowledge prong fails, the obligation never arose, and the silence draws no discipline. (Chapter
+    1, section 1.3.1)
+  why_wrong:
+    A: >-
+      Actual knowledge may indeed be inferred from the circumstances, which is why a lawyer who has
+      read the invoices and traced the money cannot call that guesswork. Inference runs from what
+      the lawyer holds. Alpha holds a secondhand account from two clerks on the bond desk, and a
+      grave accusation repeated at lunch is still an accusation.
+    B: >-
+      There is no such duty. A report is mandatory only where the lawyer knows of a violation and
+      that violation raises a substantial question about honesty, trustworthiness or fitness; below
+      the threshold a lawyer may report but is not obliged to. Making every rumor about a colleague
+      reportable would rest the duty on gossip instead of knowledge.
+    D: >-
+      Whether the clerks turn out to be right does not decide this. Had Alpha actually known of a
+      violation raising a substantial fitness question, the duty would have attached at that moment;
+      lacking that knowledge, it never attached at all. The truth of the account matters to Beta,
+      not to Alpha's obligation.
+- id: bank-0147
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.3"
+  primary_rule: "6.2"
+  rules:
+  - "6.2"
+  - "6.2(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Judge appointed Attorney to defend a tenant facing eviction from a subsidized apartment. Attorney
+    practices insurance defense and has tried fourteen cases to verdict, though eviction work is
+    new to her; a weekend with the housing statute and the local rules would bring her up to speed,
+    and a colleague down the hall has offered her form pleadings. Her client list and the landlord's
+    affairs have no point of contact. The appointed rate is modest, her firm carries the overhead
+    in any event, and the fee gap is one her practice can absorb. Her calendar shows four trials
+    set that quarter, two of them a week apart in March, and her paralegal is on leave until April.
+    She moved the court to appoint somebody else, telling it that her quarter is full and that this
+    file would suffer for it. The tenant's hearing is set for the first Monday in April. May Attorney
+    ask to be relieved of the appointment?
+  options:
+    A: "Yes, because a quarter with four trials already set is an unreasonable financial burden."
+    B: "Yes, because the court is free to appoint another lawyer instead."
+    C: "No, because the press of an ordinary practice does not amount to good cause for relief."
+    D: "No, because a likely inability to handle the matter competently is the recognized ground."
+  answer: C
+  why_right: >-
+    A lawyer must not seek to avoid appointment by a tribunal except for good cause. The recognized
+    grounds include a likely violation of the rules or other law, an unreasonable financial burden,
+    and a client or cause so repugnant that the relationship or the effectiveness of the representation
+    would likely suffer. A crowded calendar is none of them. Attorney has no conflict, can reach
+    competence in an eviction defense through reasonable study, and faces no financial hardship;
+    four trials in a quarter is the ordinary press of practice. Attorney may not be relieved on that
+    basis. (Chapter 22, section 22.1.3)
+  why_wrong:
+    A: >-
+      A crowded quarter is not a financial burden at all. The appointed rate is modest, the firm's
+      overhead runs whether or not this file comes in, and the fee gap is one the practice absorbs,
+      so nothing here costs Attorney anything beyond time already spoken for. Recasting scheduling
+      pressure as financial hardship would release every lawyer with a full docket from every appointment.
+    B: >-
+      Availability of a substitute is not a ground at all. Good cause is measured by what the appointment
+      would do to this lawyer or this representation, and the court's ability to find somebody else
+      never enters it. Were it otherwise, appointments would land on whoever answered the telephone
+      last.
+    D: >-
+      A likely inability to handle the matter competently is a recognized ground and is described
+      accurately. It does not describe Attorney, who could master an eviction defense through reasonable
+      study and has claimed no incompetence. The refusal rests on the calendar's failure to qualify,
+      not on a competence problem nobody has raised.
+- id: bank-0148
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.2.1"
+  primary_rule: "8.5(a)"
+  rules:
+  - "8.5(a)"
+  - "8.5(b)(1)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney is admitted in one state and keeps an office there. For eight months Attorney advised
+    a ferry operator based in a second state on its charter contracts, traveling to its headquarters
+    twice a month to meet the board. The work was contract drafting, and the one dispute that arose
+    settled in mediation. A complaint about the advice reached the second state's disciplinary authority,
+    whose admissions roll has never carried Attorney's name. The first state has opened a file on
+    the same advice. Attorney has written to both authorities objecting that one course of conduct
+    cannot support two proceedings. The ferry operator has since hired local counsel. May the second
+    state's authority proceed against Attorney?
+  options:
+    A: "Yes, only if the first state closes its own file first."
+    B: "Yes, because a lawyer providing legal services there answers to that state."
+    C: >-
+      No, because the licensing state holds exclusive authority over a lawyer's discipline wherever
+      the conduct happens.
+    D: "No, unless Attorney appeared before a tribunal sitting in that state."
+  answer: B
+  why_right: >-
+    A lawyer admitted in a jurisdiction is subject to that jurisdiction's disciplinary authority
+    wherever the conduct occurs. A lawyer not admitted there is also subject to a jurisdiction's
+    authority if the lawyer provides or offers to provide legal services in it, and both may proceed
+    on the same conduct. Attorney advised the ferry operator inside the second state for eight months,
+    traveling there and meeting the board at its offices, which is providing legal services there.
+    The first state keeps its own authority as the admitting jurisdiction. Two proceedings over one
+    course of conduct are permitted. (Chapter 1, section 1.2.1)
+  why_wrong:
+    A: >-
+      Nothing makes one proceeding wait for another. A lawyer may be subject to the disciplinary
+      authority of two jurisdictions for the same conduct at the same time, and the admitting state's
+      open file neither blocks nor postpones the second one. Sequencing them would be a courtesy
+      rather than a requirement.
+    C: >-
+      Exclusivity is exactly what this allocation rejects. The admitting state reaches its lawyer's
+      conduct wherever it occurs, and its authority sits alongside that of any jurisdiction where
+      the lawyer provides or offers legal services. Reading it the other way would leave the clients
+      of a visiting lawyer with no local recourse at all.
+    D: >-
+      Conduct connected with a matter pending before a tribunal is governed by the rules of the state
+      where the tribunal sits, and that proposition is accurate. It answers which rules apply, not
+      which authority may act. Disciplinary reach follows admission and the delivery of legal services,
+      and the charter dispute went to mediation rather than to any tribunal.
+- id: bank-0149
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.1"
+  primary_rule: "6.1(b)(1)"
+  rules:
+  - "6.1(b)(1)"
+  - "6.1(a)"
+  - "6.1"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney handles environmental permitting at $400 an hour. A watershed conservation group with
+    four staff members asked her to defend its stream-restoration permit against a challenge brought
+    by a gravel operator. The group's director handed over audited accounts and said a full-rate
+    bill would take most of what the group had for the year. Attorney read the accounts, satisfied
+    herself that the figures were as described, and took the defense at $90 an hour. The case ran
+    60 hours across five months, and the group paid every discounted invoice within a week. Attorney
+    is now sorting the year's hours for the annual pro bono tally. May Attorney count the 60 hours
+    as qualifying pro bono service?
+  options:
+    A: "Yes, because a nonprofit client makes discounted work qualifying service."
+    B: "Yes, because standard fees would significantly deplete the group's resources."
+    C: >-
+      No, because the preferred tier requires work delivered without fee or any expectation of fee.
+    D: "No, unless the members of the group are themselves persons of limited means."
+  answer: B
+  why_right: >-
+    Every lawyer should aim to deliver fifty hours of pro bono legal work a year, and a substantial
+    majority of those hours belongs in the preferred tier of unpaid service. Three secondary routes
+    qualify beside that tier, and one of them covers legal services at no fee or a substantially
+    reduced fee to qualifying organizations in furtherance of their purposes where standard fees
+    would significantly deplete their resources or would otherwise be inappropriate. Attorney cut
+    the rate from four hundred dollars an hour to ninety after seeing accounts showing that full
+    rates would consume most of the group's operating year. The sixty hours are qualifying pro bono
+    service. (Chapter 22, section 22.1.1)
+  why_wrong:
+    A: >-
+      Charging a nonprofit rather than a business settles nothing on its own. The reduced-fee route
+      asks what a standard bill would do to the organization's resources, not what kind of entity
+      received the work. A well-endowed institution taking a courtesy discount buys a discount; these
+      hours qualify because full rates would have swallowed most of a year's budget.
+    C: >-
+      Work without fee or expectation of fee is what the preferred tier demands, and that much is
+      stated correctly. The preferred tier is not the whole standard. A substantially reduced fee
+      still qualifies through the secondary route for organizations whose resources standard rates
+      would significantly deplete, so a discounted bill does not push these hours out of the tally.
+    D: >-
+      Limited means is the measure for direct service to individuals and for reduced-fee work delivered
+      to them. The organizational route runs on a different question: whether standard fees would
+      significantly deplete the group's resources or would otherwise be inappropriate. Nothing requires
+      a conservation group's members to be poor before the discount counts.
+- id: bank-0150
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1(b)"
+  rules:
+  - "8.1(b)"
+  - "8.1(a)"
+  - "1.6(a)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney supervises summer clerks at a firm and agreed to act as a reference for a former clerk
+    now applying for admission. The former clerk emailed the completed questionnaire over so Attorney
+    could read what she had written about the clerkship. The form asks the applicant to list every
+    civil judgment entered against her, and the space under it is blank. During the clerkship, over
+    coffee, the former clerk had described a supplier's judgment against her for an unpaid business
+    debt and had pulled the docket entry up on a public terminal for Attorney to read. Attorney's
+    files hold work for the firm's own clients and for the summer program, and nothing in them touches
+    the former clerk's affairs. Attorney sent the reference letter last week. Must Attorney disclose
+    the omission?
+  options:
+    A: "Yes, because a lawyer knowing of a material omission must come forward."
+    B: "Yes, unless the former clerk agrees that the judgment may be disclosed."
+    C: "No, because the duty binds the applicant rather than the lawyer asked for a reference."
+    D: "No, because a lawyer has no duty to investigate an application."
+  answer: A
+  why_right: >-
+    In connection with a bar admission application, a lawyer may not knowingly make a false statement
+    of material fact or fail to disclose a fact necessary to correct a misapprehension known by the
+    person to have arisen in the matter. That duty binds an admitted lawyer acting as a reference,
+    not only the applicant, and knowing means actual knowledge. The former clerk told Attorney about
+    the judgment and showed Attorney the docket entry, so the knowledge is actual, and a blank answer
+    leaves the admissions authority under a misapprehension about a material fact. No representation
+    shields any of it. Attorney must disclose. (Chapter 1, section 1.1.2)
+  why_wrong:
+    B: >-
+      Permission from the applicant is not a precondition. Client confidences are carved out of this
+      duty, and nothing Attorney learned came from representing the former clerk or anyone else.
+      Where no representation supplied the information, the applicant has nothing to withhold consent
+      over and the obligation runs whatever she would prefer.
+    C: >-
+      Applicants are bound, and so is a lawyer acting in connection with a bar admission application.
+      A reference who knows the file is materially incomplete may not leave the authority in that
+      state. Confining the rule to the person filling in the form would leave the screening process
+      resting on its least reliable source.
+    D: >-
+      Investigation is indeed not required, and a reference letter grounded in what the applicant
+      reported breaks nothing. That protects a lawyer who suspects and does not know. Attorney was
+      told of the judgment and shown the docket entry, so nothing needed investigating; what is present
+      here is knowledge rather than suspicion.
+- id: bank-0151
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.1"
+  primary_rule: "6.1(a)(2)"
+  rules:
+  - "6.1(a)(2)"
+  - "6.1(a)"
+  - "6.1"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Every week a charitable pantry delivers donated groceries to households living below the poverty
+    line. The pantry's board asked Attorney, who handles commercial leasing, to negotiate the lease
+    for the warehouse where the food is sorted and stored. Attorney took the file free of charge
+    and logged 38 hours across four months. The pantry runs on grant money. Attorney is now tallying
+    the year against the yearly benchmark. May Attorney count the warehouse hours in the preferred
+    tier?
+  options:
+    A: "Yes, because paying Attorney's usual rate would drain money the pantry needs."
+    B: "Yes, because the matter serves households of limited means."
+    C: "No, because the benchmark counts courtroom work and not a commercial lease."
+    D: "No, because the households served must themselves become Attorney's clients."
+  answer: B
+  why_right: >-
+    Every lawyer should aim to deliver fifty hours of pro bono service a year, and a substantial
+    majority of those hours belongs in the preferred tier: work without fee or expectation of fee
+    for persons of limited means, or for charitable, religious, civic, community, governmental and
+    educational organizations in matters designed primarily to address the needs of persons of limited
+    means. The qualifier attaches to the matter, not to the organization. Attorney negotiated the
+    lease for the warehouse through which donated groceries reach households below the poverty line,
+    took no fee and expected none. That matter is aimed primarily at the needs of persons of limited
+    means, so the thirty-eight hours belong in the preferred tier. (Chapter 22, section 22.1.1)
+  why_wrong:
+    A: >-
+      Fees that would significantly deplete a qualifying organization's resources open a secondary
+      route, one that covers work in furtherance of an organization's own purposes. Preferred-tier
+      credit turns on two other things: no fee or expectation of fee, and a matter designed primarily
+      to address the needs of persons of limited means. Attorney charged nothing and the warehouse
+      keeps donated food moving to poor households, so these hours reach the higher tier on their
+      own footing.
+    C: >-
+      Preferred-tier work is measured by two things: services delivered without fee or expectation
+      of fee, and a matter designed primarily to address the needs of persons of limited means. Negotiating
+      the warehouse lease for nothing meets both. Sorting hours by the kind of legal work, courtroom
+      against transactional, draws a line the fifty-hour standard does not draw.
+    D: >-
+      Nothing in the preferred tier turns on whether the people served become the lawyer's own clients.
+      Service to a qualifying organization counts when the matter is designed primarily to address
+      the needs of persons of limited means, and the households need no direct relationship with
+      Attorney. Requiring one grafts on a condition the rule does not carry.
+- id: bank-0152
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.3.1"
+  primary_rule: "8.3(b)"
+  rules:
+  - "8.3(b)"
+  - "8.3(c)"
+  - "8.3"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Judge presided over a run of zoning appeals. Over drinks after a bar dinner Judge told Attorney,
+    "A developer with three appeals still in front of me paid off the balance on my car loan. It
+    stays between us." Attorney practices estate planning and has never acted for the developer,
+    for Judge, or for anyone in the appeals. Must Attorney report what Judge said?
+  options:
+    A: "Yes, because the conduct raises a substantial question about fitness for office."
+    B: "Yes, if the zoning appeals remain undecided."
+    C: "No, because protected client information falls outside the reporting duty."
+    D: "No, because Attorney should first ask Judge to step aside from the appeals."
+  answer: A
+  why_right: >-
+    A lawyer who knows that a judge has committed a violation of the applicable judicial-conduct
+    rules raising a substantial question as to the judge's fitness for office must inform the appropriate
+    authority. The duty runs on the same two prongs as reporting a fellow lawyer: actual knowledge,
+    which may be inferred from circumstances, and a matter of clear and weighty importance. It yields
+    only to information the confidentiality rule protects or information gained in an approved lawyers
+    assistance program. Judge described taking a private financial benefit from a developer with
+    appeals pending, and Attorney heard it from Judge directly. Attorney represents nobody touched
+    by those appeals. The report is mandatory. (Chapter 1, section 1.3.1)
+  why_wrong:
+    B: >-
+      Whether the appeals have been decided changes nothing. The duty attaches to knowledge of a
+      violation of clear and weighty importance, and a judge who takes money from a litigant has
+      committed one whether the rulings are still to come or already entered. Timing would matter
+      to the developer's exposure, not to what Attorney owes.
+    C: >-
+      Client confidences are genuinely outside the reporting duty, and that carve-out decides many
+      reporting problems. It cannot decide this one. Attorney has never represented Judge, the developer
+      or any party to the appeals, so nothing Attorney heard relates to the representation of a client
+      and the carve-out has nothing to protect.
+    D: >-
+      Asking a judge to withdraw from pending appeals is no substitute for a report, and no rule
+      makes it a step on the way to one. Once both prongs are met the lawyer informs the appropriate
+      authority. Recusal would clean up the appeals in front of Judge and leave the conduct itself
+      unexamined.
+- id: bank-0153
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.2.1"
+  primary_rule: "6.3(a)"
+  rules:
+  - "6.3(a)"
+  - "6.3(b)"
+  - "6.3"
+  - "1.7(a)(1)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney is a partner at a firm that defends employers in wage disputes and sits, unpaid, on
+    the board of a nonprofit legal services organization representing low-wage workers. The board
+    meets quarterly, sets the budget, and approves each new case the staff lawyers propose to file.
+    At the spring meeting the staff proposed suing a poultry processor over unpaid overtime at two
+    plants. Attorney recognized the name at once: the firm has represented the processor for six
+    years and is defending it in a trademark suit filed last autumn. The overtime claims and the
+    trademark suit share their opponent and little else, and the wage work at the firm has always
+    gone to other clients. Attorney told the board that the overtime claims looked strong and voted
+    with the majority to authorize the filing. The organization filed suit two weeks later, and the
+    processor's general counsel telephoned the firm's managing partner the same afternoon. Was Attorney's
+    conduct proper?
+  options:
+    A: >-
+      Yes, because a lawyer may sit on the board of a legal services organization that takes clients
+      adverse to the lawyer's own.
+    B: "Yes, if the overtime claims and the trademark suit share no facts."
+    C: "No, unless Attorney resigns from the board of the legal services organization."
+    D: "No, because Attorney knowingly joined a decision adverse to a firm client."
+  answer: D
+  why_right: >-
+    A lawyer may serve as a director, officer or member of a legal services organization outside
+    the lawyer's own firm even though the organization takes on people whose interests run against
+    the lawyer's clients. What the lawyer must not knowingly do is take part in a decision that would
+    clash with duties owed a client under Rule 1.7, or that could have a material adverse effect
+    on the organization's representation of a client adverse to one of the lawyer's own. Knowingly
+    means actual awareness; presumed knowledge does not count. Attorney recognized the poultry processor
+    as a firm client and voted anyway to authorize suit against it. Stepping aside from that single
+    vote was required, and participation was improper. (Chapter 22, section 22.2.1)
+  why_wrong:
+    A: >-
+      The board seat does survive the adversity. Serving on a legal services organization that sues
+      the lawyer's own clients is expressly permitted, and those boards would empty out if it were
+      otherwise. The permission covers the seat, not the vote, and a decision the lawyer knows runs
+      against a client is exactly where the line falls.
+    B: >-
+      Overlap between the two matters is not the test under this rule. What triggers the bar is actual
+      awareness that a particular organizational decision runs adverse to a client, and Attorney
+      had that awareness the moment the processor was named. Wholly unrelated matters can still put
+      a lawyer on both sides of the same opponent.
+    C: >-
+      Resignation overshoots the remedy. A lawyer who knows a particular decision is incompatible
+      with client obligations steps out of that decision alone and keeps the board seat. Demanding
+      departure from the organization would produce the retreat from public service that this rule
+      exists to prevent.
+- id: bank-0154
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1(b)"
+  rules:
+  - "8.1(b)"
+  - "8.1(a)"
+  - "8.1"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Two weeks into a disciplinary investigation of her own trust accounting, Attorney sat for a long
+    interview with an investigator about a client escrow account. Working from a chart the firm had
+    produced, the investigator referred four separate times to the firm's bookkeeper as the person
+    who prepared and signed the monthly reconciliations. Attorney prepared and signed every one of
+    them herself; the bookkeeper's part was filing them in a binder. Attorney answered each question
+    as it was put and let the chart stand. As the interview closed the investigator said, "We'll
+    take the rest of this up with your bookkeeper next week." Attorney walked her to the elevator
+    and went back to work. Must Attorney correct the investigator's understanding of who signed the
+    reconciliations?
+  options:
+    A: "Yes, if the reconciliations the investigator asked about turn out to contain errors."
+    B: "Yes, because a known misapprehension in the matter must be corrected."
+    C: "No, because Attorney stated nothing false."
+    D: "No, because the investigator never asked Attorney directly about the signatures."
+  answer: B
+  why_right: >-
+    In a bar admission or disciplinary matter, an applicant or a lawyer must not knowingly make a
+    false statement of material fact, must not stay silent in the face of a misapprehension the person
+    knows has arisen in the matter, and must not knowingly fail to respond to a lawful demand from
+    an admissions or disciplinary authority. The duty applies to a lawyer's own discipline as squarely
+    as to anyone else's. Attorney heard the investigator attribute the reconciliations to the bookkeeper
+    four times and knew that attribution was wrong. A misapprehension had arisen and Attorney knew
+    of it, so the record must be corrected. (Chapter 1, section 1.1.2)
+  why_wrong:
+    A: >-
+      Accuracy of the reconciliations is a separate inquiry altogether. Correction is owed for a
+      misapprehension the person knows has arisen, whether the underlying figures are perfect or
+      not. Attorney would owe it even if every account balanced to the cent, because the authority
+      is now pursuing the wrong person.
+    C: >-
+      Attorney did keep clear of any affirmative falsehood, and that half of the rule is satisfied.
+      Silence is separately forbidden. Someone who knows the authority has taken hold of a wrong
+      understanding must correct it, and the correction duty does its work precisely where no false
+      statement was made. Answering only what is asked stops short.
+    D: >-
+      Nothing conditions the duty on a direct question. The obligation runs from knowledge of the
+      misapprehension, not from an investigator's choice of wording, and a lawyer who waits to be
+      asked is trading on the very gap that is being closed. The plan to take the matter up with
+      the bookkeeper shows the misunderstanding is live.
+- id: bank-0155
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.3"
+  primary_rule: "6.2(c)"
+  rules:
+  - "6.2(c)"
+  - "6.2(b)"
+  - "6.2"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Judge appointed Attorney to defend a man charged with running a dog-fighting ring out of a rented
+    barn. Attorney defends medical malpractice claims and has taken four criminal appointments in
+    the past three years, two of them on charges she found distasteful. She spends most weekends
+    fostering rescued animals and told a reporter last spring that cases of this kind turn her stomach.
+    Her calendar for the coming six months is ordinary, the appointed rate is about a third of her
+    usual $300 an hour, and her practice can carry that. No client of hers has any tie to the barn
+    or to the man who rented it. Her office asked what she would do differently than in the earlier
+    appointments, and her answer was that the work would be the same. Two days after the order she
+    drafted a motion to be excused, telling the court in it that her feelings about the charges make
+    it impossible for her to serve. The barn's owner has since sued her client for the rent. Is it
+    proper for Attorney to file that motion?
+  options:
+    A: "Yes, because a lawyer ordinarily need not accept a client or a cause she finds repugnant."
+    B: "Yes, if the appointed rate falls below Attorney's usual fee."
+    C: "No, because repugnance must be likely to impair the relationship or the representation."
+    D: "No, unless the appointment would impose an unreasonable financial burden."
+  answer: C
+  why_right: >-
+    A lawyer must not seek to avoid appointment by a tribunal except for good cause. Three grounds
+    are recognized: the representation would likely breach the Rules or other law; it would place
+    an unreasonable financial burden on the lawyer; or the client or the cause is so repugnant that
+    the client-lawyer relationship or the effectiveness of the representation would likely suffer.
+    The repugnance ground asks whether the reaction is likely to impair the relationship or the
+    work, not whether the lawyer is uncomfortable. Attorney finds these charges sickening yet
+    expects to
+    do the work exactly as she did it in her earlier appointments. Discomfort without impairment
+    is not good cause, and filing the motion would be improper. (Chapter 22, section 22.1.3)
+  why_wrong:
+    A: >-
+      A lawyer ordinarily is free to turn down a client whose character or cause she regards as repugnant,
+      and that freedom is real enough outside a courtroom. It stops at the appointment order. Once
+      a tribunal appoints counsel the lawyer must serve unless a recognized ground is made out, and
+      the general liberty to pick clients is what the appointment displaces.
+    B: >-
+      Appointed rates sit below market almost everywhere, so a gap between the schedule and a lawyer's
+      usual fee cannot by itself excuse service. The recognized ground measures the sacrifice the
+      appointment forces on the lawyer, not the premium given up. A third of her usual rate on an
+      ordinary calendar is not that sacrifice.
+    D: >-
+      Financial burden is a genuine ground and might have been worth pressing on other facts. The
+      motion rests on repugnance alone, and her calendar for the coming months is ordinary. Casting
+      financial hardship as the only available exit also shrinks the rule, which recognizes a likely
+      breach of the Rules and disabling repugnance alongside it.
+- id: bank-0156
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.3.3"
+  primary_rule: "8.4(e)"
+  rules:
+  - "8.4(e)"
+  - "8.4"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Owner runs a restaurant and asked Attorney to handle an application for a liquor permit that
+    several neighbors had opposed in writing. At their first meeting Attorney said, "The licensing
+    director owes me a favor from years back. Whatever the neighbors file, this permit clears." The
+    licensing director and Attorney are strangers to each other. Was it proper for Attorney to speak
+    to Owner as he did?
+  options:
+    A: "Yes, because Attorney holds no real influence."
+    B: "Yes, because the violation depends on how the permit application is finally decided."
+    C: "No, because claiming corrupt access is itself the disciplinable act."
+    D: >-
+      No, because knowingly assisting a judge's violation of judicial-conduct rules is misconduct.
+  answer: C
+  why_right: >-
+    A lawyer may not state or imply an ability to influence a government agency or official improperly,
+    or to achieve results by means that violate the Rules or other law. The claim itself is the violation;
+    whether the lawyer actually holds the influence, and whether any corrupt outcome follows, is
+    beside the point. The prohibition reaches the claim made outright and the claim made by implication,
+    and a sales setting is no defense. Attorney told a prospective client that the official deciding
+    the permit owed him a favor and that the application would clear regardless of opposition. That
+    is a claim of corrupt access, and saying it was not proper. (Chapter 22, section 22.3.3)
+  why_wrong:
+    A: >-
+      Absence of real influence is what this prohibition refuses to credit. A lawyer who invents
+      the pull has still told a client that outcomes are for sale, and the listener's picture of
+      the process is damaged either way. The bluff is disciplinable on the same terms as genuine
+      access would be.
+    B: >-
+      How the permit application ends does not control. A claim of corrupt access is complete when
+      it is made, and it stays complete if the neighbors prevail, if the permit is refused, or if
+      the director never learns of the conversation. Watching for a favorable ruling measures the
+      wrong thing entirely.
+    D: >-
+      Knowingly assisting a judge or judicial officer in violating the judicial-conduct rules or
+      other law is professional misconduct, and that proposition is sound standing alone. No judge
+      appears in these facts and Attorney assisted nobody. What Attorney did was advertise pull with
+      a licensing official, which a different paragraph answers.
+- id: bank-0157
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.1"
+  primary_rule: "6.1(b)(3)"
+  rules:
+  - "6.1(b)(3)"
+  - "6.1(b)"
+  - "6.1(a)"
+  - "6.1"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    During the past year Attorney gave 40 unpaid hours to a state committee that drafts model jury
+    instructions for the trial courts. The committee met nine times in a courthouse conference room,
+    and Attorney wrote the instructions on comparative fault, circulating drafts to two trial judges
+    and a law professor for comment. Every hour went into drafting and committee debate rather than
+    into a client's file. The published set is now used in civil courtrooms across the state, and
+    two law schools have reprinted the comparative-fault instructions in their trial practice manuals.
+    Attorney's paying practice that year was commercial arbitration, and her firm booked the committee
+    hours as a business development expense. Attorney is adding up the year's service. May Attorney
+    count those 40 hours toward the yearly pro bono responsibility?
+  options:
+    A: >-
+      Yes, because participation in efforts to improve the law and the legal system is qualifying
+      service.
+    B: "Yes, because unpaid legal work of any kind counts toward the yearly responsibility."
+    C: "No, because pro bono service requires an actual client."
+    D: "No, unless the model instructions are aimed at persons of limited means."
+  answer: A
+  why_right: >-
+    Every lawyer should aim to deliver fifty hours of pro bono legal service a year. A substantial
+    majority of those hours belongs in the preferred tier, meaning no-fee work for persons of limited
+    means or for qualifying organizations in matters designed primarily to address their needs. Any
+    additional services may be delivered through other routes, one of which is participation in efforts
+    to improve the law, the legal system or the profession itself. Drafting model jury instructions
+    for the trial courts improves the legal system. The forty hours count toward the yearly responsibility,
+    though they sit outside the preferred tier. (Chapter 22, section 22.1.1)
+  why_wrong:
+    B: >-
+      Free work does not qualify merely by being free. The fifty-hour benchmark counts service without
+      fee to persons of limited means and to organizations serving them in matters designed primarily
+      to address their needs, together with three secondary routes; free work for a relative who can
+      pay, for example, answers none of those descriptions. These forty hours count because drafting
+      instructions
+      for the trial courts improves the legal system.
+    C: >-
+      Improving the law, the legal system or the profession is qualifying service with no client
+      attached to it. What is measured is the lawyer's contribution, not the number of representations
+      opened, and instructions drafted for the trial courts serve every litigant who appears before
+      them. A client requirement would erase an entire category.
+    D: >-
+      Model jury instructions serve everyone who tries a case, and the additional-services routes
+      do not ask who benefits. The persons-of-limited-means qualifier governs the preferred tier.
+      Fastening it to law-improvement work as well would collapse the two categories into one and
+      leave the secondary routes with nothing to do.
+- id: bank-0158
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.3.1"
+  primary_rule: "8.3(a)"
+  rules:
+  - "8.3(a)"
+  - "8.3"
+  - "1.4(a)(3)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    At a continuing-education seminar Partner described to Associate, a former colleague now at another
+    firm, a matter Partner had handled alone the previous spring. For roughly three months the client's
+    calls and emails piled up unanswered, and the client wrote to Partner's firm to complain about
+    the silence. "She had my mobile number the whole time," Partner said, laughing. The firm put
+    a second lawyer on the file within a week, the client stayed, and every deadline in the case
+    was met. Associate believed every word of the account and let it go. Associate's own clients
+    are in a different industry, and the seminar ran another two days. Is Associate subject to discipline?
+  options:
+    A: "Yes, because a lawyer must keep a client reasonably informed."
+    B: "Yes, if the client was harmed."
+    C: "No, unless the lapse raises a substantial question about Partner's fitness."
+    D: "No, unless Partner neglects a second client in the same way."
+  answer: C
+  why_right: >-
+    Mandatory reporting turns on two conditions and both must be present: the lawyer must know of
+    another lawyer's violation of the Rules, and the violation must raise a substantial question
+    as to that lawyer's honesty, trustworthiness or fitness. Substantial means a material matter
+    of clear and weighty importance, a measure of how serious the offense is rather than of how much
+    proof the lawyer holds. Three months of silence breached the duty to keep a client informed,
+    but it involved no dishonesty, no client money and no lost right, and the client stayed with
+    the firm. The second condition fails, so no report was owed. (Chapter 1, section 1.3.1)
+  why_wrong:
+    A: >-
+      Keeping a client reasonably informed and responding to reasonable requests for information
+      is a genuine duty, and Partner fell short of it. That settles the first condition for reporting
+      and stops there. What Associate owed turns on the second condition, the gravity of the violation,
+      and a communication lapse that cost the client nothing does not reach it.
+    B: >-
+      Injury to the client is not what the threshold measures. Substantial points to the gravity
+      of the offense, not to the damage it produced or the quantum of evidence available, so a costly
+      lapse in communication and a harmless one are weighed the same way. Adding a harm requirement
+      rewrites the trigger.
+    D: >-
+      A second incident is not a precondition. The duty is measured when a lawyer comes to know of
+      a violation, on the gravity of what is known then, and Associate already knows everything there
+      is to know about this one. A wait-and-see condition would let a genuinely serious violation
+      sit unreported while the lawyer watched for a repeat.
+- id: bank-0159
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.2.1"
+  primary_rule: "6.4"
+  rules:
+  - "6.4"
+  - "6.3"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    State bar committee members are redrafting the statute that governs surety bonds on public construction
+    projects. Attorney sits on the committee and represents a bonding company whose pending claims
+    would be worth a great deal more under the draft. She knows what the change is worth to the company.
+    When the committee met, Attorney voted with the rest of it to send the draft forward. Must Attorney
+    have abstained from that vote?
+  options:
+    A: "Yes, because a lawyer must not join a decision that clashes with client duties."
+    B: "Yes, because the bonding company must agree before she takes part."
+    C: "No, if her vote made no difference."
+    D: "No, if she disclosed the client benefit without naming the client."
+  answer: D
+  why_right: >-
+    A lawyer may serve as a director, officer or member of an organization working on reform of the
+    law or its administration even though the reform may affect a client's interests. When the lawyer
+    knows that a client's interests may be materially benefited by a decision the lawyer takes part
+    in, the lawyer must disclose that fact, and the client need not be identified. Disclosure is
+    the remedy, not recusal, which is the mirror image of the legal services board, where actual
+    knowledge of adversity means stepping out of the decision. Attorney knows what the redrafted
+    statute is worth to the bonding company, so a disclosure to the committee is owed. Given that
+    disclosure, made without naming the company, no abstention was required and she keeps both her
+    seat and her vote. (Chapter 22, section 22.2.1)
+  why_wrong:
+    A: >-
+      Stepping out of a decision incompatible with obligations to a client is the answer for a lawyer
+      on the board of a legal services organization. Law reform work is governed the other way around.
+      There the lawyer discloses the client benefit anonymously and goes on taking part, and importing
+      recusal would strip reform bodies of the lawyers who know the subject.
+    B: >-
+      Client agreement is not the hinge here. What a lawyer owes on learning that a client stands
+      to gain materially is a disclosure inside the organization, and nothing is asked of the client
+      at all. Attorney could not even seek such agreement without raising the identification that
+      the rule is written to avoid.
+    C: >-
+      The margin of the vote is not the measure. The obligation attaches to a lawyer's own participation
+      once a material benefit to a client is known, and it is discharged by disclosing that benefit
+      inside the committee, whatever the other members would have done without her. Counting votes
+      afterward answers a causation puzzle; the duty runs on knowledge and participation.
+- id: bank-0160
+  tier: bank
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1(b)"
+  rules:
+  - "8.1(b)"
+  - "8.1"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    The disciplinary authority has served Attorney with a lawful written demand for records and answers
+    about a settlement fund. Attorney administered the fund under a court order rather than as counsel
+    to any party. Truthful answers would expose Attorney to a criminal charge. The deadline falls
+    on Friday, and Attorney plans to let it pass in silence. Is it proper for Attorney to let the
+    deadline pass?
+  options:
+    A: "Yes, because a lawful demand cannot compel self-incriminating answers."
+    B: "Yes, if a charge is truly likely."
+    C: "No, unless the confidentiality duty reaches the records the authority has demanded."
+    D: "No, because the privilege must be claimed openly rather than silently."
+  answer: D
+  why_right: >-
+    An applicant, or a lawyer connected with a bar admission or disciplinary matter, must not knowingly
+    fail to respond to a lawful demand for information from an admissions or disciplinary authority.
+    Two exceptions carve into that duty: information the confidentiality rule protects, and material
+    the person is constitutionally privileged not to disclose against self-incrimination. The privilege
+    is to be invoked openly and not used as a justification for failing to comply. Attorney faces
+    a genuine exposure to prosecution and plans to let the demand die, saying nothing about any ground
+    for refusing. Silence standing in for an open claim is not proper. (Chapter 1, section 1.1.2)
+  why_wrong:
+    A: >-
+      The privilege against self-incrimination does hold against a disciplinary demand, and Attorney
+      is entitled to rely on it. Reliance has a form. The person claims the privilege openly and
+      marks what is being withheld on that ground, and a lawyer who instead ignores the demand has
+      used it as cover for non-compliance rather than as a claim of right.
+    B: >-
+      How strong the criminal exposure is does not decide this. However likely a charge, the demand
+      must still be answered and the privilege claimed openly for whatever cannot be given; however
+      unlikely a charge, unexplained silence is the same failure to respond. Probability of prosecution
+      changes nothing about the manner of the claim.
+    C: >-
+      Client confidences do sit outside the response duty, and that carve-out does real work in other
+      matters. It has nothing to fasten on here, because no client of Attorney's holds an interest
+      in the settlement records. With the confidentiality route closed, the only ground left is the
+      privilege, and it has to be raised out loud.

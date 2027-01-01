@@ -1,0 +1,434 @@
+/* The section screen and the pages that share its column: the chapter
+   landing, the chapter close, the rail, and the study shell's mobile nav.
+
+   The grey ramp and its measured ratios are written out once, at the top of
+   `products.css`: a 10-12px mono label is `--g700` (8.45:1 on paper),
+   numerals are `--g600` (5.74:1), and `--g500` (3.95:1) is for `aria-hidden`
+   punctuation and nothing else. The labels on this sheet — the rail's head,
+   the crumb, the footer's count and directions, the phone's tab strip — were
+   `--g500`, which is under the 4.5:1 AA bar at 10 and 11px. */
+
+/* Reading column and rail. The grid is capped so the rail never drifts to the
+   far edge of a wide monitor; the column itself is capped at the measure. */
+/* No rule box and no mnemonic means no rail, but the grid keeps the rail's
+   column and gap anyway: the reading column's own max-width (below) is wider
+   than the fr track this leaves it, so the track — not the max-width — still
+   sets the width, and it is the same fr track a rail page gets. Collapsing to
+   one column here made the column wider on a no-rail screen, so the crumb,
+   band and footer hairlines were a different length page to page. */
+.sec-grid {
+  display: grid;
+  /* The rail and the gap give a little back on a narrow desktop, so the
+     reading column does not pay for them twice — once for the rail and once
+     for the label track. Both reach their full size by 1400px. Named, so a
+     wide table on a page with no rail (below) can take the same two. */
+  --sec-rail: clamp(256px, 22vw, 300px);
+  --sec-gap: clamp(40px, 4vw, 60px);
+  grid-template-columns: minmax(0, 1fr) var(--sec-rail);
+  gap: var(--sec-gap);
+  max-width: 1200px;
+}
+.sec-col { min-width: 0; max-width: var(--read); }
+/* With margin labels the column has to hold the label track as well as the
+   measure, and the crumb, band and title hang at its left edge. */
+@media (min-width: 1180px) {
+  .sec-col-margins { max-width: calc(104px + 24px + var(--read)); }
+}
+
+/* Wide tables (5 Nov 2026, the owner's pick "B"). On a laptop a table in the
+   reading column was held to the text's width (7.3.3's was 554px at 1440)
+   while the space to its right stood empty. From 1180px, where the margin
+   labels come in, a table keeps its left edge on the text's and runs right:
+     - to the reading column's own right edge, which on a page with a rail is
+       one grid gap short of the rail, so never under it;
+     - on a page with no rail, on through the gap and the empty rail track
+       to the grid's right edge.
+   How: the measure moves from the reading box to each block in it, so text
+   is set exactly as before (the box's every child is a `.blk` at this
+   width); a block that holds a table and nothing else lets go of it, and
+   its body track takes the rest of the column. Only a table that is the
+   block's whole body: one inside a rule box or any other callout is that
+   box's child, not the body's, so it stays at the box's width; and a prose
+   block that carried a paragraph beside a table would keep its measure.
+   `.sec-read` only, so product pages' `.reader` tables are untouched; below
+   1180 nothing here applies. The tall box, its hint and fade, and tappable
+   rows are inside `.tbl` and simply get the wider box.
+   Anything else in a widened block keeps the text's width (fix round 1):
+   a tappable table's wrapper also holds the book's plain list of examples
+   (`.rowx-fallback`), which shows with JavaScript off and for a moment
+   while the page loads; widened with the table, its lines ran about 1,000px.
+   It is held to the measure less the label track, and never wider than the
+   column's own text (on a no-rail page the body track also holds the gap and
+   the rail track, which the 100% takes back off). Only in a widened block
+   (fix round 2): in a block that was not widened nothing was pulled out
+   over the rail track, and taking it off would squeeze the list.
+   On a screen wider than about 1460 the column itself stops at the measure
+   plus the label track, short of its track, so a table on a rail page stops
+   a little further from the rail and one on a no-rail page a little short
+   of the grid's edge: inside the space, never past it. Closing that needs
+   the grid's width inside the column (container units), and a size
+   container on the grid would hold the diagram's fixed big view, which
+   sits inside it; so it is left. */
+@media (min-width: 1180px) {
+  .reader.sec-read { max-width: none; }
+  .reader.sec-read > .blk { max-width: var(--read); }
+  .reader.sec-read > .blk:has(> .bcol > .tbl:only-child, > .bcol > .rowx:only-child > .tbl) {
+    max-width: none;
+    grid-template-columns: 104px minmax(0, 1fr);
+  }
+  .sec-grid-norail .reader.sec-read > .blk:has(> .bcol > .tbl:only-child, > .bcol > .rowx:only-child > .tbl) {
+    margin-right: calc(-1 * (var(--sec-gap) + var(--sec-rail)));
+  }
+  .reader.sec-read > .blk:has(> .bcol > .rowx:only-child > .tbl) > .bcol > .rowx > :not(.tbl) {
+    max-width: calc(var(--read) - 128px);
+  }
+  .sec-grid-norail .reader.sec-read > .blk:has(> .bcol > .rowx:only-child > .tbl) > .bcol > .rowx > :not(.tbl) {
+    max-width: min(calc(var(--read) - 128px), calc(100% - var(--sec-gap) - var(--sec-rail)));
+  }
+}
+
+/* The column runs the full height of the page, so its hairline is an edge to
+   the reading column rather than a stub beside the first screenful; the
+   content inside it is what sticks. */
+.srail {
+  border-left: 1px solid var(--g200);
+  padding-left: 24px;
+  align-self: stretch;
+}
+.srail > .srail-body {
+  position: sticky;
+  /* 24px below the shell's sticky 64px header, so the rail's own head is not
+     tucked under it once the page scrolls. */
+  top: 88px;
+  /* A rail longer than the window has to scroll on its own, or its foot is
+     unreachable while the sticky box stays put. */
+  max-height: calc(100vh - 112px);
+  overflow-y: auto;
+}
+.sec-rail-fold { display: none; }
+
+.rail-head {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500 */
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--ink);
+  margin-bottom: 16px;
+}
+/* What is on this page, not a second telling of it: the titles of the screen's
+   rule boxes, in mono, on hairlines. */
+.rail-rules {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  border-top: 1px solid var(--g200);
+}
+/* P12 (pre-beta audit): this rule text is the primary source the rail holds,
+   not a label, so it reads in the body face at body size. The head above it
+   ("Rules on this page") stays mono — that is a label, not the rule. */
+.rail-rules li {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--g900);
+  border-bottom: 1px solid var(--g150);
+  padding: 9px 0;
+}
+.rail-mnem { background: var(--ink); color: var(--paper); padding: 16px; margin-bottom: 4px; }
+.rail-mnem-word {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: .12em;
+  margin-bottom: 10px;
+}
+.rail-mnem-word.is-phrase { font-size: 17px; line-height: 1.3; letter-spacing: 0; }
+.rail-mnem ul { list-style: none; margin: 0; padding: 0; }
+.rail-mnem li {
+  font-size: 12px;
+  line-height: 1.35;
+  padding: 6px 0;
+  border-top: 1px solid color-mix(in srgb, var(--paper) 22%, transparent);
+  color: inherit;
+  opacity: .86;
+}
+.rail-mnem li b {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-weight: 500;
+  opacity: .72;
+  margin-right: 6px;
+}
+/* Breadcrumb, band, title. */
+.crumb {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500 */
+  margin-bottom: 24px;
+}
+.crumb a:hover { color: var(--ink); }
+.crumb-sep { color: var(--g600); margin: 0 8px; } /* see the ramp in products.css */
+.crumb-here { color: var(--ink); }
+/* An H2 group is a step of the trail with no page behind it: grey, unlinked,
+   and not the current page — that is the last crumb's job, and only one item
+   on a trail can hold it. */
+.crumb-group { color: var(--g700); }
+
+.band {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--g700);
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--g200);
+  padding: 8px 0;
+  margin-bottom: 32px;
+}
+.band-sep { color: var(--g600); } /* see the ramp in products.css */
+
+.sec-h1 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 42px;
+  line-height: 1.04;
+  letter-spacing: -.036em;
+  margin: 0 0 32px;
+}
+/* Short or full (`NotesSwitch`), under the title of every chapter page. Two
+   words on a hairline; the one in use is ink with a line under it, the way
+   the theme switch and the study nav say "on". 44px tall, so a thumb can hit
+   either. */
+.notesw-wrap { margin: -14px 0 26px; }
+.notesw { display: inline-flex; gap: 22px; border-bottom: 1px solid var(--g200); }
+.notesw button {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0 2px;
+  margin-bottom: -1px;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--g600);
+  cursor: pointer;
+}
+.notesw button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); cursor: default; }
+.notesw button:hover { color: var(--ink); }
+.notesw[aria-busy="true"] { opacity: .6; }
+.notesw-err { margin: 6px 0 0; font-size: 14px; color: var(--g700); }
+.notesw-err:empty { margin: 0; }
+
+/* A mark, not text: 21px mono at weight 700 clears WCAG's large-text
+   threshold (18.66px bold), where the bar is 3:1 and --sig passes on paper at
+   3.18. See the amber rule in tokens.css. */
+.sec-no {
+  display: block;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: var(--sig);
+  margin-bottom: 12px;
+}
+
+/* The section read aloud, between the heading and the reading. A hairline and
+   a mono label, because that is how every other block of a section announces
+   itself; the player is the browser's own and is left alone but for its
+   width, which is the reading measure so it does not run the full grid. */
+.secaudio {
+  border-top: 1px solid var(--g200);
+  padding-top: 14px;
+  margin: 0 0 32px;
+}
+.secaudio-lab { margin: 0 0 10px; }
+.secaudio-player {
+  display: block;
+  width: 100%;
+  max-width: var(--read);
+}
+
+/* Footer: the count on its own mono line, then the two ways out as equal
+   halves of one band between hairlines. No boxes — a destination is a place to
+   go, not a button to press. */
+.secfoot { margin-top: 48px; }
+.secfoot-count {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500 */
+  margin: 0 0 12px;
+}
+/* The one number that moves as you read. Text at 11px, so the deep amber. */
+.secfoot-at { color: var(--sig-deep); }
+.secfoot-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid var(--g200);
+  border-bottom: 1px solid var(--g200);
+}
+.secfoot-prev, .secfoot-next { display: block; min-width: 0; padding: 18px 0; }
+.secfoot-prev { color: var(--g600); padding-right: 20px; }
+.secfoot-next { color: var(--ink); border-left: 1px solid var(--g200); padding-left: 20px; }
+.secfoot-prev:hover, .secfoot-next:hover { background: var(--g50); }
+/* One destination takes the whole row. */
+.secfoot-wide { grid-column: 1 / -1; border-left: 0; padding-left: 0; padding-right: 0; }
+.secfoot-dir {
+  display: block;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500 */
+  margin-bottom: 5px;
+}
+.secfoot-title {
+  display: block;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -.02em;
+  line-height: 1.25;
+}
+
+/* The disclosure marker is the browser's, and it is a triangle in every
+   browser's own idiom; the house sign is a mono + and -. */
+.sec-rail-fold > summary { list-style: none; }
+.sec-rail-fold > summary::-webkit-details-marker { display: none; }
+.sec-rail-fold > summary::before {
+  content: "+";
+  font-family: var(--font-mono), ui-monospace, monospace;
+  color: var(--g600);
+  margin-right: 10px;
+}
+.sec-rail-fold[open] > summary::before { content: "\2212"; }
+
+/* 1180 is where the desktop reading screen begins: the margin labels come in,
+   and the rail takes its column. Below it the rail folds into a closed block
+   under the title, because a 300px rail beside a 700px window leaves a reading
+   column of about forty characters. */
+@media (max-width: 1179px) {
+  .sec-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .srail { display: none; }
+  .sec-rail-fold {
+    display: block;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--g200);
+    margin-bottom: 32px;
+  }
+  .sec-rail-fold > summary {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 10px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--g700); /* was --g500 */
+    padding: 10px 0;
+    cursor: pointer;
+  }
+  .sec-rail-fold[open] > summary { color: var(--ink); }
+  .sec-rail-fold .srail-body {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    padding-bottom: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sec-h1 { font-size: 33px; }
+  .secfoot-links { grid-template-columns: minmax(0, 1fr); }
+  .secfoot-next { border-left: 0; border-top: 1px solid var(--g200); padding-left: 0; }
+  .secfoot-prev { padding-right: 0; }
+}
+
+/* The slim line at the end of every course page (`StudyFooter`): the public
+   footer's own voice (`.pubfoot-*`, public.css), on the study column's own
+   left edge. In the page's flow and never fixed, so it covers nothing. */
+.sfoot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 10px; /* tap: only a very narrow phone wraps it */
+  border-top: 1px solid var(--g200);
+  padding: 14px 20px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--g700);
+}
+.sfoot a:hover { color: var(--ink); }
+@media (max-width: 340px) { .sfoot { padding-inline: 16px; } }
+@media (min-width: 1024px) { .sfoot { padding-inline: 32px; } }
+/* None while a timed exam is running: `.exam-wrap` is the runner's own box,
+   and the start screen and the results do not wear it. */
+main:has(.exam-wrap) + .sfoot { display: none; }
+
+/* The bottom tab strip on a phone: a 48px target, inset from the edges, and
+   clear of the home indicator. */
+.mnav {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  border-top: 1px solid var(--g200);
+  background: var(--paper);
+  padding: 0 8px env(safe-area-inset-bottom);
+}
+.mnav a {
+  /* As wide as its label plus an equal share of what is left, so the space
+     falls between the labels rather than inside the widest ones: with equal
+     tabs, "CHAPTERS PRACTICE" read as one phrase on narrow phones (13px
+     apart at 360, 9px at 340; check round 2, 7 Nov 2026). */
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-top: 2px solid transparent;
+  margin-top: -1px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500 */
+}
+/* 12px at every width: nothing a reader taps is set smaller (F2-12; it was
+   9px, then 11px). "CHAPTERS", the longest label, is about 58px in 12px
+   mono with no letter spacing, so the spacing is what gives way on narrow
+   phones. */
+@media (max-width: 400px) { .mnav a { letter-spacing: 0; } }
+/* Under 340 the bar's own side padding goes too, so its 8px a side is more
+   space between the labels. */
+@media (max-width: 339px) { .mnav { padding-inline: 0; } }
+.mnav a[aria-current="page"] { color: var(--ink); border-top-color: var(--sig); }
+@media (min-width: 1024px) { .mnav { display: none; } }
+/* A link the keyboard moves to is scrolled clear of the bar, not under it
+   (F2-23 in the October audit, WCAG 2.4.11): the bar is 49px plus the home
+   indicator. Only the bottom: the top already has its own per-target
+   offsets (`scroll-margin-top` in exams.css and products.css), and a
+   page-wide top padding would add to every one of them. */
+@media (max-width: 1023px) {
+  html:has(.mnav) { scroll-padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+}
+
+/* The "needs an account" mark under Today and Progress when the reader is
+   signed out (B5 in the pre-beta audit): a second line, not more width on
+   the first one, since five labels share a 375px row. It
+   was the word "account" at 8px, and 7px at 400 and under (F2-12); it is a
+   9 by 11 lock in `--g600` now (5.74:1 light, 7.94:1 dark; a mark needs
+   3:1), and the word is kept for screen readers in the markup. */
+.mnav-lock { display: block; margin-top: 3px; color: var(--g600); }
+
+/* The mark at the end of a section's reading that says it was read (F3-14,
+   `ReadBeacon`). One pixel tall rather than none, so every browser's
+   IntersectionObserver reports it as it comes into view. */
+.read-end { display: block; height: 1px; }

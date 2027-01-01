@@ -1,0 +1,443 @@
+questions:
+- id: ch11-e01
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney had spent a decade preparing residential closing documents and had never tried a case.
+    Company, facing a multi-party construction-defect suit involving competing engineering experts
+    and a two-week jury trial, asked Attorney to serve as lead trial counsel. Attorney accepted the
+    engagement and signed a retainer the same afternoon. Attorney arranged no association with a
+    trial lawyer, set aside no time to study the field, and faced no emergency that made a referral
+    impractical. Before signing, Company's president had put in writing that Company understood Attorney
+    had never tried a case and wished to proceed anyway. Trial was still eleven months away, and
+    nothing in the case had yet gone wrong. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney undertook a matter beyond his competence with no gap-filling route."
+    B: "No, because no hearing has occurred and the client has suffered no harm."
+    C: >-
+      No, because the client's signed acknowledgment of the inexperience permits the representation.
+    D: >-
+      No, because a lawyer's diligent effort satisfies the competence standard whatever his experience.
+  answer: A
+  why_right: >-
+    Competence is the legal knowledge, skill, thoroughness and preparation reasonably necessary for
+    the representation, and the required level scales with the matter: major litigation demands
+    more. Attorney took on a two-week jury trial after a decade of closing documents, arranged no
+    association, planned no study, and faced no emergency. Rule 1.1 looks at the work, and Company's
+    written consent does not supply what was missing. (Chapter 11, section 11.1.1)
+  why_wrong:
+    B: >-
+      Harm is the wrong measure. Rule 1.1 looks at the work and does not wait for a loss. That
+      nothing has gone wrong yet leaves untouched whether the preparation reasonably necessary was
+      there when Attorney took the case.
+    C: >-
+      A client's signature does not lower the standard. The rule asks what the lawyer brought to the
+      matter, and the client's agreement adds nothing to that. The acknowledgment shows Company knew
+      about the gap, not that it was closed.
+    D: >-
+      Effort is not the standard. Competence is measured by the legal knowledge, skill, thoroughness
+      and preparation reasonably necessary for the matter, and that requirement scales to what is
+      at stake. Hard work does not supply trial skill for complex litigation.
+- id: ch11-e02
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney limited her practice to commercial tax planning and had never appeared in a contested
+    civil matter. A longtime Client was served late one evening with an application for a temporary
+    restraining order set for hearing the next morning, and no litigator could be reached overnight.
+    Attorney appeared, argued that the notice period had not been met, and obtained a two-week continuance
+    that preserved the status quo. After the hearing, with the emergency past and several litigators
+    available, Attorney agreed to carry the injunction case through final judgment. Client raised
+    no objection to that arrangement. Attorney planned neither to associate with a litigator nor
+    to study the field. May Attorney handle the injunction case through final judgment?
+  options:
+    A: >-
+      Yes, because the impracticality of referral that night justifies completing the whole matter.
+    B: "Yes, because Client's willingness to continue supplies consent for the whole case."
+    C: "No, because emergency assistance is limited to what the emergency reasonably requires."
+    D: "No, because a lawyer new to a practice area may never appear."
+  answer: C
+  why_right: >-
+    In an emergency a lawyer may give advice or assistance in a matter in which the lawyer does not
+    have the skill ordinarily required, where referral, consultation or association would be impractical,
+    limited to what is reasonably necessary in the circumstances. The continuance answered the emergency.
+    Once litigators were available the ordinary routes govern, and Attorney chose none of them. (Chapter
+    11, section 11.1.1)
+  why_wrong:
+    A: >-
+      This treats the trigger as a license. Impracticality of referral opens the emergency route;
+      it is not authority over the underlying matter. Even in an emergency, assistance is limited
+      to what is reasonably necessary, and by morning litigators were available.
+    B: >-
+      Client's agreement does not supply the missing skill. Rule 1.1 looks at the work, and an
+      agreement adds no knowledge to it. Consent belongs to the separate step of retaining a lawyer
+      outside the firm.
+    D: >-
+      This states the rule far too strongly. A lawyer need not necessarily have special training
+      or prior experience to handle legal problems of a type with which the lawyer is unfamiliar,
+      and a wholly novel field can be reached through necessary study.
+- id: ch11-e03
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney was admitted to the bar four months ago and joined a two-lawyer office. Tenant asked
+    Attorney to handle a security-deposit dispute governed by a local ordinance Attorney had never
+    read. The matter turned on one ordinance, one lease and a single hearing before a housing referee,
+    and nothing about it was complex or specialized. Attorney told Tenant about the lack of prior
+    experience, then spent three days working through the ordinance, the leading practice handbook
+    and the referee's published decisions before drafting the claim. Attorney also asked the senior
+    lawyer in the office to read the finished papers, and that lawyer found no gaps. The hearing
+    was six weeks off. Was Attorney's acceptance of the matter proper?
+  options:
+    A: "Yes, because Tenant was told about the lack of prior experience."
+    B: >-
+      Yes, because reasonable preparation could bring Attorney to the competence this matter required.
+    C: "No, because a newly admitted lawyer may not accept an unfamiliar matter."
+    D: "No, unless Attorney first associated with a lawyer of established competence."
+  answer: B
+  why_right: >-
+    A lawyer need not necessarily have special training or prior experience to handle legal problems
+    of a type with which the lawyer is unfamiliar, and may accept a matter where the requisite level
+    of competence can be achieved by reasonable preparation. Routine matters demand less. A one-ordinance
+    deposit claim before a referee is routine, and three days with the ordinance and the handbook
+    is that preparation. (Chapter 11, section 11.1.1)
+  why_wrong:
+    A: >-
+      Telling Tenant about the gap is not what made this proper. Rule 1.1 looks at the work, so
+      notice alone would not have saved the representation had the preparation been missing. What
+      carries the answer is the preparation Attorney did.
+    C: >-
+      Newness at the bar is no bar. A newly admitted lawyer can be as competent as a practitioner
+      with long experience. What matters is whether the knowledge and preparation reasonably necessary
+      for this matter were reached, and here they were.
+    D: >-
+      Association is one route, not the only one. Rule 1.1 neither lists nor counts the routes open
+      to a lawyer who lacks initial competence, and necessary study and reasonable preparation stand
+      beside association. Attorney prepared and had a colleague read the papers.
+- id: ch11-e04
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represented Executor in winding up an estate that held mineral interests in another
+    state. Attorney needed local counsel there and picked a name at random from an online directory,
+    without reading the listing, checking the lawyer's standing, or speaking to anyone who had worked
+    with him. Attorney then explained the arrangement to Executor in detail, described the fee split
+    and the risks of using an unknown lawyer, and obtained written informed consent to bringing the
+    outside lawyer in. Attorney signed an engagement letter with the outside lawyer that afternoon.
+    The outside lawyer practiced only in family court and had never handled a mineral title. Was
+    it proper for Attorney to retain the outside lawyer?
+  options:
+    A: "Yes, because Executor gave written informed consent to the whole arrangement."
+    B: "Yes, because a lawyer may divide work with any lawyer holding a license."
+    C: >-
+      No, because nothing gave Attorney a reasonable basis for believing the outside lawyer would
+      contribute.
+    D: "No, unless the engagement letter with the outside lawyer was signed by Executor."
+  answer: C
+  why_right: >-
+    Retaining a lawyer outside your firm is a separate step with its own two duties: you must reasonably
+    believe that lawyer's services will contribute to the competent and ethical representation of
+    the client, and you should ordinarily obtain the client's informed consent. Attorney satisfied
+    the second and skipped the first, picking a name at random, so retaining him was not proper.
+    (Chapter 11, section 11.1.1)
+  why_wrong:
+    A: >-
+      Consent is one of the two duties attached to this step, not both. The other is that the retaining
+      lawyer must reasonably believe the outside lawyer's services will contribute to the competent
+      and ethical representation of the client. Executor's consent leaves that duty untouched.
+    B: >-
+      A license to practice is not the measure. Before retaining a lawyer outside the firm, the lawyer
+      must reasonably believe that lawyer's services will contribute to the competent and ethical
+      representation of the client. Picking a name at random supplies no basis for that belief.
+    D: >-
+      No signature requirement of this kind exists. The step requires the reasonable belief about
+      the outside lawyer's contribution together with the client's informed consent, which Executor
+      gave. A client signature on the engagement letter leaves the missing belief unaddressed.
+- id: ch11-e05
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.1.2"
+  primary_rule: "1.1"
+  rules:
+  - "1.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney moved every client file to a consumer file-sharing service so that documents could be
+    reached from anywhere. The default setting made any file reachable by anyone holding its link,
+    and the service's own support page said so on the first screen. A colleague warned Attorney twice
+    that links to litigation folders were circulating outside the office and that offices in the
+    area used access controls as a matter of course. Attorney kept the default, saying the arrangement
+    had worked for six years without a single misused file. Attorney had never read anything about
+    how the service handled access, though every continuing legal education requirement the state
+    imposed had been met. No file was in fact exposed. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because competence covers understanding the risks of technology used in the representation.
+    B: "No, because Attorney met every continuing legal education requirement the state imposed."
+    C: "No, because the rules prescribe no particular software setting or security tool."
+    D: "No, because six years without a misused file show the method was sound."
+  answer: A
+  why_right: >-
+    To maintain the requisite knowledge and skill a lawyer should keep abreast of changes in the
+    law and its practice, including the benefits and risks associated with relevant technology, and
+    the black letter's knowledge, skill, thoroughness and preparation reach the tools actually used,
+    to the extent reasonably necessary for the representation. Attorney read nothing about how the
+    service handled access and kept the default after two warnings. (Chapter 11, section 11.1.2)
+  why_wrong:
+    B: >-
+      Credit hours are one limb of three. A lawyer should keep abreast of changes in the law and
+      its practice, including the benefits and risks of relevant technology; engage in continuing
+      study and education; and comply with all continuing legal education requirements. The state's
+      hours satisfy one limb.
+    C: >-
+      Competence asks whether the lawyer understands the benefits and risks of the technology actually
+      used. Using a tool without understanding its known risks is itself a potential competence gap,
+      and a lawyer who uses technology in practice can't disclaim awareness of that technology's
+      known vulnerabilities.
+    D: >-
+      A clean record answers the wrong point. Competence asks that the lawyer understand the benefits
+      and risks of the technology actually used, not merely that harm be avoided until it materializes.
+      The six quiet years drop out of the analysis.
+- id: ch11-e06
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney agreed to pursue a wage claim for Employee and filed the initial charge in March. Nothing
+    further happened for seven months: no records were requested, the assigned investigator was never
+    contacted, and the file sat untouched on a shelf. Attorney later explained that a heavy caseload
+    had pushed the matter down the pile and that nothing about it seemed urgent. Employee telephoned
+    twice during that stretch to ask how matters stood. The limitations period had more than two
+    years left to run, no hearing had been scheduled, and no agency deadline had come and gone. Employee
+    lost nothing, and the claim is still alive. This was the only matter Attorney had let sit. Is
+    Attorney subject to discipline?
+  options:
+    A: "Yes, because a single stretch of procrastination breaches the diligence duty by itself."
+    B: "No, because no deadline was missed and Employee suffered no harm."
+    C: "No, because discipline for neglect requires a pattern across more than one matter."
+    D: "No, because a heavy caseload excuses delay in a matter that is not urgent."
+  answer: A
+  why_right: >-
+    A lawyer shall act with reasonable diligence and promptness in representing a client. One
+    unreasonable delay can be enough for discipline under Rule 1.3, and neglect requires neither
+    actual
+    harm nor a missed filing date. Seven months in which no records were requested and the file sat
+    untouched is neglect on those terms. Attorney is subject to discipline. (Chapter 11, section
+    11.2.1)
+  why_wrong:
+    B: >-
+      Harm is not the measure. A statute of limitations that has not run and a deadline that was
+      never missed provide no defense, because neglect requires neither actual harm nor a missed
+      filing date. Harm belongs to the malpractice track.
+    C: >-
+      No pattern is needed. One unreasonable delay can be enough for discipline under the diligence
+      rule. That this was the only matter Attorney had let sit therefore changes nothing about
+      whether
+      a violation occurred.
+    D: >-
+      Workload cuts the other way. Diligence covers controlling the caseload so that each matter
+      can be handled competently, so a crowded docket is itself something the rule asks the lawyer
+      to manage. Personal hardship affects the severity of the sanction, not whether a violation
+      occurred.
+- id: ch11-e07
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney represented Plaintiff in a suit against a former business partner. Two days before the
+    hearing on Plaintiff's motion to freeze the partner's accounts, opposing counsel asked Attorney
+    to agree to a six-week postponement, explaining that a family commitment made the date difficult.
+    Attorney knew that the partner had been moving money abroad in weekly transfers, and that the
+    freeze order was the only thing standing between Plaintiff and an empty judgment. Attorney also
+    knew that Plaintiff wanted the hearing kept on the calendar. Treating the request as an ordinary
+    professional courtesy that one lawyer owes another, Attorney agreed to the six weeks. During
+    the delay the accounts were emptied. Was Attorney's agreement to the postponement proper?
+  options:
+    A: "Yes, because promptness never precludes agreeing to a reasonable request for postponement."
+    B: "Yes, because courtesy toward opposing counsel is part of the diligence duty."
+    C: "No, because the delay Attorney granted prejudiced Plaintiff's position in the matter."
+    D: "No, unless opposing counsel's stated family commitment turns out to be genuine."
+  answer: C
+  why_right: >-
+    Promptness does not preclude agreeing to a reasonable request for a postponement that will not
+    prejudice the client. That is a safe harbor rather than a license: agreeing to a delay that does
+    prejudice the client can itself violate Rule 1.3. The freeze was all that stood between Plaintiff
+    and an empty judgment, so the six weeks prejudiced the client. (Chapter 11, section 11.2.1)
+  why_wrong:
+    A: >-
+      The safe harbor carries its condition: promptness does not preclude agreeing to a reasonable
+      request for a postponement that will not prejudice the client. Dropping the no-prejudice half
+      turns a conditional permission into a blanket one. Here the delay let the accounts empty.
+    B: >-
+      Courtesy has a place, but not this one. Diligence asks the lawyer to take whatever lawful and
+      ethical steps are necessary to vindicate the client's cause despite opposition, obstruction
+      or personal inconvenience. Being civil is no reason to grant a delay that costs the judgment.
+    D: >-
+      Sincerity is not what is measured. The condition attached to a postponement is prejudice to
+      the client, not the honesty of the lawyer asking. A genuine family commitment would leave the
+      six weeks just as damaging to Plaintiff.
+- id: ch11-e08
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.2.2"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney has practiced alone for eleven years and carries active litigation files with court
+    deadlines. Two years ago Attorney asked a lawyer across the hall to step in if Attorney were
+    to die or become disabled, and that lawyer agreed in a conversation both of them recall the same
+    way. Under the arrangement the second lawyer would review the client files, notify each client
+    of the death or disability, and decide whether anything needed immediate protective action. Nothing
+    about the arrangement was ever written down, and no client was told that it existed. A bar investigator
+    reviewing an unrelated complaint learned of the arrangement and questioned whether an unwritten
+    one was enough. Attorney has never missed a deadline. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a sole practitioner's succession plan must be reduced to writing."
+    B: "Yes, because every client should have been told that the designation existed."
+    C: "No, because Attorney has never missed a deadline in eleven years."
+    D: "No, because the plan designates a lawyer to take the three protective steps."
+  answer: D
+  why_right: >-
+    The duty of diligence may require a sole practitioner to prepare a plan designating another competent
+    lawyer to review client files, notify each client of the lawyer's death or disability, and determine
+    whether there is a need for immediate protective action. Reducing that plan to writing is prudent
+    practice rather than rule text. Attorney's arrangement authorizes those three steps, so Attorney
+    is not subject to discipline. (Chapter 11, section 11.2.2)
+  why_wrong:
+    A: >-
+      Form is not what fails a plan. Reducing a succession plan to writing is prudent practice rather
+      than rule text, so a plan that designates a competent lawyer is not deficient merely because
+      nobody wrote it down. What counts is that the designation exists beforehand.
+    B: >-
+      The designated lawyer must be authorized to review the client files, notify each client of
+      the death or disability, and determine whether immediate protective action is needed. Telling
+      clients in advance that a designation exists is not among those three steps.
+    C: >-
+      A clean deadline record is not the measure. Diligence asks whether a sole practitioner has
+      a plan in place before a crisis, precisely because the uneventful years are what make the plan
+      look unnecessary. Attorney does have such a plan.
+- id: ch11-e09
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.3.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Attorney never answered two renewal notices for Client's trademark, and the registration lapsed.
+    The state bar opened a disciplinary proceeding, and in the same month Client filed a civil
+    action against Attorney seeking damages. The bar's file rests on the unanswered notices alone
+    and records no loss to Client at all. In the civil action Attorney produced evidence that Client
+    had closed that line of business years earlier and given up the mark. Attorney's counsel has
+    asked the civil court to treat the disciplinary charge as settling the question of liability,
+    and has separately asked the bar to hold its own case until the civil verdict arrives. Which of
+    the following best describes how the two proceedings relate?
+  options:
+    A: "The civil court must treat a disciplinary finding as proof of liability."
+    B: "The bar must await the civil verdict before imposing any sanction on Attorney."
+    C: "Each proceeding runs on its own, and neither result automatically decides the other."
+    D: "A civil recovery is required before the bar may find any violation."
+  answer: C
+  why_right: >-
+    Discipline and malpractice are independent proceedings: one may proceed without the other, and
+    one result does not automatically decide the other. An ethics violation creates no presumption
+    of
+    malpractice, though it is relevant evidence courts may consider. Discipline requires no harm;
+    malpractice requires actual harm and but-for causation. So the bar may act on the unanswered
+    notices alone while the civil plaintiff recovers nothing. (Chapter 11, section 11.3.1)
+  why_wrong:
+    A: >-
+      An ethics violation creates no presumption of malpractice, although it is relevant evidence
+      a court may consider. The civil plaintiff must still prove each element, including actual harm
+      and but-for causation, by a preponderance of the evidence.
+    B: >-
+      The two are independent proceedings, and one may proceed without the other. Nothing makes the
+      bar's timetable depend on a civil verdict. The disciplinary question is whether the rules were
+      broken, and that needs no showing of harm.
+    D: >-
+      This reverses the harm rule. Discipline requires no harm; the violation itself is the trigger.
+      Harm and but-for causation belong to the malpractice side, which is why a lawyer may be disciplined
+      in a matter where the civil plaintiff recovers nothing.
+- id: ch11-e10
+  tier: chapter-end
+  chapter: "13-ch11.md"
+  section: "11.3.1"
+  primary_rule: "1.3"
+  rules:
+  - "1.3"
+  call_family: civil
+  difficulty: 1
+  stem: >-
+    Attorney was retained by Tenant to send a lease-renewal notice by the deadline the lease set.
+    Attorney calendared the wrong month and sent nothing until eleven days after that date had passed.
+    Landlord, who wanted the space occupied and had no other prospect, renewed on identical terms
+    anyway and never raised the late notice. Tenant paid no additional rent, lost no purchase option,
+    and bore no relocation or holdover cost of any kind. Tenant nonetheless sued Attorney for the
+    missed deadline, seeking damages, and separately complained to the state bar. Attorney concedes
+    that the deadline was blown and offers no excuse for it. Is Attorney subject to civil liability?
+  options:
+    A: "Yes, because missing the contractual deadline breached the duty of diligence."
+    B: "Yes, because a disciplinary violation is proof of liability in the civil action."
+    C: "No, because Tenant cannot show the actual harm that liability requires."
+    D: "No, unless the bar first finds that Attorney violated the diligence rule."
+  answer: C
+  why_right: >-
+    Discipline requires no harm; malpractice requires actual harm and but-for causation, proved by
+    a preponderance of the evidence. A lawyer who procrastinates and corrects the problem before
+    any harm occurs is disciplinable but is not yet civilly liable. Landlord renewed on identical
+    terms and Tenant bore no cost of any kind, so the damages element fails. (Chapter 11, section
+    11.3.1)
+  why_wrong:
+    A: >-
+      This answers the disciplinary track rather than the one asked about. Subject to discipline
+      means harm is irrelevant, while liability requires actual harm and but-for causation. The blown
+      deadline leaves the civil claim without the loss the second track requires.
+    B: >-
+      An ethics violation creates no presumption of malpractice; it is relevant evidence courts may
+      consider, not proof in itself. The plaintiff must still prove each element, including actual
+      damages, and the renewal on identical terms leaves nothing to compensate.
+    D: >-
+      No such sequence exists. Discipline and malpractice are independent proceedings; one may proceed
+      without the other, and one result does not automatically decide the other. This claim fails
+      for the missing
+      harm, not the absence of a disciplinary finding.

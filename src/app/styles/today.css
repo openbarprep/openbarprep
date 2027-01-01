@@ -1,0 +1,418 @@
+/* Today: the greeting, the readiness number, the day's rows, and the four
+   cards beside them. The grammar is the practice hub's — mono labels,
+   hairline rows, and amber for the one thing here worth acting on — with one
+   thing this screen has that no other does: a number big enough to be the
+   first thing seen. The amber rule in tokens.css is what "the one thing"
+   means: on this page it is the misses card and the meter's leading
+   segment, and nothing else.
+
+   The class names are `t`-prefixed rather than the design study's `pn/pt/pm`
+   because `.planrow` is already the enrollment form's plan chooser in
+   plan.css, and two different rows under one name is how a stylesheet starts
+   lying. */
+
+.today { max-width: var(--page); }
+
+/* The day, as a sentence. 53px is the largest type on the site and this is
+   the only place it is used: the reader should know what day they are on
+   before they have focused on anything else. */
+.greet {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 53px;
+  font-weight: 800;
+  letter-spacing: -.038em;
+  line-height: 1;
+  margin: 0 0 14px;
+}
+.greetsub {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g500: 3.95:1 at 12px; --g600 is 5.74:1 */
+  margin: 0 0 48px;
+}
+
+.tgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--rail-w);
+  gap: var(--rail-gap);
+  align-items: start;
+}
+.tleft { min-width: 0; }
+
+/* ── readiness ─────────────────────────────────────────────────────────── */
+
+/* The block is shared with Progress, and so is its width. Here it sits in the
+   left column of `.tgrid`, which is what `--page` leaves after the rail;
+   there it is the top of a page with no rail at all, and without this cap it
+   drew a meter half again as long for the same number. The cap is that same
+   subtraction, written once. */
+.rdy {
+  border-top: 2px solid var(--ink);
+  padding-top: 16px;
+  margin-bottom: 40px;
+  max-width: calc(var(--page) - var(--rail-w) - var(--rail-gap));
+}
+/* The label and the number are one heading on Progress and a plain block on
+   Today, so both are spans in a wrapper the caller chooses the tag of. */
+.rdy-head { margin: 0; font-weight: inherit; }
+.rdy-l {
+  display: block;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g500: 3.95:1 at 10px; --g600 is 5.74:1 */
+  margin: 0;
+}
+/* 66px at weight 800 is large text several times over, so the numerals could
+   take the amber — but they do not. The number is a fact about the reader,
+   not a state of the page, and the only amber here is the segment the bar has
+   reached. */
+.rdy-n {
+  display: block;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 66px;
+  font-weight: 800;
+  letter-spacing: -.045em;
+  line-height: 1;
+  margin: 14px 0 16px;
+}
+.rdy-n sup {
+  font-size: 26px;
+  font-weight: 600;
+  vertical-align: super;
+  letter-spacing: -.01em;
+}
+
+/* Where the number would have been, when it could not be read. Mono and small
+   and in the greys the other "not now" lines take: the block keeps its label
+   and its place, and says plainly that it has nothing to report. No bar under
+   it — an empty bar is still a bar, and it would read as zero. */
+.rdy-none {
+  display: block;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600); /* was --g500: 3.95:1 at 12px; --g600 is 5.74:1 */
+  margin: 14px 0 0;
+}
+
+/* The same line, for the other reason there is no number: a reader who has
+   not done anything yet. A sentence rather than three words, so it wraps
+   inside the reading measure and keeps the tracking off the long line. */
+.rdy-nil {
+  max-width: 62ch;
+  letter-spacing: .02em;
+  line-height: 1.5;
+}
+
+/* Twenty blocks, five points each: countable at a glance, where a continuous
+   bar has to be measured against its own end. */
+.segbar { display: flex; gap: 3px; }
+.segbar i { flex: 1; height: 8px; background: var(--g200); }
+.segbar i.on { background: var(--ink); }
+/* The one mark on this half of the screen. A bar, so `--sig`. */
+.segbar i.edge { background: var(--sig); }
+
+/* ── the day's rows ────────────────────────────────────────────────────── */
+
+.tcount {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g500: 3.95:1 at 10px; --g600 is 5.74:1 */
+  margin: 0 0 14px;
+}
+.tplan {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--ink);
+}
+.trow {
+  display: grid;
+  /* The ground the title's stretched overlay is measured against. */
+  position: relative;
+  /* The meta column is 120px rather than 96 because the longest thing that
+     goes in it is a sentence, not a duration: "6 sections left" on a
+     self-paced row, "60 q · 120 min" on an exam one. At 96 both wrapped onto
+     a second line and the row grew a step taller than its neighbours. */
+  grid-template-columns: 28px minmax(0, 1fr) 120px 88px;
+  gap: 16px;
+  align-items: center;
+  border-bottom: 1px solid var(--g150);
+  padding: 14px 0;
+  transition: background .12s ease;
+}
+.trow:hover { background: var(--g50); }
+.tn {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  color: var(--g600); /* was --g400: 2.5:1 at 11px; --g600 is 5.74:1 */
+}
+.tt {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -.022em;
+  line-height: 1.2;
+  min-width: 0;
+}
+/* The whole row is the way in, the way a practice row's is. The arrow is the
+   hover state: the colour barely moves, the arrow arrives. */
+.tt-go { color: var(--ink); }
+/* One link over the whole row, rather than a link per cell: the title's own
+   `::after` is stretched across `.trow`, so pressing the meta or the empty
+   space presses the title. The row keeps one tab stop and one accessible name
+   — the cell contents are still just text — and the Done button is raised
+   back over this below. */
+.tt-stretch::after { content: ""; position: absolute; inset: 0; }
+.tt-arw {
+  color: var(--ink);
+  margin-left: 8px;
+  opacity: 0;
+  transition: opacity .12s ease;
+}
+.trow:hover .tt-arw,
+.tt-go:focus-visible .tt-arw { opacity: 1; }
+.tm {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .04em;
+  color: var(--g600);
+}
+.ta { text-align: right; }
+/* P3 (pre-beta audit): a dated row's action cell holds two things now, not
+   one — the Open link made visible, stacked above the Done button, so Done
+   reads as the second thing in the cell rather than the only one. */
+.ta-tick { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+/* The one thing on the row the overlay must not swallow. Ticking a row and
+   opening it are different intentions, and this is the smaller target. */
+.tick-raise { position: relative; z-index: 1; }
+
+/* A row that is done goes quiet rather than away: the day still has to read
+   as the day it was, and a row that vanished when it was finished would leave
+   a reader wondering what they had done. */
+/* `--g600` rather than `--g500`, and the meta keeps the colour every other
+   row's meta has. A finished row is quieter than an open one by two steps
+   already — the title drops from ink and loses a weight — and the third step
+   only bought a title at 3.9:1 and a meta at 2.5:1, which is a row a reader
+   cannot read at all rather than one they have finished reading. */
+.trow-done .tt-go, .trow-done .tt { color: var(--g600); font-weight: 500; }
+/* A row already ticked. Grey, not amber: the tick says the block is behind
+   the reader, and the amber on this page belongs to the misses card, which is
+   the one thing here asking to be acted on. See the amber rule in
+   tokens.css. `--g600` is the colour the rest of a finished row already
+   takes, and it is the quietest grey that still clears 4.5:1 as text. */
+.tick-set {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--g600);
+}
+/* The one thing on a row to press. A hairline, like every other quiet control
+   on the site; it fills on hover the way the house button does. */
+.tick-btn {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--g700);
+  background: none;
+  border: 1px solid var(--g300);
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: border-color .12s ease, color .12s ease, background .12s ease;
+}
+.tick-btn:hover:not(:disabled) {
+  border-color: var(--ink);
+  color: var(--paper);
+  background: var(--ink);
+}
+.tick-btn:disabled { color: var(--g400); cursor: default; }
+
+/* The self-paced row's verb, in the cell a dated row keeps its Done button
+   in and at the same size, because it answers the same question: what is
+   there to press here. It is the row's own link a second time — the title is
+   the control — so it fills when the row is hovered rather than when it is
+   pointed at, and the row's arrow stands down for it. */
+.tick-verb {
+  display: inline-block;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--g700);
+  background: none;
+  border: 1px solid var(--g300);
+  padding: 6px 12px;
+  transition: border-color .12s ease, color .12s ease, background .12s ease;
+}
+.trow-verb:hover .tick-verb,
+.trow-verb:focus-within .tick-verb {
+  border-color: var(--ink);
+  color: var(--paper);
+  background: var(--ink);
+}
+.trow-verb .tt-arw { display: none; }
+
+/* Where the button was, when the tick did not land. Same mono and same size
+   as the button's own label, so the row does not jump; grey, because it is a
+   report and not a state to act on. The way back sits under it, underlined in
+   ink — the one thing here that IS to act on. */
+.tick-failed {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .08em;
+  color: var(--g600);
+  margin: 0;
+  padding: 6px 0;
+  max-width: 22ch;
+}
+.tick-failed-line { margin: 0; }
+/* "Marked done. Undo" (F3-13): the same report-and-way-back shape as a
+   failed tick, for the few seconds before the row is read again. */
+.tick-retry:disabled { color: var(--g600); cursor: default; text-decoration: none; }
+.tick-retry {
+  font: inherit;
+  letter-spacing: inherit;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  padding: 2px 0 0;
+  margin: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tick-retry:hover { text-decoration-thickness: 2px; }
+
+.tempty {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--g600);
+  max-width: var(--read);
+  margin: 0;
+  padding: 18px 0;
+  border-top: 1px solid var(--g200);
+}
+
+/* C14 (pre-beta audit): what a brand new account reads in place of the
+   readiness block, its bar and its border — a report with nothing behind it
+   yet is not worth the same 2px ink rule the real number earns. */
+.tnodata {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--g600);
+  max-width: var(--read);
+  margin: 0 0 40px;
+  padding: 18px 0;
+  border-top: 1px solid var(--g200);
+}
+
+/* ── the four cards ────────────────────────────────────────────────────── */
+
+.tcards { display: flex; flex-direction: column; gap: 28px; }
+.tcard { border-top: 2px solid var(--ink); padding-top: 16px; }
+/* The only card that ever changes colour, and only when there is something
+   to fix. A 2px rule is a mark, so `--sig`. */
+.tcard-sig { border-top-color: var(--sig); }
+.tcard-l {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--g600); /* was --g500: 3.95:1 at 10px; --g600 is 5.74:1 */
+  margin: 0 0 12px;
+}
+.tcard-v {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 33px;
+  font-weight: 800;
+  letter-spacing: -.03em;
+  line-height: 1.05;
+  margin: 0;
+}
+/* A subject name is words, not a numeral, and 33px of it wrapped three times
+   in a 288px column. */
+.tcard-v-sm { font-size: 21px; font-weight: 700; letter-spacing: -.02em; }
+.tcard-s {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--g600);
+  margin: 8px 0 0;
+}
+.tcard-s-top { margin-top: 0; }
+.tcard-a {
+  display: inline-block;
+  margin-top: 12px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-bottom: 1px solid var(--g300);
+}
+.tcard-a:hover { border-bottom-color: var(--ink); }
+
+.tkeys { margin: 12px 0 0; }
+.tkeys > div {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+  padding: 4px 0;
+}
+.tkeys dd {
+  margin: 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .04em;
+  color: var(--g600);
+}
+.kbd {
+  display: inline-block;
+  min-width: 17px;
+  text-align: center;
+  border: 1px solid var(--g300);
+  padding: 0 4px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  color: var(--g700);
+}
+
+/* ── folds ─────────────────────────────────────────────────────────────── */
+
+@media (max-width: 1100px) {
+  /* The cards go under the day rather than squeezing beside it. They are the
+     second thing to read on this page at every width; here they are second in
+     the stack too. */
+  .tgrid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .tcards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .greet { font-size: 36px; }
+  .greetsub { margin-bottom: 32px; }
+  .rdy-n { font-size: 53px; }
+  .tcards { grid-template-columns: minmax(0, 1fr); }
+  /* On a phone a row is a title with its meta and its control under it. */
+  .trow {
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 4px 12px;
+    align-items: start;
+    padding: 16px 0;
+  }
+  .tn { padding-top: 5px; }
+  .tt { font-size: 19px; }
+  .tm { grid-column: 2; }
+  .ta { grid-column: 2; text-align: left; padding-top: 8px; }
+  .ta-tick { align-items: flex-start; }
+  .tt-arw { display: none; }
+}

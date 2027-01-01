@@ -1,0 +1,420 @@
+questions:
+- id: ch14-e01
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.1.1"
+  primary_rule: "3.4(a)"
+  rules:
+  - "3.4(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney served as in-house counsel to Manufacturer, a maker of commercial greenhouse ventilation
+    units. A former distributor sent Manufacturer a letter announcing that suit over a canceled supply
+    contract would be filed within the month, and Attorney read the letter the day it arrived. Manufacturer's
+    written retention schedule called for quarterly deletion of internal email, and the next deletion
+    was set for that same week. Attorney told the operations staff to run the deletion on schedule
+    and said nothing about the letter. The staff deleted several years of email about the distributor
+    account that afternoon. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because litigation was reasonably anticipated when Attorney told the staff to proceed.
+    B: "No, because the staff, not Attorney, carried out the deletion of the email."
+    C: "No, because no complaint had been filed when the email was deleted."
+    D: "No, because the deletion followed a retention schedule written long before the dispute."
+  answer: A
+  why_right: >-
+    A lawyer must not unlawfully destroy material with potential evidentiary value, or counsel another
+    person to do it. Routine destruction under a lawful retention policy is permissible only until
+    litigation is reasonably anticipated; the duty to preserve arises then, not at filing. A letter
+    promising suit put litigation in view, and Attorney told staff to delete email about the disputed
+    account. Attorney is subject to discipline. (Chapter 14, section 14.1.1)
+  why_wrong:
+    B: >-
+      The prohibition reaches counseling and assisting as fully as personal destruction. Attorney's
+      instruction to run the deletion is the operative act, and it makes no difference that other
+      hands carried it out.
+    C: >-
+      The duty to preserve doesn't wait for a filed complaint. It arises when litigation is reasonably
+      anticipated, and a letter promising suit within the month reaches that point comfortably.
+    D: >-
+      A retention schedule shields routine destruction only before litigation is reasonably anticipated.
+      After that, destroying relevant material is unlawful regardless of the policy's terms or how
+      consistently the company followed it.
+- id: ch14-e02
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.1.1"
+  primary_rule: "3.4(a)"
+  rules:
+  - "3.4(a)"
+  - "3.4(b)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney represented Defendant in a civil suit brought by a former tenant over a rooftop skylight
+    replacement. The only person who saw the work was Neighbor, whose account would badly hurt Defendant's
+    version of events. Neighbor had already told both sides that a subpoena would bring her to court.
+    Attorney learned that Neighbor had been offered seasonal work in another state and telephoned
+    her to say that taking the job through the trial date would spare her the trouble of testifying.
+    Attorney offered nothing of value and made no false statement. Neighbor took the job and did
+    not appear. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because Attorney offered Neighbor nothing of value and stated nothing false."
+    B: "Yes, because Neighbor was free to accept work in whatever state she chose."
+    C: "No, because urging a witness to leave the jurisdiction obstructs access to evidence."
+    D: "No, unless Neighbor's account would have been admissible at the trial itself."
+  answer: C
+  why_right: >-
+    Unlawfully obstructing another party's access to evidence includes urging a witness to depart
+    the jurisdiction so as to avoid testifying. Nothing in that branch turns on money changing hands
+    or on a false statement. Attorney pressed the out-of-state job on the only eyewitness as a way
+    to avoid the stand, and she did not appear. Attorney's conduct was not proper. (Chapter 14, section
+    14.1.1)
+  why_wrong:
+    A: >-
+      The absence of money or falsehood answers a different branch. Falsifying evidence, coaching
+      false testimony and offering an inducement prohibited by law sit alongside obstruction as separate
+      prohibitions. Clean hands on payment don't save this request.
+    B: >-
+      Neighbor's freedom to take a job is beside the point. The rule measures what the lawyer did,
+      and Attorney urged the departure precisely so that the account would be lost to the other side.
+    D: >-
+      Admissibility isn't the trigger. The prohibition runs against obstructing another party's access
+      to evidence, and an eyewitness account of the disputed work has potential evidentiary value.
+- id: ch14-e03
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.1.2"
+  primary_rule: "3.4(b)"
+  rules:
+  - "3.4(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney represented Plaintiff in a suit over a collapsed retaining wall at a community garden.
+    The only occurrence witness is a part-time baker who watched the wall give way and who is not
+    an expert. Testifying will cost the baker a full shift's pay and a day of bus fare across the
+    county. The witness has asked Attorney to cover those losses before agreeing to appear, and the
+    jurisdiction prescribes a statutory appearance fee for fact witnesses. Attorney proposes to pay
+    the bus fare, an amount matching the lost shift, and the statutory fee, with nothing turning
+    on what the witness says or how the case ends. May Attorney make these payments?
+  options:
+    A: "Yes, because expenses, lost time, and the statutory fee are all permitted."
+    B: "Yes, if the witness agrees the payments will not shape the account given."
+    C: "No, because a fact witness may recover travel costs and nothing more."
+    D: "No, unless the witness first swears that the testimony will be truthful."
+  answer: A
+  why_right: >-
+    Any witness may be paid reasonable travel expenses, reasonable incidental out-of-pocket expenses,
+    and reasonable compensation for loss of time, lost wages included, which is the ABA position
+    rather than Rule 3.4(b)'s text. A fact witness may also take the statutory appearance fee where
+    law prescribes one. Prohibited for every witness is payment contingent on the outcome of the
+    case or the content of the testimony. Attorney's three payments are none of those. (Chapter 14,
+    section 14.1.2)
+  why_wrong:
+    B: >-
+      The witness's agreement isn't what makes these payments permissible; the categories are. Agreement
+      couldn't rescue a contingent payment, which is barred for every witness, and it isn't needed
+      for payments already inside the permitted categories.
+    C: >-
+      Travel expenses are permitted, but so are reasonable incidental out-of-pocket expenses and
+      reasonable compensation for loss of time attending or testifying, lost wages included. A fact
+      witness may take the statutory appearance fee as well.
+    D: >-
+      No oath about truthfulness gates these payments. The line runs between permitted expense and
+      lost-time payments on one side and payments tied to the content of the testimony or the outcome
+      of the case on the other.
+- id: ch14-e04
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.1.2"
+  primary_rule: "3.4(b)"
+  rules:
+  - "3.4(b)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney represented Plaintiff in a suit against Manufacturer over a defective grain-drying fan.
+    To prove lost harvest income, Attorney retained an agricultural economist as an expert witness.
+    Money was short, so the two agreed in writing that the expert would be paid nothing up front
+    and would instead receive eight percent of whatever the jury awarded. Attorney disclosed the
+    arrangement to opposing counsel, who raised no objection, and the trial court was told of it
+    as well. The expert's report was thorough and Attorney believed the opinions in it were entirely
+    honest. Is the fee arrangement proper?
+  options:
+    A: "Yes, because an expert witness may be paid a reasonable fee for testifying."
+    B: "Yes, because opposing counsel and the trial court both knew the terms."
+    C: "Yes, if the expert's opinions were honestly held and independently reached."
+    D: "No, because payment tied to the case outcome is barred for every witness."
+  answer: D
+  why_right: >-
+    An expert witness may receive a reasonable expert witness fee, which a fact witness may not.
+    But any contingency arrangement, meaning payment tied to the outcome of the case or the content
+    of the testimony, is prohibited for expert and fact witnesses alike, and the two lines are independent.
+    Attorney's expert takes eight percent of the award, so the pay rises and falls with the verdict.
+    The arrangement is not proper. (Chapter 14, section 14.1.2)
+  why_wrong:
+    A: >-
+      This carries a real permission one step too far. An expert may be paid a reasonable fee for
+      the work and the testimony, but the contingency bar sits beside that permission rather than
+      inside it.
+    B: >-
+      Notice cures nothing. The bar on contingent witness compensation isn't a right the other side
+      or the court can waive away, and it applies to every witness regardless of status.
+    C: >-
+      Sincerity isn't the test. The prohibition reaches the structure of the payment rather than
+      the honesty of the resulting opinion. An expert whose views are genuinely held still may not
+      be paid a share of the award.
+- id: ch14-e05
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.1.3"
+  primary_rule: "3.4(e)"
+  rules:
+  - "3.4(e)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney defended Defendant, who was accused of setting fire to a shuttered cannery. The proof
+    at trial was circumstantial, and Attorney had come to believe, after months of work on the file,
+    that the fire was an accident. In closing argument Attorney reviewed the timeline, told the jury
+    that the evidence showed no accelerant was ever found, and then added that after reading every
+    page of the file Attorney personally knew Defendant did not start the fire. Attorney did not
+    testify as a witness at any point. The jury convicted. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not voice a personal opinion on an accused's innocence."
+    B: "No, because a sincerely held belief cannot be a dishonest statement to jurors."
+    C: "No, because closing argument permits full advocacy on behalf of the accused."
+    D: "No, because the jury convicted and the remark changed nothing about the verdict."
+  answer: A
+  why_right: >-
+    At trial a lawyer must not assert personal knowledge of the facts in issue except when testifying
+    as a witness, and must not state a personal opinion as to the guilt or innocence of an accused.
+    "The evidence shows" is argument; "I know" about a fact in issue is prohibited vouching. Attorney
+    claimed to personally know Defendant did not start the fire. Sincerity is no defense, and Attorney
+    is subject to discipline. (Chapter 14, section 14.1.3)
+  why_wrong:
+    B: >-
+      Sincerity won't help. The prohibition is on the act of putting a personal opinion in front
+      of the factfinder, not on dishonest vouching, so a lawyer who believes every word has still
+      crossed the line.
+    C: >-
+      Closing argument is where the rule does its work, not where it stops. Attorney was free to
+      marshal the record and say what the evidence showed. What the stage doesn't license is a claim
+      of personal knowledge.
+    D: >-
+      The verdict is beside the point. Discipline follows the prohibited statement itself, and what
+      matters is what the lawyer said rather than whether the jury was moved by it.
+- id: ch14-e06
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.1.3"
+  primary_rule: "3.4(c)"
+  rules:
+  - "3.4(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represented Defendant, a small ferry operator, in a contract suit. The trial court ordered
+    production of three years of maintenance logs. Attorney read the order as sweeping far past anything
+    the claim could justify and thought the court had no power to compel logs from years the suit
+    did not reach. Attorney filed no objection, sought no protective order, and said nothing about
+    the logs at the next status conference. The production date passed with nothing produced and
+    no explanation offered to the court or to opposing counsel. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because a lawyer who believes an order invalid need not obey it."
+    B: "Yes, if the order in fact exceeded the court's authority over older records."
+    C: "No, because a lawyer must obey every order a tribunal issues without exception."
+    D: "No, because silent non-compliance is not the open refusal the rule allows."
+  answer: D
+  why_right: >-
+    A lawyer shall not knowingly disobey an obligation under the rules of a tribunal, except for
+    an open refusal based on an assertion that no valid obligation exists. Quiet non-compliance is
+    prohibited; an open, declared challenge is permitted. Attorney disobeyed the production order
+    but filed no objection, moved for nothing and stayed silent at the status conference. The conduct
+    was not proper. (Chapter 14, section 14.1.3)
+  why_wrong:
+    A: >-
+      A private conclusion that an order is invalid isn't the exception. What the rule protects is
+      an open refusal resting on an assertion that no valid obligation exists, visible to the court
+      and to the other side.
+    B: >-
+      Whether the order really did reach too far would matter to a court ruling on a challenge, but
+      no challenge was ever made. The rule supplies one route for disputing an obligation, and Attorney
+      didn't take it.
+    C: >-
+      This states the duty too strongly. The rule carries its own exception, and a lawyer may refuse
+      to comply so long as the refusal is open and rests on an assertion that no valid obligation
+      exists.
+- id: ch14-e07
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.1.4"
+  primary_rule: "4.4(b)"
+  rules:
+  - "4.4(b)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney represented Employer in a wage dispute. Opposing counsel emailed Attorney a spreadsheet
+    of payroll figures the parties had agreed to exchange, and the spreadsheet carried embedded data
+    behind the visible cells. Opening the file, Attorney found that the embedded data held opposing
+    counsel's own notes assessing the weaknesses of the other side's case. The covering email said
+    nothing about the notes, and it was plain from the file that they had been sent by accident.
+    Attorney telephoned opposing counsel the same hour and said what the file contained. No court
+    order or other law addressed the situation. Must Attorney return or delete the file?
+  options:
+    A: "Yes, because a lawyer must return material an opponent plainly did not mean to send."
+    B: "Yes, unless opposing counsel expressly gives up the right to have it back."
+    C: "No, because embedded data behind a spreadsheet is never covered by the rule."
+    D: "No, because the rule requires prompt notice to the sender and nothing further."
+  answer: D
+  why_right: >-
+    A lawyer who receives a document or electronically stored information relating to the representation
+    of a client, and knows or reasonably should know it was sent inadvertently, shall promptly notify
+    the sender. The duty is notification only; return and destruction aren't required, and the sender
+    may then seek a protective order. Embedded data, commonly called metadata, is covered. Attorney
+    telephoned within the hour. (Chapter 14, section 14.1.4)
+  why_wrong:
+    A: >-
+      This is the overcorrection. Doing more than the rule asks feels safe, but the duty stops at
+      prompt notice. Where applicable law doesn't compel it, returning or deleting is a matter of
+      professional judgment ordinarily reserved to the lawyer.
+    B: >-
+      A release by the sender isn't what frees Attorney, because no return obligation existed to
+      be released. Once notice is given the next move belongs to the sender, who may seek a protective
+      order or other relief.
+    C: >-
+      Embedded data sits inside the rule rather than outside it. A document or electronically stored
+      information includes email and other electronic forms, embedded data among them, and the obligation
+      arises whenever the receiving lawyer reasonably should know the material was sent inadvertently.
+- id: ch14-e08
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.1.4"
+  primary_rule: "8.4"
+  rules:
+  - "8.4"
+  - "4.4(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Client in a fee dispute with a former architect. Settlement talks stalled,
+    and Attorney came to believe that opposing counsel had padded a billing statement in an earlier
+    and unrelated matter, which would be a serious violation if true. Attorney wrote to opposing
+    counsel saying that a report to the disciplinary authority was ready to be filed and would be
+    withheld if the architect accepted Client's settlement number by the end of the week. The billing
+    question had nothing to do with the fee dispute. Opposing counsel refused, and the case went
+    to trial. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a disciplinary report may not be traded for settlement advantage."
+    B: "No, because Attorney reasonably believed the billing violation had actually occurred."
+    C: "No, unless the disciplinary report had already been prepared for filing."
+    D: "No, because opposing counsel refused and the threatened report gained nothing."
+  answer: A
+  why_right: >-
+    No Rule bans every threat to report opposing counsel, but the threat is improper where the
+    misconduct is the kind that must be reported or is unrelated to the civil claim (ABA Formal
+    Opinion 94-383; Rules 8.4 and 4.4(a)). Padding a bill would be a serious violation, and it had
+    nothing to do with the fee dispute. Genuine reporting of a genuine violation
+    through proper channels is a different thing, and remains permitted and may be required. Attorney
+    reported nothing, and instead offered to withhold a report for a settlement figure. Attorney
+    is subject to discipline. (Chapter 14, section 14.1.4)
+  why_wrong:
+    B: >-
+      A well-founded belief is what makes reporting proper, not what makes the threat proper. Holding
+      the report over an opponent to move a settlement isn't reporting through proper channels, and
+      that is the course Attorney chose.
+    C: >-
+      Whether the report existed on paper changes nothing. The wrong is holding the prospect of a
+      disciplinary complaint over an opponent, on an unrelated matter, to gain advantage in the
+      civil matter, and an empty
+      bluff would be no better than a loaded one.
+    D: >-
+      Failure isn't a defense. This threat was improper because the misconduct was serious and
+      unrelated to the dispute, and the violation is complete when the demand is made.
+- id: ch14-e09
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.2.1"
+  primary_rule: "3.5(b)"
+  rules:
+  - "3.5(b)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney represented Defendant in a pending suit about a disputed easement across an orchard.
+    A decision from the state's high court came down mid-week that helped Defendant's position on
+    a motion then under advisement. Attorney mailed the trial judge a short letter describing the
+    decision and emailed a copy to opposing counsel the same morning. That afternoon Attorney telephoned
+    the judge's chambers and left a voicemail explaining why the new decision should change how the
+    pending motion came out, and told no one on the other side about the call. No law or court order
+    authorized either communication. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because any written communication with a presiding judge is prohibited contact."
+    B: "Yes, because the voicemail about the merits carried no notice to the other side."
+    C: "No, because copying the letter gave notice covering the follow-up call as well."
+    D: "No, because both communications concerned a published decision rather than disputed facts."
+  answer: B
+  why_right: >-
+    A lawyer shall not communicate ex parte with a judge during a proceeding unless authorized by
+    law or court order. A contact is ex parte when it reaches the judge without notice to the other
+    parties, leaving them no chance to be heard. A letter contemporaneously copied to opposing counsel
+    isn't ex parte; an oral communication about the merits requires adequate prior notice. The voicemail
+    had none. (Chapter 14, section 14.2.1)
+  why_wrong:
+    A: >-
+      Written contact with the court isn't improper as such. A letter falls outside the ex parte
+      category when opposing counsel gets a contemporaneous copy, which is what Attorney arranged
+      the same morning.
+    C: >-
+      Notice doesn't carry forward from one communication to the next. Each contact is measured on
+      its own, and an oral communication about the merits requires adequate prior notice to the opposing
+      party.
+    D: >-
+      Subject matter isn't the dividing line. Whether a communication is ex parte turns on whether
+      the other parties had notice and a chance to be heard, not solely on substance.
+- id: ch14-e10
+  tier: chapter-end
+  chapter: "16-ch14.md"
+  section: "14.2.2"
+  primary_rule: "3.5(c)"
+  rules:
+  - "3.5(c)"
+  - "3.5(b)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney represented Plaintiff in a trial over a failed roof-garden installation, and the jury
+    returned a verdict for the other side. After the jury was discharged Attorney wrote to four of
+    the jurors asking what had persuaded them, which no law or court order forbade. Three of them
+    wrote back. The fourth answered that she would rather not discuss the case at all and asked not
+    to be written to again. Two days later Attorney sent all four jurors a second and longer set
+    of questions about the deliberations, including the juror who had asked to be left alone. Is
+    Attorney subject to discipline?
+  options:
+    A: "Yes, because contact with jurors is barred once a verdict has been returned."
+    B: "Yes, because a juror who asks not to be contacted must be left alone."
+    C: "No, because no law or court order forbade writing to the discharged jurors."
+    D: "No, because three jurors answered and the second request only repeated the first."
+  answer: B
+  why_right: >-
+    After discharge, communication with a juror is permitted unless one of three conditions applies:
+    the communication is prohibited by law or court order, the juror has made known a desire not
+    to communicate, or the communication involves misrepresentation, coercion, duress, or harassment.
+    The first round of letters was permitted. The fourth juror then made known a desire not to communicate,
+    and Attorney wrote to her again. Attorney is subject to discipline. (Chapter 14, section 14.2.2)
+  why_wrong:
+    A: >-
+      This carries the during-trial ban past the verdict. While the proceeding lasts there is no
+      ex parte contact with a juror on any topic unless law or court order authorizes it, but after
+      discharge contact is generally permitted.
+    C: >-
+      The absence of a prohibiting law or order clears only the first of the three conditions. The
+      second stands on its own and is the one that bites, because the fourth juror said she did not
+      want to discuss the case.
+    D: >-
+      The other jurors' willingness isn't the fourth juror's consent, and a repeated question is
+      no gentler than a fresh one. Her expressed wish is a condition in its own right, and Attorney
+      wrote again after hearing it.

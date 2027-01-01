@@ -1,0 +1,284 @@
+cards:
+  - id: "ch05-k01"
+    chapter: "07-ch05.md"
+    section: "5.1.1"
+    rule: "1.5(a)"
+    kind: rule
+    front: >-
+      What effect does a client's signed fee agreement have on an objectively unreasonable fee?
+    back: >-
+      None. A lawyer shall not make an agreement for, charge, or collect an unreasonable fee or an
+      unreasonable amount for expenses. Client consent does not override this standard; Rule 1.5(a)
+      operates independently of contract law, so a signed agreement cannot cure an objectively
+      unreasonable fee. (Chapter 5, section 5.1.1)
+  - id: "ch05-k02"
+    chapter: "07-ch05.md"
+    section: "5.1.1"
+    rule: "1.5(a)"
+    kind: consequence
+    front: >-
+      What follows from charging two clients for the same block of time?
+    back: >-
+      That is double-billing, and it is independently a basis for discipline. (Chapter 5, section 5.1.1)
+  - id: "ch05-k03"
+    chapter: "07-ch05.md"
+    section: "5.1.1"
+    rule: "1.5(b)"
+    kind: condition
+    front: >-
+      By when must a lawyer communicate the scope of the representation and the basis or rate of the fee?
+    back: >-
+      Before or within a reasonable time after commencing the representation, preferably in writing.
+      Exception: a regular client receiving services on the same basis need not receive a new
+      communication. (Chapter 5, section 5.1.1)
+  - id: "ch05-k04"
+    chapter: "07-ch05.md"
+    section: "5.1.1"
+    rule: "1.5(b)"
+    kind: condition
+    front: >-
+      What must happen to a change in the basis or rate of the fee before a lawyer may charge the new figure?
+    back: >-
+      Any change in the basis or rate of the fee or expenses must be communicated to the client. A
+      modification must be reasonable at the time of the modification as well as communicated to and
+      accepted by the client; a rate increase the lawyer imposes mid-matter is not one the client
+      has accepted, unless the client agreed at the start to such increases (ABA Formal Opinion
+      11-458). (Chapter 5, section 5.1.1)
+  - id: "ch05-k05"
+    chapter: "07-ch05.md"
+    section: "5.1.2"
+    rule: "1.5(c)"
+    kind: mnemonic
+    front: >-
+      Which two writings does a contingent fee require?
+    back: >-
+      Sign before, statement after. The agreement must be in a writing signed by the client; upon
+      conclusion the lawyer must provide a written statement showing the outcome and, if there is a
+      recovery, the remittance to the client and the method of its determination. (Chapter 5,
+      section 5.1.2)
+  - id: "ch05-k06"
+    chapter: "07-ch05.md"
+    section: "5.1.2"
+    rule: "1.5(d)(2)"
+    kind: rule
+    front: >-
+      What does a compliant signed writing do for a contingent fee charged to a criminal defendant?
+    back: >-
+      Nothing. A contingent fee for representing a defendant in a criminal case is prohibited absolutely,
+      and no writing validates an absolute prohibition; a perfect writing, a consenting client, and an
+      acquittal still leave the lawyer subject to discipline. (Chapter 5, section 5.1.2)
+  - id: "ch05-k07"
+    chapter: "07-ch05.md"
+    section: "5.1.2"
+    rule: "1.5(d)(1)"
+    kind: rule
+    front: >-
+      On what may a fee in a domestic-relations matter not be made contingent?
+    back: >-
+      Securing a divorce, or the amount of alimony, support, or a property settlement. A contingent fee
+      in a domestic-relations matter is prohibited when it turns on any of those.
+      (Chapter 5, section 5.1.2)
+  - id: "ch05-k08"
+    chapter: "07-ch05.md"
+    section: "5.1.2"
+    rule: "1.5(d)(1)"
+    kind: exception
+    front: >-
+      Which contingency in a domestic-relations matter stays permissible?
+    back: >-
+      Collecting past-due balances already owed under an existing court order. The prohibition reaches a
+      fee contingent on securing a divorce or on the amount involved; it does not reach collection of
+      amounts a court has already fixed. (Chapter 5, section 5.1.2)
+  - id: "ch05-k09"
+    chapter: "07-ch05.md"
+    section: "5.1.3"
+    rule: "1.5(e)"
+    kind: number
+    front: >-
+      Which three conditions must a fee division between lawyers in different firms satisfy?
+    back: >-
+      The division is in proportion to the services each lawyer performed, or each lawyer assumes joint
+      responsibility for the representation; the client agrees to the arrangement, including the share
+      each lawyer will receive, confirmed in writing; and the total fee is reasonable.
+      (Chapter 5, section 5.1.3)
+  - id: "ch05-k10"
+    chapter: "07-ch05.md"
+    section: "5.1.3"
+    rule: "1.5(e)"
+    kind: distinction
+    front: >-
+      Which fee divisions escape Rule 1.5(e)'s three-condition test?
+    back: >-
+      Intra-firm distributions. Partners and associates may pool and divide fees freely, and a firm may
+      make payments to former members under a separation or retirement agreement. The three conditions
+      govern splits between different firms. (Chapter 5, section 5.1.3)
+  - id: "ch05-k11"
+    chapter: "07-ch05.md"
+    section: "5.2.1"
+    rule: "1.16(a)"
+    kind: number
+    front: >-
+      Which four grounds require a lawyer to decline a representation or, once begun, withdraw?
+    back: >-
+      The representation will result in a violation of the Rules or other law; the lawyer's mental
+      or physical condition materially impairs the representation; the client discharges the lawyer;
+      or, after the lawyer has explained the limits on assisting, the client or prospective client
+      seeks to use or persists in using the lawyer's services to commit or further a crime or fraud.
+      (Chapter 5, section 5.2.1)
+  - id: "ch05-k12"
+    chapter: "07-ch05.md"
+    section: "5.2.1"
+    rule: "1.16(a)(1)"
+    kind: distinction
+    front: >-
+      How does a client's demand for impermissible conduct differ from a mere suggestion of it?
+    back: >-
+      A lawyer ordinarily must decline or withdraw when the client demands that the lawyer engage in
+      conduct that is illegal or violates the Rules or other law, and is not obliged to decline or
+      withdraw merely because the client suggests such a course. (Chapter 5, section 5.2.1)
+  - id: "ch05-k13"
+    chapter: "07-ch05.md"
+    section: "5.2.1"
+    rule: "1.16(a)(3)"
+    kind: rule
+    front: >-
+      On what terms may a client discharge a lawyer?
+    back: >-
+      At any time, with or without cause. Whether appointed counsel can be discharged may depend on
+      applicable law, and a client with severely diminished capacity may lack the legal capacity to
+      discharge the lawyer. (Chapter 5, section 5.2.1)
+  - id: "ch05-k14"
+    chapter: "07-ch05.md"
+    section: "5.2.1"
+    rule: "1.16(b)(5)"
+    kind: condition
+    front: >-
+      What must be shown before a lawyer may withdraw over a client's unpaid fees?
+    back: >-
+      The client fails substantially to fulfill an obligation to the lawyer regarding the lawyer's
+      services, fees included, AND has been given a reasonable warning that withdrawal will follow if the
+      obligation is not met. Both elements are required; nonpayment alone is insufficient.
+      (Chapter 5, section 5.2.1)
+  - id: "ch05-k15"
+    chapter: "07-ch05.md"
+    section: "5.2.1"
+    rule: "1.16(b)(3)"
+    kind: distinction
+    front: >-
+      Which list holds the client who has already used the lawyer's services to perpetrate a crime or fraud?
+    back: >-
+      The permissive list. Rule 1.16(b)(3) lets the lawyer withdraw on that ground; it does not require
+      it. Mandatory grounds are limited to the four listed in Rule 1.16(a), and compelling facts alone
+      don't move a permissive ground onto the mandatory list. (Chapter 5, section 5.2.1)
+  - id: "ch05-k16"
+    chapter: "07-ch05.md"
+    section: "5.2.1"
+    rule: "1.16(a)"
+    kind: rule
+    front: >-
+      What must a lawyer inquire into before accepting a matter and throughout the representation?
+    back: >-
+      The facts and circumstances of each representation, to determine whether the lawyer may accept or
+      continue. The client's identity, including whether the client is a natural person or an entity and,
+      if an entity, its beneficial owners, is among the factors that set how much inquiry the risk
+      requires. (Chapter 5, section 5.2.1)
+  - id: "ch05-k17"
+    chapter: "07-ch05.md"
+    section: "5.2.2"
+    rule: "1.16(c)"
+    kind: trap
+    front: >-
+      What does a valid mandatory withdrawal ground excuse when the matter is already before a tribunal?
+    back: >-
+      Nothing. Where applicable law requires notice to or permission of the tribunal, the lawyer must
+      comply with it before terminating. A ground that already says must does not excuse compliance with
+      Rule 1.16(c). (Chapter 5, section 5.2.2)
+  - id: "ch05-k18"
+    chapter: "07-ch05.md"
+    section: "5.2.2"
+    rule: "1.16(c)"
+    kind: rule
+    front: >-
+      What must a lawyer do when the tribunal denies permission to withdraw?
+    back: >-
+      Continue the representation, even when valid mandatory or permissive grounds exist. The
+      justification required grows as the litigation progresses. (Chapter 5, section 5.2.2)
+  - id: "ch05-k19"
+    chapter: "07-ch05.md"
+    section: "5.2.2"
+    rule: "1.16(d)"
+    kind: mnemonic
+    front: >-
+      Four verbs sum up what a lawyer does for the client when the representation ends, under Rule
+      1.16(d). What are they?
+    back: >-
+      Warn, wait, hand over, pay back. Give the client reasonable notice; allow time to obtain new
+      counsel; return all papers and property to which the client is entitled; refund any advance
+      payment of fee or expense not yet earned or incurred. These are the rule's own examples, not a
+      closed list. (Chapter 5, section 5.2.2)
+  - id: "ch05-k20"
+    chapter: "07-ch05.md"
+    section: "5.2.2"
+    rule: "1.16(d)"
+    kind: rule
+    front: >-
+      What are the limits on a retaining lien when the client has an active proceeding?
+    back: >-
+      The lien is passive: the lawyer may retain papers relating to the client to the extent other law
+      permits, but may not sell the property and may not assert the lien in a way that materially harms
+      the client's active matter. (Chapter 5, section 5.2.2)
+  - id: "ch05-k21"
+    chapter: "07-ch05.md"
+    section: "5.1.4"
+    rule: "1.5(e)"
+    kind: distinction
+    front: >-
+      Allowed or not? A lawyer in another firm who referred the case, did no work and takes no responsibility wants a share of the fee.
+    back: >-
+      Not allowed. Rule 1.5(e)(1) requires a division in proportion to services or with joint
+      responsibility, and Rule 7.2(b) separately bars paying for a recommendation.
+      (Chapter 5, section 5.1.4)
+  - id: "ch05-k22"
+    chapter: "07-ch05.md"
+    section: "5.1.4"
+    rule: "7.2(b)(4)"
+    kind: distinction
+    front: >-
+      Allowed or not? Two lawyers agree to send each other clients.
+    back: >-
+      Allowed as a swap of referrals only: the agreement must not be exclusive, and the client must
+      be told of its existence and nature (Rule 7.2(b)(4)). No money may change hands for the
+      referrals themselves. (Chapter 5, section 5.1.4)
+  - id: "ch05-k23"
+    chapter: "07-ch05.md"
+    section: "5.1.4"
+    rule: "5.4(a)(3)"
+    kind: distinction
+    front: >-
+      Allowed or not? A firm's profit-sharing retirement plan includes its paralegals.
+    back: >-
+      Allowed. Rule 5.4(a)(3) lets a lawyer or law firm include nonlawyer employees in a compensation
+      or retirement plan, even one based in whole or in part on a profit-sharing arrangement.
+      (Chapter 5, section 5.1.4)
+  - id: "ch05-k24"
+    chapter: "07-ch05.md"
+    section: "5.1.4"
+    rule: "5.4(a)(1)"
+    kind: distinction
+    front: >-
+      Allowed or not? A firm pays money to the estate of a partner who has died.
+    back: >-
+      Allowed. Under an agreement with the lawyer's firm, partner or associate, money may be paid over
+      a reasonable period after the lawyer's death to the estate or to specified persons
+      (Rule 5.4(a)(1)). (Chapter 5, section 5.1.4)
+  - id: "ch05-k25"
+    chapter: "07-ch05.md"
+    section: "5.1.4"
+    rule: "5.4(a)(4)"
+    kind: distinction
+    front: >-
+      Allowed or not? A nonprofit organization that recommended the lawyer shares in the fee.
+    back: >-
+      Allowed only for court-awarded legal fees (Rule 5.4(a)(4)). A share of a fee that was not
+      court-awarded is not allowed, because Rule 5.4(a) bars sharing legal fees with a nonlawyer
+      outside its four exceptions. (Chapter 5, section 5.1.4)

@@ -1,0 +1,1547 @@
+questions:
+- id: bank-0562
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A lawyer defends a client cited for trespass after climbing a fence around a construction site.
+    The client privately admitted climbing over, but at the hearing the lawyer argues the city has
+    not proven the fence carried a legally sufficient no-trespassing notice, an element the
+    ordinance requires. The ordinance allows up to thirty days in jail. The lawyer asserts no
+    version of events and never claims the client stayed off the site. Is the lawyer subject to
+    discipline for continuing to contest the citation?
+  options:
+    A: "Yes, unless the lawyer reasonably expects the defense to succeed at the hearing."
+    B: "Yes, because contesting an element after a private admission is always frivolous."
+    C: "No, unless the lawyer affirmatively asserts a fact the lawyer knows to be false."
+    D: "No, because defense counsel may never be disciplined over any trial strategy choice."
+  answer: C
+  why_right: >-
+    A lawyer defending a charge may put the prosecution to its proof on every element even where the
+    client has privately admitted the conduct, and that carve-out covers defensive posture only; it
+    never authorizes affirmatively asserting a fact known to be false. Arguing that the notice element
+    was not proven asserts nothing false, so no discipline follows unless the lawyer crosses into an
+    affirmative false assertion. (Chapter 13, section 13.1.1)
+  why_wrong:
+    A: >-
+      Expected success is not the standard. Only the total absence of a good-faith basis crosses into
+      frivolousness, and challenging an unproven element is a good-faith argument whatever its odds.
+    B: >-
+      A private admission does not disable the right to hold the government to its burden. The criminal-defendant
+      exception exists precisely for cases like this one.
+    D: >-
+      The exception is not immunity from all discipline. It protects a defensive posture; a lawyer
+      who affirmatively asserts a known-false fact remains exposed regardless of trial strategy.
+- id: bank-0563
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.1.2"
+  primary_rule: "3.4(b)"
+  rules:
+  - "3.4(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents a shipbuilder in an arbitration over an allegedly defective hull. A marine
+    surveyor who inspected the hull before delivery agrees to testify as a fact witness about what
+    the inspection showed. Attorney pays the surveyor reasonable travel costs plus a separate three-thousand-dollar
+    sum, payable only if the surveyor's testimony persuades the arbitrator that the hull was defective
+    at delivery. Was it proper for Attorney to structure the payment this way?
+  options:
+    A: "Yes, because expert and fact witnesses may both receive a reasonable fee for testifying."
+    B: "No, unless the jurisdiction's statutory appearance fee happens to cover this amount."
+    C: "Yes, if the surveyor's opinion about the hull later turns out to be accurate."
+    D: "No, because a contingency arrangement is barred for every witness, expert or fact."
+  answer: D
+  why_right: >-
+    Every witness may receive reasonable travel expenses and reasonable compensation for lost time,
+    and an expert may also take a reasonable fee, but no witness, expert or fact, may be paid contingent
+    on the outcome of the case or the content of the testimony. Tying the three-thousand-dollar payment
+    to whether the testimony persuades the arbitrator is exactly that kind of contingency. (Chapter
+    14, section 14.1.2)
+  why_wrong:
+    A: >-
+      A reasonable fee is permitted for an expert, but this payment is not a flat fee for testifying;
+      it is conditioned on the testimony's persuasive effect, which takes it outside any permitted
+      category.
+    C: >-
+      Whether the opinion later proves accurate has nothing to do with the prohibition. The rule bars
+      tying payment to outcome or persuasive content, regardless of how the testimony holds up.
+    B: >-
+      No statutory appearance fee is at issue here, and even a properly sized one could never be made
+      contingent on the arbitration's outcome.
+- id: bank-0564
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.2.2"
+  primary_rule: "3.5(c)"
+  rules:
+  - "3.5(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    After a jury returns a defense verdict in a wrongful-death trial, the losing party's attorney learns
+    that one juror posted publicly, the day after the verdict, that she "would rather not discuss the
+    case with anyone from either side." The attorney contacts that juror anyway, asking for her impressions
+    of the deliberations for research purposes. No coercion or misrepresentation is involved. Is the
+    attorney subject to discipline?
+  options:
+    A: "Yes, because post-verdict contact with any discharged juror is always prohibited."
+    B: "Yes, because the juror made known a desire not to communicate."
+    C: "No, because post-verdict contact with discharged jurors is generally permitted."
+    D: "No, unless the attorney used misrepresentation to obtain the interview."
+  answer: B
+  why_right: >-
+    After discharge, communication with a juror is generally permitted unless it is prohibited by law
+    or court order, the juror has made known a desire not to communicate, or it involves misrepresentation,
+    coercion, duress, or harassment. The juror's public statement that she would rather not discuss
+    the case is exactly that kind of expressed desire, so contacting her anyway violates the rule even
+    without any misrepresentation. (Chapter 14, section 14.2.2)
+  why_wrong:
+    A: >-
+      Post-discharge contact is not an absolute ban; it is generally permitted subject to three specific
+      exceptions. Treating every post-verdict contact as forbidden misstates the general rule.
+    C: >-
+      General permission after discharge does not survive a juror's expressed desire not to communicate.
+      That expressed desire is one of the exceptions that overrides the general rule.
+    D: >-
+      Misrepresentation is only one of three conditions that can bar contact. The juror's known desire
+      not to communicate bars it independently, whether or not any misrepresentation occurred.
+- id: bank-0565
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.3.2"
+  primary_rule: "3.8(g)"
+  rules:
+  - "3.8(g)"
+  - "3.8(h)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    An assistant prosecutor in County A learns of new DNA evidence creating a reasonable likelihood
+    that a defendant convicted years ago in County B, a different jurisdiction within the same state,
+    did not commit the offense. The assistant prosecutor had no role in the County B prosecution. Must
+    the assistant prosecutor notify the County B defendant directly and undertake further investigation?
+  options:
+    A: "Yes, because the duty to notify and investigate applies regardless of which jurisdiction convicted."
+    B: "Yes, unless the assistant prosecutor personally participated in the original County B case."
+    C: "No, because the assistant prosecutor's lack of involvement in County B excuses further action."
+    D: "No, unless the conviction was obtained in the prosecutor's own jurisdiction."
+  answer: D
+  why_right: >-
+    On learning of new, credible, material evidence creating a reasonable likelihood that a convicted
+    defendant did not commit the offense, a prosecutor must promptly disclose it to an appropriate
+    court or authority regardless of jurisdiction, but the added duties to notify the defendant directly
+    and to undertake further investigation apply only where the conviction was obtained in the prosecutor's
+    own jurisdiction. Because County B is a different jurisdiction, only the disclosure duty applies
+    here. (Chapter 15, section 15.3.2)
+  why_wrong:
+    A: >-
+      The full package of notifying the defendant and investigating further is expressly limited to
+      convictions obtained in the prosecutor's own jurisdiction, not to every jurisdiction where the
+      evidence might matter.
+    B: >-
+      Personal involvement in the original case is irrelevant to whether these duties apply. What
+      matters is whose jurisdiction produced the conviction, not who prosecuted it.
+    C: >-
+      Lack of involvement does not excuse the baseline duty to disclose to an appropriate court or
+      authority, which applies regardless of jurisdiction; it simply means the deeper duties never
+      attached here for a different reason.
+- id: bank-0566
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.1.2"
+  primary_rule: "3.2"
+  rules:
+  - "3.2"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents an insurer defending a bad-faith claim brought by a policyholder. The insurer's
+    finance department tells Attorney that pushing the eventual payout into the next fiscal year would
+    improve this year's reported earnings. Attorney has sought two continuances this term for that
+    reason alone, with no genuine scheduling need behind either request. Was it proper for Attorney
+    to seek the continuances?
+  options:
+    A: "Yes, if the insurer's accounting benefit was substantial enough to matter."
+    B: "Yes, because timing a payout for accounting purposes serves the client's financial interest."
+    C: "No, because a lawyer may never request more than one continuance in a single case."
+    D: "No, unless a real preparation or scheduling need independently justified the continuances."
+  answer: D
+  why_right: >-
+    A lawyer must make reasonable efforts to expedite litigation consistent with the client's interests,
+    and realizing a financial or other benefit from otherwise improper delay is not a legitimate interest
+    of the client. Pushing a payout into a later fiscal year for accounting appearances is exactly
+    that kind of benefit, so seeking continuances for that reason alone was not proper; a genuine scheduling
+    conflict would have supported a continuance instead. (Chapter 13, section 13.1.2)
+  why_wrong:
+    A: >-
+      The size of the accounting benefit is irrelevant. The rule denies legitimate status to any benefit
+      realized from otherwise improper delay, however substantial that benefit is.
+    B: >-
+      Financial benefit from otherwise improper delay is specifically excluded from the client interests
+      the rule protects, so naming a financial motive does not make the delay legitimate.
+    C: >-
+      No numerical cap on continuances appears in the rule. The problem is the invented purpose behind
+      these two requests, not their number.
+- id: bank-0567
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.2.1"
+  primary_rule: "3.5(b)"
+  rules:
+  - "3.5(b)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    In a pending custody modification hearing, Attorney sends a private email describing newly discovered
+    evidence about the other parent directly to the presiding judge's law clerk, asking that the judge
+    be made aware of it before the next session. Attorney does not copy opposing counsel. No law or
+    court order authorizes the communication. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because routing the substance of the communication through the clerk is still ex parte contact."
+    B: "Yes, only if the clerk actually shows the email to the judge before the hearing."
+    C: "No, because the email was never sent to the judge directly."
+    D: "No, because law clerks are not officials covered by the ex parte prohibition."
+  answer: A
+  why_right: >-
+    A lawyer may not communicate ex parte with a judge or other official during a pending proceeding
+    unless authorized by law or court order, and sending the substance of a one-sided communication
+    to the judge's own law clerk, for the purpose of reaching the judge, is the same unauthorized ex
+    parte contact the rule forbids. Opposing counsel received no notice and no chance to respond. (Chapter
+    14, section 14.2.1)
+  why_wrong:
+    B: >-
+      Whether the clerk actually relays the message to the judge is not the trigger. The violation
+      lies in directing a one-sided substantive communication toward the tribunal without notice to
+      the other side.
+    C: >-
+      Reaching the judge indirectly through a member of the judge's own staff does not avoid the prohibition.
+      The rule reaches communications aimed at influencing the tribunal, not only ones addressed to
+      the judge by name.
+    D: >-
+      Whether the clerk is separately covered is beside the point. A communication aimed at the judge,
+      delivered to chambers without notice to the other side, is ex parte contact with the judge.
+- id: bank-0568
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.1.1"
+  primary_rule: "3.6(b)"
+  rules:
+  - "3.6(b)"
+  - "3.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents a plaintiff in a product-liability case set for trial next month. A reporter
+    calls for comment. Attorney gives the scheduled trial date and describes the claim exactly as it
+    is set out in the publicly filed complaint. Attorney then adds that the defense's principal witness
+    "has a documented history of lying under oath." Was it proper for Attorney to add the remark about
+    the witness?
+  options:
+    A: "Yes, if the scheduling and complaint statements were themselves within permitted categories."
+    B: "Yes, because a lawyer may discuss any subject the permitted list does not mention."
+    C: "No, unless a disparaging remark about a witness falls within a permitted category."
+    D: "No, because a lawyer may never speak publicly about a case awaiting trial."
+  answer: C
+  why_right: >-
+    The scheduling of a step in the litigation and information already contained in a public record
+    are both plain facts a participating lawyer may state whatever the general prejudice test would
+    say. A derogatory public statement about a witness in a pending matter is different: it is
+    presumptively prejudicial unless it fits a permitted category, which an attack on a witness's
+    truthfulness does not. (Chapter 15, section 15.1.1)
+  why_wrong:
+    A: >-
+      Two permissible statements do not carry a third. Each statement is measured on its own footing,
+      and the remark about the witness has to clear the prejudice test by itself.
+    B: >-
+      The permitted list is not exhaustive, so a subject missing from it is not automatically allowed.
+      A statement on such a subject is measured against the substantial-likelihood test instead, which
+      this remark fails.
+    D: >-
+      A participating lawyer may speak publicly, as the plain facts stated here show. What the rule
+      reaches is the statement carrying a substantial likelihood of materially prejudicing the
+      proceeding, not press comment as such.
+- id: bank-0569
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    During a civil trial, a witness Attorney called testifies to a detail about the delivery date
+    that decides the case. Two days later, before the trial concludes, the witness privately tells
+    Attorney that the detail was fabricated. Attorney now knows the testimony was false. What must
+    Attorney do first?
+  options:
+    A: "Counsel the client confidentially and urge cooperation in correcting the false testimony."
+    B: "Immediately disclose the fabrication to the tribunal without counseling the client first."
+    C: "Do nothing further, since the false detail concerned only a minor delivery date."
+    D: "Withdraw from the representation before taking any other step in the matter."
+  answer: A
+  why_right: >-
+    On coming to know that a witness the lawyer called has offered false evidence, the lawyer must
+    follow a sequence: first counsel the client confidentially and urge cooperation in correcting or
+    withdrawing the false evidence. If the client refuses, and withdrawal is not permitted or would
+    not undo the false evidence, the lawyer must disclose to the tribunal. The first step here is
+    counseling the client, not skipping ahead to disclosure or withdrawal. (Chapter 13, section
+    13.2.3)
+  why_wrong:
+    B: >-
+      Disclosure to the tribunal is the last resort, for when the client refuses and withdrawal is
+      not permitted or would not fix the problem, not the first response to learning of the
+      fabrication.
+    C: >-
+      The delivery date decides the case, so the false detail is material, not minor. Knowing that
+      material evidence is false triggers the obligation, and doing nothing leaves that evidence in
+      the record.
+    D: >-
+      Withdrawal is something to consider after the client refuses, not the first step, and it often
+      does not solve the problem since the false evidence remains in the record.
+- id: bank-0570
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.1.1"
+  primary_rule: "3.4(a)"
+  rules:
+  - "3.4(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A scrapyard's outside counsel, Attorney, is told by the yard's manager about a workplace injury
+    and a demand letter that arrived that morning naming the crushing machine involved. Attorney tells
+    the manager to "keep doing what you've always done" with the machine's daily inspection logs, which
+    are erased under a long-standing sixty-day retention policy. The relevant logs are erased on schedule
+    two weeks later, after Attorney's instruction. Is Attorney subject to discipline?
+  options:
+    A: "No, because the yard manager, not Attorney, physically erased the logs."
+    B: "Yes, only if the crushing machine is later found to have caused the injury."
+    C: "No, because the retention policy predated the demand letter by years."
+    D: "Yes, unless the demand letter arrived after the relevant logs were erased."
+  answer: D
+  why_right: >-
+    Once litigation is reasonably anticipated, continuing routine destruction under a preexisting policy
+    becomes unlawful obstruction, and counseling or assisting that destruction violates the rule the
+    same as performing it. A demand letter naming the machine put litigation squarely in view, and
+    Attorney's instruction to keep erasing logs on schedule is exactly the kind of assistance the rule
+    forbids. (Chapter 14, section 14.1.1)
+  why_wrong:
+    A: >-
+      Counseling destruction is treated the same as performing it. Attorney's instruction to continue
+      the routine is assistance regardless of whose hand did the erasing.
+    B: >-
+      Whether the machine ultimately caused the injury has no bearing on the violation. The obligation
+      is triggered by reasonably anticipated litigation, not by how the underlying facts are later
+      resolved.
+    C: >-
+      A policy's age does not matter once litigation is reasonably anticipated. Destruction under even
+      a long-standing policy becomes unlawful the moment that threshold is crossed.
+- id: bank-0571
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.2"
+  primary_rule: "3.7"
+  rules:
+  - "3.7"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Attorney negotiated a settlement years ago on behalf of a client, and the exact terms reached at
+    that settlement conference are now sharply disputed in a later collection action arising from it.
+    Attorney was the only person present representing the client at the conference and is a necessary
+    witness to what was actually agreed. The client wants Attorney to also serve as trial advocate
+    in the collection action. Is Attorney disqualified from serving as advocate there?
+  options:
+    A: "No, because a lawyer who negotiated a settlement can never be a necessary witness about it."
+    B: "No, because the advocate-witness rule reaches only testimony given at trial itself."
+    C: "Yes, unless losing Attorney as trial counsel would work substantial hardship."
+    D: "Yes, if Attorney ever testified about the settlement in an earlier proceeding."
+  answer: C
+  why_right: >-
+    A lawyer may not act as advocate at a trial where the lawyer is likely to be a necessary witness,
+    unless the testimony concerns an uncontested issue, the value of legal services, or disqualification
+    would work substantial hardship. The settlement's terms are squarely contested, ruling out the
+    first exception, and nothing shows disqualification would create genuine hardship, so the bar applies
+    unless that hardship is shown. (Chapter 15, section 15.2)
+  why_wrong:
+    A: >-
+      A lawyer who personally negotiated a settlement is often the very person who can testify to
+      what was agreed, which is exactly what makes Attorney a necessary witness here.
+    B: >-
+      The rule concerns whether the lawyer is likely to be a necessary witness at the trial, not whether
+      the underlying events happened inside a courtroom; a settlement conference can still make a
+      lawyer a necessary witness at the later trial.
+    D: >-
+      The rule is not a permanent bar triggered by ever testifying about a matter; it turns on whether
+      the lawyer is a necessary witness at this trial and whether an exception applies.
+- id: bank-0572
+  tier: bank
+  chapter: "16-ch14.md"
+  section: "14.1.4"
+  primary_rule: "4.4(b)"
+  rules:
+  - "4.4(b)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A paralegal at the opposing firm mistakenly includes Attorney on an internal email chain analyzing
+    the case's weaknesses. Attorney notices from the subject line alone, before opening a single message,
+    that the thread was not meant for her. She reads the entire chain anyway, waits twelve days, and
+    then forwards a summary of it to her client, never telling the sending firm anything about the
+    mistake. Was Attorney's conduct proper?
+  options:
+    A: "Yes, unless a rule barred reading the chain after it had arrived."
+    B: "No, unless nothing put Attorney on notice that the chain was misdirected."
+    C: "Yes, because twelve days is a reasonable amount of time to assess a document's importance."
+    D: "No, because any use of a misdirected privileged document is independently forbidden."
+  answer: B
+  why_right: >-
+    On receiving a document the lawyer knows or reasonably should know was sent inadvertently, the
+    lawyer's complete obligation is to promptly notify the sender. Attorney recognized the mistake
+    from the subject line alone, yet read the whole chain, waited twelve days, and never told the sending
+    firm anything, which falls well short of prompt notice. Had Attorney genuinely had no reason to
+    suspect the mistake, no duty would have arisen. (Chapter 14, section 14.1.4)
+  why_wrong:
+    A: >-
+      The rule is not about whether reading is permitted; it is about the duty to promptly notify
+      the sender once the mistake is apparent, a duty Attorney never satisfied.
+    C: >-
+      Twelve days of silence after immediately recognizing the mistake is not prompt notice. The delay
+      itself is part of what makes the conduct improper.
+    D: >-
+      The rule does not forbid use of the content as an independent matter; its complete requirement
+      is prompt notice to the sender, which never happened here.
+- id: bank-0573
+  tier: bank
+  chapter: "15-ch13.md"
+  section: "13.2.4"
+  primary_rule: "3.3"
+  rules:
+  - "3.3"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    A criminal defense client insists on testifying to an alibi that Attorney knows is entirely fabricated.
+    Attorney tries repeatedly to talk the client out of testifying falsely, but the client refuses
+    to change course, and the alibi cannot be separated into a truthful part and a false part since
+    the whole account is invented. Must Attorney refuse to call the client as a witness if persuasion
+    fails?
+  options:
+    A: "Yes, because refusing to offer known-false testimony applies to defense counsel as well."
+    B: "No, because a criminal defendant has an absolute right to testify in any form chosen."
+    C: "No, because the narrative approach lets the client testify without direct examination."
+    D: "Yes, only if the client also plans to commit perjury about a separate, unrelated matter."
+  answer: A
+  why_right: >-
+    When a criminal defendant insists on testifying falsely and persuasion fails, the lawyer must refuse
+    to offer testimony the lawyer knows is false, a duty that applies to defense counsel just as it
+    applies to any other lawyer, since no Sixth Amendment right to testify is violated by refusing
+    to present known perjury. Because the alibi cannot be separated into true and false portions, refusal
+    covers the entire account. (Chapter 13, section 13.2.4)
+  why_wrong:
+    B: >-
+      The right to testify does not extend to committing perjury; there is no constitutional right
+      to testify falsely, and the lawyer's refusal duty is not overridden by the client's general right
+      to take the stand.
+    C: >-
+      The narrative approach is not the answer for Model Rule purposes. Refusal to offer the known-false
+      testimony, not a workaround that lets the client speak freely, is what the rule requires once
+      persuasion fails.
+    D: >-
+      The refusal duty is not limited to cases involving a separate matter. It applies directly to
+      the fabricated alibi itself once persuasion has failed and the false and true portions cannot
+      be separated.
+- id: bank-0574
+  tier: bank
+  chapter: "17-ch15.md"
+  section: "15.3.1"
+  primary_rule: "3.8(e)"
+  rules:
+  - "3.8(e)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A prosecutor subpoenas a defense attorney to testify before a grand jury about communications with
+    a former client. The prosecutor reasonably believes the information is not protected by any privilege
+    and reasonably believes the evidence is essential to completing an ongoing investigation, but has
+    never considered whether any other source could supply the same information. Was it proper for
+    the prosecutor to issue the subpoena?
+  options:
+    A: "Yes, if the information is unprivileged and essential to the investigation."
+    B: "No, because a prosecutor may never subpoena any lawyer about a client's communications."
+    C: "Yes, because a subpoena to a lawyer about a client's matter needs no special justification."
+    D: "No, unless the prosecutor also reasonably believes no other feasible alternative exists."
+  answer: D
+  why_right: >-
+    A prosecutor may not subpoena a lawyer in a grand jury or other criminal proceeding to present
+    evidence about a client unless the prosecutor reasonably believes all three conditions are met:
+    the information is unprivileged, the evidence is essential to an ongoing investigation, and no
+    other feasible alternative exists. The prosecutor never considered the third condition, so the
+    subpoena was not proper unless that belief is also reasonably held. (Chapter 15, section 15.3.1)
+  why_wrong:
+    A: >-
+      Satisfying two of the three required beliefs is not enough. All three, including the no-feasible-alternative
+      condition, must be reasonably held before the subpoena is proper.
+    C: >-
+      A subpoena to a lawyer about a client's matter needs exactly the special justification the rule
+      describes; it is not an ordinary subpoena requiring no particular showing.
+    B: >-
+      The rule permits such a subpoena when all three conditions are reasonably believed to be satisfied;
+      it is not an absolute bar on ever subpoenaing a lawyer.
+- id: bank-0575
+  tier: bank
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents a buyer purchasing a small bakery from an unrepresented seller. The seller
+    asks whether a financing contingency clause in the draft agreement is normal for this kind of sale.
+    Attorney explains in general terms how financing contingencies typically work in small-business
+    sales, then separately tells the seller, "you should really have your own lawyer look over the
+    numbers before you sign anything." Was it proper for Attorney to respond this way?
+  options:
+    A: "No, because any explanation of a contract term to an unrepresented seller is prohibited advice."
+    B: "Yes, because a general explanation plus a recommendation to seek counsel stays within the rule."
+    C: "No, because Attorney should have remained silent on the financing clause entirely."
+    D: "Yes, because a lawyer may always answer any question an unrepresented seller happens to ask."
+  answer: B
+  why_right: >-
+    Explaining the law or a common contract term in general terms is not advice within the prohibition,
+    and once a possible conflict of interest exists, advising the person to consult counsel is the
+    one form of advice the rule leaves open. Attorney's general explanation plus the recommendation
+    to get independent counsel fits comfortably inside both permissions. (Chapter 17, section 17.1.1)
+  why_wrong:
+    A: >-
+      A general explanation of how a common clause works is expressly not the tailored advice the
+      rule forbids; not every explanation crosses that line.
+    C: >-
+      Silence is not required. The rule permits a general explanation, and Attorney also properly
+      steered the seller toward independent counsel rather than offering silence alone.
+    D: >-
+      The permission is not unlimited; it excludes tailored advice once interests may conflict. Attorney's
+      answer stayed general, which is why it was proper, not because any answer would have been.
+- id: bank-0576
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1"
+  rules:
+  - "4.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represents the seller of a small fleet of taxis. Negotiating with the buyer's
+    representative, Attorney states, "these medallions have never been flagged for any regulatory
+    violation." Attorney's own file contains two suspension notices the city issued against two of
+    the medallions in the past three years, and Attorney had read both. Is Attorney subject to
+    discipline?
+  options:
+    A: "Yes, unless the statement qualifies as puffery about price, value, or settlement posture."
+    B: "No, because statements about vehicle history are ordinary negotiating puffery."
+    C: "No, because the buyer never asked to see the city's own suspension records."
+    D: "Yes, only if the buyer completes the purchase in reliance on the statement."
+  answer: A
+  why_right: >-
+    A lawyer may not knowingly make a false statement of material fact to a third person, and this
+    prohibition attaches the moment the statement is made, without regard to reliance or harm. Puffery
+    covers price and value estimates and settlement postures, not a specific, verifiable claim about
+    a vehicle fleet's regulatory history, which is exactly what this statement is. (Chapter 16, section
+    16.1)
+  why_wrong:
+    B: >-
+      Puffery protects price and value estimates and settlement postures, not a specific factual claim
+      about whether the medallions were ever flagged, which is not puffery at all.
+    C: >-
+      Whether the buyer investigated further does not matter. The rule is violated the moment the
+      knowing false statement is made, regardless of what the listener does or does not check.
+    D: >-
+      Discipline attaches at the moment the false statement is made. Reliance and a completed purchase
+      are not required elements of the violation.
+- id: bank-0577
+  tier: bank
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney negotiates on behalf of a construction company with an unrepresented subcontractor over
+    a payment dispute. The subcontractor asks how much retainage the company may lawfully withhold
+    under the applicable statute. Attorney tells the subcontractor exactly how much retainage the subcontractor
+    is legally entitled to receive back, genuinely believing the two sides' interests do not really
+    conflict even though a reasonable lawyer would recognize that they might. Was it proper for Attorney
+    to give that answer?
+  options:
+    A: "Yes, because Attorney genuinely believed the interests of the two sides did not conflict."
+    B: "No, because the reasonably-should-know standard is objective, not dependent on Attorney's belief."
+    C: "Yes, because retainage statutes are matters of public record open to anyone."
+    D: "No, because a lawyer may never discuss contract terms with an unrepresented party."
+  answer: B
+  why_right: >-
+    Whether interests may possibly conflict, triggering the no-advice rule, is judged by an objective
+    reasonably-should-know standard, not by the lawyer's own subjective belief. Telling the subcontractor
+    the specific amount legally owed applies the statute to this person's particular situation, exactly
+    the tailored advice the rule forbids once a reasonable lawyer would see a possible conflict. (Chapter
+    17, section 17.1.1)
+  why_wrong:
+    A: >-
+      Subjective belief does not control. The standard asks what a reasonable lawyer would recognize,
+      and a reasonable lawyer would see the possibility of conflicting interests here regardless of
+      Attorney's own view.
+    C: >-
+      Public availability of the statute does not turn a tailored calculation of what this subcontractor
+      is owed into permitted general information; the advice here is applied to this dispute specifically.
+    D: >-
+      Discussing contract terms generally is not forbidden. What is forbidden is tailored advice applying
+      the law to this person's own situation once interests may conflict, which is what happened here.
+- id: bank-0578
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Plaintiff's counsel in an employment dispute wants to interview two people connected to the defendant
+    company: a currently employed vice president who has authority to settle claims like this one on
+    the company's behalf, and a former line cook with no supervisory role who resigned two years ago
+    and has no lawyer of her own. Which of the following correctly describes what plaintiff's counsel
+    may do?
+  options:
+    A: "Neither individual needs any consent, since both once worked for the same company."
+    B: "Both individuals need the company's counsel's consent before any contact is permitted."
+    C: "The vice president needs the company's counsel's consent; the former cook needs none."
+    D: "The former cook needs the company's counsel's consent; the vice president needs none."
+  answer: C
+  why_right: >-
+    A current constituent with authority to obligate the organization with respect to the matter falls
+    within the three-prong test, requiring the organization's counsel's consent before contact, and
+    the vice president's settlement authority satisfies that prong directly. Consent of the organization's
+    lawyer is not required for communication with a former constituent, and the line cook has no supervisory
+    role, no obligating authority, and no personal counsel. (Chapter 16, section 16.2.2)
+  why_wrong:
+    A: >-
+      Having once worked for the company does not exempt a current constituent who satisfies one of
+      the three prongs, and the vice president's settlement authority does exactly that.
+    B: >-
+      The former constituent rule does not require the organization's counsel's consent at all, so
+      treating both individuals the same overstates what the rule requires for the line cook.
+    D: >-
+      This reverses the analysis. The vice president's authority to obligate the company triggers the
+      consent requirement, while the former line cook's departure is what removes it.
+- id: bank-0579
+  tier: bank
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney represents a franchisor dealing with a prospective franchisee who has no lawyer. The prospect
+    asks whether to sign the franchise agreement. Attorney responds, "I can't advise you on that since
+    I represent the franchisor, but I can tell you this royalty clause is calculated on gross revenue,
+    not net revenue, which is what the document itself says." Attorney says nothing further about whether
+    signing is advisable. Was it proper for Attorney to answer this way?
+  options:
+    A: "No, because describing how a specific clause is calculated is tailored advice."
+    B: "Yes, because explaining what a specific clause in the document says is not advice."
+    C: "No, because Attorney was required to remain completely silent about the agreement's terms."
+    D: "Yes, because franchise agreements are exempt from the unrepresented-person rule entirely."
+  answer: B
+  why_right: >-
+    A lawyer dealing with an unrepresented person may explain the lawyer's own view of a document's
+    meaning or the underlying legal obligations once the lawyer's adverse role is disclosed, and Attorney
+    did just that by describing what the royalty clause itself provides rather than telling the prospect
+    whether to sign. Declining to advise on the signing decision itself kept the response inside what
+    is permitted. (Chapter 17, section 17.1.1)
+  why_wrong:
+    A: >-
+      Describing what a specific clause says, rather than telling the prospect what to do about it,
+      is explaining the document's meaning, which the rule expressly permits once the lawyer's role
+      is disclosed.
+    C: >-
+      Complete silence is not required. The rule permits explaining a document's meaning; it is tailored
+      advice on the underlying decision that must be avoided.
+    D: >-
+      No blanket exemption for franchise agreements exists. The ordinary unrepresented-person analysis
+      applies, and it was satisfied here by staying within permitted explanation.
+- id: bank-0580
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.3"
+  primary_rule: "3.9"
+  rules:
+  - "3.9"
+  - "3.3(a)(1)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney appears before a state licensing board at a public rulemaking hearing on behalf of a trade
+    association, clearly announcing at the outset that the appearance is on the association's behalf.
+    During the presentation, Attorney states a specific industry accident statistic that Attorney knows
+    is false, to strengthen the argument against a proposed rule. Was Attorney's overall conduct proper?
+  options:
+    A: "Yes, because disclosing the representative capacity satisfies every duty this rule imposes."
+    B: "No, because the lawyer must act as if appearing before a court."
+    C: "Yes, because rulemaking hearings are informal and the court-appearance standards do not apply."
+    D: "No, because the association's identity should have been disclosed along with its name."
+  answer: B
+  why_right: >-
+    A lawyer appearing before a legislative body or administrative agency in a non-adjudicative proceeding
+    must disclose the representative capacity of the appearance, but must also act as if before a court,
+    including making no false statements of fact or law. Disclosing the representative capacity satisfied
+    one duty, but knowingly asserting a false statistic breached the other, so Attorney's overall conduct
+    was not proper. (Chapter 19, section 19.3)
+  why_wrong:
+    A: >-
+      Disclosure of representative capacity is only one of the duties this rule imposes; the court-appearance
+      standards, including the ban on false statements, apply independently.
+    C: >-
+      The informality of a rulemaking hearing does not suspend the court-appearance standards this
+      rule imports; a knowing false statement of fact violates it regardless of the setting's formality.
+    D: >-
+      Only representative capacity, not the client's identity, must be disclosed under this rule. The
+      false statistic, not any naming omission, is what makes the conduct improper.
+- id: bank-0581
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.1.1"
+  primary_rule: "2.1"
+  rules:
+  - "2.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A client asks Attorney whether to accept a settlement offer. Attorney personally believes the case
+    is worth substantially more than the offer, but the client has been difficult throughout the representation,
+    and Attorney does not want an uncomfortable conversation. Attorney tells the client the settlement
+    is fair without mentioning any of Attorney's own doubts about its adequacy. Is Attorney subject
+    to discipline?
+  options:
+    A: "Yes, only if the settlement is later shown to have been substantially inadequate."
+    B: "No, because a lawyer's own opinion about case value is never required to be shared."
+    C: "No, because the client alone decides whether to accept a settlement offer."
+    D: "Yes, unless Attorney's doubts about the settlement's adequacy were not genuinely held."
+  answer: D
+  why_right: >-
+    A lawyer must exercise independent professional judgment and render candid advice, and softening
+    the bottom line to please a difficult client, or to avoid an uncomfortable conversation, violates
+    that duty. Withholding a genuine belief that the settlement undervalues the case, purely to make
+    the conversation easier, is exactly the kind of compromised candor the rule forbids. (Chapter 18,
+    section 18.1.1)
+  why_wrong:
+    A: >-
+      Whether the settlement later proves inadequate is not the trigger. The violation is complete
+      when Attorney withholds candid advice to avoid discomfort, regardless of how the case would
+      have turned out.
+    B: >-
+      Candid advice about case value is a core part of the duty this rule imposes, not an optional
+      extra a lawyer may withhold whenever sharing it feels uncomfortable.
+    C: >-
+      That the client makes the final decision does not excuse withholding the candid advice the client
+      needs to make that decision meaningfully.
+- id: bank-0582
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.4.1"
+  primary_rule: "1.13(a)"
+  rules:
+  - "1.13(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    General counsel for a company investigates a whistleblower complaint from an employee. Partway
+    through the interview, the employee asks general counsel, "are you my lawyer too?" Which of the
+    following correctly states the relationship between general counsel and the employee?
+  options:
+    A: "General counsel represents both the company and the employee jointly once the interview begins."
+    B: "General counsel automatically represents any employee interviewed during an internal investigation."
+    C: "General counsel represents the company, not the employee individually, absent a separate arrangement."
+    D: "General counsel may represent the employee individually only if the company later consents."
+  answer: C
+  why_right: >-
+    The lawyer for an organization represents the organization acting through its duly authorized constituents,
+    and no individual employee becomes the client merely by being interviewed, even though confidentiality
+    protects what is shared. Absent a separate engagement, general counsel represents the company alone,
+    which is exactly what general counsel must make clear once the employee's question suggests possible
+    confusion about who the client is. (Chapter 19, section 19.4.1)
+  why_wrong:
+    A: >-
+      Joint representation does not arise automatically from the interview itself. It would require
+      its own separate engagement and analysis, not simply the fact of being questioned.
+    B: >-
+      Being interviewed during an internal investigation does not create a lawyer-client relationship
+      with the employee. The client remains the organization unless a separate arrangement is made.
+    D: >-
+      The employee's own representation, if it ever exists, is not something the company's consent
+      creates; the analysis concerns whether a separate lawyer-client relationship was formed at all.
+- id: bank-0583
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.1.2"
+  primary_rule: "2.3"
+  rules:
+  - "2.3"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A landowner asks Attorney to prepare a title opinion for a prospective buyer as part of a pending
+    sale. While preparing it, Attorney discovers an undisclosed easement that would reduce the usable
+    acreage by roughly twenty percent, a fact materially adverse to the landowner's interest in the
+    sale price. Attorney sends the completed opinion to the buyer without telling the landowner about
+    the discovery first. Was it proper for Attorney to send the opinion?
+  options:
+    A: "Yes, if a title opinion for a buyer is a standard permitted use."
+    B: "No, unless the client gave informed consent after learning what the evaluation would reveal."
+    C: "Yes, because the buyer, not the landowner, is entitled to a complete and accurate opinion."
+    D: "No, because a lawyer may never prepare an evaluation revealing an undisclosed easement."
+  answer: B
+  why_right: >-
+    Where a lawyer knows or reasonably should know an evaluation is likely to materially and adversely
+    affect the client's interests, the lawyer may not provide it without the client's informed consent.
+    An easement that shrinks usable acreage by a fifth would plainly affect the sale price to the landowner's
+    detriment, so Attorney needed the landowner's informed consent before sending anything to the buyer.
+    (Chapter 18, section 18.1.2)
+  why_wrong:
+    A: >-
+      A title opinion is indeed a standard use of this rule, but that general permission does not
+      excuse skipping the separate informed-consent requirement once a material adverse effect on
+      the client is apparent.
+    C: >-
+      The buyer's interest in accuracy does not override the client's own right to informed consent
+      before an adverse discovery is disclosed through the evaluation.
+    D: >-
+      The rule does not forbid revealing an adverse fact outright; it requires the client's informed
+      consent first, a path Attorney bypassed entirely.
+- id: bank-0584
+  tier: bank
+  chapter: "21-ch19.md"
+  section: "19.3"
+  primary_rule: "3.9"
+  rules:
+  - "3.9"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney represents a nonprofit that must file a routine annual compliance report with a state
+    environmental agency, a filing every similar organization in the state is required to make on the
+    same generally applicable terms. May Attorney submit the filing on the nonprofit's behalf without
+    disclosing that Attorney is appearing in a representative capacity?
+  options:
+    A: "Yes, because compliance with a generally applicable reporting requirement falls outside this rule."
+    B: "No, because every appearance before a state agency requires disclosing representative capacity."
+    C: "Yes, unless the agency specifically asks who prepared the filing."
+    D: "No, unless the filing is reviewed by the agency at a public hearing."
+  answer: A
+  why_right: >-
+    A client's compliance with a generally applicable reporting requirement is one of the settings
+    this rule does not reach at all, alongside bilateral negotiations with an agency, license applications,
+    and government investigations of a client's affairs. A routine annual compliance filing every similar
+    organization must make on the same terms fits squarely within that carve-out, so no disclosure
+    of representative capacity is required. (Chapter 19, section 19.3)
+  why_wrong:
+    B: >-
+      The disclosure requirement applies to non-adjudicative proceedings this rule covers; a generally
+      applicable compliance filing is expressly outside the rule altogether, not a proceeding requiring
+      disclosure.
+    C: >-
+      The carve-out does not depend on whether the agency happens to ask who prepared the filing;
+      it applies to this category of filing regardless of any such inquiry.
+    D: >-
+      Whether a public hearing reviews the filing does not bring a generally applicable compliance
+      filing back inside the rule's reach.
+- id: bank-0585
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.3"
+  primary_rule: "1.12(b)"
+  rules:
+  - "1.12(b)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney serves as a court-appointed mediator in a business dissolution dispute between two partners.
+    Midway through the mediation, Attorney begins discussing potential future employment with the law
+    firm representing one of the partners, without notifying anyone involved in the mediation. Attorney
+    is not a law clerk. Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless Attorney qualified as a law clerk who first notified the presiding judge."
+    B: "No, because mediators are free to explore employment opportunities at any time."
+    C: "No, unless the employment discussion actually influences the outcome of the mediation."
+    D: "Yes, only if Attorney accepts a position with the firm before the mediation concludes."
+  answer: A
+  why_right: >-
+    Under Rule 1.12(b), a neutral shall not negotiate for employment with any person involved as a
+    party or as lawyer for a party in a matter where the neutral is
+    participating personally and substantially, and the narrow exception permitting such negotiation
+    applies only to a law clerk who first notifies the judge. Attorney is not a law clerk and
+    notified no one, so discussing future employment with the firm while still serving violates the
+    rule regardless of outcome. (Chapter 18, section 18.3)
+  why_wrong:
+    B: >-
+      Neutrals are specifically barred from negotiating for employment with a party or a party's
+      lawyer while still serving in the matter; this is not a freedom
+      mediators generally enjoy.
+    C: >-
+      Actual influence on the outcome is not an element of this violation. The prohibition on negotiating
+      for employment while serving applies regardless of whether the mediation's result was affected.
+    D: >-
+      Accepting a position is not required to complete the violation. Negotiating for employment while
+      still serving is itself what the rule forbids.
+- id: bank-0586
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.1.2"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    A firm's name partner is elected to a part-time municipal judgeship and, for the eight months she
+    serves, does no client work whatsoever, though she remains a partner in title. The firm's engagement
+    letters, letterhead, and website continue listing her as an active partner throughout that period,
+    exactly as before her election. Are the firm's other partners subject to discipline for continuing
+    to use her name this way?
+  options:
+    A: "Yes, because she holds public office while not actively and regularly practicing there."
+    B: "No, because a part-time judgeship does not trigger any restriction on using a partner's name."
+    C: "Yes, because any lawyer who becomes a judge must permanently remove their name from every prior firm."
+    D: "No, because the partner's name may remain so long as she intends to return afterward."
+  answer: A
+  why_right: >-
+    A firm may not use the name of a lawyer who holds public office during any substantial period when
+    that lawyer is not actively and regularly practicing with the firm. Eight months of judicial service
+    with no client work is exactly that substantial period of absence, so continuing to list her as
+    an active partner on letterhead and engagement letters violates the rule regardless of her intent
+    to return. (Chapter 21, section 21.1.2)
+  why_wrong:
+    B: >-
+      A part-time judgeship does trigger the restriction once the lawyer stops actively and regularly
+      practicing with the firm during a substantial period, which is exactly what happened here.
+    C: >-
+      The restriction is not permanent; it applies during the period of judicial service and absence
+      from practice, not forever after any judicial appointment ends.
+    D: >-
+      The governing test is whether the lawyer is actively and regularly practicing with the firm,
+      not whether she intends to return; stated intent does not substitute for actual practice.
+- id: bank-0587
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.3.3"
+  primary_rule: "7.3(e)"
+  rules:
+  - "7.3(e)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    An insurer's prepaid legal plan, not owned or directed by any participating lawyer, uses its own
+    call-center staff to phone plan members generally during open enrollment and describe the plan's
+    benefits. Separately, one participating attorney, who happens to know personally that a plan member
+    is in the middle of a divorce, calls that member directly to pitch the plan's family-law coverage.
+    Was it proper for the attorney to make that separate call?
+  options:
+    A: "Yes, because the plan's own general enrollment calls to members are permitted."
+    B: "No, unless the plan's own staff had placed the very same call instead."
+    C: "Yes, because the attorney's personal knowledge of the member's situation justifies the call."
+    D: "No, because the member was already known to need a service the plan covers."
+  answer: D
+  why_right: >-
+    The group-plan permission carries two black-letter conditions that must hold together: the plan
+    is not owned or directed by the lawyer, and the people it reaches are not, at the time of contact,
+    known to need legal services in a matter the plan covers. A member the attorney knows is in the
+    middle of a divorce is exactly such a person, so a call pitching family-law coverage falls outside
+    the permission however it is routed, and a participating lawyer may not make enrollment contact
+    personally either. (Chapter 21, section 21.3.3)
+  why_wrong:
+    A: >-
+      The call-center's general enrollment calls are permitted, but that permission does not carry
+      over to a call aimed at one member already known to need a covered service.
+    C: >-
+      Personal knowledge of the member's situation is exactly what makes this a targeted, individually
+      directed solicitation rather than the general enrollment outreach the exception allows.
+    B: >-
+      Routing the same call through the plan's staff would not save it. The targeting is the defect:
+      this member was already known to need a matter the plan covers.
+- id: bank-0588
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.1"
+  primary_rule: "7.2(a)"
+  rules:
+  - "7.2(a)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A state bans all targeted direct mail to accident victims for six months after any accident, far
+    longer than restrictions upheld elsewhere, adopted after a single public complaint and without
+    any survey or empirical study of harm to public trust. May the state enforce this six-month ban?
+  options:
+    A: "Yes, because any time-limited restriction on targeted mail automatically survives scrutiny."
+    B: "No, because a complete ban on all lawyer advertising is always unconstitutional."
+    C: "No, because the restriction lacks the empirical support a narrowly tailored rule requires."
+    D: "Yes, because states have unlimited authority to regulate solicitation of accident victims."
+  answer: C
+  why_right: >-
+    A narrow, time-limited restriction on targeted mail survives intermediate scrutiny only when supported
+    by empirical evidence of harm to public trust, and a complete ban unsupported by such evidence
+    does not. Six months adopted after a single complaint, with no survey or study behind it, lacks
+    the empirical foundation that distinguishes a permissible narrow restriction from an unconstitutional
+    one. (Chapter 21, section 21.2.1)
+  why_wrong:
+    A: >-
+      Being time-limited is not sufficient by itself. The restriction must also rest on empirical evidence
+      of harm, which is missing here.
+    B: >-
+      This restriction targets direct mail to accident victims specifically, not all lawyer advertising,
+      so the complete-ban analysis for advertising generally does not directly answer this question.
+    D: >-
+      State authority to regulate solicitation is not unlimited; it is bounded by intermediate scrutiny,
+      including the need for empirical support that this six-month ban lacks.
+- id: bank-0589
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A law firm's homepage displays a banner reading, "Ranked number one personal injury firm in the
+    state," with no named ranking source, no methodology described, and no qualifying language anywhere
+    on the page. Is the firm subject to discipline for this banner?
+  options:
+    A: "No, unless a competing firm can prove the ranking claim caused it financial harm."
+    B: "No, because superlative claims on a firm's own homepage are ordinary marketing."
+    C: "Yes, unless the ranking claim rested on a reasonable factual foundation."
+    D: "Yes, only if a prospective client can show actual reliance on the banner."
+  answer: C
+  why_right: >-
+    A communication is misleading if it creates a substantial likelihood that a reasonable person will
+    form a specific conclusion about the lawyer for which there is no reasonable factual foundation.
+    An unsupported number-one ranking claim, with no named source and no methodology, is exactly that
+    kind of unfounded conclusion, and the violation is complete at publication regardless of harm or
+    reliance. (Chapter 21, section 21.1.1)
+  why_wrong:
+    A: >-
+      Harm to a competitor is not an element of this violation. The rule is violated by publishing
+      the unfounded claim itself, regardless of any resulting competitive injury.
+    B: >-
+      Ordinary marketing is not exempt from the truthfulness rule; an unsubstantiated superlative claim
+      like this one falls squarely within what the rule forbids.
+    D: >-
+      Reliance by a prospective client is not required. The violation is complete once the misleading
+      claim is published, whether or not anyone later relied on it.
+- id: bank-0590
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.3.1"
+  primary_rule: "7.3(b)"
+  rules:
+  - "7.3(b)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney represented a client in a real estate closing three years ago, a matter that has been
+    fully concluded and closed for some time. Attorney now wants to call that same former client, by
+    live telephone, to pitch representation in an unrelated new contingency-fee matter. May Attorney
+    make that call?
+  options:
+    A: "No, because a waiting period must pass before a former client is contacted."
+    B: "No, because live telephone contact with any former client is always prohibited."
+    C: "Yes, only if the new matter is related to the earlier real estate closing."
+    D: "Yes, because a former client falls within the prior-relationship exception to live contact."
+  answer: D
+  why_right: >-
+    The live-contact prohibition does not reach a person with a prior business or professional relationship
+    with the lawyer, and that category expressly includes current and former clients. A former client
+    from a prior, unrelated matter fits within that exception, so a live telephone call pitching a
+    new contingency matter is permitted even though a significant pecuniary motive is present. (Chapter
+    21, section 21.3.1)
+  why_wrong:
+    A: >-
+      No minimum waiting period appears in the rule. The exception turns on the existence of the prior
+      relationship, not on how long ago it occurred.
+    B: >-
+      Former clients are specifically named within the prior-relationship exception, so live contact
+      with them is not always prohibited the way contact with a total stranger would be.
+    C: >-
+      The exception for a prior client relationship does not require the new matter to relate back
+      to the earlier one; an unrelated new matter still qualifies.
+- id: bank-0591
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.3"
+  primary_rule: "7.2(c)"
+  rules:
+  - "7.2(c)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    An attorney admitted to practice before the United States Patent and Trademark Office places "Patent
+    Attorney" on the firm's letterhead. The attorney holds no certification as a specialist from any
+    approved organization and makes no other claim about specialization anywhere on the letterhead.
+    Was it proper for the attorney to use that designation?
+  options:
+    A: "Yes, because a lawyer admitted before the Patent and Trademark Office may use that designation."
+    B: "No, unless the attorney also names an approved certifying organization on the letterhead."
+    C: "Yes, only if the attorney has also practiced patent law for at least ten years."
+    D: "No, because any designation naming a specific area of law implies certification."
+  answer: A
+  why_right: >-
+    A lawyer admitted to practice before the United States Patent and Trademark Office may use the
+    designation "Patent Attorney" or a similar title without triggering the certification requirement,
+    a special carve-out separate from the general specialization rules. The attorney's actual admission
+    before that office supports the designation directly, with no certification or minimum years of
+    practice required. (Chapter 21, section 21.2.3)
+  why_wrong:
+    B: >-
+      Naming a certifying organization is required only when a communication states or implies certification
+      as a specialist; the Patent and Trademark Office designation is a separate, express carve-out
+      that needs no such naming.
+    C: >-
+      No minimum number of years of practice is required for this specific designation; actual admission
+      before the Patent and Trademark Office is what supports it.
+    D: >-
+      Not every designation naming an area of law implies certification; the Patent and Trademark
+      Office designation is expressly permitted without implying any certification at all.
+- id: bank-0592
+  tier: bank
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  primary_rule: "7.2(b)(4)"
+  rules:
+  - "7.2(b)(4)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney and a home inspector agree to refer clients to one another, and both routinely disclose
+    the arrangement to affected clients. The agreement also requires Attorney to send every
+    home-buying client to that one inspector and to no other, with no ability to refer elsewhere.
+    Was the reciprocal referral arrangement proper as written?
+  options:
+    A: "Yes, if disclosure to affected clients was complete and properly documented."
+    B: "No, unless both parties to the arrangement remained free to refer elsewhere."
+    C: "Yes, because reciprocal referral agreements between a lawyer and a home inspector are always permitted."
+    D: "No, because a lawyer may never refer clients to a nonlawyer professional under any arrangement."
+  answer: B
+  why_right: >-
+    A reciprocal referral arrangement is permitted only if it is not exclusive, meaning both parties
+    remain free to refer elsewhere, and the client is informed of it. Requiring Attorney to send
+    every home-buying client to one inspector, with no freedom to refer elsewhere, fails the
+    nonexclusivity condition even though the arrangement was properly disclosed. (Chapter 21,
+    section 21.2.2)
+  why_wrong:
+    A: >-
+      Disclosure, however complete, satisfies only one of the two conditions the rule requires; nonexclusivity
+      is a separate, independent requirement that this arrangement fails.
+    C: >-
+      Reciprocal arrangements with a nonlawyer professional are permitted only when both conditions,
+      nonexclusivity and disclosure, are satisfied together, not automatically simply because a home
+      inspector is involved.
+    D: >-
+      Referring clients to a nonlawyer professional is expressly permitted under a properly structured,
+      nonexclusive, disclosed reciprocal arrangement; the defect here is the exclusivity term, not
+      the referral itself.
+- id: bank-0593
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.2"
+  primary_rule: "6.5"
+  rules:
+  - "6.5"
+  call_family: which
+  difficulty: 3
+  stem: >-
+    Attorney volunteers one evening a month at a nonprofit's legal hotline, where neither side expects
+    ongoing representation. During one call, a tenant describes a dispute with a landlord. Attorney
+    has no actual knowledge, at the time of the call, that the landlord is a client Attorney's firm
+    currently represents in an unrelated matter. Which of the following correctly describes the conflict
+    analysis for this call?
+  options:
+    A: "The call violates the rules because the firm's actual representation of the landlord is imputed automatically."
+    B: "The relaxed standard applies because Attorney lacked actual knowledge of the conflict during the call."
+    C: "The relaxed standard never applies to hotline calls regardless of what Attorney knows."
+    D: "The call is improper because Attorney should have researched the landlord's identity beforehand."
+  answer: B
+  why_right: >-
+    Under the short-term limited services rule, the ordinary conflicts analysis is relaxed so that
+    a conflict-of-interest bar applies only where the lawyer actually knows of it, and imputation from
+    other lawyers in the firm applies only where the lawyer actually knows a colleague is disqualified.
+    Attorney had no actual knowledge of the firm's representation of the landlord during the call,
+    so the relaxed standard applies and no violation occurred on these facts. (Chapter 22, section
+    22.1.2)
+  why_wrong:
+    A: >-
+      Automatic imputation is exactly what this rule relaxes; imputation applies only where the volunteering
+      lawyer actually knows a colleague is disqualified, which was not true here.
+    C: >-
+      The relaxed standard is specifically designed for settings like a hotline where neither side
+      expects ongoing representation, not a category the rule excludes.
+    D: >-
+      No duty to research a caller's adversary in advance is imposed by this rule; the relaxed standard
+      turns on actual knowledge at the time, not on a duty to investigate beforehand.
+- id: bank-0594
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.1.3"
+  primary_rule: "6.2"
+  rules:
+  - "6.2"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    A court appoints Attorney to represent an indigent defendant in a matter requiring subject-matter
+    expertise Attorney currently lacks. Attorney has ample time before trial to study the relevant
+    area and could reasonably become competent to handle it, or could retain competent co-counsel.
+    Must Attorney accept the appointment?
+  options:
+    A: "No, because a gap in subject-matter expertise is good cause to decline."
+    B: "No, because a busy attorney is never required to accept any court appointment at all."
+    C: "Yes, unless competence could not reasonably be reached through study or co-counsel."
+    D: "Yes, because court appointments may never be declined under any circumstance whatsoever."
+  answer: C
+  why_right: >-
+    A court-appointed lawyer must not seek to avoid the appointment except for good cause, and a genuine
+    inability to handle the matter competently is a recognized ground, but that ground does not apply
+    where competence is reachable through reasonable study or through retaining competent co-counsel.
+    With ample time to prepare or associate co-counsel, Attorney has no good cause here and must accept.
+    (Chapter 22, section 22.1.3)
+  why_wrong:
+    A: >-
+      A lack of current expertise is not automatic good cause; the rule specifically excuses that gap
+      only where competence cannot reasonably be reached through study or co-counsel, which is not
+      the case here.
+    B: >-
+      General busyness is not a recognized ground for declining a court appointment; only specific
+      grounds like genuine incompetence, undue financial burden, or true repugnance qualify.
+    D: >-
+      Good cause does exist as a recognized ground for declining an appointment in some circumstances;
+      it simply is not present on these particular facts.
+- id: bank-0595
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.3.1"
+  primary_rule: "8.2"
+  rules:
+  - "8.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    After losing a custody case, Attorney tells a support group, "that judge always favors mothers,
+    everyone at the courthouse says so," a claim based only on secondhand rumor with no factual investigation
+    of the judge's actual record. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the statement about the judge's impartiality was made with reckless disregard for its truth."
+    B: "No, because criticism of a judge made outside a courtroom is never disciplinable."
+    C: "No, because the statement was framed as common courthouse gossip rather than personal belief."
+    D: "Yes, only if the judge suffers actual reputational harm from the remark."
+  answer: A
+  why_right: >-
+    A lawyer may not make a statement about a judge's fitness or character that the lawyer knows is
+    false or makes with reckless indifference to its truth, and sharp criticism resting on good faith
+    and a reasonable factual footing does not trip this rule, but criticism resting on nothing but
+    unverified rumor does. Attorney investigated nothing and relied entirely on secondhand gossip, which
+    is reckless disregard for the truth. (Chapter 22, section 22.3.1)
+  why_wrong:
+    B: >-
+      The forum makes no difference; a statement about a judge's fitness or character is reached whether
+      made in a courtroom, in public, or to a private support group.
+    C: >-
+      Framing a statement as common gossip rather than personal belief does not remove it from the
+      rule's reach; the substance of the claim about the judge's impartiality still controls.
+    D: >-
+      No showing of actual reputational harm is required. The knowing or reckless falsehood is itself
+      the violation, regardless of its ultimate effect on the judge's reputation.
+- id: bank-0596
+  tier: bank
+  chapter: "26-ch24.md"
+  section: "24.1.1"
+  primary_rule: "CJC 2.11(A)(3)"
+  rules:
+  - "CJC 2.11(A)(3)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A judge presides over a trial in which the corporate plaintiff's officer roster lists the judge's
+    adult daughter as an officer of that corporation. The judge did not know of this relationship when
+    the case was assigned but learns of it midway through trial from a court filing. Is the judge subject
+    to discipline for continuing to preside without disqualifying?
+  options:
+    A: "Yes, only if the daughter personally testifies as a witness at trial."
+    B: "No, because disqualification is required only if the judge knew of the relationship from the outset."
+    C: "No, because an adult child's employment status is never a ground for disqualification."
+    D: "Yes, unless the judge remained unaware of the daughter's officer role throughout the trial."
+  answer: D
+  why_right: >-
+    A judge must disqualify where the judge is aware that a person within the third degree of relationship
+    occupies a listed role, and officer of a party is one of those roles on its own, with no separate
+    showing about the outcome required. A child falls within that degree, and disqualification is triggered
+    once the judge becomes aware, not only where the fact was known at assignment. (Chapter 24, section
+    24.1.1)
+  why_wrong:
+    A: >-
+      Serving as an officer of a party is itself a disqualifying role; the daughter need not also testify
+      as a witness for disqualification to be required.
+    B: >-
+      The rule is triggered by the judge's awareness of the disqualifying fact, whenever that awareness
+      arises, not only by knowledge at the outset of the case.
+    C: >-
+      An adult child's role as an officer of a party is specifically named among the disqualifying
+      family relationships; it is not excluded simply because the child is an adult.
+- id: bank-0597
+  tier: bank
+  chapter: "25-ch23.md"
+  section: "23.2.1"
+  primary_rule: "CJC 2.3"
+  rules:
+  - "CJC 2.3"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    During a sentencing hearing, a judge repeatedly rolls her eyes and makes a sarcastic facial expression
+    each time defense counsel speaks, timed to counsel's disability-related speech pattern, visible
+    to everyone in the courtroom. The judge says nothing verbally about the disability. Is the judge
+    subject to discipline?
+  options:
+    A: "No, because facial expressions are protected personal reactions with no disciplinary consequence."
+    B: "No, because the judge never verbally referenced the disability at any point."
+    C: "Yes, because facial expressions can convey bias on a prohibited basis without any words."
+    D: "Yes, only if defense counsel formally objects to the conduct on the record."
+  answer: C
+  why_right: >-
+    Bias on a prohibited basis, including disability, can be conveyed by nonverbal conduct such as
+    facial expressions and body language, not only by spoken words. Repeated,
+    mocking facial expressions timed to counsel's disability-related speech pattern, in open court,
+    satisfy that standard even though the judge never said anything about the disability aloud.
+    (Chapter 23, section 23.2.1)
+  why_wrong:
+    A: >-
+      Facial expressions are not automatically protected; when they convey bias on a prohibited
+      basis, they are exactly the nonverbal conduct the rule reaches.
+    B: >-
+      Verbal reference is not required. The comments to the rule say that even facial expressions
+      and body language can convey bias or prejudice.
+    D: >-
+      A formal objection on the record is not a precondition to the violation. The judge's own conduct,
+      once it meets the rule's elements, is what triggers exposure.
+- id: bank-0598
+  tier: bank
+  chapter: "26-ch24.md"
+  section: "24.2"
+  primary_rule: "CJC 3.13(A)"
+  rules:
+  - "CJC 3.13(A)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A lawyer who currently represents a party in a case pending before a judge gives the judge an all-expenses-paid,
+    week-long cruise as a holiday gift. The judge is prepared to publicly report the gift's full value.
+    May the judge accept the cruise on the condition that it is properly reported?
+  options:
+    A: "No, unless the gift's value and the giver's likelihood of appearing were both low."
+    B: "Yes, if the judge reports the cruise's full value as the rules require."
+    C: "No, because reporting is required only for gifts connected to a public testimonial."
+    D: "Yes, because reporting under the applicable rule satisfies every concern this rule raises."
+  answer: A
+  why_right: >-
+    A gift is barred outright, not merely made reportable, where a reasonable observer would view acceptance
+    as eroding independence, integrity, or impartiality, and as the value of a gift and the likelihood
+    of the giver's appearance before the judge rise, that outright prohibition takes over from the
+    reporting category. A week-long, all-expenses-paid cruise from a lawyer with a pending matter is
+    far beyond what reporting alone can cure. (Chapter 24, section 24.2)
+  why_wrong:
+    B: >-
+      Not every gift from a lawyer with a pending matter is curable by reporting; the general prohibition
+      overrides the reportable category once value and the likelihood of appearance rise high enough,
+      as they do here.
+    C: >-
+      Reporting requirements are not limited to testimonial gifts; several categories require reporting,
+      but this gift's problem is that it is barred outright, not merely reportable.
+    D: >-
+      Reporting addresses transparency, not the separate, more basic concern that acceptance itself
+      would appear to erode independence, integrity, or impartiality, which a gift this large from
+      a pending litigant's lawyer raises.
+- id: bank-0599
+  tier: bank
+  chapter: "25-ch23.md"
+  section: "23.2.3"
+  primary_rule: "CJC 2.13(B)"
+  rules:
+  - "CJC 2.13(B)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A judge appoints her own sibling's spouse as a court-appointed receiver in a pending case, without
+    considering any qualified-rotation list and without any other candidate being evaluated. No affirmative
+    finding is made that no other lawyer is willing, competent, and able to serve. Was the appointment
+    proper?
+  options:
+    A: "Yes, because a judge may always appoint a relative to a fiduciary post in any case."
+    B: "No, because the appointment reflects nepotism rather than an impartial, merit-based selection."
+    C: "Yes, because a sibling's spouse falls outside the degree of relationship this rule covers."
+    D: "No, unless the receiver position carries absolutely no compensation of any kind whatsoever."
+  answer: B
+  why_right: >-
+    Judicial appointments must be impartial and merit-based, avoiding nepotism and favoritism, and
+    nepotism includes appointing a relative within the third degree of the judge or the judge's spouse,
+    or that relative's own spouse. A sibling falls within the third degree, so the sibling's spouse
+    is covered, and appointing that person with no rotation list and no merit-based process is exactly
+    the nepotism the rule forbids. (Chapter 23, section 23.2.3)
+  why_wrong:
+    A: >-
+      Appointing a relative is not always permitted; the rule specifically bars nepotism, which reaches
+      exactly this kind of relative appointment made without an impartial, merit-based process.
+    C: >-
+      A sibling is within the third degree of relationship, and the rule's nepotism definition specifically
+      extends to that relative's spouse as well, so this appointment falls squarely within its reach.
+    D: >-
+      Zero compensation is one of the three separate carve-outs that could excuse a contribution-based
+      appointment bar, but it does not answer the nepotism problem presented by this appointment.
+- id: bank-0600
+  tier: bank
+  chapter: "26-ch24.md"
+  section: "24.1.2"
+  primary_rule: "CJC 2.11(C)"
+  rules:
+  - "CJC 2.11(C)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A judge discloses on the record an economic interest greater than de minimis that could support
+    disqualification. The judge then leaves the courtroom while the parties and their lawyers confer
+    privately in the jury room, with no court staff present, and reach a unanimous agreement that the
+    judge may continue. They return to the courtroom and place the agreement on the record. Was this
+    a proper remittal of disqualification?
+  options:
+    A: "No, because economic-interest disqualification can never be remitted under any circumstances."
+    B: "Yes, unless one of the lawyers later claims to have felt pressured during the private conference."
+    C: "Yes, because the disclosure, the private conference, and the on-record agreement followed the procedure."
+    D: "No, because remittal requires the judge to remain present throughout the parties' discussion."
+  answer: C
+  why_right: >-
+    Remittal is available for disqualifying grounds other than bias or prejudice, and it requires the
+    judge to disclose the basis on the record, the parties and their lawyers to confer outside the
+    judge's presence and that of court personnel, and their unanimous agreement to be placed on the
+    record afterward. An economic interest disqualification is not the bias-or-prejudice ground excluded
+    from remittal, and every procedural step here was followed correctly. (Chapter 24, section 24.1.2)
+  why_wrong:
+    A: >-
+      Only bias or prejudice under the rule is excluded from remittal; an economic interest ground
+      is not, and it may be remitted through the proper procedure, which was followed here.
+    B: >-
+      A later, unsubstantiated claim of pressure is not part of the remittal procedure itself; the
+      steps described here satisfy the rule as performed.
+    D: >-
+      The judge's presence is exactly what remittal requires be absent during the parties' conference;
+      requiring the judge to stay would invert the actual procedure.
+- id: bank-0601
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.3.1"
+  primary_rule: "8.2(a)"
+  rules:
+  - "8.2(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    After losing a rent case, Attorney spent three months reading the housing court's dockets and
+    counting outcomes. She posted the count on a bar association forum: "In eleven years on this
+    docket Judge has ruled for a tenant four times out of six hundred and eleven." She attached her
+    spreadsheet and the case numbers she had pulled, and added that the landlords' bar treats the
+    courtroom as its own. Two rulings she had coded as landlord wins were in fact tenant wins, which
+    moves the count to six. Judge has asked the bar to look at the post. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not publicly question a sitting judge's fairness."
+    B: "Yes, because two figures were wrong."
+    C: "No, because the post rests on a record Attorney checked before publishing."
+    D: "No, because a lawyer who runs for judicial office also answers to the judicial code."
+  answer: C
+  why_right: >-
+    Rule 8.2(a) reaches a statement about the qualifications or integrity of a judge that the lawyer
+    knows to be false or makes with reckless disregard for its truth, and courts read that second
+    standard in two ways: some use the actual-malice test, and many ask whether the lawyer had an
+    objectively reasonable basis. Attorney is safe under both. Sharp criticism resting on good faith
+    and reasonable factual
+    footing does not trip it. Attorney counted outcomes across eleven years of dockets and published
+    the case numbers and the spreadsheet behind them, and two miscoded rulings move the total from
+    four to six. That is a mistake inside honest work rather than indifference to whether the charge
+    was true. (Chapter 22, section 22.3.1)
+  why_wrong:
+    A: >-
+      Criticism of judges is protected ground for lawyers, who watch judicial performance more closely
+      than anyone else does. What the rule forbids is the knowing falsehood and the statement made
+      in reckless disregard of the truth. A blanket ban on questioning a judge's fairness would leave
+      the profession silent about the courts it works in.
+    B: >-
+      Two miscoded rulings are a real error of the wrong size. Recklessness means publishing with
+      no reasonable basis, or with indifference to whether the statement is true, and Attorney built
+      her count from the dockets themselves and attached the case numbers she had pulled.
+    D: >-
+      Judicial candidates do pick up the obligations of the judicial code alongside Rule 8.2, and
+      a lawyer campaigning for a seat answers under both. Attorney is a litigant's lawyer writing
+      about a docket she practices in, so that added layer never engages here.
+- id: bank-0602
+  tier: bank
+  chapter: "24-ch22.md"
+  section: "22.3.1"
+  primary_rule: "8.2(a)"
+  rules:
+  - "8.2(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Alpha lost four consecutive summary-judgment motions before the same trial judge in insurance-coverage
+    cases. She read every coverage ruling the judge had issued over six years, counted the outcomes,
+    and found that he had ruled for the insurer in 31 of 33. In a bar-journal essay under her own
+    name, Alpha set out the tally, named the judge, and wrote that his coverage docket reads like
+    a brief for the insurance industry and that the county deserves a judge who can be persuaded.
+    A disciplinary complaint followed. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not question a sitting judge's fairness in print."
+    B: "Yes, because Alpha's essay speaks to the judge's fitness for office."
+    C: "No, because the criticism rests on a documented record read in good faith."
+    D: "No, because the essay affected no case before that judge."
+  answer: C
+  why_right: >-
+    Rule 8.2(a) forbids a lawyer to make a statement about the qualifications or integrity of a judge
+    that the lawyer knows to be false or makes with reckless disregard as to its truth or falsity.
+    Only those two mental states are reached, and sharp criticism resting on good faith and a reasonable
+    factual footing does not trip the rule. Alpha read six years of rulings and counted them before
+    she wrote, and her charge is the pattern those numbers show. A lawyer who does that work has
+    neither lied nor written recklessly. (Chapter 22, section 22.3.1)
+  why_wrong:
+    A: >-
+      Public criticism of sitting judges is permitted and often valuable, since lawyers watch judicial
+      performance more closely than anyone and judges rarely answer for themselves. Rule 8.2 draws
+      its line at falsity and recklessness rather than at the medium or the sharpness of the language.
+      A rule barring criticism in print would silence exactly the people best placed to offer it.
+    B: >-
+      Speaking to a judge's fitness is what brings a statement inside Rule 8.2 rather than what condemns
+      it. Every covered statement concerns the qualifications or integrity of a judge, an adjudicatory
+      officer, a public legal officer or a candidate for such an office. The violation turns on whether
+      the lawyer knew the statement was false or made it recklessly.
+    D: >-
+      Harm to a proceeding is not an element of Rule 8.2. A knowing or reckless falsehood about a
+      judge's integrity draws discipline whether or not any case moved because of it, and this essay
+      appeared after the four motions were decided. What answers the complaint is the six years of
+      rulings Alpha counted before she wrote.

@@ -1,0 +1,725 @@
+questions:
+- id: bank-0333
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Client, a rooftop solar installer, in the sale of its maintenance contracts
+    to a larger competitor. At the third negotiating session the buyer's lawyer asked how the panel
+    arrays had held up in the two coastal counties where most of the contracts sat. Attorney answered,
+    "Every array we put on a coastal roof came through the last four storm seasons clean." Attorney's
+    file held eleven warranty claims from those counties, six of them for corroded mounting rails,
+    and Attorney had read each claim while assembling the disclosure schedule. The buyer's lawyer
+    copied the answer into a memo. Talks broke off two weeks later and the parties walked away from
+    the deal. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney knowingly asserted a fact the file contradicted."
+    B: "Yes, because a lawyer answers for inaccurate figures exchanged in a negotiation."
+    C: "No, because the deal never closed."
+    D: "No, because a lawyer may overstate a client's settlement intentions."
+  answer: A
+  why_right: >-
+    In representing a client a lawyer must not knowingly tell a third person something material that
+    is false, whether the falsehood is about fact or about law. Bargaining is not a licensed zone:
+    the convention that shelters posture over price and settlement leaves specific claims about history
+    exactly where they were. How the coastal arrays actually performed over four seasons is a checkable
+    claim about the past. Eleven warranty claims sat in the file Attorney had worked through while
+    building the disclosure schedule, six of them on the mountings. The breach was complete the moment
+    the sentence was spoken. Attorney is subject to discipline. (Chapter 16, section 16.1)
+  why_wrong:
+    B: >-
+      Knowledge does the work in this rule. A figure that turns out wrong, passed on in good faith
+      from a client or a file, leaves a lawyer where it found her. What sinks Attorney is having
+      read eleven claims from those two counties and then describing four seasons of clean roofs.
+    C: >-
+      Discipline here attaches when the sentence leaves the lawyer's mouth. Reliance, a closed sale
+      and a measurable loss are the ingredients of a fraud action in court, and none of them is an
+      element of the disciplinary standard. A buyer lucky enough to walk away has still been lied
+      to.
+    D: >-
+      Settlement intentions are indeed treated as posture, and a lawyer may say a client will go
+      no further and be safe even when the client would. That convention covers what a party means
+      to do. It has nothing to hold onto where the sentence describes how equipment behaved in past
+      storms.
+- id: bank-0334
+  tier: bank
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    At the first meeting Lawyer said to the unrepresented owner of a neon-sign shop, "I act for the
+    landlord here, and for the landlord alone." The owner asked whether Lawyer would "keep it fair
+    for both of us." Lawyer answered that the owner should read everything said at the table as coming
+    from the landlord's side. Is Lawyer subject to discipline?
+  options:
+    A: "Yes, because an unrepresented person must first be told to obtain counsel."
+    B: "Yes, unless the owner had earlier been told which side Lawyer was on."
+    C: "No, because Lawyer named the client and disclaimed any neutral role."
+    D: "No, because general legal explanation is permitted."
+  answer: C
+  why_right: >-
+    Dealing on a client's behalf with someone who has no counsel, a lawyer must not state or imply
+    that the lawyer stands apart from the matter. Direct dealing is permitted; the pose of neutrality
+    is what the rule forbids. Where the lawyer knows or reasonably should know that the person has
+    the role wrong, reasonable efforts to set it right are required. Lawyer named the landlord in
+    the opening sentence, and when the owner floated even-handedness Lawyer sent it straight back.
+    That answer is the correction the rule asks for. Lawyer is not subject to discipline. (Chapter
+    17, section 17.1.1)
+  why_wrong:
+    A: >-
+      Recommending counsel is always open to a lawyer, and where interests may clash it is the only
+      advice left open. It is a permission, not a prerequisite. Nothing in the rule makes a referral
+      the opening move of every conversation with someone who has no lawyer.
+    B: >-
+      Earlier disclosure is a condition these facts already meet, since Lawyer opened with the landlord's
+      name before anything else was said. The rule sets no deadline of that kind in any event. A
+      gate the lawyer walked through in the first sentence cannot decide the outcome.
+    D: >-
+      Setting out the law in general terms falls outside the advice ban, which is a fair reading
+      of that duty. Lawyer explained no law at all here. What was in issue was whether Lawyer struck
+      a neutral pose, and the opening line answered that.
+- id: bank-0335
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(b)"
+  rules:
+  - "4.1(b)"
+  - "1.6"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney assembled the stone-grade certificates a lender required before advancing $2,300,000
+    against a granite countertop plant. Each certificate drew its figures from quarry test sheets
+    Client supplied, and each went out over Attorney's signature block. Two days before the draw the
+    plant foreman brought Attorney the original sheets: on four of them a grade had been typed over
+    an erased line, and the erased figure was two grades lower. Client told Attorney to leave the
+    packet alone, since the money would land Friday and no one re-grades stone after a closing.
+    Attorney withdrew from the engagement that afternoon and told the lender's officer in writing
+    that Attorney's work for Client had ended and that the certificates should not be relied on. The
+    officer replied that the certificates were already in the credit file, that the committee had
+    signed off on them, and that the money would go out on Friday as planned. Client is still
+    pressing for the draw. Must Attorney tell the lender about the altered grades?
+  options:
+    A: "Yes, because a lawyer must warn those a client's dishonesty may cheat."
+    B: >-
+      Yes, if disclosure is the only way to stop Attorney's certificates from carrying Client's fraud.
+    C: >-
+      No, because a lawyer ordinarily avoids assisting a client's fraud by withdrawing from the matter.
+    D: >-
+      No, unless the lender asks Attorney directly whether anything is wrong with the grade sheets
+      behind the certificates.
+  answer: B
+  why_right: >-
+    A lawyer must not knowingly hold back a material fact from a third person where speaking is what
+    it takes to keep from assisting a client's crime or fraud, and that duty yields where
+    confidentiality forbids the disclosure. Withdrawal is the ordinary escape, and notice of the
+    withdrawal with a disaffirmation of the lawyer's own work is the next step. Attorney has
+    withdrawn, given notice and disowned the certificates, and they are still in the credit file,
+    still signed, still carrying the draw. Where nothing short of telling the lender what the sheets
+    show will keep the lawyer's own work from completing the fraud, disclosure is required. (Chapter
+    16, section 16.1)
+  why_wrong:
+    A: >-
+      No roving obligation runs to everyone a dishonest client might injure. The duty is narrow:
+      it bites where silence would assist a criminal or fraudulent act, and it gives way where confidentiality
+      forbids speech. A general warning to potential victims has no footing in the rule.
+    C: >-
+      Stepping out is usually enough, and a lawyer who leaves before the work is put to use has
+      ordinarily done what the rule wants. Attorney left and disowned the certificates, and they
+      stayed. They sit in the credit file over Attorney's signature with the committee's approval
+      behind them, so withdrawal and notice have left the fraud on rails.
+    D: >-
+      A well-aimed inquiry is no part of the trigger. What matters is whether speech is needed to
+      keep the lawyer's work from carrying a client's fraud, and a lender confident enough to fund
+      on the packet will ask nothing at all. Waiting to be asked hands the duty to the victim.
+- id: bank-0336
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.2"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Client, a self-storage operator, retained Lawyer to buy a vacant freight depot from a family
+    partnership. Lawyer put the offer in without naming the buyer. Asked what the depot was worth,
+    Lawyer said the site "is worth about $900,000 to a buyer like mine, and I doubt anyone goes past
+    that." Lawyer's own appraiser had put the site at $1,400,000. The partnership's lawyer pressed
+    on price and on the closing date and left the buyer's identity alone. The partnership sold at
+    $960,000 and learned who had bought only after the deed recorded. The depot had stood empty for
+    two winters and its loading bays open onto a leased rail spur. Is Lawyer subject to discipline?
+  options:
+    A: "Yes, because Lawyer put a value on the depot that Lawyer's own appraiser contradicted."
+    B: "Yes, because a lawyer must name the principal when negotiating a purchase."
+    C: "No, because discipline follows only where a lawyer knows a statement is false."
+    D: >-
+      No, because an estimate of value and an undisclosed principal are ordinarily outside material
+      fact.
+  answer: D
+  why_right: >-
+    The truthfulness rule reaches statements of fact, and accepted bargaining conventions put some
+    statements outside that class. An estimate of price or value placed on the thing being traded
+    is one. A party's intentions about an acceptable settlement is another. So is the existence of
+    a principal the lawyer has kept back, unless keeping it back would itself be fraud. Lawyer offered
+    a figure for what the depot was worth to this buyer, framed as a view rather than a finding,
+    and made the offer without naming who stood behind it. The partnership's lawyer bargained over
+    price and the closing date. Lawyer is not subject to discipline. (Chapter 18, section 18.2)
+  why_wrong:
+    A: >-
+      A $1,400,000 appraisal shows what Lawyer thought the depot was worth; it does not turn a low
+      number into an assertion of fact. Estimates of value on the subject of a transaction are the
+      paradigm case the convention leaves alone, and a lawyer who talks the price down is posturing
+      rather than describing the property.
+    B: >-
+      There is no such requirement. An undisclosed principal is ordinarily outside material fact,
+      and the exception is narrow, reaching only concealment that would itself amount to fraud. A
+      standing duty to name the buyer would swallow the convention whole.
+    C: >-
+      Knowledge is a real element, and a lawyer who believes what she says is outside the rule whatever
+      the sentence turns out to be worth. Lawyer knew the appraisal figure perfectly well. What saves
+      Lawyer is the category the two statements fall into, not any gap in what Lawyer knew.
+- id: bank-0337
+  tier: bank
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha represented a wool broker in a dispute with an alpaca fiber mill over three rejected bales.
+    The mill's owner, unrepresented, telephoned Alpha to talk it through. Alpha said at once that
+    Alpha acted for the broker and that the broker's position was against the mill's. The owner then
+    asked whether the mill could keep the rejected bales and resell them. Alpha answered that under
+    the contract the mill's resale right had lapsed when the mill sent its second invoice, that suing
+    over the bales would cost more than the bales were worth, and that the mill should take the broker's
+    offer and be done with it. The owner accepted the offer that afternoon. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not answer an unrepresented person's questions."
+    B: >-
+      Yes, because Alpha priced the mill's litigation risk and told the owner to settle rather than
+      sue.
+    C: >-
+      No, unless the owner had already told Alpha that the mill was arranging to bring in counsel
+      of its own.
+    D: "No, because a lawyer may deal directly with an unrepresented person."
+  answer: B
+  why_right: >-
+    Where a lawyer knows or reasonably should know that an unrepresented person's interests may clash
+    with the client's, the one piece of advice the lawyer may give is to get a lawyer. Advice means
+    taking the law and laying it against this person's own circumstances; setting out the law in
+    general terms is a different thing, and a lawyer who has disclosed the adverse role may give
+    the lawyer's own view of what a document means or of the obligations underneath it. Alpha's reading
+    of the resale clause sits on that permitted ground. Pricing the mill's odds in a suit and telling
+    the owner to take the broker's offer do not: both weigh this claimant's own position and say
+    what to do about it. The interests were opposed and Alpha had announced it. Naming the client
+    cures the pose of neutrality, not the counseling. Alpha is subject to discipline. (Chapter 17,
+    section 17.1.1)
+  why_wrong:
+    A: >-
+      Questions get answered under this rule all the time. A lawyer may describe how a clause of
+      that kind generally works, and may state the client's terms and say what the lawyer takes a
+      document to mean. Alpha went past description and into what the mill should do about its own
+      claim.
+    C: >-
+      Shopping for a lawyer is not the trigger. What switches the ban on is a reasonable possibility
+      that the interests clash, and Alpha announced that clash before anything else was said. Whether
+      the mill was lining up counsel changes nothing about what Alpha was free to say.
+    D: >-
+      Speaking straight to someone who has no lawyer is permitted, and the rule assumes it happens.
+      Contact with a represented person is governed elsewhere. This rule governs the person with
+      no lawyer and regulates the content of the exchange rather than shutting it down.
+- id: bank-0338
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    "The press was rebuilt in 2019 by the maker's own technician," Attorney told the buyer's lawyer
+    during the sale of a letterpress shop. The rebuild happened in 2019 and the technician did work
+    for the maker. Attorney also knew the press had been rebuilt twice since, both times by a shop
+    hand, after the cylinder cracked. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a partly true statement that misleads works as a false statement."
+    B: "Yes, because a seller's lawyer must disclose a defect the buyer has no way of discovering."
+    C: "No, unless the buyer's lawyer had asked how many rebuilds the press had."
+    D: "No, because dishonest conduct short of a false statement falls under another rule."
+  answer: A
+  why_right: >-
+    A misrepresentation can come from a partly true but misleading statement, or from an omission
+    that does the same work as an outright falsehood. Word by word Attorney's sentence holds up:
+    the 2019 rebuild happened and the maker's technician did it. Offered as the account of the machine's
+    history, it puts the press through the shop once and in expert hands. Two later rebuilds by a
+    shop hand after a cracked cylinder are the part a buyer would want, and leaving them out is what
+    gives the sentence its force. That is a false statement of material fact. Attorney is subject
+    to discipline. (Chapter 16, section 16.1)
+  why_wrong:
+    B: >-
+      No disclosure duty of that shape exists. Truthfulness to a third person carries no general
+      obligation to volunteer unfavorable facts, and a buyer's inability to find a defect adds nothing
+      to it. Attorney is caught for the account Attorney gave of the press's repair history, not
+      for keeping quiet about a defect standing on its own.
+    C: >-
+      The duty does not wait for a well-aimed follow-up. Attorney chose to describe the press's repair
+      history and described it in a way that misleads, and a further inquiry from the other side
+      would have added nothing to an obligation that attached when Attorney spoke.
+    D: >-
+      Dishonesty that stops short of a false statement is handled by the general misconduct provision,
+      and so are a lawyer's lies told outside a representation. Neither fits. Attorney was acting
+      for a client, in a negotiation, and made a statement about the goods being sold.
+- id: bank-0339
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Counsel for a mobile-crane rental company was negotiating the sale of six machines to a scaffolding
+    contractor. The company's yard manager wrote to the contractor that every crane had passed its
+    annual load test in March. Counsel had the test file and knew two of the machines had failed
+    and were still tagged out. Asked at the next meeting whether the manager's letter could be relied
+    on, Counsel answered that the contractor could "take that letter to the bank." The contractor's
+    lawyer had inspected the yard in April and had photographed the boom serial plates on all six
+    machines. Is Counsel subject to discipline?
+  options:
+    A: "Yes, because a lawyer must withdraw once a client misstates the condition of the goods."
+    B: "Yes, because Counsel adopted a false claim about the load tests as Counsel's own."
+    C: "No, because a lawyer generally need not correct the other side's mistaken beliefs."
+    D: "No, because the manager wrote the letter."
+  answer: B
+  why_right: >-
+    A lawyer must not knowingly make a material falsehood to a third person, and a misrepresentation
+    happens where the lawyer takes up or affirms what someone else has said knowing it to be untrue.
+    The lie need not start with the lawyer. Counsel held the load-test file and knew that two of
+    the six machines had failed and were still tagged out. Asked whether the manager's letter would
+    hold, Counsel vouched for it in the plainest terms available. Endorsing the letter put its contents
+    into Counsel's own mouth. Counsel is subject to discipline. (Chapter 16, section 16.1)
+  why_wrong:
+    A: >-
+      Withdrawal belongs to the half of the rule that deals with silence, where a lawyer's continued
+      presence would prop up a client's crime or fraud. An inaccurate letter from an employee does
+      not put Counsel there. The sentence Counsel spoke at the meeting is where the breach lies,
+      and no exit would have unsaid it.
+    C: >-
+      A lawyer is generally free to leave the other side's mistakes where they lie, and that is a
+      sound account of the ordinary position. It describes a lawyer who says nothing. Counsel spoke,
+      and what Counsel said put Counsel's own weight behind a claim about the load tests.
+    D: >-
+      Authorship decides nothing. A misrepresentation occurs where a lawyer takes up or affirms another
+      person's statement knowing it false, and the endorsement is itself the breach. Counsel supplied
+      that endorsement in a single sentence at the meeting.
+- id: bank-0340
+  tier: bank
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Seller had run a stained-glass restoration workshop for 22 years and decided to wind it up. Attorney
+    represents Buyer, a church-furnishings company that wants the kilns, the lead came stock and
+    the workshop's client list. Seller is unrepresented and has not used a lawyer for anything since
+    the workshop opened. At their first meeting Attorney said that Attorney was there for Buyer,
+    that the two sides' interests were opposed, and that Seller should get a lawyer before signing
+    anything. Seller asked to carry on regardless. Over three sessions Attorney set out the price,
+    the payment schedule and the hiring restriction Buyer wanted, and explained what Attorney took
+    the release in the draft to cover, which was any claim over the kiln repairs Seller paid for
+    in 2023. Attorney repeated twice more that Seller should take the papers to a lawyer of Seller's
+    own. Seller has now asked Attorney to draw up a release and a bill of sale for signature at the
+    end of the month. Buyer's board approved the purchase at its spring meeting on condition that
+    the kilns be moved before winter. The kilns were last relined in 2019 and Seller has kept the
+    relining invoices in a drawer behind the cutting bench. Is it proper for Attorney to prepare
+    those papers and send them to Seller for signature?
+  options:
+    A: >-
+      Yes, because a lawyer who has disclosed the adverse role may state terms and prepare papers
+      for signature.
+    B: "Yes, unless Seller has come to treat Attorney as a drafter working for both sides."
+    C: >-
+      No, because a lawyer may not prepare documents for an unrepresented person's signature in an
+      adverse matter.
+    D: "No, because Seller's interests are opposed to those of Attorney's client."
+  answer: A
+  why_right: >-
+    The rule leaves the transaction itself alone. A lawyer may bargain over terms or settle a dispute
+    with someone who has no counsel, and once the lawyer has explained that the lawyer acts for an
+    opposing party and does not act for this person, the lawyer may set out the terms the client
+    will accept, draw the papers the person has to sign, and give the lawyer's own reading of what
+    a document means or of the obligations underneath it. Attorney named the client at the first
+    meeting and urged Seller three times to bring in counsel. What Attorney set out across the three
+    sessions was the price, the schedule, the hiring restriction and a reading of the release. Drafting
+    the release and the bill of sale falls on the permitted side. (Chapter 17, section 17.1.1)
+  why_wrong:
+    B: >-
+      A drift toward treating Attorney as everyone's drafter would matter, because a lawyer who knows
+      an unrepresented person has the role wrong must make reasonable efforts to put it right. Attorney
+      did that work in advance and kept doing it across three sessions, so the condition has nothing
+      to catch.
+    C: >-
+      Drawing papers for an unrepresented person to sign is expressly within the permitted ground
+      once the opposing role has been explained, alongside stating the client's terms and giving
+      the lawyer's own reading of a document. A flat prohibition would make ordinary transactions
+      with an unrepresented seller impossible to close.
+    D: >-
+      A clash of interests turns the advice ban on; it does not shut the deal down. What a lawyer
+      may not do is apply the law to the unrepresented person's own position or say whether to sign,
+      and nothing Attorney set out went past the terms and a reading of the paper. Adversity plus
+      a set of documents is not the combination the rule prohibits.
+- id: bank-0341
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(b)"
+  rules:
+  - "4.1(b)"
+  - "4.1"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Alpha acts for the seller of a cold-storage warehouse. Going through the closing file, Alpha
+    noticed that the buyer's roof inspector had copied a passing moisture reading from a different
+    building into the report the buyer's bank is lending against. The inspector prepared that report
+    for the buyer. The bank's officer has scheduled the wire. Must Alpha speak to the bank before
+    the wire goes out?
+  options:
+    A: "Yes, because a lawyer who learns of a fraud must speak before the money moves."
+    B: "Yes, because a lawyer may not knowingly assert a material falsehood to a third person."
+    C: "No, because the duty reaches a crime or fraud of Alpha's own client."
+    D: "No, unless the seller recommended the inspector."
+  answer: C
+  why_right: >-
+    A lawyer must not knowingly fail to disclose a material fact to a third person where speaking
+    is necessary to avoid assisting a crime or fraud by a client, and where Rule 1.6 forbids that
+    disclosure the lawyer withdraws instead. The client is the hinge of the paragraph. The copied
+    moisture reading is the buyer's roof inspector's doing, in a report the inspector prepared for
+    the buyer and the bank is lending against. Silence by Alpha props up nothing of the seller's.
+    Alpha has also asserted nothing to the bank, so the affirmative half of the rule is not engaged.
+    Alpha need not speak. (Chapter 16, section 16.1)
+  why_wrong:
+    A: >-
+      Learning of a fraud is not a trigger on its own. The paragraph is built on assistance: it asks
+      whether the lawyer's own silence would carry a client's criminal or fraudulent act forward,
+      and a lawyer standing outside that chain owes the other side nothing under it. The wire date
+      changes none of that.
+    B: >-
+      That proposition is sound and it governs the affirmative half of the rule, which reaches what
+      a lawyer says. Alpha put nothing to the bank about the roof, the moisture reading or the report.
+      A prohibition aimed at assertions has no purchase where the lawyer has made none.
+    D: >-
+      A recommendation from Alpha's client would not move the line. The measure is whether Alpha's
+      silence carries a client's crime or fraud forward, and the copied reading sits in a report
+      the inspector prepared for the buyer. What settles it is whose fraudulent act is in play, not
+      who put the inspector's name forward.
+- id: bank-0342
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.1"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Alpha, acting for the family that owns a stretch of tidal flats, told Beta, who acts for an oyster
+    farm, that the tidal lease on the flats had been recorded in 2004 and so had fourteen years left
+    to run. Alpha took the date from a title abstract prepared by a search company Alpha's firm has
+    used for nine years, and read it twice before the meeting. Beta priced the farm's offer on that
+    footing and the two lawyers papered the sale that month. The original instrument sits in a county
+    archive that answers requests by mail and keeps no images online. Four months after the closing
+    a clerk pulled it: the lease was recorded in 1998, leaving eight years, and the abstract had
+    reproduced a typing error made a decade earlier. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because Alpha gave Beta a recording date that the original instrument contradicts."
+    B: "Yes, because a lawyer must check a title abstract against the original before quoting it."
+    C: "No, unless Alpha was aware the recording date was false when speaking to Beta."
+    D: >-
+      No, because the truthfulness rule reaches only statements made while representing a client.
+  answer: C
+  why_right: >-
+    The rule bites on what a lawyer knowingly says. A false statement of material fact or law to
+    a third person is a breach; an inaccurate one made in the belief that it is true is not what
+    the provision reaches. Rule 4.1(a). Alpha drew the date from an abstract prepared by a search
+    company the firm has used for nine years and read it twice, and the instrument that would have
+    shown the error stayed in a county archive until four months after the closing. Nothing in that
+    sequence shows Alpha holding a fact and stating its opposite. Without knowledge of the falsehood
+    there is no violation. (Chapter 16, section 16.1)
+  why_wrong:
+    A: >-
+      A statement that turns out wrong is not the same as a statement made knowing it is wrong. The
+      original instrument settles what the truth was; it says nothing about what Alpha understood
+      in the moment of speaking, and that understanding is what the rule measures.
+    B: >-
+      No verification duty of that kind exists here. Competence and diligence shape how a lawyer
+      handles a title search, and a careless lawyer may answer for the consequences in other forums.
+      The truthfulness provision asks a narrower thing: did the lawyer say something known to be
+      untrue.
+    D: >-
+      The provision does run only while a lawyer is acting for a client, and dishonesty outside a
+      representation is picked up by the general misconduct rule instead. That limit gives Alpha
+      nothing. Alpha was selling the family's flats when the recording date was passed to Beta.
+- id: bank-0343
+  tier: bank
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    During a walk through an independent seed-testing laboratory, Lawyer collected the germination
+    records for a dispute between the laboratory and a seed company Lawyer represents. The laboratory's
+    owner, who is unrepresented, handed over three binders and said it was "good that someone impartial
+    is finally going to look at these counts and sort this out." Lawyer thanked the owner, took the
+    binders, and asked for the calibration logs as well. The owner has since offered to walk Lawyer
+    through the bench notes next week and has begun pulling the older files from storage. The laboratory
+    has four employees and had tested for the seed company for six years before the dispute arose.
+    Is it proper for Lawyer to keep collecting the laboratory's records on that footing?
+  options:
+    A: >-
+      Yes, because a lawyer may negotiate the terms of a transaction with a person who has no lawyer
+      of their own.
+    B: "Yes, unless the owner's remark put Lawyer on notice of how Lawyer's role was being read."
+    C: >-
+      Yes, because a lawyer's duties to an unrepresented person begin only once a lawsuit is filed.
+    D: "No, because Lawyer must try to set right a plain misunderstanding of Lawyer's role."
+  answer: D
+  why_right: >-
+    Where a lawyer knows or reasonably should know that an unrepresented person has the lawyer's
+    role wrong, reasonable efforts to correct the misunderstanding are required, and the standard
+    is objective. Subjective unawareness relieves nobody. The owner said out loud that someone impartial
+    was finally going to look at the counts, which is a mistake about the lawyer's position that
+    any lawyer would register. Lawyer took the binders and asked for more. Collecting records while
+    the owner believes an independent reviewer is at work leaves the misunderstanding doing its work.
+    (Chapter 17, section 17.1.1)
+  why_wrong:
+    A: >-
+      Bargaining with someone who has no lawyer is permitted, and so is preparing papers for that
+      person to sign. Lawyer is gathering evidence in a dispute rather than trading terms, and the
+      permission to negotiate says nothing about a duty that arises from what the owner plainly believes.
+    B: >-
+      Notice is exactly what the remark supplied. An owner who welcomes an impartial look at the
+      counts has the role wrong in a way no lawyer could miss, and the objective standard means Lawyer
+      cannot rest on a private sense that the words were a pleasantry.
+    C: >-
+      Nothing in the duty waits for a complaint to be filed. It attaches wherever a lawyer deals
+      with an unrepresented person on a client's behalf, and a records-gathering visit in the middle
+      of a dispute is exactly that. The laboratory's owner is owed the correction whether or not
+      papers have been served.
+- id: bank-0344
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.2"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Two weeks before signing, Beta wrote to the lawyer for the grain elevator selling a transmitter
+    site to Beta's client, a community radio station. The letter said that under the state's soil-survey
+    law the elevator, not the buyer, carried the cost of any clean-up ordered after closing, and
+    that the elevator would lose the right to argue the point once the deed passed. Beta had read
+    the statute the previous winter and knew it puts that cost on whoever owns the land when an order
+    issues. The elevator's lawyer priced the risk into the sale, and the elevator closed. The site
+    sits beside a rail spur that the county plans to lift, and the radio station intends to raise
+    a guyed mast on it. Is Beta subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not knowingly misstate the law to the other side."
+    B: "Yes, because a lawyer must speak where silence would assist a client's crime or fraud."
+    C: "No, because a lawyer's reading of a statute is a position rather than a fact."
+    D: "No, because the elevator had a lawyer."
+  answer: A
+  why_right: >-
+    In the course of representing a client a lawyer must not knowingly make a false statement of
+    material fact or law to a third person. Law sits beside fact in that sentence, so an account
+    of what a statute does is caught as squarely as an account of what a machine has done. Beta wrote
+    that the soil-survey law puts clean-up costs on the elevator and closes off argument after the
+    deed passes, having read the statute and knowing it charges whoever owns the land when an order
+    issues. The negotiation setting supplies no cover. Beta is subject to discipline. (Chapter 18,
+    section 18.2)
+  why_wrong:
+    B: >-
+      That duty is real and it governs silence, where speaking is what it takes to keep from assisting
+      a client's crime or fraud. Beta did not stay quiet. Beta wrote a letter, and the letter is
+      where the trouble lies. Nothing here puts the radio station's own conduct in the criminal or
+      fraudulent class.
+    C: >-
+      Statements about the law are not exempt. Fact and law are named together, and a lawyer who
+      tells the other side what a statute does is asserting something rather than staking out a position.
+      A wrong reading offered in good faith would stand differently; Beta had read the statute the
+      previous winter.
+    D: >-
+      Counsel on the other side is no shield. The duty runs to any third person in the representation,
+      opposing lawyers among them, and it does not lift because the listener could have looked the
+      statute up. The elevator's lawyer had the letter and priced the sale on it.
+- id: bank-0345
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.2"
+  primary_rule: "4.1(b)"
+  rules:
+  - "4.1(b)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Lawyer was retained by Client, a coatings maker, to advise on the freight and insurance terms
+    of a three-year supply contract with a paint distributor. In the second year a plant chemist
+    told Lawyer that Client had been shipping recycled resin under labels reading virgin resin, and
+    that the substitution was set to continue through the remaining deliveries. The chemist had no
+    part in the labeling decision. Lawyer took it to Client, who answered that the distributor gets
+    a product that works and that the price stays where it is. Lawyer urged Client to relabel the
+    shipments and to tell the distributor. Client refused. Lawyer withdrew from the engagement the
+    following week and told the distributor that Lawyer's work for Client had ended. The distributor's
+    quality manager samples one drum in every delivery and files the results. Is Lawyer subject to
+    discipline?
+  options:
+    A: "Yes, because Lawyer knew of the mislabeling and stayed silent."
+    B: >-
+      Yes, because a lawyer must disclose a material fact where silence would assist a client's fraud.
+    C: "No, because a lawyer's duty of honesty runs only to courts and clients."
+    D: "No, because withdrawing from the matter stopped Lawyer from assisting the deliveries."
+  answer: D
+  why_right: >-
+    Silence breaches the truthfulness rule where speaking is what it takes to keep from assisting
+    a client's crime or fraud, and confidentiality caps that duty. Ordinarily a lawyer avoids assisting
+    by withdrawing, and only where withdrawal leaves the lawyer's own work carrying the fraud does
+    anything further arise. Lawyer advised on freight and insurance terms, urged relabeling, and
+    left the engagement when Client refused. No opinion, document or affirmation of Lawyer's is out
+    in the market vouching for the resin. Stepping out ended any assistance Lawyer was giving. (Chapter
+    18, section 18.2)
+  why_wrong:
+    A: >-
+      Knowledge plus silence is not the test. What the rule asks is whether speech is necessary to
+      keep the lawyer from assisting the fraud, and a lawyer who has walked away from the engagement
+      is assisting nothing. The deliveries continue on the strength of Client's labels rather than
+      anything Lawyer supplied.
+    B: >-
+      That is an accurate statement of the disclosure duty, and it would decide the matter if Lawyer
+      were still in place with work of Lawyer's own carrying the shipments. Withdrawal cut that link.
+      The duty is measured against what the lawyer's continued silence would accomplish, not against
+      the client's wrongdoing at large.
+    C: >-
+      Truthfulness is owed to third persons as well, which is the whole point of this rule: it reaches
+      opposing counsel, opposing parties and non-lawyers across a deal. A duty confined to tribunals
+      and clients would leave every transactional negotiation unregulated.
+- id: bank-0346
+  tier: bank
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    An unrepresented crew leader who washes windows by rope access wrote twice to the manager of
+    a thirty-story tower about four unpaid invoices. Attorney, who acts for the tower's owner, took
+    the crew leader's call. The crew leader asked what to do about the invoices and whether pursuing
+    them was worth the trouble. Attorney answered that Attorney acted for the owner and that the
+    crew leader should get a lawyer before deciding anything. Is it proper for Attorney to answer
+    in that way?
+  options:
+    A: "Yes, if the crew leader had already decided to hire a lawyer."
+    B: "Yes, because telling an unrepresented person to get counsel is always open to a lawyer."
+    C: "No, because a lawyer must answer an unrepresented person's practical questions honestly."
+    D: >-
+      No, because a lawyer must correct an unrepresented person's misunderstanding of the lawyer's
+      role in the matter.
+  answer: B
+  why_right: >-
+    Once a lawyer knows or reasonably should know that an unrepresented person's interests may clash
+    with the client's, the only advice the rule leaves open is the advice to secure counsel, and
+    that advice is always available. The crew leader wanted to know what to do about the invoices
+    and whether the claim was worth chasing, which is an invitation to apply the law to the crew
+    leader's own position. Attorney declined it, named the client, and pointed the crew leader to
+    a lawyer. That is the permitted answer. (Chapter 17, section 17.1.1)
+  why_wrong:
+    A: >-
+      A decision already taken is not a condition of anything. The referral is available whatever
+      the person intends, and a lawyer whose permission to say it depended on the listener's plans
+      could never say it to the person who most needs to hear it.
+    C: >-
+      No such obligation exists, and the rule runs the other way. Where interests may clash, applying
+      the law to the unrepresented person's own circumstances is closed off however honest and however
+      accurate the answer would be. Good faith is not a defense to counseling the other side.
+    D: >-
+      Correcting a misunderstanding of the lawyer's role is a genuine duty and it is triggered by
+      what the person appears to believe. The crew leader placed a call to the owner's lawyer about
+      unpaid invoices, and Attorney restated the client's name in the same breath as the referral.
+- id: bank-0347
+  tier: bank
+  chapter: "20-ch18.md"
+  section: "18.2"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney represented a wind-turbine blade repair firm buying a maintenance hangar at a regional
+    airfield. In February Attorney sent the seller's lawyer a spreadsheet of the firm's equipment,
+    which listed five mobile cranes and was accurate that month. In April the firm sold three of
+    the cranes to a competitor in another state. In May the seller's lawyer wrote to Attorney that
+    the fleet in that spreadsheet was what made the leaseback work at the rent then on the table,
+    and set the rent on that footing. Attorney read the letter, said the rent was acceptable, and
+    closed the purchase in June. The leaseback schedule ran to nine pages of rent tables keyed to
+    the hangar's bay doors, and the airfield authority had approved the leaseback at its spring meeting.
+    The hangar roof carried a re-cladding warranty from the seller's own contractor, and the seller's
+    lawyer raised that warranty twice during the drafting. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because a lawyer need not volunteer facts that weaken the client's hand."
+    B: "Yes, unless the cranes had already been sold."
+    C: "No, because a lawyer must disclose a client's asset sales."
+    D: "No, because the seller's picture of the fleet grew out of a paper Attorney had sent."
+  answer: D
+  why_right: >-
+    There is generally no duty to volunteer unfavorable facts or to correct the other side's mistaken
+    assumptions. The exception is the one that decides this: where the misapprehension traces back
+    to something the lawyer or the client said or did, the duty to correct revives, and silence in
+    that setting can itself amount to a false statement. The seller's lawyer was working from a spreadsheet
+    Attorney sent and said so in writing before pricing the leaseback. Three of the five cranes had
+    gone by then. Attorney read that letter and let the rent stand. (Chapter 18, section 18.2)
+  why_wrong:
+    A: >-
+      The general position is stated correctly, and a lawyer who stays quiet about a weakness usually
+      stays inside the rule. It governs a misapprehension the other side arrived at on its own. This
+      one arrived by spreadsheet, and the source of the mistake is what brings the duty to correct
+      back to life.
+    B: >-
+      The date would matter if the sentence had been false when written, and it was not: five cranes
+      were on the books in February and the sale came in April. Accuracy at the moment of sending
+      is why the earlier conduct is clean. It is the silence afterward that does the damage.
+    C: >-
+      Nothing obliges a lawyer to file bulletins on a client's changing affairs, and most changes
+      may be kept back without a word. What revives the duty here is narrower: the seller's picture
+      of the fleet came out of Attorney's own spreadsheet.

@@ -1,0 +1,440 @@
+questions:
+- id: ch17-e01
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented a regional grocery chain that wanted to buy a family bakery's recipes and
+    trade name. Seller owned the bakery outright, had no lawyer, and had never been through the sale
+    of a business. At the opening of the first negotiating session Attorney told Seller that the
+    aim was a deal that "works out fairly for everyone at this table," that Seller should feel free
+    to ask anything at all, and that Attorney would "keep an eye on both sides of the paperwork."
+    Attorney never said which party Attorney acted for. Seller signed the purchase agreement three
+    weeks later on terms Seller found acceptable. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney implied to an unrepresented person that Attorney was disinterested."
+    B: "No, because Seller accepted the final terms and suffered no measurable harm."
+    C: "No, unless Seller actually believed Attorney was acting as a neutral advisor."
+    D: "No, because Attorney gave Seller no advice about Seller's own position."
+  answer: A
+  why_right: >-
+    Rule 4.3 bars a lawyer dealing with an unrepresented person on a client's behalf from stating
+    or implying that the lawyer is disinterested. Promising a deal fair to everyone at the table
+    and offering to watch both sides of the paperwork tells Seller the lawyer is neutral, and Attorney
+    never named the client. Reliance and harm are no part of that duty. (Chapter 17, section 17.1.1)
+  why_wrong:
+    B: >-
+      Harm is not an element. The no-disinterest duty prohibits what the lawyer says, not what the
+      unrepresented person ends up losing. Seller's satisfaction with the price leaves the implication
+      of neutrality exactly where it stood.
+    C: >-
+      What Seller privately believed does not matter. The first duty asks only whether the lawyer
+      stated or implied disinterest; the knows-or-reasonably-should-know standard governs correcting
+      a misunderstanding and the advice ban, which are different duties.
+    D: >-
+      Attorney offered Seller no tailored assessment, which is what the advice ban reaches. But Rule
+      4.3 imposes three duties, and implying neutrality breaks its own duty whether or not legal
+      advice follows.
+- id: ch17-e02
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Landlord in a dispute with Tenant over a warehouse lease that Tenant had
+    abandoned eleven months early. Tenant had no lawyer. Landlord's claim rested on an acceleration
+    clause making the whole remaining rent due at once, and Tenant doubted such a clause could be
+    used against a small business. On a telephone call Tenant asked Attorney directly whether the
+    clause was enforceable against Tenant. Attorney answered that in Attorney's judgment the clause
+    would hold up against Tenant, that paying now was the sensible move, and that fighting it would
+    be throwing money away. Attorney had already told Tenant that Attorney acted for Landlord alone.
+    Is Attorney subject to discipline?
+  options:
+    A: "Yes, if Tenant reasonably believed Attorney was offering impartial guidance."
+    B: "Yes, because Attorney gave tailored advice where the interests might conflict."
+    C: "No, because Attorney had disclosed that Attorney represented only Landlord."
+    D: "No, because the assessment Attorney gave about the clause was accurate."
+  answer: B
+  why_right: >-
+    Rule 4.3 bars legal advice to an unrepresented person, other than the advice to secure counsel,
+    when the lawyer knows or reasonably should know the person's interests have a reasonable possibility
+    of being in conflict with the client's. Telling Tenant that paying now was the sensible move
+    applies the law to Tenant's own situation, and Landlord and Tenant sit on opposite sides of that
+    clause. (Chapter 17, section 17.1.1)
+  why_wrong:
+    A: >-
+      Tenant's belief is not the test. The advice ban turns on whether the interests may conflict
+      and whether the lawyer applied the law to the person's own situation. Attorney had disclosed
+      the client anyway.
+    C: >-
+      Naming the client answers the first two duties and unlocks stating the client's terms and explaining
+      the lawyer's own view of a document's meaning. It does not unlock advice: once interests may
+      conflict, the only advice left open is to consult counsel.
+    D: >-
+      Accuracy is no defense. Accuracy and good intent do not save tailored advice to an unrepresented
+      person whose interests may be adverse, and a correct prediction that steers Tenant toward paying
+      still applies the law to Tenant's situation.
+- id: ch17-e03
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney represented Buyer in the purchase of a small orchard. Seller had no lawyer and had never
+    sold real property before. At the first meeting Attorney said plainly that Attorney acted for
+    Buyer alone, that Seller's interests were opposed to Buyer's, and that Seller should hire a lawyer
+    of Seller's own. Seller then asked how escrow holdbacks generally work. Attorney described in
+    neutral terms what a holdback is and how such clauses usually operate, said nothing about how
+    the holdback in this deal would play out for Seller, and repeated that Seller should see a lawyer.
+    Seller declined and signed. Was it proper for Attorney to describe the law that way?
+  options:
+    A: "Yes, because a general explanation of the law is not forbidden advice."
+    B: "Yes, if Seller's interests could not possibly conflict with Buyer's interests."
+    C: "No, because Attorney could only tell Seller to obtain separate counsel."
+    D: "No, because Seller's interests were opposed to those of Attorney's client."
+  answer: A
+  why_right: >-
+    Advice under Rule 4.3 means applying the law to this person's own situation; explaining the law
+    in general terms is not advice within that ban. Attorney named the client, said the interests
+    were opposed, urged Seller to get counsel, and described how holdbacks generally work without
+    saying what this one would do to Seller. That falls on the permitted side. (Chapter 17, section
+    17.1.1)
+  why_wrong:
+    B: >-
+      The facts contradict the condition this rests on. Attorney told Seller the interests were opposed,
+      so a reasonable possibility of conflict was plainly present. The content of the explanation,
+      not the absence of conflict, is what saves Attorney.
+    C: >-
+      Once interests may conflict, the advice to consult a lawyer is the only advice left open. But
+      general legal explanation is not advice within that ban, and the rule does not stop a lawyer
+      from negotiating terms with an unrepresented person.
+    D: >-
+      Opposed interests switch the advice ban on; by themselves they are not a violation. The ban
+      reaches tailored application of the law to the person's own situation, which is exactly what
+      Attorney withheld.
+- id: ch17-e04
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.2"
+  primary_rule: "4.4"
+  rules:
+  - "4.4"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney represented Defendant in a contract dispute. An assistant at opposing counsel's office
+    emailed Attorney a spreadsheet of settlement authority figures that was plainly meant for opposing
+    counsel's own client. The covering message was addressed to that client and the file carried
+    a privilege label. Attorney recognized the mistake within minutes of opening the message and
+    telephoned opposing counsel the same morning, describing what had arrived and saying the file
+    would be left alone pending instructions. Opposing counsel then demanded that Attorney delete
+    every copy and confirm the deletion in writing, and threatened a bar complaint otherwise. Must
+    Attorney delete the spreadsheet?
+  options:
+    A: "Yes, because the sender demanded deletion of a file carrying a privilege label."
+    B: "Yes, unless a court first decides that the privilege was waived."
+    C: "No, unless Attorney had read the entire spreadsheet before telephoning."
+    D: "No, because prompt notice to the sender is the whole obligation."
+  answer: D
+  why_right: >-
+    Rule 4.4(b) requires a lawyer who receives a document or electronically stored information, and
+    who knows or reasonably should know it was inadvertently sent, to promptly notify the sender.
+    That is the complete Model Rule duty: return, destruction, and sequestration are not required,
+    and privilege questions go to the court. Attorney called the same morning. Deletion is not owed.
+    (Chapter 17, section 17.1.2)
+  why_wrong:
+    A: >-
+      A demand from the sender is not a source of duty. A privilege label helps show that a reasonable
+      lawyer would have known the message was misdirected, which is why notice was owed; it does
+      not convert notice into deletion.
+    B: >-
+      Privilege questions do go to the court, and that allocation is why the rules stay silent on
+      waiver. It is not a reason to hold or destroy the file while a ruling is pending.
+    C: >-
+      How much Attorney read is not the trigger. The duty arises on knowing or reasonably knowing
+      that the material was inadvertently sent, and what it requires is prompt notice, whatever the
+      lawyer has read.
+- id: ch17-e05
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Owner, who had no lawyer, was negotiating an easement across her land with Attorney, who represented
+    Developer. After their third call Owner wrote to Attorney, "I appreciate you handling this for
+    the two of us." Attorney replied the same afternoon with a revised sketch and a proposal to split
+    the $1,200 survey fee. Was it proper for Attorney to send that reply?
+  options:
+    A: >-
+      Yes, because a lawyer may negotiate the terms of a transaction with an unrepresented person.
+    B: >-
+      Yes, unless Owner's interests had a reasonable possibility of conflicting with Developer's
+      interests.
+    C: "No, because a lawyer may never deal directly with a person who has no counsel."
+    D: "No, because Attorney left Owner's misunderstanding of Attorney's role standing."
+  answer: D
+  why_right: >-
+    A lawyer dealing on a client's behalf with an unrepresented person must make reasonable efforts
+    to correct that person's misunderstanding of the lawyer's role once the lawyer knows or reasonably
+    should know of it. The standard is objective. Written thanks for handling the easement for the
+    two of them put any reasonable lawyer on notice, and Attorney answered on the merits and moved
+    to the survey fee. (Chapter 17, section 17.1.1)
+  why_wrong:
+    A: >-
+      Negotiating with an unrepresented person is open to a lawyer, and naming the client's terms
+      is part of it. That permission assumes the person knows which side the lawyer is on, which
+      is the one thing Owner had wrong.
+    B: >-
+      A reasonable possibility of conflicting interests switches on the ban against giving legal
+      advice. Correcting a role misunderstanding carries no such trigger; it runs as soon as the
+      lawyer has reason to know of the confusion.
+    C: >-
+      Direct dealing is permitted. A lawyer may work out terms, prepare papers for signature, and
+      give the lawyer's own view of what they mean; what is controlled is neutrality, correction,
+      and advice.
+- id: ch17-e06
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Two weeks after Employee resigned, Employer asked Attorney to close out the separation. Employee
+    had no lawyer. Attorney opened the meeting by saying, "I act for the company and not for you,
+    and you should have a lawyer of your own read this before you sign." Employee answered that a
+    lawyer was not worth the cost. Attorney then set out what Employer would pay — $38,000 over nine
+    months, health coverage through March, and a neutral reference — and said the company would go
+    no higher. Employee has sold for Employer for nine years and knows the customer list by heart,
+    which is why Employer wants the clause spelled out. Attorney handed Employee a release drafted
+    for Employee's signature. Employee read the twelve-month non-solicitation clause twice and asked
+    Attorney what it covered. Attorney is prepared to name the former customers Attorney reads the
+    clause to reach, while offering no view on whether the package is worth taking. May Attorney
+    answer that question in that way?
+  options:
+    A: "Yes, because advising an unrepresented person to obtain counsel is always permitted."
+    B: >-
+      Yes, because Attorney has disclosed the client and may say what the release means as Attorney
+      reads it.
+    C: >-
+      No, because Employee's interests are opposed to Employer's and Attorney would be going past
+      a recommendation to hire counsel.
+    D: >-
+      No, unless Employee had signed a written acknowledgment that Attorney represented Employer
+      alone.
+  answer: B
+  why_right: >-
+    Rule 4.3 leaves a lawyer free to negotiate a transaction or settle a dispute with an unrepresented
+    person. Once the lawyer has explained that the lawyer acts for an adverse party and not for this
+    person, the lawyer may state the terms the client will accept, prepare documents requiring the
+    person's signature, and explain the lawyer's own view of what a document means. Attorney disclosed
+    the client and urged Employee to get counsel. (Chapter 17, section 17.1.1)
+  why_wrong:
+    A: >-
+      Recommending counsel is indeed always open, and Attorney urged it. It is the one piece of advice
+      left available when interests may conflict, so it settles nothing about the separate question
+      of explaining a clause.
+    C: >-
+      Opposed interests switch on the advice ban, and that ban reaches applying the law to Employee's
+      own position — whether this package is worth taking. Saying what Attorney takes a clause to
+      cover is the lawyer's own view of the document.
+    D: >-
+      Nothing calls for a signed acknowledgment. What matters is that the person understands which
+      side the lawyer is on, and Attorney said so at the opening of the meeting in plain words.
+- id: ch17-e07
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.1"
+  primary_rule: "4.3"
+  rules:
+  - "4.3"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Patient began disputing a $41,000 bill from Hospital four months after a knee operation. Attorney,
+    who represented Hospital, telephoned to work out a payment plan and said at the start that Attorney
+    acted for Hospital alone. Patient asked whether it was worth finding a lawyer. Attorney answered,
+    "I would only be repeating what you would pay someone else to tell you. The window for challenging
+    a bill like this one closed in April, so there is nothing left for a lawyer to do." Patient agreed
+    to a schedule of monthly payments that afternoon. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the only advice open to Attorney was to secure counsel."
+    B: "No, because Attorney said at the start that Attorney represented Hospital alone."
+    C: >-
+      No, because Attorney's statement about the challenge window was an accurate account of the
+      law.
+    D: "No, because Patient, not Attorney, raised the subject of hiring a lawyer."
+  answer: A
+  why_right: >-
+    When a lawyer knows or reasonably should know that an unrepresented person's interests have a
+    reasonable possibility of conflicting with the client's, Rule 4.3 leaves exactly one piece of
+    advice open: consult a lawyer. Hospital wants the bill paid and Patient wants it cut. Telling
+    Patient that counsel would add nothing applies the law to Patient's own situation and steers
+    Patient away from the one thing the rule preserves. (Chapter 17, section 17.1.1)
+  why_wrong:
+    B: >-
+      Naming the client answers the duty not to imply neutrality, and Attorney met it. Disclosure
+      does not open the door to advice; once the interests may conflict, the ban runs whatever the
+      person has been told.
+    C: >-
+      Accuracy is no defense. A correct statement about a deadline, aimed at Patient's own claim
+      and used to talk Patient out of hiring anyone, is the tailored assessment the rule forbids.
+    D: >-
+      Who raised the subject does not matter. The ban is on what the lawyer says in reply, and answering
+      with a judgment about this person's prospects breaks it however the topic came up.
+- id: ch17-e08
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.2"
+  primary_rule: "4.4"
+  rules:
+  - "4.4"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    During discovery in a drainage dispute, Attorney served a deposition subpoena on Neighbor, who
+    is 82 and had photographed the trench work from her porch on three mornings. The photographs
+    are time-stamped and are the only record of when the digging began. Defendant moved to quash,
+    calling the deposition an effort to wear down a frail third person. Attorney set the deposition
+    at Neighbor's home and agreed to a two-hour limit. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because a lawyer may not obtain evidence by methods that violate a third person's legal
+      rights.
+    B: >-
+      Yes, unless Attorney first asked Defendant to produce the photographs through an ordinary document
+      request.
+    C: >-
+      No, unless burdening Neighbor was Attorney's only substantial purpose in noticing the deposition.
+    D: "No, because a lawyer may depose any witness who holds relevant knowledge."
+  answer: C
+  why_right: >-
+    Rule 4.4(a) reaches means that have no substantial purpose other than to embarrass, delay, or
+    burden a third person. One real purpose beyond burdening takes the conduct outside the ban. Neighbor's
+    time-stamped photographs are the only record of when the digging started, so the deposition serves
+    the case on its merits, and the toll it takes on an elderly witness does not by itself make it
+    improper. (Chapter 17, section 17.1.2)
+  why_wrong:
+    A: >-
+      That half of the rule governs how evidence is gathered — a pretext, a trespass, an unlawful
+      recording. A subpoena issued under the discovery rules invades no legal right of Neighbor's,
+      so it decides nothing here.
+    B: >-
+      No order of operations is imposed on discovery. Whether a document request might have reached
+      the same photographs is an argument for the court on proportionality, not a condition on taking
+      the deposition.
+    D: >-
+      Relevance is not a license. A means chosen only to wear a third person down stays barred however
+      useful the testimony would be, so that statement sweeps wider than the law allows.
+- id: ch17-e09
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.2"
+  primary_rule: "4.4"
+  rules:
+  - "4.4"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Insurer retained Attorney to defend a disability claim set for hearing in April. Attorney told
+    Investigator to find out what treatment Applicant had been getting. Investigator telephoned the
+    office of Applicant's physician, said she was calling from the pharmacy that filled Applicant's
+    prescriptions, and asked a receptionist to fax the last two years of chart notes so that a dosage
+    could be confirmed. The receptionist faxed 61 pages the same hour. That office keeps a signed
+    release form for every records request and files it with the chart. Investigator separately photographed
+    Applicant from a public sidewalk, loading nine bags of mulch into a truck over 20 minutes. Attorney
+    read the chart notes, marked four passages about an old knee injury, and offered the marked pages
+    at the hearing. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because a lawyer must not pursue a course whose only real point is to burden a third person.
+    B: >-
+      Yes, because the chart notes were gathered by a method that violated Applicant's legal rights.
+    C: "No, because Investigator rather than Attorney telephoned the physician's office."
+    D: "No, because a lawyer may use any evidence a tribunal has not excluded."
+  answer: B
+  why_right: >-
+    Rule 4.4(a) forbids methods of obtaining evidence that violate the legal rights of a third person.
+    Applicant's medical chart was pried loose by a false claim that the caller worked for the dispensing
+    pharmacy, and the office released it on that footing. Attorney set the errand, read what came
+    back, and put it in evidence. The deception, not the subject matter, is what breaks the rule.
+    (Chapter 17, section 17.1.2)
+  why_wrong:
+    A: >-
+      The embarrass, delay or burden branch is real law and is stated correctly. It measures the
+      purpose behind a means rather than its lawfulness, and what went wrong here was the false identity
+      used to pry the records loose.
+    C: >-
+      Attorney set the errand and used what it produced. Nothing turns on whose hand held the telephone,
+      and Attorney adopted the method by reading the notes and offering them at the hearing.
+    D: >-
+      That is not the law. Admissibility belongs to the tribunal under the rules of evidence, while
+      the duty owed to a third person runs to how the material was obtained, whatever a hearing officer
+      later allows.
+- id: ch17-e10
+  tier: chapter-end
+  chapter: "19-ch17.md"
+  section: "17.1.2"
+  primary_rule: "4.4"
+  rules:
+  - "4.4"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Two hours after a mediation session ended, a paralegal at opposing counsel's firm emailed Attorney
+    a link to a shared folder, writing that it held the exhibits the two sides had agreed to exchange.
+    The covering email listed eleven exhibit files by name, among them a maintenance log Attorney
+    had been asking for since February. The folder also held a subfolder labeled "privileged — internal"
+    with a nine-page memorandum in which opposing counsel weighed the soft spots in her own client's
+    case and recommended settling at $250,000, well under the figure her client had put on the table
+    that morning. The link came from the paralegal's own address rather than from opposing counsel,
+    and it arrived while the mediator was still in the building. Attorney opened the subfolder, saw
+    the label and the first page, and understood within seconds that the memorandum had been swept
+    in by mistake. Attorney read it through, printed a copy, and put the copy in the case file. The
+    rest of the afternoon went to redrafting a demand. The mediation resumes in nine days, the folder
+    link is still live, and Attorney's client has asked whether the $250,000 figure can be used at
+    the next session. Which of the following does the rule require of Attorney?
+  options:
+    A: "Notify opposing counsel promptly and destroy every copy of the memorandum."
+    B: "Notify opposing counsel promptly and let the court decide any privilege question."
+    C: "Notify opposing counsel only if the memorandum proves to be privileged."
+    D: "Notify opposing counsel promptly, and nothing further."
+  answer: D
+  why_right: >-
+    Rule 4.4(b) makes one demand of a lawyer who receives a document or electronically stored information
+    and knows or reasonably should know it was sent by mistake: promptly notify the sender. Return,
+    destruction, and sequestration are not required, and privilege questions go to the court. The
+    label and the first page told Attorney at once what had happened, so notice was owed then — and
+    notice is the whole of it. (Chapter 17, section 17.1.2)
+  why_wrong:
+    A: >-
+      Destruction is not owed. Where other law does not require it, whether to give a misdirected
+      document back or delete it is left to the receiving lawyer's own judgment, so wiping every
+      copy is a step the Model Rules stop short of demanding.
+    B: >-
+      Waiver fights do belong to a judge, and that allocation is accurate. It describes what is left
+      to the court rather than what Attorney is commanded to do, which begins and ends with telling
+      the sender.
+    C: >-
+      The trigger is knowing, or having reason to know, that material arrived by mistake — not proof
+      that it is privileged. Attorney understood within seconds, and the duty to speak up attached
+      at that moment.

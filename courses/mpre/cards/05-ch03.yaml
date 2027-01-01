@@ -1,0 +1,124 @@
+cards:
+  - id: "ch03-k01"
+    chapter: "05-ch03.md"
+    section: "3.1"
+    rule: "5.4(c)"
+    kind: rule
+    front: >-
+      Whose direction or regulation of professional judgment may a lawyer never permit under Rule 5.4(c)?
+    back: >-
+      A lawyer may not permit a person who recommends, employs, or pays the lawyer to render legal services for another to direct or regulate the lawyer's professional judgment in rendering those services. Rule 5.4 contains no consent exception. (Chapter 3, section 3.1)
+  - id: "ch03-k02"
+    chapter: "05-ch03.md"
+    section: "3.1"
+    rule: "5.4(a)(3)"
+    kind: trap
+    front: >-
+      Which measure must a nonlawyer employee's bonus rest on to stay inside the compensation-plan exception?
+    back: >-
+      The bonus exception requires "overall." Firm-wide profit bonuses are permitted; a percentage of a specific client matter is not, regardless of label. (Chapter 3, section 3.1)
+  - id: "ch03-k03"
+    chapter: "05-ch03.md"
+    section: "3.2.1"
+    rule: "5.1(a)"
+    kind: rule
+    front: >-
+      What must a partner or comparably managerial lawyer do about the firm's compliance with the Rules?
+    back: >-
+      Managers must make reasonable efforts to establish measures giving reasonable assurance that the firm complies with the Rules: conflict-checking systems, calendar and deadline controls, trust accounting protocols, confidentiality safeguards, supervision of inexperienced lawyers. Rule 5.1 requires building the system; a clean track record without it is no defense, because absence of actual harm does not cure the system's absence. (Chapter 3, section 3.2.1)
+  - id: "ch03-k04"
+    chapter: "05-ch03.md"
+    section: "3.2.1"
+    rule: "5.1(c)(2)"
+    kind: condition
+    front: >-
+      What makes a lawyer responsible for another lawyer's violation along track (c)(2) of Rule 5.1?
+    back: >-
+      The lawyer is a partner or has comparable managerial authority in the law firm in which the other lawyer practices, or has direct supervisory authority over that person, and knows of the conduct at a time when its consequences can be avoided or mitigated but fails to take reasonable remedial action. (Chapter 3, section 3.2.1)
+  - id: "ch03-k05"
+    chapter: "05-ch03.md"
+    section: "3.2.2"
+    rule: "5.2(a)"
+    kind: rule
+    front: >-
+      What does a supervising lawyer's direction do to a subordinate lawyer's obligation to follow the Rules?
+    back: >-
+      Nothing. A subordinate is fully bound by the Rules notwithstanding direction from a supervising lawyer. (Chapter 3, section 3.2.2)
+  - id: "ch03-k06"
+    chapter: "05-ch03.md"
+    section: "3.2.2"
+    rule: "5.2(b)"
+    kind: exception
+    front: >-
+      When does acting on a supervising lawyer's resolution leave a subordinate free of discipline?
+    back: >-
+      Acting on a supervisor's reasonable resolution of a genuinely arguable question of professional conduct does not subject the subordinate to discipline. (Chapter 3, section 3.2.2)
+  - id: "ch03-k07"
+    chapter: "05-ch03.md"
+    section: "3.3.1"
+    rule: "5.6(b)"
+    kind: rule
+    front: >-
+      Which lawyers are subject to discipline when a settlement is conditioned on a restriction of a lawyer's practice?
+    back: >-
+      No settlement may be conditioned on a restriction of the lawyer's right to practice, and both the lawyer who proposes the restriction and the lawyer who accepts it are subject to discipline. (Chapter 3, section 3.3.1)
+  - id: "ch03-k08"
+    chapter: "05-ch03.md"
+    section: "3.3.2"
+    rule: "1.17"
+    kind: number
+    front: >-
+      What four conditions must all hold for a valid sale of a law practice under Rule 1.17?
+    back: >-
+      Seller ceases private practice in the relevant area; entire practice or area sold; each client receives written notice with a 90-day consent window; the fees charged clients are not increased by reason of the sale. (Chapter 3, section 3.3.2)
+  - id: "ch03-k09"
+    chapter: "05-ch03.md"
+    section: "3.3.2"
+    rule: "1.17(b)"
+    kind: trap
+    front: >-
+      What does a seller do to a practice sale by keeping back one matter inside the practice area
+      sold?
+    back: >-
+      Breaks Rule 1.17. The entire practice or practice area must be sold, so retaining even one
+      matter that should transfer fails condition two. That condition asks whether the seller
+      offered the whole practice or practice area in good faith. (Chapter 3, section 3.3.2)
+  - id: "ch03-k10"
+    chapter: "05-ch03.md"
+    section: "3.3.3"
+    rule: "5.7(a)(1)"
+    kind: rule
+    front: >-
+      Under Rule 5.7's first trigger, what makes the Model Rules govern a lawyer's law-related services?
+    back: >-
+      The services are provided in circumstances not distinct from the lawyer's legal services. (Chapter 3, section 3.3.3)
+  - id: "ch03-k11"
+    chapter: "05-ch03.md"
+    section: "3.3.3"
+    rule: "5.7(a)(2)"
+    kind: condition
+    front: >-
+      Under Rule 5.7's second trigger, when do the Model Rules govern law-related services
+      provided through an entity?
+    back: >-
+      When the entity is controlled by the lawyer individually or with others and the lawyer
+      has not taken reasonable measures to assure that recipients know the services are not
+      legal services and do not carry client-lawyer protections. (Chapter 3, section 3.3.3)
+  - id: "ch03-k12"
+    chapter: "05-ch03.md"
+    section: "3.3.3"
+    rule: "5.7(a)(1)"
+    kind: trap
+    front: >-
+      What does organizing a law-related service as a separate LLC prove about distinctness?
+    back: >-
+      Nothing on its own. The client's reasonable understanding controls: an entity operating from the same office and pitched as part of the same engagement is not distinct. (Chapter 3, section 3.3.3)
+  - id: "ch03-k13"
+    chapter: "05-ch03.md"
+    section: "3.3.3"
+    rule: "5.7"
+    kind: consequence
+    front: >-
+      Once the Model Rules attach to ancillary services, how far do they reach?
+    back: >-
+      Every Rule applies, including confidentiality. Confidentiality reaches information received during the ancillary engagement. (Chapter 3, section 3.3.3)

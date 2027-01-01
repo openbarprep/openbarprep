@@ -1,0 +1,93 @@
+/* Tokens, the type scale, and the few element defaults every page starts from. */
+
+:root {
+  --paper:#ffffff; --ink:#111111;
+  --g900:#1c1c1c; --g700:#4d4d4d; --g600:#666666; --g500:#808080; --g400:#a3a3a3;
+  --g300:#cfcfcf; --g200:#e4e4e4; --g150:#ededed; --g100:#f4f4f4; --g50:#fafafa;
+  /* THE AMBER RULE.
+
+     Amber marks the thing the reader is currently inside, or the single worst
+     number on the page, and nothing else.
+
+     Not a score, not a finished state, not a tick beside something that went
+     right: those are facts, and facts are ink. A page that paints its wins
+     amber has spent the colour by the time it has something to point at. The
+     one standing exception is a form's error line — this house has no red, so
+     the field that failed takes the deep amber below.
+
+     One hue, two values, one rule for choosing between them:
+       amber TEXT  takes --sig-deep  (4.86:1 on paper; 8.58:1 on the dark page,
+                                      at the dark value set below — AA either way)
+       amber MARKS take --sig        (3.18:1 on paper, 5.94:1 on #111111 —
+                                      never small text)
+     A mark is a bar, a tick, an underline, a focus ring, or type at WCAG's
+     large-text size (>=24px, or >=18.66px bold), where the bar is 3:1 and
+     --sig clears it. The section number is a mark: 21px mono at weight 700.
+     Every label, numeral and message small enough to be read as text — the
+     trap label, the margin trap label, the footer's section number, a field's
+     error line — takes --sig-deep.
+
+     One more measurement, because one row asks for it: --sig-deep on
+     --sig-tint is 4.41:1 in the light theme (7.00:1 in the dark one), which
+     is under the 4.5:1 text minimum on paper. So the chosen-wrong row in the
+     question player wears the tint and the amber bar, and sets the words on
+     it (the choice letter, and the "Your answer" mark) in --ink. Amber on the
+     tint is a mark, never a word. */
+  --sig:#c2841a; --sig-deep:#9a6710; --sig-tint:#fbf3e4;
+  --read:62ch;
+  /* One page measure, and the one rail that stands beside it. `--page` is the
+     outer width of every screen with an account behind it: `.today`,
+     `.prgwrap`, `.mapwrap` (the chapter map and both hubs), `.cardswrap` and
+     `.misswrap`, and `.runwrap` (a run, an exam and a results page). A reader
+     moving between them never sees the column edge jump.
+
+     The reader is NOT one of them. `.secwrap` is 1200px with its own margin
+     label track, and the prose inside it is `--read`; the chapter and card
+     columns are 760px; `.exam-wrap` is 760px because an exam runner has no
+     rail. Those are reading measures, set by the line length, and `--page`
+     does not touch them.
+
+     `--rail-w` and `--rail-gap` are Today's right-hand card column and the
+     gutter before it. They are tokens because the readiness block has to be
+     the same width on Today, where it sits left of that rail, and on
+     Progress, where there is no rail to sit left of. */
+  --page:1060px;
+  --rail-w:288px; --rail-gap:48px;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --paper:#111111; --ink:#f2f2f2;
+  --g900:#e6e6e6; --g700:#c4c4c4; --g600:#a8a8a8; --g500:#8a8a8a; --g400:#6c6c6c;
+  --g300:#4a4a4a; --g200:#333333; --g150:#2a2a2a; --g100:#1f1f1f; --g50:#181818;
+  --sig-tint:#2b2411;
+  /* --sig-deep at the light value (#9a6710) is 3.89:1 on #111111 — under the
+     4.5:1 text minimum. This value is 8.58:1. */
+  --sig-deep:#e0a43a;
+  color-scheme: dark;
+}
+@theme inline {
+  --color-paper: var(--paper); --color-ink: var(--ink);
+  --color-g50: var(--g50); --color-g100: var(--g100); --color-g150: var(--g150);
+  --color-g200: var(--g200); --color-g300: var(--g300); --color-g400: var(--g400);
+  --color-g500: var(--g500); --color-g600: var(--g600); --color-g700: var(--g700);
+  --color-g900: var(--g900);
+  --color-sig: var(--sig); --color-sig-deep: var(--sig-deep); --color-sig-tint: var(--sig-tint);
+  --font-display: var(--font-display-src), system-ui, sans-serif;
+  --font-body: var(--font-body-src), system-ui, sans-serif;
+  --font-mono: var(--font-mono-src), ui-monospace, Menlo, monospace;
+  --text-10: 10px; --text-11: 11px; --text-12: 12px; --text-13: 13px; --text-15: 15px;
+  --text-17: 17px; --text-21: 21px; --text-26: 26px; --text-33: 33px; --text-42: 42px;
+  --text-53: 53px; --text-66: 66px;
+}
+html { background: var(--paper); color: var(--ink); }
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 17px; line-height: 1.55;
+  font-variant-ligatures: none;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: var(--font-display), system-ui, sans-serif; letter-spacing: -0.02em; text-wrap: balance; }
+.label { font-family: var(--font-mono), ui-monospace, monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--g600); }
+.hair { border-color: var(--g200); }
+:focus-visible { outline: 2px solid var(--sig); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

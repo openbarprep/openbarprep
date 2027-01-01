@@ -1,0 +1,1322 @@
+questions:
+- id: bank-0215
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(a)(3)"
+  rules:
+  - "1.16(a)(3)"
+  - "1.16(a)"
+  - "1.16(d)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Client, a family that runs a hot-air balloon operation, engaged Attorney to negotiate the sale
+    of the business to a regional tour company. Attorney drafted the purchase agreement, ran the
+    license transfer and had a signing set for the following month. Fourteen months into the engagement
+    Client wrote: "We are moving the file to another firm. Your work has been fine, and this is simply
+    what we have decided." Client repeated the instruction by telephone the same week. The engagement
+    letter provided that a change of counsel before closing would add a tenth to accrued fees. Attorney
+    replied that the discharge would take effect after the signing, kept the drafts, and spent the
+    next two weeks revising the schedules and corresponding with the buyer's lawyer. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because the penalty clause is unenforceable."
+    B: >-
+      Yes, because a discharged lawyer must withdraw, whatever stage the transaction has reached.
+    C: "No, unless the engagement letter held Client to Attorney until the sale closed."
+    D: "No, because a lawyer may complete work already under way when a discharge arrives."
+  answer: B
+  why_right: >-
+    A client may discharge a lawyer at any time, with or without cause. Rule 1.16(a)(3) puts that
+    event on the mandatory list: a lawyer who is discharged shall withdraw from the representation.
+    The comments qualify the client's power in only two places, for appointed counsel and for a client
+    whose severely diminished capacity may remove the legal capacity to discharge, and a family moving
+    a business sale to another firm sits outside both. Client's letter was a discharge and took effect
+    on its own terms. Attorney set the exit at the signing instead and billed another two weeks of
+    drafting against a representation Client had ended. Attorney is subject to discipline. (Chapter
+    5, section 5.2.1)
+  why_wrong:
+    A: >-
+      Penalty clauses and liquidated-damages terms triggered by a client's discharge are indeed unenforceable,
+      but that consequence comes from contract case law and is fought out in a fee suit. Rule 1.16
+      states a disciplinary prohibition, and what draws discipline is the two weeks of work performed
+      after the discharge, rather than the penalty clause sitting unused in the letter.
+    C: >-
+      A fee agreement cannot lock a client to a lawyer. The right to discharge runs at any time,
+      with or without cause, and a term purporting to hold Client until closing carries no force
+      against it. Client stays liable in quantum meruit for the fair value of the work already performed,
+      which is a debt rather than a leash.
+    D: >-
+      Withdrawal is not staged around the lawyer's calendar or the convenience of a half-finished
+      draft. The obligations that follow a discharge run toward the client: reasonable notice, time
+      to instruct someone else, return of papers and property, refund of anything unearned. Continued
+      drafting is continued representation, and Client had brought that representation to an end.
+- id: bank-0216
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.5(c)"
+  rules:
+  - "1.5(c)"
+  - "1.5(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, who leases an oyster bed from the county, engaged Attorney to sue a dredging contractor
+    whose work smothered two seasons of stock. Attorney and Client signed a fee agreement setting
+    a share of any recovery at settlement, a larger share once trial began and a larger share still
+    on appeal, and listing the expert, survey and filing costs Attorney would advance and Client
+    would repay. Client asked at signing how the share would be worked out, and Attorney answered
+    that the arithmetic would be walked through when the money arrived. The claim settled, and Attorney
+    posted Client a written note setting out the outcome, the remittance and how the figure had been
+    reached. Was Attorney's conduct proper?
+  options:
+    A: >-
+      Yes, because the closing statement showed the outcome, the remittance and how it was figured.
+    B: >-
+      Yes, because a signed agreement carrying the percentages for settlement, trial and appeal is
+      enough.
+    C: >-
+      No, because a percentage that rises at each stage of a case is an unreasonable contingent fee.
+    D: >-
+      No, because the agreement had to say whether expenses came off the recovery before or after
+      the fee was calculated.
+  answer: D
+  why_right: >-
+    A contingent fee agreement must be in a writing signed by the client, and Rule 1.5(c) fixes what
+    the writing has to contain: the percentage at settlement, trial and appeal, the litigation and
+    other expenses to be deducted from the recovery, and whether those expenses come off before or
+    after the contingent fee is calculated. That last term decides how much of the settlement reaches
+    the client, and it is the one Attorney's agreement omitted. Listing the expert, survey and filing
+    costs identifies which expenses are charged; it leaves their place in the arithmetic open. The
+    oral promise to explain the figures later fills no gap the writing was required to close. (Chapter
+    5, section 5.1.2)
+  why_wrong:
+    A: >-
+      The closing statement was owed and was supplied, so this half of the rule was met. Two writings
+      are required in a contingent matter, one before the work and one after it, and compliance with
+      the second says nothing about the first. A statement showing how the money was split cannot
+      supply a term the client was entitled to know before signing.
+    B: >-
+      Staged percentages are among the required terms, and they were there. What the paragraph asks
+      for is a complete set: the percentages, the expenses to be deducted, the sequence of deduction,
+      and notice of any expense the client owes whatever the outcome. A signed writing missing one
+      required term is an incomplete writing.
+    C: >-
+      Percentages that climb as a case moves from settlement to trial to appeal are ordinary and
+      lawful; the rule contemplates exactly that structure by requiring each stage's figure to be
+      disclosed. Reasonableness is measured by the eight factors, and a rising scale that tracks
+      rising work and risk is not unreasonable on its face.
+- id: bank-0217
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.2"
+  primary_rule: "1.17(b)"
+  rules:
+  - "1.17(b)"
+  - "1.17(c)"
+  - "1.17"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Alpha has run a small immigration practice for nineteen years and is moving to another state.
+    Alpha agreed to sell the practice to Beta, gave each client written notice of the sale, of the
+    right to take the file elsewhere or hire other counsel, and that ninety days of silence would
+    count as consent. Two matters never went into the offer: Alpha kept those files and telephoned
+    both clients to say Alpha would carry the cases to their end. Fees stayed where they were. Is
+    it proper for Alpha to complete the sale on these terms?
+  options:
+    A: "Yes, because clients may decline to move."
+    B: "Yes, because a seller may keep matters a client asks to be finished."
+    C: "No, because retaining even one matter that should transfer defeats the sale."
+    D: "No, unless Beta was offered a share of the fees on the retained matters."
+  answer: C
+  why_right: >-
+    Rule 1.17(b) requires that the entire practice, or the entire area of practice, go to one or
+    more lawyers or firms. Comment [6] explains the reason: a seller free to keep the profitable
+    files would leave behind the clients whose matters are hardest to place. The condition is satisfied
+    when the seller in good faith makes the whole practice available, so clients who go elsewhere
+    and a matter the buyer must decline for a conflict cost the seller nothing. Alpha's two matters
+    were withheld from the offer rather than declined by anyone. That is cherry-picking, and it defeats
+    the sale. (Chapter 3, section 3.3.2)
+  why_wrong:
+    A: >-
+      Clients deciding for themselves to stay elsewhere really do leave the sale intact, and Comment
+      [2] says so. The distinction is who made the decision. Alpha reserved the two files from what
+      Beta was offered, so the practice never went across whole, and a rule about client choice does
+      not reach a seller's own retention.
+    B: >-
+      A client's wish carries no such power. Every client keeps the right to take the file elsewhere
+      and hire anyone, including Alpha, once Alpha is somewhere Alpha may practice; what the client
+      cannot do is authorize Alpha to sell part of a practice. Alpha is also required to cease practice
+      in the area sold, which is where finishing two matters would lead.
+    D: >-
+      Money has no part in curing this. The requirement runs to the scope of what is offered, not
+      to how the proceeds are split, and paying Beta a share of the two retained fees would leave
+      those clients exactly where the paragraph forbids: outside the transfer, with a seller who
+      is supposed to be leaving.
+- id: bank-0218
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(a)"
+  rules:
+  - "1.5(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Two weeks before its permit lapsed, a stone quarry asked Attorney to file a renewal application
+    with the state mining board. Renewals of this kind are handled by lawyers in the same city for
+    flat fees between $2,500 and $4,000. Attorney had filed dozens of them, quoted a flat fee of
+    $46,000, and explained the figure by saying that no other lawyer in the city had done these and
+    that the quarry was against a deadline. The quarry's general manager read the engagement letter
+    over a weekend, asked three questions about the fee, signed it, and paid in full. Attorney assembled
+    the application in nine hours, filed it two days later, and the renewal issued on the first pass,
+    sparing the quarry a shutdown that would have cost it about $900,000. The board's clerk telephoned
+    twice during that week to ask when the papers would arrive. The general manager wrote afterward
+    that the money had been well spent. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because a client's signature and satisfaction leave the reasonableness of the fee to be
+      judged on its own.
+    B: >-
+      Yes, because a lawyer may charge a premium only when the client is separately advised by other
+      counsel on the fee.
+    C: >-
+      No, because the quarry understood the terms, agreed to them in writing, and got the result
+      it paid for.
+    D: >-
+      No, because the amount involved and the result obtained are among the things that make a fee
+      reasonable.
+  answer: A
+  why_right: >-
+    Rule 1.5(a) forbids making an agreement for, charging, or collecting an unreasonable fee, and
+    it operates independently of contract law. A signed engagement letter cannot cure a fee that
+    fails the objective test, because the client bargaining over price is bargaining with the person
+    they depend on. The factors that carry the weight here run against Attorney: the time, labor
+    and skill the work required, and the fee customarily charged locally for the same service. Nine
+    hours of familiar work drew a flat fee more than eleven times the top of a local range of $2,500
+    to $4,000 for the same filing. Time limitations imposed by the circumstances pull the other way,
+    but a two-week deadline on a renewal Attorney had filed dozens of times does not close a gap
+    of that size. Attorney is subject to discipline. (Chapter 5, section 5.1.1)
+  why_wrong:
+    B: >-
+      This states a condition the fee rule has never contained. Nothing requires a client to consult
+      separate counsel before agreeing to a high fee, and a lawyer who obtained such advice for the
+      client would still be answerable for an unreasonable charge. The defect in $46,000 for nine
+      hours of routine work is the amount, and outside advice would leave the amount where it stands.
+    C: >-
+      Understanding and agreement are what contract law asks about, and the fee rule asks something
+      else. Consent is not among the eight factors, and a fee the client freely accepted remains
+      open to measurement against the work, the local rate and the skill required. Satisfaction after
+      a good outcome does not convert an excessive charge into a permissible one.
+    D: >-
+      The amount involved and the results obtained really are the fourth factor, and a $900,000 shutdown
+      avoided is a genuine benefit. One factor is not a verdict. Weighed with the nine hours, the
+      routine nature of the filing and the customary local charge, a good outcome does not independently
+      validate a fee that failed on those grounds.
+- id: bank-0219
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.2"
+  primary_rule: "1.16(c)"
+  rules:
+  - "1.16(c)"
+  - "1.16(a)(1)"
+  - "1.16(b)(4)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney has defended a modular-home builder in a construction-defect action for two years. The
+    pleadings closed long ago, expert reports have been exchanged, and trial is set to begin in five
+    weeks before a judge who has already refused one continuance. Attorney's practice also carries
+    a bank-regulatory matter and a probate file that have both become busy, and the builder's controller
+    has taken to telephoning Attorney at home in the evenings. The probate file has a hearing of
+    its own next week, the bank's compliance officer wants a meeting the same week, and the controller
+    sends Attorney a weekly list of complaints about the expert's invoices. During a document review
+    Attorney learned that the builder's project manager had altered inspection dates on four sign-off
+    sheets and that the builder intended to offer those sheets at trial as proof of timely completion.
+    Attorney raised it with the builder's president, who answered: "The dates are a clerical matter
+    and the sheets go in. That is my decision." Attorney sent the president a letter ending the representation
+    in general terms, shipped the file to the builder's new counsel, and stopped appearing. The court
+    learned of the change when opposing counsel filed a motion. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may leave a trial team only after new counsel appears."
+    B: >-
+      Yes, because Attorney had to obtain the court's permission before ending a representation in
+      a pending case.
+    C: "No, because a mandatory ground removes the need for leave."
+    D: "No, because a client's insistence on a repugnant course lets the lawyer withdraw."
+  answer: B
+  why_right: >-
+    Rule 1.16(c) governs the exit itself. A lawyer must comply with applicable law requiring notice
+    to or permission of a tribunal when terminating a representation, and a lawyer ordered to continue
+    must continue notwithstanding good cause to leave. The strength of the ground changes nothing
+    about the step; a court five weeks from trial is entitled to rule on whether counsel goes. Attorney
+    had a real ground, since offering altered sign-off sheets would mean putting false evidence before
+    the court, and then took the exit unilaterally by letter, leaving the tribunal to learn of it
+    from the other side. That is the violation. (Chapter 5, section 5.2.2)
+  why_wrong:
+    A: >-
+      No rule ties a lawyer's departure to an appearance by someone else. What governs is the tribunal's
+      leave where applicable law requires it, and a court may refuse leave even with substitute counsel
+      waiting. Attorney's error was bypassing the court, and a filed appearance by the builder's
+      new counsel would have bypassed it just the same.
+    C: >-
+      This inverts the relationship between the two paragraphs. Paragraph (a) says when a lawyer
+      must go; paragraph (c) says how, and it carves out nothing for mandatory grounds. A lawyer
+      holding the strongest ground in the rule still asks the tribunal first, and continues if ordered
+      to.
+    D: >-
+      Insistence on a repugnant course is a genuine ground, sitting on the permissive list, and a
+      client who demands that altered sheets go before a jury supplies it. Having a ground is where
+      the analysis starts. It runs into the requirement of notice to or permission of the tribunal,
+      which Attorney never sought.
+- id: bank-0220
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.5(d)(2)"
+  rules:
+  - "1.5(d)(2)"
+  - "1.5(c)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Defendant, charged with setting fire to a bowling alley, retained Attorney under a signed agreement
+    setting a fee payable only if the charges were dismissed or a jury acquitted. The document named
+    the same amount at every stage of the case, listed the investigator, transcript and expert costs
+    Attorney would advance, and said those costs would be billed on top of that amount rather than
+    taken out of it. A jury acquitted Defendant, and Attorney sent a written statement of the outcome
+    and asked for payment. May Attorney collect the fee?
+  options:
+    A: "Yes, because Defendant agreed to the terms before any work began."
+    B: >-
+      Yes, because a signed agreement naming the fee at each stage and the expenses meets the writing
+      requirement.
+    C: "No, unless a court reviews the fee against the work Attorney performed."
+    D: "No, because a contingent fee is forbidden for a criminal defendant."
+  answer: D
+  why_right: >-
+    Rule 1.5(d)(2) prohibits a lawyer from entering into an arrangement for, charging, or collecting
+    a contingent fee for representing a defendant in a criminal case. The bar is absolute: it has
+    no consent exception, no writing exception and no exception for a good result. A fee payable
+    only on dismissal or acquittal is contingent on the outcome, whatever it is called. Attorney
+    made the arrangement, and collecting on it after the verdict repeats the violation. (Chapter
+    5, section 5.1.2)
+  why_wrong:
+    A: >-
+      Agreement before work began is what an ordinary fee arrangement needs and what this one could
+      never use. A client's consent operates inside the space the rules leave open, and paragraph
+      (d)(2) leaves none for a criminal defendant. Defendant's willingness makes the arrangement
+      mutual, not lawful.
+    B: >-
+      Everything said here about the writing is accurate. A contingent agreement must be signed by
+      the client and must name the fee at settlement, trial and appeal, the expenses to be deducted
+      and where those fall in the arithmetic, and Attorney's document supplied all of it. A perfect
+      writing performs a prohibited arrangement perfectly; it cannot make a criminal contingency
+      permissible.
+    C: >-
+      Judicial review is not the missing ingredient. Courts do assess fees in various settings, but
+      no court approval turns a criminal contingency into a collectible one, and a judge asked to
+      measure the fee against the hours would be measuring a fee the rule forbids in any amount.
+- id: bank-0221
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(b)"
+  rules:
+  - "1.5(b)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    For six years Alpha has handled trademark filings for a craft distillery at an hourly rate, billed
+    monthly, with the rate and the scope set out in a letter sent when the relationship began. The
+    rate has held steady through eleven matters, and the distillery's finance office pays within
+    two weeks. In March the distillery telephoned about an objection to a new label and asked Alpha
+    to take it on. Alpha opened the file that day and began work at the same rate. The distillery's
+    owner told Alpha that the usual arrangement was fine. Alpha sent the first invoice six weeks
+    later, describing the objection work and the hours, and the finance office paid it. Is Alpha
+    subject to discipline?
+  options:
+    A: "Yes, because a new matter requires a new statement of the basis of the fee."
+    B: "Yes, unless the owner signed a writing."
+    C: >-
+      No, because the invoice reached the distillery within a reasonable time after the work started.
+    D: >-
+      No, because a regularly represented client charged on the same basis needs no fresh communication.
+  answer: D
+  why_right: >-
+    Rule 1.5(b) requires the scope of the representation and the basis or rate of the fee to be communicated
+    before or within a reasonable time after commencing the representation, and then states its own
+    exception: the duty falls away when the lawyer will charge a regularly represented client on
+    the same basis or rate. Comment [2] gives the reason, that lawyer and client have already evolved
+    an understanding about what the work costs. Six years, eleven matters and an unchanged hourly
+    rate describe exactly that client, and the label objection was billed on the same basis as everything
+    before it. Alpha owed no fresh communication. (Chapter 5, section 5.1.1)
+  why_wrong:
+    A: >-
+      The exception is written around the client, not around the file. A regularly represented client
+      charged on the same basis or rate is outside the communication duty, and the rule draws no
+      line between a new matter and a continuing one for such a client. A rate change would revive
+      the duty; an unchanged rate on a familiar relationship does not.
+    B: >-
+      A client signature has never been required for an hourly engagement. Writing is preferred and
+      prudent, and the paragraph says so, yet the obligation is to communicate the basis or rate
+      rather than to obtain a signed document. Grafting a signature onto the rule would also condemn
+      the original letter that opened this relationship.
+    C: >-
+      Timeliness is not what fails here. A communication arriving within a reasonable time after
+      the representation commences does satisfy the paragraph, and what has to arrive in that window
+      is a statement of the basis or rate. An invoice reports work already priced and billed at a
+      rate the letter fixed six years ago, so it neither creates nor discharges a duty this client's
+      standing had already lifted.
+- id: bank-0222
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.2"
+  primary_rule: "1.16(d)"
+  rules:
+  - "1.16(d)"
+  - "1.15"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represented a ski-lift maintenance company in a licensing dispute and is owed fees that
+    are four months overdue. The company discharged Attorney in July and instructed a new firm. Attorney
+    holds the company's original inspection logs, which the company needs for a hearing before the
+    licensing board set for the following Tuesday. Attorney wrote to the company: "The logs are here
+    and they are yours the day the balance clears." The new firm asked twice for the logs and offered
+    to hold the fee claim in escrow until a court decided it. Attorney kept the logs through the
+    hearing date. Is it proper for Attorney to hold the logs until the fee is paid?
+  options:
+    A: "Yes, because other law may allow papers to be held as security."
+    B: "Yes, because a lawyer may keep client papers until a court fixes the amount owed."
+    C: "No, because a retaining lien may not be pressed in a way that damages an active matter."
+    D: "No, if the licensing board would accept copies from the company's own records."
+  answer: C
+  why_right: >-
+    On termination a lawyer shall take steps to the extent reasonably practicable to protect the
+    client's interests, including surrendering papers and property the client is entitled to, and
+    may retain papers only to the extent other law permits. A retaining lien is passive: it holds
+    files while a fee dispute resolves, and it does not license the lawyer to sell the property or
+    to use it against the client's live proceeding. The original inspection logs were the company's
+    evidence for a board hearing days away, and an offer to escrow the disputed fee removed any need
+    to hold them. Attorney turned a security interest into leverage. (Chapter 5, section 5.2.2)
+  why_wrong:
+    A: >-
+      Retention as security for an unpaid fee is genuinely available where other law allows it, and
+      a four-month arrears is a real claim. The permission describes a passive hold, not a bargaining
+      position. Timing is what converts one into the other, and the logs were held across the very
+      hearing they were needed for.
+    B: >-
+      Judicial determination of the fee is not the trigger the rule uses, and waiting for one would
+      let a lawyer hold a client's papers for as long as a fee suit takes. What limits the lien is
+      other law and the duty to protect the client's interests on termination, both of which bite
+      well before any court fixes an amount.
+    D: >-
+      Whether copies exist somewhere in the company's own files does not decide the lawyer's obligation.
+      The duty runs to surrendering papers and property the client is entitled to, and originals
+      held back across a hearing date are withheld whether or not the client could scramble to reconstruct
+      them. A workaround available to the client is not a defense for the lawyer.
+- id: bank-0223
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(a)"
+  rules:
+  - "1.5(a)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney attended a four-hour deposition of a soil engineer whose testimony bears on two unrelated
+    claims, one for a greenhouse grower and one for a seed-potato cooperative. Attorney billed each
+    client four hours at the firm's hourly rate, entering the time as attendance at the deposition.
+    Both clients pay by the hour under letters that state that rate. May Attorney bill both clients
+    for the four hours?
+  options:
+    A: "Yes, because the deposition advanced both matters."
+    B: "Yes, because a lawyer may bill the actual cost of an in-house service."
+    C: "No, because charging two clients for one block of time is a ground for discipline."
+    D: "No, unless each client's letter had set a total fee rather than an hourly rate."
+  answer: C
+  why_right: >-
+    A fee must be reasonable in amount, and Rule 1.5(a) reaches the way the amount is built as much
+    as the figure at the bottom. Double-billing, charging two clients for the same block of time,
+    is independently a basis for discipline: four hours were worked and eight were sold. The first
+    reasonableness factor is the time and labor required to perform the service properly, and only
+    four hours of labor were required. The overlap is real and useful, and it is a saving that belongs
+    to the clients who paid for the hours, not a windfall the lawyer may collect twice. Attorney
+    may bill the four hours once, divided between the two files. (Chapter 5, section 5.1.1)
+  why_wrong:
+    A: >-
+      Genuine benefit to both matters is what makes the entry tempting and is beside the point. Hourly
+      billing sells time, and the time spent was four hours however many files it served. A single
+      attendance producing value in two places is an efficiency, and the efficiency accrues to the
+      clients whose money bought the hours.
+    B: >-
+      A lawyer may indeed recover the cost of services performed in-house, such as copying, either
+      at an amount agreed in advance or at an amount reflecting the cost incurred. That permission
+      is about expenses, and what was charged twice here was Attorney's own time at an hourly rate,
+      which the same paragraph measures for reasonableness.
+    D: >-
+      Both letters do state a rate rather than a total, and that is why the arithmetic matters. A
+      rate converts hours into money, so the only figure open to argument is how many hours each
+      client should be sold. Four hours existed, and an unbounded rate does not create a second four.
+- id: bank-0224
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.5(d)(1)"
+  rules:
+  - "1.5(d)(1)"
+  - "1.5(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Client came to Attorney to end a marriage with little money up front. They signed an agreement
+    giving Attorney a fifth of whatever property settlement Client received, payable when the decree
+    issued. Attorney explained the arithmetic and Client agreed to it. The decree issued and Attorney
+    took the agreed share. Was it proper for Attorney to charge a percentage of the settlement?
+  options:
+    A: "Yes, because the arrangement opened the courthouse to a client with little cash."
+    B: "Yes, because Client understood the percentage exactly."
+    C: "No, because a fee's reasonableness is judged apart from the agreement."
+    D: "No, because a fee tied to a property settlement in a divorce is forbidden."
+  answer: D
+  why_right: >-
+    Rule 1.5(d)(1) bars a lawyer from arranging for, charging, or collecting a fee in a domestic
+    relations matter whose payment or amount is contingent on securing a divorce or on the amount
+    of alimony, support, or a property settlement in lieu of them. Attorney's fee was a fifth of
+    the property settlement and fell due when the decree issued, which puts it inside both halves
+    of the prohibition. The client's shortage of ready money explains why the arrangement was attractive
+    and supplies no exception. (Chapter 5, section 5.1.2)
+  why_wrong:
+    A: >-
+      Access to counsel is the reason contingent fees exist and the reason paragraph (d) exists as
+      well. The judgment has already been made: in these matters a lawyer with a stake in the size
+      of the settlement, or in a decree issuing at all, is a lawyer whose interest may run against
+      reconciliation. Hardship does not reopen a bar drawn to cover it.
+    B: >-
+      Understanding is not the currency here. Rule 1.5(d)(1) is a flat prohibition rather than a
+      disclosure requirement, so a client who follows the arithmetic perfectly is agreeing to something
+      the lawyer may not arrange. Alternative arrangements, including an hourly fee payable over
+      time, were open and lawful.
+    C: >-
+      It is quite true that a client's agreement leaves the reasonableness of a fee to be judged
+      on its own, and a fifth of a property settlement could be attacked that way. This fee fails
+      earlier and for a different reason. Paragraph (d)(1) forbids the arrangement whatever its size,
+      so reasonableness never comes up for decision.
+- id: bank-0225
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.2"
+  primary_rule: "1.17(a)"
+  rules:
+  - "1.17(a)"
+  - "1.17(b)"
+  - "1.17(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Alpha, who has practiced employee-benefits law alone for twenty-two years, agreed to sell the
+    whole practice to a four-lawyer firm and to join a machine-tool manufacturer as its in-house
+    counsel. Alpha offered the firm every open file and wrote to every client about the sale, about
+    the choice of keeping the file or instructing someone else, and about the ninety-day period after
+    which silence counts as agreement. The firm honored each existing fee agreement. In the new post
+    Alpha advises the manufacturer's human-resources department on the manufacturer's own benefit
+    plans and appears for it in an agency proceeding. Is it proper for Alpha to sell the practice
+    and move in-house?
+  options:
+    A: "Yes, unless Alpha continues to advise the manufacturer on benefits questions."
+    B: "Yes, because salaried work as in-house counsel lies outside private practice."
+    C: "No, because a seller may take no further matters in the area sold."
+    D: "No, because a seller must leave the practice of law altogether for the sale to stand."
+  answer: B
+  why_right: >-
+    Rule 1.17(a) conditions a sale on the seller ceasing to engage in the private practice of law,
+    or in the area sold, in the jurisdiction or geographic area where the practice was conducted.
+    Comment [3] marks the boundary of that phrase: employment as a lawyer on the staff of a public
+    agency, on the staff of a legal services entity serving the poor, or as in-house counsel to a
+    business is outside private practice. Alpha now has one employer and advises it about its own
+    plans, which is the classic in-house position rather than a benefits practice rebuilt under another
+    roof. The remaining conditions were met, and the sale stands. (Chapter 3, section 3.3.2)
+  why_wrong:
+    A: >-
+      Advising the manufacturer on benefits is precisely what an in-house lawyer does, and Comment
+      [3] puts that work outside private practice whatever its subject. A condition drawn around
+      the field would defeat the comment, since the value of a departing specialist to a company
+      is usually the specialty. What matters is that the clients Alpha sold have gone across.
+    C: >-
+      This is sound law standing in the wrong place. A lawyer who sells one area of practice while
+      remaining in private practice must cease practice in the area sold, and so may take no further
+      matters in that field. Alpha sold the whole practice and moved to a salaried in-house post,
+      which is not private practice at all, so the limit written for the seller who stays in practice
+      has nothing to bite on.
+    D: >-
+      The paragraph asks the seller to cease private practice, and it stops there. Public-agency
+      work, legal-aid work and in-house work all remain open, and Comment [2] adds that even a return
+      to private practice after an unanticipated change of circumstances does not necessarily break
+      the condition. Reading the rule as a bar on practicing law at all overshoots its text.
+- id: bank-0226
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.3"
+  primary_rule: "1.5(e)(2)"
+  rules:
+  - "1.5(e)(2)"
+  - "1.5(e)"
+  - "1.5(e)(1)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A tattoo studio owner consulted Alpha about a claim against the landlord over a flooded basement.
+    Alpha, who handles leases, brought in Beta at another firm to run the litigation, and the two
+    agreed that Alpha would take 30 percent of the fee and Beta 70 percent. Alpha explained the arrangement
+    to the owner by telephone, saying that "a second lawyer will be paid out of the same fee," and
+    sent a letter the owner signed recording the owner's agreement that two lawyers would share it.
+    Alpha and Beta each assumed joint responsibility for the whole matter in a separate memorandum.
+    The total fee, 33 percent of a $240,000 recovery, matched what the local bar charges for such
+    work. Was it proper for Alpha to take 30 percent of the fee?
+  options:
+    A: "Yes, because joint responsibility supports a division out of proportion to the work."
+    B: >-
+      Yes, because the total fee was reasonable and the owner agreed that two lawyers would share
+      it.
+    C: >-
+      No, because a referring lawyer may take no part of a fee for work another lawyer performed.
+    D: "No, unless the owner's agreement named the share each lawyer would receive."
+  answer: D
+  why_right: >-
+    A division of a fee between lawyers in different firms requires all three of Rule 1.5(e)'s conditions.
+    The second is the one at issue: the client must agree to the arrangement, including the share
+    each lawyer will receive, and the agreement must be confirmed in writing. Comment [7] repeats
+    that the client must agree to the share each lawyer is to receive. Alpha's letter records that
+    two lawyers would be paid out of one fee and stops there, so the owner agreed to a division without
+    learning that 30 cents of every fee dollar was going to the lawyer who made the introduction.
+    A writing that omits the split is not the writing the paragraph asks for. (Chapter 5, section
+    5.1.3)
+  why_wrong:
+    A: >-
+      Joint responsibility does the work claimed for it under the first condition, since a division
+      out of proportion to services is permitted where each lawyer assumes joint responsibility for
+      the representation, and the memorandum supplies that for both. Satisfying one condition leaves
+      the other two standing. The client's agreement to the actual shares is separate and was never
+      obtained.
+    C: >-
+      A referral by itself earns nothing, which is why the first condition offers two routes: services
+      in proportion, or joint responsibility for the representation. Both lawyers accepted joint
+      responsibility, so Alpha's 30 percent has a lawful footing available to it. Stated as an absolute,
+      this proposition would erase half of the paragraph.
+    B: >-
+      Reasonableness of the total is the third condition and it is met, and the owner's signature
+      shows agreement to something. What the owner agreed to was the bare fact of a division. The
+      confirmation the rule requires runs to the share each lawyer will receive, and the letter leaves
+      both percentages out.
+- id: bank-0227
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(b)(5)"
+  rules:
+  - "1.16(b)(5)"
+  - "1.16(b)(1)"
+  - "1.16(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    In a franchise-termination arbitration now three weeks from a hearing, a laundromat franchisee
+    owes Alpha for six months of work. Alpha's invoices state that the amounts are due on receipt.
+    Alpha telephoned the franchisee twice about the balance and was told each time that a payment
+    plan was on its way. The franchisee runs two shops and a staff of nine, and keeps the dispute
+    papers in a back office above one of them. In September Alpha asked the arbitrator for leave
+    to withdraw, which was granted, and returned the file the same week. Replacement counsel asked
+    for a postponement of the hearing and the arbitrator refused. Was it proper for Alpha to withdraw
+    from the arbitration?
+  options:
+    A: "Yes, because a substantial failure to pay is ground for a lawyer to withdraw."
+    B: "Yes, because the arbitrator's grant of leave settled whatever else was required."
+    C: "No, because unpaid fees justify withdrawal only after a tribunal fixes the amount."
+    D: "No, unless Alpha had warned the franchisee that withdrawal would follow the arrears."
+  answer: D
+  why_right: >-
+    Rule 1.16(b)(5) permits withdrawal where the client fails substantially to fulfill an obligation
+    to the lawyer regarding the lawyer's services and has been given reasonable warning that the
+    lawyer will withdraw unless the obligation is met. Both halves are required, and the warning
+    is the half a lawyer leaving over money most often skips. Two telephone calls chasing a balance
+    are collection efforts; they tell the client the bill is outstanding rather than that the representation
+    is at stake. With a hearing three weeks off and a postponement refused, the arrears alone left
+    Alpha inside the case. (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      Substantial failure to meet an obligation to the lawyer is indeed a listed ground, and six
+      months of unpaid work qualifies as substantial. The paragraph joins that fact to a second element
+      with an 'and', so the ground exists only once reasonable warning of withdrawal has been given.
+      Half a ground supports no exit.
+    B: >-
+      Leave from the arbitrator answers a different requirement. Paragraph (c) makes compliance with
+      applicable law on notice to or permission of a tribunal a precondition of terminating, and
+      Alpha satisfied it. Permission to go says nothing about whether a ground for going had matured,
+      and a tribunal is entitled to assume the lawyer has one.
+    C: >-
+      No provision makes a judicial or arbitral determination of the fee a precondition of withdrawal.
+      What the rule asks for is substantial failure plus warning, both of which a lawyer can establish
+      without litigating the bill. A lawyer who waited for a tribunal to fix every disputed balance
+      would be trapped in matters the paragraph plainly allows leaving.
+- id: bank-0228
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(a)"
+  rules:
+  - "1.5(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A bakery-equipment supplier engaged Attorney on a distribution dispute at $275 an hour, under
+    a letter setting that rate and providing that expenses would be billed at cost. The letter listed
+    filing fees, deposition transcripts and travel as the expected categories. Over eight months
+    Attorney billed the supplier $1,900 for photocopying at 60 cents a page, $2,400 for an outside
+    courier service that had charged Attorney $900, and $6,000 described as a share of the office
+    rent and the receptionist's salary for the months the file was open. Attorney's copier costs
+    the firm about 4 cents a page. The supplier paid the first two rounds of invoices and queried
+    the third. Was Attorney's conduct proper?
+  options:
+    A: >-
+      Yes, because a lawyer may seek reimbursement for services performed in-house by charging an
+      amount that reflects the cost incurred.
+    B: "Yes, because the supplier paid two rounds of invoices before raising any objection."
+    C: >-
+      No, because ordinary overhead and a marked-up vendor charge fall outside recoverable expenses.
+    D: >-
+      No, because a lawyer may bill expenses only after the client approves each item in advance.
+  answer: C
+  why_right: >-
+    Rule 1.5(a) forbids an unreasonable amount for expenses as well as an unreasonable fee. Comment
+    [1] sets the two routes for in-house items such as copying: a reasonable amount the client agreed
+    to in advance, or an amount that reasonably reflects the cost incurred. For a service bought
+    outside the firm the lawyer may pass on the actual cost and no more, so $2,400 for a $900 courier
+    is a markup rather than a disbursement. Rent and reception are ordinary overhead, already carried
+    by the $275 hourly rate, and billing them again charges the supplier twice for the same thing.
+    (Chapter 5, section 5.1.1)
+  why_wrong:
+    A: >-
+      In-house recovery is real and is the first thing to check. Copying may be charged at an agreed
+      reasonable amount or at an amount reflecting what it costs, and 60 cents a page against a 4-cent
+      cost fits neither branch. The permission also says nothing about rent and salaries, which are
+      overhead rather than a service performed for one client.
+    B: >-
+      Payment without protest is evidence that invoices were received, and it is not consent to their
+      contents. Reasonableness of expenses is judged objectively, in the same way as the fee itself,
+      so a client who pays two rounds before checking the copier charge has waived nothing. The supplier's
+      query on the third round changes none of the analysis for the first two.
+    D: >-
+      Advance approval item by item is not what the rule demands. A lawyer may charge an agreed reasonable
+      amount, and may equally charge what a service actually cost, with no separate authorization
+      for each entry. Recasting the rule this way would condemn the filing fees and transcripts here,
+      which were properly billed at cost.
+- id: bank-0229
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.5(d)(1)"
+  rules:
+  - "1.5(d)(1)"
+  - "1.5(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    The court fixed monthly support six years ago. A parent then came to Beta owed several years
+    of arrears by a former spouse who had moved twice and changed employers three times. Beta agreed
+    to pursue the arrears for a quarter of whatever came in, under a writing the parent signed that
+    set the percentage, listed the skip-tracing and filing costs, and stated that those costs came
+    off the recovery before the percentage was applied. Beta traced the former spouse to a haulage
+    yard, garnished wages over eleven months, recovered most of the arrears, and sent a written statement
+    of the outcome and the remittance. Is Beta subject to discipline?
+  options:
+    A: "Yes, because contingent fees are barred in domestic relations matters."
+    B: "Yes, because the former spouse had to sign the writing as well."
+    C: "No, because the writing met every requirement."
+    D: "No, if the arrears Beta pursued were fixed by the court's earlier support order."
+  answer: D
+  why_right: >-
+    Rule 1.5(d)(1) reaches a fee in a domestic relations matter whose payment or amount is contingent
+    on securing a divorce or on the amount of alimony, support, or a property settlement in lieu
+    of them. Comment [6] adds the boundary that decides this case: the provision does not preclude
+    a contingent fee for recovering post-judgment balances due under support, alimony or other financial
+    orders, because those contracts raise none of the same concerns. The amount was fixed by a court
+    six years earlier, and Beta's percentage turned on collection rather than on what the support
+    should be. That condition is what keeps the arrangement lawful. (Chapter 5, section 5.1.2)
+  why_wrong:
+    A: >-
+      Stated that broadly the proposition is false. Domestic relations work is full of lawful contingent
+      arrangements, and the paragraph names what it forbids: a fee contingent on securing a divorce
+      or on the amount of alimony, support or property settlement. Collecting a balance a court has
+      already ordered is outside every one of those categories.
+    B: >-
+      The former spouse is the opponent, and opponents sign nothing. A contingent fee agreement must
+      be in a writing signed by the client, which the parent supplied. Requiring the debtor's signature
+      would hand the person resisting payment a veto over the claimant's choice of counsel.
+    C: >-
+      Everything listed is required and was done: the percentage, the expenses to be deducted, and
+      whether they come off before or after the fee is calculated. Compliance with the writing paragraph
+      answers whether the agreement was properly documented. Whether a contingency was available
+      at all in a support matter is decided by paragraph (d), and a flawless writing would not have
+      saved a prohibited one.
+- id: bank-0230
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(a)"
+  rules:
+  - "1.16(a)"
+  - "1.16(a)(4)"
+  - "1.16(b)(3)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    For nine years Alpha has closed local property purchases for a family that buys small apartment
+    buildings through single-purpose limited liability companies, each funded by a loan from a savings
+    bank two blocks from Alpha's office. The files run to a title search, a survey, a closing statement
+    and a deed, and Alpha's paralegal keeps a checklist that has been revised twice in nine years.
+    The family's matriarch sends a hamper every December. In April the family's youngest member asked
+    Alpha to form a three-tier holding structure in another state, to buy a warehouse in a third
+    state, and to route several million dollars of the purchase price through Alpha's client trust
+    account in four transfers from an entity Alpha had heard of for the first time that morning.
+    Asked who owned that entity, the youngest member said, "The owners prefer to stay in the background,
+    and the money is clean." The warehouse was to be leased back to a company sharing the family's
+    mailing address, and the closing statement ran to eleven pages. Alpha formed the entities, accepted
+    the four transfers and closed the purchase, treating the matter as a continuation of nine years
+    of work for a family Alpha trusted. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because trust funds may be held only for a client."
+    B: "Yes, because the changed circumstances required Alpha to inquire before continuing."
+    C: "No, because the duty to assess a matter attaches when a lawyer first accepts a client."
+    D: >-
+      No, because a client's past use of a lawyer's services to commit fraud only permits withdrawal.
+  answer: B
+  why_right: >-
+    Rule 1.16(a)'s opening sentence makes a lawyer inquire into and assess the facts and circumstances
+    of each representation to decide whether the lawyer may accept or continue it. Comment [1] says
+    the obligation runs throughout, and a change in the facts may trigger further inquiry; its illustration
+    is this one, a client who has bought local real estate through domestic companies and now asks
+    for a multi-tier structure formed elsewhere, property in a third jurisdiction, and funding routed
+    through the trust account. Comment [2] lists the beneficial owners of an entity client and the
+    identity of those depositing into the trust account among the risk factors. Alpha met an unnamed
+    owner and a refusal with nine years of goodwill and asked nothing further. (Chapter 5, section
+    5.2.1)
+  why_wrong:
+    A: >-
+      This is simply wrong as a statement of the rules. A lawyer may hold property of third persons
+      in connection with a representation, and the safekeeping rule says so expressly, which is why
+      third-party claims on trust funds have their own provision. The defect in Alpha's conduct lies
+      in accepting several million dollars from an unidentified source without inquiry, not in the
+      abstract fact of holding money for someone else.
+    C: >-
+      The duty is framed as continuing, and the amendment that put it in the rule was aimed at exactly
+      the situation where a familiar client's instructions change shape. Confining the assessment
+      to intake would make a long relationship a permanent exemption, which is the opposite of what
+      Comment [1] describes when it works through a client's move from local purchases to layered
+      offshore funding.
+    D: >-
+      Past misuse of a lawyer's services is on the permissive list, correctly stated. That paragraph
+      answers what a lawyer may do about a fraud already committed. Alpha's difficulty arrived earlier,
+      at the point where new instructions carried enough risk to demand inquiry and assessment before
+      acting on them at all.
+- id: bank-0231
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(b)"
+  rules:
+  - "1.5(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    The owner of a climbing gym asked Beta to defend a claim by a member injured on a bouldering
+    wall. The member's demand letter arrived with photographs of the fall, a physiotherapist's estimate
+    of $14,000 and a note allowing the gym two weeks to reply. Beta had acted for the gym once before,
+    four years earlier, on a zoning question billed as a flat fee of $1,200. At the first meeting
+    the gym's owner asked what a defense would run. Beta answered, "That depends on things I can
+    only guess at today," and started work the same afternoon. The gym's insurer had declined cover
+    on a late-notice point, so the gym was paying for the defense itself. Five months later the gym
+    received its first invoice, at $285 an hour, for $57,000. Is Beta subject to discipline?
+  options:
+    A: "Yes, because some basis or rate for the fee had to be communicated."
+    B: "Yes, because a fee this size may be collected only under a signed engagement letter."
+    C: "No, because the fee discussion may wait until the scope is settled."
+    D: >-
+      No, because the communication may come within a reasonable time after the representation begins.
+  answer: A
+  why_right: >-
+    Rule 1.5(b) requires the scope of the representation and the basis or rate of the fee and expenses
+    to be communicated to the client, preferably in writing, before or within a reasonable time after
+    commencing the representation. Some estimate or basis must be given; a claim that the cost is
+    impossible to estimate falls short of the obligation. Comment [2] adds that in a new relationship
+    an understanding about fees and expenses must be promptly established. A single flat-fee zoning
+    matter four years ago leaves the gym outside the regularly-represented exception, and an hourly
+    rate first disclosed by an invoice five months into the work was never communicated as a basis
+    at all. (Chapter 5, section 5.1.1)
+  why_wrong:
+    B: >-
+      Size does not summon a signature requirement. Among fee agreements it is the contingent fee
+      that must be in a writing the client signs; an hourly engagement is governed by a duty to communicate
+      the basis or rate, with writing preferred rather than required. A $57,000 bill is the consequence
+      of the failure here, not the trigger for a different rule.
+    C: >-
+      Uncertainty about scope is the ordinary condition of litigation and is the reason the paragraph
+      asks for a basis or rate rather than a total. Beta could have named $285 an hour on the first
+      afternoon and described what would drive the hours. Treating an unsettled scope as a license
+      to stay silent would swallow the duty in every contested matter.
+    D: >-
+      The window really is generous, since communication may come before the representation commences
+      or within a reasonable time after it. What has to arrive in that window is a statement of the
+      basis or rate. An invoice arriving five months in reports what has already been charged, and
+      by then the client's chance to weigh the cost against the claim has gone.
+- id: bank-0232
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.5(c)"
+  rules:
+  - "1.5(c)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Beta recovered damages for a ferry operator under a signed contingent agreement setting the share
+    at settlement, at trial and on appeal, listing the survey and filing expenses and taking them
+    off the recovery before the fee was figured, and naming the expenses the operator owed win or
+    lose. Beta took the fee and expenses, telephoned the operator and went through the arithmetic
+    line by line, then mailed a check for the balance. Is Beta subject to discipline?
+  options:
+    A: >-
+      Yes, because a staged contingent percentage requires the client's separate written approval.
+    B: >-
+      Yes, because a written statement of the outcome and the remittance was required at the end.
+    C: "No, unless the operator had asked for the figures in writing."
+    D: >-
+      No, because the signed agreement stated the percentages, the expenses and the order of deduction.
+  answer: B
+  why_right: >-
+    A contingent matter takes two writings. The first is the agreement signed by the client before
+    the work; the second is required by the closing sentence of Rule 1.5(c), which says that upon
+    conclusion the lawyer shall provide the client with a written statement of the outcome and, if
+    there is a recovery, the remittance to the client and the method of its determination. Beta supplied
+    the first and replaced the second with a telephone call and a check. A client who wants to check
+    the split months later has nothing to check it against, which is what the writing exists to prevent.
+    (Chapter 5, section 5.1.2)
+  why_wrong:
+    A: >-
+      Separate approval of the percentage appears nowhere in the rules. The client's signature on
+      the agreement is what expresses agreement to the contingent share, and the figure is then measured
+      for reasonableness against the eight factors whether or not the client blesses it again. Beta's
+      omission lies at the other end of the matter.
+    C: >-
+      The duty runs on the conclusion of a contingent matter and waits on no request from the client.
+      A careful oral accounting is more than many clients get and less than the paragraph requires,
+      which names a written statement so that the outcome, the remittance and the method of its determination
+      survive the conversation. A check and a spoken tally leave the operator holding a number with
+      no working attached to it.
+    D: >-
+      The signed agreement did its job and covered the front half of the requirement. Two documents
+      are specified, one before the work and one after it, and the second is not excused by the first.
+      Compliance at the start of a contingent matter says nothing about what the client is owed when
+      the money arrives.
+- id: bank-0233
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(a)(1)"
+  rules:
+  - "1.16(a)(1)"
+  - "1.16(b)(2)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Beta represents a taxi-medallion lender in a collection suit. Over lunch the lender's president
+    floated an idea: "We could tell the borrower we already have a judgment. He would pay tomorrow."
+    Beta explained that saying so to the borrower would be a false statement of fact and declined.
+    The president shrugged, said the suit should go on as filed, and asked when the trial date would
+    come through. Must Beta withdraw?
+  options:
+    A: "Yes, because a client's proposal of unlawful conduct ends the representation."
+    B: "Yes, if the president repeats the proposal after Beta's explanation."
+    C: >-
+      No, because withdrawal is permitted where a client persists in conduct the lawyer believes
+      fraudulent.
+    D: "No, a suggestion is not a demand."
+  answer: D
+  why_right: >-
+    Rule 1.16(a)(1) makes withdrawal mandatory when the representation will result in a violation
+    of the rules or other law. Comment [2] draws the line at the client's word: a lawyer ordinarily
+    must withdraw when the client demands that the lawyer engage in conduct that is illegal or violates
+    the rules, and is not obliged to withdraw merely because the client suggests such a course, since
+    a client may float an idea in the hope that the lawyer is free to take it. The president raised
+    a bluff, accepted the answer, and returned to the case as filed. Continuing violates nothing.
+    (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      A proposal is where the conversation starts, and clients often need to hear why an idea is
+      closed to them. Mandatory withdrawal is reserved for the case where the representation will
+      result in a violation, which is why the comment separates a demand from a suggestion. Treating
+      every improper idea as terminal would punish the client who asks first.
+    B: >-
+      Repetition would matter if it hardened into insistence, and this condition looks in the right
+      direction. It also decides a case that has yet to happen: the president dropped the idea and
+      moved to the trial date. A ground for leaving is measured on the facts as they stand, not on
+      a future the record has yet to supply.
+    C: >-
+      Persistence in a course the lawyer believes criminal or fraudulent is a real ground and sits
+      on the permissive list, which answers what a lawyer may do rather than what a lawyer must do.
+      It also wants persistence, and one lunchtime suggestion dropped on the spot supplies none.
+- id: bank-0234
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.3"
+  primary_rule: "1.5(e)"
+  rules:
+  - "1.5(e)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Two partners in a nine-lawyer firm handled a hearing-aid retailer's response to a consumer-protection
+    inquiry. Alpha did most of the drafting and Beta argued the closing conference. The firm billed
+    a single fee, which the retailer paid, and the partners divided it, two fifths to Alpha and three
+    fifths to Beta, under the firm's compensation formula. May the partners divide the fee in that
+    proportion?
+  options:
+    A: "Yes, unless the retailer objects to the split the partners agreed on."
+    B: "Yes, because the three conditions for a fee division govern lawyers in different firms."
+    C: "No, because a client must approve any division of a fee between two lawyers."
+    D: >-
+      No, because a division out of proportion to the work needs each lawyer's joint responsibility.
+  answer: B
+  why_right: >-
+    Rule 1.5(e) opens by describing a division of a fee between lawyers who are not in the same firm,
+    and the three conditions that follow apply only to such a division. Partners and associates inside
+    one firm pool and divide fees freely, because the firm answers for the work as a whole and the
+    client's single bill buys the firm's responsibility rather than one lawyer's. Alpha and Beta
+    are partners in the same nine-lawyer firm, so the split runs on the firm's compensation formula
+    and needs nothing from the retailer. (Chapter 5, section 5.1.3)
+  why_wrong:
+    A: >-
+      An objection by the retailer would carry no weight it does not already have. The client's agreement
+      to the shares is the second of three conditions attached to outside-firm divisions, and it
+      never attaches to an internal distribution. What the retailer may still test is the total,
+      which has to be reasonable whoever ends up with it.
+    C: >-
+      As an absolute this is false. Client approval of the split is required where the lawyers practice
+      in different firms, and if it were required for every division no firm could pay its own partners
+      without polling its clients. The line the rule draws is the firm boundary.
+    D: >-
+      Proportion to services, or joint responsibility as the alternative, is the first condition
+      on an outside-firm split. Within a firm neither is asked for, since every partner already carries
+      responsibility for the representation. A formula that pays Alpha two fifths despite the larger
+      share of drafting needs no separate undertaking to support it.
+- id: bank-0235
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(a)"
+  rules:
+  - "1.5(a)"
+  - "1.5(b)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney agreed to shepherd a mushroom farm's organic certification appeal for a flat $9,000.
+    Three months in, a second hearing tier opened and the work roughly doubled. Attorney sent the
+    farm a letter raising the flat fee to $21,000, wrote that the increase reflected the added tier,
+    and carried on. The farm's bookkeeper paid the new invoice out of the operating account. May
+    Attorney keep the higher fee?
+  options:
+    A: "Yes, because a modification of an existing fee agreement is permitted under the rules."
+    B: "Yes, because the farm paid the invoice."
+    C: "No, because a flat fee may not be changed once the work has begun."
+    D: "No, because a modification takes effect only when the client accepts it."
+  answer: D
+  why_right: >-
+    ABA Formal Opinion 11-458 allows modification of an existing fee agreement, written or not, and
+    sets two requirements on it: the modification must be reasonable under the circumstances at the
+    time it is made and it must be communicated to and accepted by the client. A rate the lawyer
+    imposes in the middle of a matter is not one the client has accepted. Attorney announced $21,000
+    in a letter and continued working, which is communication without agreement, and a client
+    already committed to an appeal is in the weakest position to bargain. A bookkeeper paying an
+    invoice from the operating account records payment, not assent to a new bargain. (Chapter 5,
+    section 5.1.1)
+  why_wrong:
+    A: >-
+      Modification is genuinely open, and an appeal that grows a second tier is the kind of change
+      that can justify one. The permission arrives with conditions attached in the same passage:
+      reasonable at the time, communicated, and accepted. Attorney satisfied the middle condition
+      and skipped the one that turns an announcement into an agreement.
+    B: >-
+      Payment by a bookkeeper out of an operating account is an accounts function rather than a decision
+      about the engagement. Acceptance of a changed fee is the client's to give, and it is worth
+      little when the alternative is losing counsel in the middle of a certification appeal. The
+      rule guards against precisely that bargaining position.
+    C: >-
+      A flat fee is no more frozen than any other arrangement. What the comment forbids is a unilateral
+      increase, not an increase as such, and a farm told about the second tier and agreeing to $21,000
+      would leave Attorney free to charge it. Reading the rule as a bar on all changes would trap
+      both sides in a price set before the work was understood.
+- id: bank-0236
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(b)(3)"
+  rules:
+  - "1.16(b)(3)"
+  - "1.16(a)(4)"
+  - "1.16(b)(2)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    For three years Beta has drawn export contracts for a printing-press salvage business. Last spring
+    Beta prepared a bill of sale and a customs declaration describing a refurbished press as scrap
+    metal, on figures the owner supplied. In August a buyer's lawyer wrote to say the press had been
+    sold on as working equipment at four times the declared value, and Beta's own file held a repair
+    invoice that the owner had sent in March and that sat behind the declaration in the folder. Beta
+    put the two documents side by side and concluded that the declaration had been used to understate
+    duty. Asked about it, the owner said, "The press was scrap when it left here, and the paperwork
+    stands." The buyer's lawyer has put the repair invoice before the customs authority. The business
+    has since engaged a customs broker for its filings, and Beta's remaining work on the file is
+    a lease renewal for the yard. Beta has decided to stay on. Is it proper for Beta to continue
+    the representation?
+  options:
+    A: >-
+      Yes, because past misuse of a lawyer's services permits withdrawal rather than compelling it.
+    B: "Yes, because a lawyer bears no responsibility for figures the client supplied."
+    C: >-
+      No, because a lawyer must withdraw where a client persists in using the lawyer's services to
+      further a crime or fraud.
+    D: "No, unless the owner repays the duty the declaration understated."
+  answer: A
+  why_right: >-
+    Rule 1.16(b)(3) puts a client who has used the lawyer's services to perpetrate a crime or fraud
+    on the permissive list. Comment [7] confirms that withdrawal is permitted where the lawyer's
+    services were misused in the past, even where leaving would materially prejudice the client,
+    and permission is all it gives. Beta may go and may stay. The mandatory grounds are the four
+    in paragraph (a), and none of them fits: the declaration is filed and already before the authority,
+    the customs work has moved to a broker, and a lease renewal for the yard requires Beta to violate
+    nothing. Compelling facts do not move a permissive ground onto the mandatory list. (Chapter 5,
+    section 5.2.1)
+  why_wrong:
+    B: >-
+      A lawyer who prepares a customs declaration is answerable for what the lawyer knows and for
+      what the file shows, so a blanket disclaimer for client-supplied figures states no rule that
+      exists. Beta's position is defensible because the drafting was done in good faith on the material
+      then to hand, and because the misuse is now behind rather than ahead of the work.
+    C: >-
+      This ground is real and mandatory, and it is written for the client who seeks to use or persists
+      in using the lawyer's services to commit or further a crime or fraud after the lawyer has explained
+      the limits. Persistence needs future services to attach to. The declarations have gone to a
+      broker and the remaining work is a lease renewal, so nothing of Beta's is being turned to that
+      use.
+    D: >-
+      Restitution by the owner would be welcome and settles nothing about Beta's position. Whether
+      a lawyer may continue is measured by the grounds in the rule, which look at what the client
+      is doing with the lawyer's services, and a condition drawn from the owner's dealings with the
+      revenue appears in none of them.
+- id: bank-0237
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.1"
+  primary_rule: "1.5(b)"
+  rules:
+  - "1.5(b)"
+  - "1.5(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    A conservation trust that manages a peat bog has been billed by Beta at $240 an hour since the
+    engagement letter of four years ago, which set that rate and described the scope as advice on
+    land management and grant compliance. In January Beta's firm raised its rates across the board,
+    and Beta began entering time on the trust's file at $310 an hour. The invoices carried the one-line
+    description they had always carried, "professional services rendered," followed by a total. The
+    trust's treasurer paid four of them before comparing the totals against the recorded hours and
+    telephoning to ask what had changed. Was it proper for Beta to bill the trust at $310 an hour?
+  options:
+    A: >-
+      Yes, because a firm's across-the-board rate increase reaches every open engagement automatically.
+    B: "Yes, if $310 an hour is customary in the locality for this work."
+    C: "No, because a change in the rate had to be communicated to the trust."
+    D: >-
+      No, because the rate on an existing engagement may be changed only by a fresh signed agreement.
+  answer: C
+  why_right: >-
+    Rule 1.5(b) closes with a sentence of its own: any changes in the basis or rate of the fee or
+    expenses shall also be communicated to the client. The duty is not spent when the engagement
+    letter goes out; it revives whenever the number moves. ABA Formal Opinion 11-458 adds that a
+    modification must be reasonable at the time and communicated to and accepted by the client. Beta
+    moved the file from $240 to $310 an hour and sent invoices reading "professional services
+    rendered" with a total, which conceals the change rather than communicating it. The treasurer
+    learned of it by arithmetic, four invoices later. (Chapter 5, section 5.1.1)
+  why_wrong:
+    A: >-
+      No such rule exists. A firm may set whatever rate it likes for work it takes on tomorrow, and
+      an engagement already running is billed on the basis the client was given. Changes in the basis
+      or rate of the fee must be communicated to that client, and an internal effective date announced
+      to nobody outside the firm communicates nothing at all.
+    B: >-
+      Customary local charges are the third of the eight reasonableness factors, so the condition
+      points at a real test. It answers whether $310 is too much, and the defect here is that the
+      trust was never told the figure had moved. A perfectly ordinary rate introduced in silence
+      breaches the communication duty just as an extravagant one would.
+    D: >-
+      A fresh signed agreement is not the mechanism the paragraph names. Changes in the basis or
+      rate must be communicated, with writing preferred throughout, and a client who is told and
+      agrees may be billed at the new figure without signing anything. Beta's failure was silence,
+      and inventing a signature requirement misdescribes what was owed.
+- id: bank-0238
+  tier: bank
+  chapter: "05-ch03.md"
+  section: "3.3.2"
+  primary_rule: "1.17(d)"
+  rules:
+  - "1.17(d)"
+  - "1.17(c)"
+  - "1.17"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Alpha sold an entire elder-law practice to a five-lawyer firm and retired to run a vineyard.
+    Every client received a written notice naming the buyer, setting out the choice between moving
+    the file and staying, and stating that a client who says nothing for ninety days is taken to
+    agree. Eight clients moved on and the rest stayed. Alpha's hourly rate had been $260. The firm's
+    standard rate is $395, and the firm began billing the transferred clients at $395, explaining
+    in a letter that "the practice now runs on our rate card." The firm also took over the two flat-fee
+    guardianship engagements Alpha had priced at $3,500 each and charged those at $3,500. Was it
+    proper for the purchasing firm to bill the transferred clients at $395 an hour?
+  options:
+    A: "Yes, because a purchaser may apply its own rate card to matters it takes on."
+    B: "Yes, unless a transferred client objected to the new rate within ninety days."
+    C: "No, because ninety days of silence is presumed consent to the transfer."
+    D: "No, because fees may not be increased by reason of the sale."
+  answer: D
+  why_right: >-
+    Rule 1.17(d) states the fourth condition plainly: the fees charged clients shall not be increased
+    by reason of the sale. Comment [10] explains that the sale may not be financed by increases in
+    the fees charged to the practice's clients, and that existing arrangements between seller and
+    client as to fees and the scope of the work must be honored by the purchaser. Moving the transferred
+    clients from $260 to $395 an hour because the buying firm's card says $395 is an increase for
+    that reason and no other. Honoring the two flat-fee guardianships shows what the condition requires
+    everywhere else. (Chapter 3, section 3.3.2)
+  why_wrong:
+    A: >-
+      A firm's rate card governs the clients it signs itself. Clients arriving through a practice
+      sale come with their own arrangements, and the buyer takes those arrangements as it finds them.
+      Otherwise the price the buyer paid for the practice would be recovered from the very clients
+      the conditions were written to protect.
+    B: >-
+      Silence and objection do real work in this rule, and it is on a different question. The ninety-day
+      period concerns whether a client's file may be transferred at all, and consent to a transfer
+      is not consent to pay more. A client who says nothing has agreed to a new lawyer at the old
+      price.
+    C: >-
+      Presumed consent after ninety days of silence is accurately stated and is what the notice requirement
+      is built around. It authorizes the handover of the representation. The fee condition stands
+      beside it and is measured on its own, so a firm with perfect notice and universal presumed
+      consent still cannot raise the rate because of the sale.
+- id: bank-0239
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.1.2"
+  primary_rule: "1.5(a)"
+  rules:
+  - "1.5(a)"
+  - "1.5(c)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    An insurer's letter offering $1,400,000 for a fatal scaffold collapse came to a widow with liability
+    conceded in writing and the damages agreed. Attorney read the file for an hour, offered the usual
+    terms, and signed the widow to a one-third contingency in a writing setting the percentage, the
+    expenses and the order of deduction. Two calls, one letter and nine days later Attorney accepted
+    it and took $466,000. May Attorney keep the fee?
+  options:
+    A: >-
+      Yes, because the widow signed a writing setting the percentage, the expenses and the deduction
+      order.
+    B: "Yes, if the widow was told that other lawyers charge less for uncontested claims."
+    C: "No, because a contingent share of a settlement already on the table is unreasonable here."
+    D: "No, because a contingent fee may be charged only where liability is contested."
+  answer: C
+  why_right: >-
+    Contingent fees are subject to the same reasonableness standard as any other fee. A contingency
+    can be unreasonable where the lawyer knows at the outset that the case will resolve quickly for
+    a large amount after minimal work, because the percentage is then a charge for risk that the
+    lawyer can see is absent. Attorney read a written concession of liability, agreed damages and
+    an offer of $1,400,000 already on the table, and then took a third of it for two calls and a
+    letter over nine days. Measured against the time and labor required, the skill needed and the
+    result obtained, $466,000 fails the test. (Chapter 5, section 5.1.2)
+  why_wrong:
+    A: >-
+      Every formal requirement was met: a signed writing carrying the percentage, the expenses to
+      be deducted and whether they come off before or after the fee is figured. Those provisions
+      decide how a contingent fee is documented. The amount is measured separately against the eight
+      factors, and a flawless writing has never immunized a fee from that measurement.
+    B: >-
+      Comparison shopping is not the currency of the reasonableness standard, and the condition would
+      make disclosure a cure. A client told that the fee is high and told nothing about the settlement
+      already sitting in the insurer's letter is worse informed, not better protected. Reasonableness
+      is judged objectively whatever the client was told.
+    D: >-
+      Contested liability is no part of the rule. A contingent fee may be charged in any civil matter
+      the prohibitions leave open, and cases settle early for reasons that have nothing to do with
+      the lawyer's entitlement. What sinks this fee is its size against the work required, and a
+      rule barring contingencies wherever liability is admitted would rewrite the paragraph.
+- id: bank-0240
+  tier: bank
+  chapter: "07-ch05.md"
+  section: "5.2.2"
+  primary_rule: "1.16(d)"
+  rules:
+  - "1.16(d)"
+  - "1.15(c)"
+  - "1.16(a)(3)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Last January a drone-survey company paid Attorney $40,000 in advance for a year of regulatory
+    work: license renewals, three airspace waivers, and the response to any enforcement inquiry.
+    The engagement letter called the payment a nonrefundable annual retainer and said it secured
+    Attorney's availability for the year. Attorney deposited it in the firm's operating account,
+    completed the license renewal and one waiver, and had logged 34 hours by April at the letter's
+    stated rate of $300 an hour. In May the company's board decided to bring the work in-house and
+    discharged Attorney by letter, thanking Attorney for the renewal. Attorney returned the files
+    the same week, wrote to the board that the retainer had been earned when it was paid, and kept
+    the whole $40,000. Must Attorney refund any part of the payment?
+  options:
+    A: "Yes, because the unearned part of an advance payment must be refunded on termination."
+    B: "Yes, unless the company had chosen the bank where the advance was deposited."
+    C: >-
+      No, because a payment made to secure a lawyer's availability for a period is earned when it
+      is paid.
+    D: "No, because the letter the company signed described the payment as nonrefundable."
+  answer: A
+  why_right: >-
+    On termination a lawyer shall take steps to the extent reasonably practicable to protect the
+    client's interests, and Rule 1.16(d) names refunding any advance payment of fee or expense that
+    has not been earned or incurred among them. What was paid here bought a year of identified future
+    work, so it is an advance payment: it belonged in the client trust account and could be drawn
+    only as it was earned. Courts look past a nonrefundable label to the substance of what the money
+    bought. Four months and 34 hours into a twelve-month engagement, most of the $40,000 is unearned,
+    and the discharge makes it repayable. (Chapter 5, section 5.2.2)
+  why_wrong:
+    B: >-
+      Client money must be held separately from the lawyer's own property, and depositing an advance
+      into the firm's operating account offends exactly that requirement. Where the account sits
+      is a separate question, and the client does have a say: the account belongs in the state of
+      the lawyer's office unless the client whose funds are held consents to another location. Consent
+      to a bank elsewhere would not turn an unearned fee into Attorney's money.
+    C: >-
+      A true retainer, paid solely to secure a lawyer's availability and to keep the lawyer from
+      the other side, is earned when paid and stays outside trust; that much is accurate. The label
+      has to match the substance. This $40,000 was priced against renewals, waivers and an hourly
+      rate, which makes it payment for services still to come.
+    D: >-
+      The word chosen in the engagement letter settles nothing. Courts look through a nonrefundable
+      label to what the money was for, and the refund duty on termination is not a term the parties
+      may contract away. If it were, every advance fee could be made irrecoverable by drafting.

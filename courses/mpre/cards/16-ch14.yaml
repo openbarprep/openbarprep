@@ -1,0 +1,84 @@
+cards:
+- id: "ch14-k01"
+  chapter: "16-ch14.md"
+  section: "14.1.1"
+  rule: "3.4(a)"
+  kind: exception
+  front: >-
+    When does routine destruction under a client's document-retention policy stop being permissible?
+  back: >-
+    When litigation is reasonably anticipated. A lawyer may advise a client on its lawful
+    document-retention policy before that point, and routine destruction under the policy is not
+    obstruction. After it, destroying relevant material is unlawful regardless of the policy's terms.
+    The duty to preserve arises then, not when suit is filed. (Chapter 14, section 14.1.1)
+- id: "ch14-k02"
+  chapter: "16-ch14.md"
+  section: "14.1.2"
+  rule: "3.4(b)"
+  kind: trap
+  front: >-
+    Which witnesses does the bar on contingent compensation reach?
+  back: >-
+    Every witness, expert and fact alike: any contingency arrangement, meaning payment tied to case
+    outcome or testimony content, is prohibited. Witness identity controls which compensation is
+    permitted, but the contingency bar is separate and independent. An expert's willingness to accept
+    a contingent fee doesn't make it permissible. (Chapter 14, section 14.1.2)
+- id: "ch14-k03"
+  chapter: "16-ch14.md"
+  section: "14.1.4"
+  rule: "4.4(b)"
+  kind: rule
+  front: >-
+    What does Rule 4.4(b) require of a lawyer who knows or reasonably should know a received document or ESI was sent inadvertently?
+  back: >-
+    Promptly notify the sender. Notice is the whole duty under this Rule; return or destruction is
+    not required by Rule 4.4(b), though other law or court rules may require it. The sender may
+    then seek a protective order or other relief. (Chapter 14, section 14.1.4)
+- id: "ch14-k04"
+  chapter: "16-ch14.md"
+  section: "14.2.1"
+  rule: "3.5(b)"
+  kind: rule
+  front: >-
+    What authorizes a lawyer to communicate ex parte with a judge during a proceeding?
+  back: >-
+    Law or court order. A lawyer shall not communicate ex parte with a judge or other official during
+    a proceeding unless authorized by law or court order, and the adversary's consent is not
+    authorization. (Chapter 14, section 14.2.1)
+- id: "ch14-k05"
+  chapter: "16-ch14.md"
+  section: "14.2.2"
+  rule: "3.5(c)"
+  kind: number
+  front: >-
+    After discharge, which three conditions make juror contact prohibited?
+  back: >-
+    Communication is prohibited by law or court order; the juror has made known a desire not to
+    communicate; or the communication involves misrepresentation, coercion, duress, or harassment.
+    Contact is permissible when none of the three applies. (Chapter 14, section 14.2.2)
+- id: "ch14-k06"
+  chapter: "16-ch14.md"
+  section: "14.1.3"
+  rule: "3.4(e)"
+  kind: trap
+  front: >-
+    Does a lawyer's genuine belief in the words save "I know my client is innocent" from Rule 3.4(e)?
+  back: >-
+    No. Sincerity is no defense; the prohibition reaches the act of inserting a personal opinion,
+    not dishonest vouching. "The evidence shows X" is argument, so long as the lawyer reasonably
+    believes the matter relevant and admissible evidence will support it. "I believe" or "I know"
+    about a fact in issue is prohibited vouching, unless the lawyer is testifying as a witness.
+    (Chapter 14, section 14.1.3)
+- id: "ch14-k07"
+  chapter: "16-ch14.md"
+  section: "14.2.1"
+  rule: "3.5(b)"
+  kind: distinction
+  front: >-
+    Which is ex parte: a letter to the judge simultaneously copied to opposing counsel, or an
+    unannounced oral communication about the merits?
+  back: >-
+    The unannounced oral one. A letter contemporaneously copied to opposing counsel is not ex parte,
+    because the other parties have notice and a chance to be heard on it. An oral communication about
+    the merits requires adequate prior notice to the opposing party; without that notice it is
+    prohibited. (Chapter 14, section 14.2.1)

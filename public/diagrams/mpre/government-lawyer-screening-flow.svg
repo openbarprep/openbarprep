@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600"
+     role="img" aria-labelledby="glf-t"
+     font-family="'Helvetica Neue', Arial, Helvetica, sans-serif">
+  <title id="glf-t">Rule 1.11 flow for the former government lawyer: personal and substantial participation, then screening or agency consent.</title>
+  <defs>
+    <marker id="glf-arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/>
+    </marker>
+  </defs>
+
+  <text x="20" y="22" font-size="17" font-weight="700" fill="#111111">Rule 1.11: the lawyer who leaves government</text>
+
+  <rect x="20" y="40" width="560" height="58" rx="3" fill="none" stroke="#111111" stroke-width="2"/>
+  <text x="36" y="66" font-size="13" fill="currentColor">Did the lawyer participate personally and substantially in this matter</text>
+  <text x="36" y="84" font-size="13" fill="currentColor">as a public officer or employee? (Rule 1.11(a))</text>
+
+  <path d="M145 98 V128" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#glf-arrow)"/>
+  <text x="153" y="118" font-size="11.5" fill="#9a6710">No</text>
+  <path d="M455 98 V128" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#glf-arrow)"/>
+  <text x="463" y="118" font-size="11.5" fill="#9a6710">Yes</text>
+
+  <rect x="20" y="130" width="250" height="48" rx="3" fill="none" stroke="#111111"
+        stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="36" y="152" font-size="12.5" fill="currentColor">No personal disqualification</text>
+  <text x="36" y="169" font-size="12.5" fill="currentColor">under Rule 1.11(a).</text>
+
+  <rect x="330" y="130" width="250" height="48" rx="3" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <text x="346" y="152" font-size="12.5" fill="currentColor">The lawyer is personally</text>
+  <text x="346" y="169" font-size="12.5" fill="currentColor">disqualified.</text>
+
+  <path d="M455 178 V206" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#glf-arrow)"/>
+
+  <rect x="20" y="208" width="560" height="34" rx="3" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <text x="36" y="230" font-size="13.5" font-weight="700" fill="#111111">Two ways the work can still be done.</text>
+
+  <rect x="20" y="252" width="272" height="188" rx="3" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <path d="M20 288 H292" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="36" y="278" font-size="13.5" font-weight="700" fill="#111111">Rule 1.11(b): screening</text>
+  <text x="36" y="306" font-size="11.5" fill="#4d4d4d">All three, and no agency consent needed:</text>
+  <text x="36" y="328" font-size="12.5" font-weight="700" fill="#9a6710">1</text>
+  <text x="56" y="328" font-size="12.5" fill="currentColor">The disqualified lawyer is</text>
+  <text x="56" y="344" font-size="12.5" fill="currentColor">timely screened.</text>
+  <text x="36" y="368" font-size="12.5" font-weight="700" fill="#9a6710">2</text>
+  <text x="56" y="368" font-size="12.5" fill="currentColor">That lawyer takes no part</text>
+  <text x="56" y="384" font-size="12.5" fill="currentColor">of the fee.</text>
+  <text x="36" y="408" font-size="12.5" font-weight="700" fill="#9a6710">3</text>
+  <text x="56" y="408" font-size="12.5" fill="currentColor">Prompt written notice to the</text>
+  <text x="56" y="424" font-size="12.5" fill="currentColor">appropriate agency.</text>
+
+  <rect x="308" y="252" width="272" height="188" rx="3" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <path d="M308 288 H580" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <text x="324" y="278" font-size="13.5" font-weight="700" fill="#111111">Rule 1.11(a): consent</text>
+  <text x="324" y="306" font-size="11.5" fill="#4d4d4d">Or, without screening:</text>
+  <text x="324" y="328" font-size="12.5" fill="currentColor">The appropriate government</text>
+  <text x="324" y="344" font-size="12.5" fill="currentColor">agency gives informed consent,</text>
+  <text x="324" y="360" font-size="12.5" fill="currentColor">confirmed in writing. Then the</text>
+  <text x="324" y="376" font-size="12.5" fill="currentColor">lawyer may take the matter.</text>
+
+  <path d="M20 458 H580" fill="none" stroke="#111111" stroke-width="1"/>
+  <text x="20" y="476" font-size="12" fill="currentColor">Screening cures the firm's imputation only. The screened lawyer still stays out of the matter.</text>
+</svg>

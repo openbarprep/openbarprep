@@ -1,0 +1,429 @@
+questions:
+- id: ch13-e01
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented Plaintiff, a wholesale bakery, in a suit against a former distributor accused
+    of diverting the bakery's confidential customer list to a competitor. Before filing, Attorney
+    read the client's internal emails, studied the governing statute and the decisions applying it,
+    and concluded that a good-faith argument supported the claim. The emails showed that the list
+    had reached the competitor but not how it had been copied; the records answering that question
+    sat with the distributor and would surface in discovery. Attorney filed the complaint on that
+    footing and served written discovery the same week. The distributor moved to dismiss, calling
+    the pleading speculative. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney lacked proof of the copying when the complaint was filed."
+    B: "Yes, unless Attorney first obtained written confirmation of every alleged fact."
+    C: "No, because vital evidence may be developed through discovery after a good-faith filing."
+    D: "No, if the former distributor is later shown to have copied the list."
+  answer: C
+  why_right: >-
+    Rule 3.1 requires a basis in law and fact for a non-frivolous position before bringing a proceeding.
+    Filing before all facts are confirmed is permissible; vital evidence may be developed through
+    discovery, provided the lawyer has informed herself about the facts and the applicable law. Attorney
+    read the emails and studied the law first. Attorney is not subject to discipline. (Chapter 13,
+    section 13.1.1)
+  why_wrong:
+    A: >-
+      Complete proof is not the price of filing. Filing before all facts are confirmed is permissible,
+      and vital evidence may be developed through discovery afterward. (A) demands proof the rule
+      does not require.
+    B: >-
+      No written confirmation of each alleged fact is required. The rule asks lawyers to inform themselves
+      about the facts and the law and determine that a good-faith argument can be made. (B) adds
+      a formality the rule never imposes.
+    D: >-
+      Right result, wrong ground. Whether the distributor copied the list decides the case, not whether
+      the filing rested on a good-faith basis. Probable loss on the merits never makes a position
+      frivolous. (D) grades the filing by its outcome.
+- id: ch13-e02
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.1.1"
+  primary_rule: "3.1"
+  rules:
+  - "3.1"
+  - "3.3(a)(1)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney was appointed to defend Defendant against a burglary charge carrying a possible prison
+    term. In a private meeting Defendant admitted having entered the warehouse through a rear door.
+    At trial Attorney cross-examined the state's technician about the fingerprint comparison and
+    pressed the custodian on gaps in the chain of custody. In closing Attorney argued only that the
+    prosecution had failed to prove unlawful entry beyond a reasonable doubt. Attorney offered no
+    evidence, called no witness, and never asserted that the client had been somewhere else that
+    night. The jury acquitted. A prosecutor then complained to the disciplinary authority that Attorney
+    had contested a charge Attorney knew to be true. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney knew from the private admission that the client had entered."
+    B: "Yes, unless the client consented to Attorney contesting the identification evidence."
+    C: "No, if Defendant had not admitted the break-in before the trial began."
+    D: "No, because a lawyer may require the prosecution to establish every element."
+  answer: D
+  why_right: >-
+    Rule 3.1's criminal-defendant exception lets a lawyer defending a criminal charge put the prosecution
+    to its proof on each element, even when the client has privately admitted the act. The carve-out
+    covers defensive posture only; Rule 3.3(a)(1) forbids asserting facts the lawyer knows to be
+    false. Attorney cross-examined and argued failure of proof, asserting nothing. Attorney is not
+    subject to discipline. (Chapter 13, section 13.1.1)
+  why_wrong:
+    A: >-
+      The client's guilt is the situation the exception addresses: a defense lawyer may require proof
+      of each element even after a private admission. What the rule forbids is asserting a fact known
+      to be false. (A) treats the admission as decisive.
+    B: >-
+      Client consent has no part in this analysis. Contesting the elements of a charge is permitted
+      by the rule itself, and no consent could make an affirmative false assertion proper. (B) imports
+      a consent requirement the rule does not use.
+    C: >-
+      The timing of the admission is not the test. The exception applies whether or not the lawyer
+      knows of the client's guilt, because the state's burden is the same either way. (C) gates on
+      an irrelevant fact.
+- id: ch13-e03
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.1.2"
+  primary_rule: "3.2"
+  rules:
+  - "3.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Defendant, a roofing supplier, in a breach-of-warranty action brought by
+    a hotel chain. Under the parties' contract the supplier owes interest on the disputed amount
+    only from the date of judgment, so the supplier keeps the money earning interest for as long
+    as the case stays open. Attorney had finished trial preparation and had no conflicting commitment
+    on the trial date. Attorney moved for a third continuance anyway, explaining to the client that
+    every month of delay was worth money and that the buyer's litigation budget might run dry first.
+    The court granted the motion and reset the trial. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because benefit from improper delay is not a legitimate client interest."
+    B: "Yes, if the buyer suffered measurable financial harm from the added delay."
+    C: "No, because the delay served the client's financial interest in the disputed funds."
+    D: "No, unless the court had warned Attorney against seeking further continuances."
+  answer: A
+  why_right: >-
+    Rule 3.2 requires reasonable efforts to expedite litigation consistent with the interests of
+    the client. Realizing financial or other benefit from otherwise improper delay is not a legitimate
+    interest of the client. Attorney was prepared and free on the trial date, so the continuance
+    served only the running interest and the hope of exhausting the opponent. Attorney is subject
+    to discipline. (Chapter 13, section 13.1.2)
+  why_wrong:
+    B: >-
+      Harm to the opposing party is not what the rule measures. The inquiry runs to whether a competent
+      lawyer acting in good faith would see some substantial purpose other than delay. (B) conditions
+      the violation on proof of harm.
+    C: >-
+      Client gain is not the test. Money made from otherwise improper delay is not a legitimate client
+      interest. Genuine preparation needs and scheduling conflicts are different, and Attorney had
+      neither. (C) treats any benefit to the client as enough.
+    D: >-
+      No warning from the court is a precondition to discipline. The rule asks whether a competent
+      lawyer in good faith would see a substantial purpose other than delay, and Attorney's own reasons
+      answer it. (D) invents a warning requirement.
+- id: ch13-e04
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  primary_rule: "3.3(a)(1)"
+  rules:
+  - "3.3(a)(1)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney represented Plaintiff in a wrongful-death action against a trucking company. At a scheduling
+    hearing Attorney told the court that the decedent's employer had already paid the family forty
+    thousand dollars in survivor benefits, a figure Attorney had taken in good faith from the client's
+    file. The number matters because any award will be reduced by benefits already received. Six
+    weeks later the client told Attorney that the correct amount was one hundred forty thousand dollars.
+    The court has issued no order touching the figure, and the client has instructed Attorney to
+    leave the record as it stands. Must Attorney correct the statement to the court?
+  options:
+    A: "Yes, but only if Attorney knew the figure was wrong when stating it."
+    B: "Yes, because the correction duty applies although the statement was made in good faith."
+    C: "No, because the court has not relied on the figure in any ruling."
+    D: "No, unless the client withdraws the instruction and authorizes Attorney to speak."
+  answer: B
+  why_right: >-
+    Rule 3.3(a)(1) bars a lawyer from failing to correct a false statement of material fact or law
+    previously made to a tribunal. The duty applies even where the original statement was made in
+    good faith, and court reliance is not a precondition. Attorney gave the court a benefit figure
+    and now knows it was wrong. Attorney must correct it. (Chapter 13, section 13.2.1)
+  why_wrong:
+    A: >-
+      Half the rule. Knowledge is what the rule requires for making a false statement, but the correction
+      branch reaches statements made in good faith and later discovered to be false. (A) confines
+      the duty to falsehoods known when spoken.
+    C: >-
+      Reliance is not the trigger. The duty arises when the lawyer learns the truth; neither reliance
+      nor harm is a precondition to correcting a false statement of material fact already made. (C)
+      adds a reliance requirement the rule does not carry.
+    D: >-
+      A client instruction does not switch the duty off. The candor duties apply even where compliance
+      requires disclosing information otherwise protected by the confidentiality rule. (D) lets the
+      client veto a duty owed to the tribunal.
+- id: ch13-e05
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.2.1"
+  primary_rule: "3.3(a)(1)"
+  rules:
+  - "3.3(a)(1)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney represented Defendant in a construction-defect suit over a parking structure. During
+    argument on the plaintiff's summary-judgment motion the judge remarked that the engineer's inspection
+    report listed nine defective joints. The report in fact listed nineteen, and the smaller number
+    helps Defendant on the question whether the work was substantially deficient. The judge had misread
+    the exhibit; nothing Attorney or the client had said, written or filed produced the error. Attorney
+    let the remark pass, argued the motion on other grounds, and said nothing about the count. Was
+    it proper for Attorney to leave the judge's misstatement uncorrected?
+  options:
+    A: "Yes, because a lawyer owes the tribunal no correction duty at all."
+    B: "Yes, because neither Attorney nor the client caused the judge's mistaken premise."
+    C: "No, because a lawyer must correct any false factual impression before the tribunal."
+    D: "No, unless the misread figure was immaterial to the pending motion."
+  answer: B
+  why_right: >-
+    Rule 3.3(a)(1) bars a lawyer from failing to correct a false statement of material fact or law
+    previously made to a tribunal. A judge's mistaken factual premise does not require correction
+    unless the lawyer or the client caused the mistake. The judge misread the exhibit on his own,
+    with nothing from Attorney or the client behind it. Attorney's silence was proper. (Chapter 13,
+    section 13.2.1)
+  why_wrong:
+    A: >-
+      Right result, false premise. The rule does impose a correction duty: a lawyer must correct
+      a false statement of material fact previously made to the tribunal, even one made in good faith.
+      (A) denies a duty the rule creates.
+    C: >-
+      States the duty far too broadly. The correction branch reaches false statements the lawyer
+      previously made, and mistakes the lawyer or the client caused, not every wrong impression a
+      judge forms. (C) sweeps in uncaused judicial errors.
+    D: >-
+      Materiality is the wrong dividing line. The test is who caused the mistaken premise, and the
+      answer is the judge; had Attorney or the client produced the error, correction would be required.
+      (D) gates on importance rather than causation.
+- id: ch13-e06
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.2.2"
+  primary_rule: "3.3(a)(2)"
+  rules:
+  - "3.3(a)(2)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represented a ferry company in a wage suit in State A, governed by State A law. The
+    night before a hearing, Attorney read a new opinion of a State A appeals court that reads the
+    wage statute squarely against the company. The other side's papers rest on older cases and do
+    not mention it. At the hearing the judge asked whether either side had anything to add about the
+    statute. Attorney thought the opinion badly reasoned and likely to be reversed, said only that
+    she would rest on her brief, and did not mention the opinion. Was it proper for Attorney to
+    leave the opinion unmentioned?
+  options:
+    A: "Yes, because Attorney reasonably believed the opinion would be reversed."
+    B: "Yes, unless the judge had asked about that opinion by name."
+    C: "No, because adverse controlling authority uncited by opposing counsel must be disclosed."
+    D: "No, because a lawyer must cite every adverse decision found during research."
+  answer: C
+  why_right: >-
+    Rule 3.3(a)(2) bars a lawyer from failing to disclose to the tribunal legal authority in the
+    controlling jurisdiction known to be directly adverse to the client's position and not disclosed
+    by opposing counsel. The opinion comes from the state whose law governs, reads the statute
+    squarely against the client, and went unmentioned by the other side. Disclosure comes first,
+    argument afterward. Leaving it out was not proper. (Chapter 13, section 13.2.2)
+  why_wrong:
+    A: >-
+      A belief that an opinion is wrong, or will not last, does not excuse leaving it out. The
+      lawyer discloses it first and argues against it afterward. (A) converts a permitted argument
+      into a license to withhold.
+    B: >-
+      The duty does not wait for the right question. It rests on what the lawyer knows: adverse
+      authority from the controlling jurisdiction that the other side has not cited. (B) puts the
+      burden on the judge to guess.
+    D: >-
+      Too broad. The obligation reaches authority in the controlling jurisdiction; adverse out-of-state
+      cases in a state-law matter need not be disclosed. (D) rests on a rule the Model Rules do not
+      adopt.
+- id: ch13-e07
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.2.3"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  - "3.3(c)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney represented Plaintiff in a partnership-accounting trial and called a bookkeeper who
+    testified that the disputed ledger entries had been made as each transaction occurred. The court
+    entered judgment for Plaintiff largely on the strength of that testimony. While the losing partner's
+    appeal was pending, the bookkeeper telephoned Attorney and admitted that the entries had in fact
+    been written months afterward to match the client's account. Attorney told the client, who refused
+    to authorize any correction and pointed out that the trial was over. Attorney concluded that
+    nothing further could usefully be done and took no step of any kind. Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless disclosure would reveal information protected by the confidentiality duty."
+    B: "Yes, because the remedial duty runs until the proceeding is fully concluded."
+    C: "No, because the client refused to authorize any correction of the testimony."
+    D: "No, because trial ended and judgment was entered before Attorney learned this."
+  answer: B
+  why_right: >-
+    Rule 3.3(a)(3) requires reasonable remedial measures once the lawyer comes to know that material
+    evidence a witness the lawyer called gave was false: urge the client to correct it and, if the
+    client refuses and withdrawal is not permitted or would not undo it, disclose to the tribunal.
+    The obligation continues until the proceedings are fully concluded, not merely until trial
+    closes. The appeal was pending and Attorney did nothing. Attorney is subject to discipline.
+    (Chapter 13, section 13.2.3)
+  why_wrong:
+    A: >-
+      Inverts the two duties. The candor duties carry past the confidentiality rule, so a lawyer
+      must disclose to the tribunal at step three even where doing so reveals protected information.
+      (A) makes confidentiality an exception to candor.
+    C: >-
+      Client refusal moves the analysis forward. Counseling the client is step one; when the client
+      will not cooperate the lawyer considers withdrawal and, where that is not permitted or would
+      not undo the false evidence, discloses to the tribunal. (C) stops the protocol where the
+      client stops.
+    D: >-
+      Puts the deadline in the wrong place. The obligation runs until the proceedings are fully concluded:
+      final judgment affirmed on appeal, or the appeal period expired. An appeal was pending when
+      the bookkeeper called. (D) closes the duty at judgment.
+- id: ch13-e08
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.2.4"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  - "3.3(c)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Attorney represented Defendant on a charge of aggravated assault outside a tavern. Defendant
+    told Attorney that he intended to testify that he had never been inside the tavern that evening.
+    Attorney has heard a recorded jail call in which Defendant describes standing at the bar minutes
+    before the fight, so Attorney knows the planned testimony is false. Attorney urged Defendant
+    at length to abandon that account and explained what perjury would mean for him; Defendant refused.
+    Attorney then moved to withdraw without revealing the reason, and the trial judge denied the
+    motion. Defendant still insists on taking the stand and giving the false account. Which of the
+    following must Attorney do next?
+  options:
+    A: "Put Defendant on the stand to deliver the account in narrative form."
+    B: "Disclose to the tribunal that Defendant intends to testify falsely."
+    C: "Present the testimony as directed, because the client controls the decision to testify."
+    D: "Renew the withdrawal motion and take no further step before the tribunal."
+  answer: B
+  why_right: >-
+    When a criminal defendant insists on testifying falsely, the same three-step protocol runs:
+    dissuade, consider withdrawal, then disclose to the tribunal if those fail. Persuasion failed
+    and the judge denied withdrawal, leaving the third step. For Model Rule purposes the narrative
+    approach is not the answer, and disclosure is not ineffective assistance: there is no
+    constitutional right to commit perjury. Attorney must disclose to the tribunal. (Chapter 13,
+    section 13.2.4)
+  why_wrong:
+    A: >-
+      The narrative approach is not the answer; step-three disclosure is required once persuasion
+      and withdrawal have both failed. It still puts known-false evidence before the trier of fact.
+      (A) picks the course the Model Rules reject.
+    C: >-
+      Control over the decision to testify does not extend to testifying falsely. There is no constitutional
+      right to commit perjury, and a lawyer must refuse to offer known-false evidence. (C) treats
+      the client's choice as controlling.
+    D: >-
+      Withdrawal has already been sought and refused, and withdrawal often does not solve the problem
+      in any event. When that step fails the analysis moves to disclosure, not back to the beginning.
+      (D) stops the protocol one step short.
+- id: ch13-e09
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.2.5"
+  primary_rule: "3.3(b)"
+  rules:
+  - "3.3(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney defended Corporation in a products-liability trial. Midway through the trial a paralegal
+    handed Attorney copies of text messages between a witness the plaintiff had called and two seated
+    jurors. Attorney read the messages and confirmed that the witness was offering each juror cash
+    for a favorable vote. The witness is not Attorney's client, and neither Attorney nor Corporation
+    had any hand in the payments. The jury has not begun deliberating and no verdict has issued.
+    Attorney decided the tampering was the court's problem to discover and said nothing to anyone.
+    Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer must remedy criminal conduct related to the proceeding by anyone."
+    B: "Yes, if the client authorized disclosure of the witness's conduct to the court."
+    C: "No, because the remedial duty reaches only conduct by Attorney's own client."
+    D: "No, unless the jurors had accepted the money before deliberations began."
+  answer: A
+  why_right: >-
+    Rule 3.3(b) requires a lawyer representing a client in an adjudicative proceeding who knows that
+    a person intends to engage, is engaging, or has engaged in criminal or fraudulent conduct related
+    to the proceeding to take reasonable remedial measures. A person is not limited to the client;
+    a third-party witness's jury tampering triggers the lawyer's duty. Doing nothing was not a remedial
+    measure. Attorney is subject to discipline. (Chapter 13, section 13.2.5)
+  why_wrong:
+    B: >-
+      Client authorization is neither required nor relevant. The remedial obligation runs to the
+      tribunal and applies even where compliance means revealing information the confidentiality
+      rule would otherwise protect. (B) makes the client the gatekeeper of a duty owed to the court.
+    C: >-
+      Narrows the rule to the lawyer's own client. The duty is triggered by knowledge that any
+      person is engaged in criminal or fraudulent conduct related to the proceeding. (C) limits the
+      rule to client conduct.
+    D: >-
+      The rule reaches conduct a person intends to engage in, is engaging in, or has engaged in,
+      so an offer already made triggers it whether or not any juror took the money. (D) gates the
+      duty on a completed payment.
+- id: ch13-e10
+  tier: chapter-end
+  chapter: "15-ch13.md"
+  section: "13.2.5"
+  primary_rule: "3.3(d)"
+  rules:
+  - "3.3(d)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney applied for a temporary order freezing a former employee's bank accounts on behalf of
+    Employer in a trade-secret dispute. The application was heard ex parte, and no lawyer appeared
+    for the employee. Attorney knew that Employer had signed a release eighteen months earlier giving
+    up all claims arising from the very project the employee had worked on, a document that would
+    have narrowed or defeated the order. Attorney described the alleged copying of files accurately
+    and made no false statement of any kind. Attorney never mentioned the release, and the court
+    granted the order that afternoon. Was Attorney's handling of the application proper?
+  options:
+    A: "Yes, because Attorney made no false statement about the alleged copying."
+    B: "Yes, unless the release had been signed by an officer with authority."
+    C: "No, if the client instructed Attorney to omit the release from the application."
+    D: "No, because an ex parte applicant must volunteer material facts, adverse ones included."
+  answer: D
+  why_right: >-
+    Rule 3.3(d) requires a lawyer in an ex parte proceeding to inform the tribunal of all material
+    facts known to the lawyer that will enable an informed decision, adverse ones included. The duty
+    is affirmative: volunteer adverse facts, not merely refrain from lying. The release would have
+    narrowed or defeated the order, and no opposing lawyer was there to raise it. Attorney's handling
+    was not proper. (Chapter 13, section 13.2.5)
+  why_wrong:
+    A: >-
+      Wrong standard. Not lying satisfies the general candor prohibition, but the ex parte duty is
+      higher: supply the material facts that let the court decide, adverse ones included. (A) stops
+      at the duty to refrain from false statements.
+    B: >-
+      Who signed the release is beside the point. Attorney knew of a document that would have narrowed
+      or defeated the order, which makes it a material fact the judge needed. (B) gates on a condition
+      the rule does not use.
+    C: >-
+      A client instruction cannot switch off a duty owed to the tribunal, and none was given here.
+      The candor duties apply even where compliance requires disclosing information the confidentiality
+      rule would otherwise protect. (C) makes the client's direction decisive.

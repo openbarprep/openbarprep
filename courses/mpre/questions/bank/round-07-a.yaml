@@ -1,0 +1,703 @@
+questions:
+- id: bank-0318
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Two dozen passengers were injured when a harbor ferry struck a pier, and 14 of them sued the
+    ferry line, which is defended by its longtime outside counsel. Attorney represents those 14.
+    Attorney wants an hour with the deckhand who was working the bow line that morning. In its answer
+    the ferry line told the court that the deckhand's handling of the bow line, if faulty, is conduct
+    for which the company answers in damages. The deckhand still works the morning run, has hired
+    no lawyer of his own, and telephoned Attorney to offer his account of the docking. Attorney has
+    arranged to meet him at a coffee shop near the terminal and to ask how the line was made fast.
+    Is it proper for Attorney to interview the deckhand?
+  options:
+    A: "Yes, because the company's lawyer has no say over an interview with an ex-employee."
+    B: "Yes, because a worker who holds no management post falls outside the rule."
+    C: "No, because the company must answer in damages for his conduct."
+    D: "No, unless the company's counsel is given advance notice of the meeting."
+  answer: C
+  why_right: >-
+    When an organization is the represented party, a lawyer must, unless authorized by law or a
+    court order, obtain the organization's counsel's consent before communicating about the matter
+    with a current constituent who supervises, directs or regularly consults with that lawyer about
+    the matter, who has authority to obligate the organization in the matter, or whose act or
+    omission in connection with the matter may be imputed to the organization for civil or criminal
+    liability. Any one prong is enough. The ferry line has told the court that it answers in damages
+    for how the deckhand handled the bow line, which places him inside the third prong. He is a
+    current employee, and his own invitation does not stand in for the consent of the company's
+    lawyer. (Chapter 16, section 16.2.2)
+  why_wrong:
+    A: >-
+      Consent of the organization's lawyer is indeed unnecessary to interview a former constituent,
+      and that principle decides a great many interviews. The deckhand still works the morning run.
+      Current status puts him back inside the three-prong test, where his imputable handling of the
+      bow line catches him.
+    B: >-
+      Rank is not what the prongs measure. A worker with no title at all is covered whenever an act
+      or omission of his in the matter may be imputed to the organization; management authority is
+      one of three routes in, and satisfying a single route is enough.
+    D: >-
+      Advance notice is not among the releases. Consent from the other lawyer, authorization by law,
+      and a court order are the three, and telling opposing counsel that a meeting will happen supplies
+      none of them.
+- id: bank-0319
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  - "1.0(f)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha represents a school district in a payment fight with the contractor that installed the
+    rooftop solar array on its middle school. Two days ago an assistant in the contractor's office
+    told Alpha, "The solar job goes to our lawyer now, and she has the whole file." On Friday Alpha
+    telephoned the contractor's owner and asked him about the unpaid invoices. Is Alpha subject to
+    discipline?
+  options:
+    A: >-
+      Yes, because actual knowledge of the representation may be inferred from what the assistant
+      said.
+    B: "Yes, because suspicion that the other side has counsel is enough."
+    C: "No, because a lawyer representing no client in the matter falls outside the prohibition."
+    D: "No, because the owner himself has yet to say that a lawyer speaks for him."
+  answer: A
+  why_right: >-
+    The prohibition operates only where the lawyer knows the person is represented by another lawyer
+    in the matter, and knowing means actual knowledge — which may be inferred from the circumstances.
+    Suspicion standing alone falls short, but a lawyer cannot avoid knowledge by closing his eyes
+    to the obvious, and deliberate ignorance is treated as knowledge. An assistant in the contractor's
+    office told Alpha in plain words that the solar job had gone to the contractor's lawyer and that
+    she holds the file. Two days later Alpha dialed the owner anyway, and the unpaid invoices are
+    the subject of the representation. Alpha is subject to discipline. (Chapter 16, section 16.2.1)
+  why_wrong:
+    B: >-
+      Suspicion by itself does not make a person represented, and a duty to presume counsel on the
+      other side whenever the thought crosses a lawyer's mind belongs to no rule. What condemns Alpha
+      is a specific message about who holds the file, not a hunch about who might.
+    C: >-
+      A lawyer approached for a second opinion, or as possible replacement counsel, by someone who
+      already has counsel stands outside the rule, because that lawyer is representing no client
+      in the matter. Alpha represents the school district in the payment fight and telephoned the
+      contractor's owner about the invoices at the heart of it.
+    D: >-
+      Word from the represented person is one way knowledge arrives and hardly the only way. Knowledge
+      may be inferred from the circumstances, and an assistant's account of where the file has gone
+      supplies that inference whether or not the owner ever repeats it.
+- id: bank-0320
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Beta represents a gallery owner sued over a custom neon sign that arrived cracked. The sign maker
+    who filed the suit has a lawyer of record. On a Thursday evening the sign maker emailed Beta
+    directly: "I am tired of paying two lawyers to argue about a broken tube. We can settle this
+    ourselves — $6,200 and we are done." Beta wrote back that night with a counteroffer of $4,000
+    and an explanation of why the delivery term favors the gallery. Beta's client learned of the
+    exchange the next morning and approved it. Is Beta subject to discipline?
+  options:
+    A: "Yes, because Beta was required to forward the message to the sign maker's lawyer instead."
+    B: "Yes, because a represented person cannot authorize the contact by starting it."
+    C: "No, because the parties may bargain directly."
+    D: "No, if the gallery owner ratified the exchange before it went any further."
+  answer: B
+  why_right: >-
+    The prohibition applies even though the represented person initiates or consents to the communication.
+    Only the consent of the other lawyer, authorization by law, or a court order releases it, and
+    a represented person holds none of those keys. The sign maker has a lawyer of record in the very
+    suit Beta wrote about, and Beta's reply carried a counteroffer and an argument about the delivery
+    term — communication about the subject of the representation. That the invitation came from the
+    other side settles who spoke first and nothing more. Beta is subject to discipline. (Chapter
+    16, section 16.2.1)
+  why_wrong:
+    A: >-
+      No duty to relay the message existed. Nothing obliged Beta to send the sign maker's email on
+      to her lawyer, and doing so would have cured nothing. Answering it with a counteroffer about
+      the lawsuit, without that lawyer's consent, is the conduct the rule reaches.
+    C: >-
+      Parties to a matter may bargain with each other directly, and the sign maker and the gallery
+      owner could have split the difference over coffee without either lawyer in the room. Beta is
+      a lawyer representing a client in that suit, and the restriction runs against the lawyer.
+    D: >-
+      Approval from Beta's own client arrives from the wrong direction. The consent that matters
+      belongs to the sign maker's lawyer, and a gallery owner can no more supply it than the sign
+      maker can.
+- id: bank-0321
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents a community theater suing the company that sold and installed its stage-lighting
+    rig. The company is defended by outside counsel, who has appeared in the case. The operations
+    manager has met with that counsel about the case every other week since the suit began. Discovery
+    has run most of a year, both sides have deposed the electricians who did the wiring, and two
+    of those electricians have since left the company for a shipyard. In August the theater's board
+    voted to add a claim for the cost of renting substitute lighting during the months the rig sat
+    dark. Attorney telephoned the company's counsel and asked to walk the catwalk with the operations
+    manager and have him point out where each fixture was hung. The company's counsel answered that
+    Attorney could ask the operations manager about the physical layout, and about that alone. On
+    the catwalk the operations manager traced the layout fixture by fixture. Attorney then asked
+    him what the installers had been told about the load limits before the job began, and how the
+    company had priced the rush schedule. The operations manager answered both questions at length.
+    The rented fixtures still hang over the house, and the fall season opens on schedule. Was Attorney's
+    conduct proper?
+  options:
+    A: "Yes, because a represented person may be asked about an unrelated matter."
+    B: >-
+      Yes, because the operations manager kept answering and could have stopped whenever he liked.
+    C: "No, unless the theater's board authorized the rental claim before the catwalk meeting."
+    D: >-
+      No, because the load-limit and pricing questions went beyond what the company's counsel allowed.
+  answer: D
+  why_right: >-
+    In representing a client a lawyer may not communicate about the subject of the representation
+    with a person known to be represented by another lawyer in the matter, unless that lawyer consents,
+    a law authorizes the contact, or a court order permits it. A current constituent who regularly
+    consults with the organization's lawyer about the matter is inside the rule, and the operations
+    manager meets with the company's counsel every other week. Consent is what that counsel gave,
+    and he gave it for one thing: the physical layout of the fixtures. What the installers were told
+    about load limits, and how the rush schedule was priced, are the disputed heart of the theater's
+    case. Those questions rested on no consent, no statute and no order. Attorney acted improperly.
+    (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      Unrelated subjects are outside the rule, so a lawyer may call the other side's manager about
+      a different transaction entirely. Load limits and rush pricing belong to the lighting suit,
+      which makes them the subject of the representation rather than a separate matter.
+    B: >-
+      A represented person's readiness to keep talking is legally inert. The consent of his lawyer,
+      authorization by law, or a court order lifts the prohibition, and the operations manager holds
+      none of them; how comfortable the conversation felt measures nothing.
+    C: >-
+      The board's decision about the rental claim is theater business and changes nothing about who
+      may be asked what. Permission here came from the company's counsel and covered the layout;
+      a client's litigation choices neither widen it nor shrink it.
+- id: bank-0322
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney represents several families suing a regional bakery chain over a delivery van collision.
+    The chain is represented by a law firm that has appeared in the case. Attorney has located a
+    route driver who left the chain more than a year before the suit was filed and now drives for
+    a florist. The former driver has agreed to meet Attorney at a diner. He has hired no lawyer for
+    the matter, and Attorney means to go ahead before approaching the chain's firm. Attorney plans
+    to ask him about the delivery schedules he ran and about the training the chain gave its drivers.
+    May Attorney conduct the interview?
+  options:
+    A: >-
+      Yes, because the consent of the organization's lawyer is unnecessary for a former constituent.
+    B: "Yes, because a company's workers may be interviewed without its lawyer's consent."
+    C: >-
+      No, because a lawyer may not ask a former constituent what he told the organization's lawyers.
+    D: "No, unless the chain's firm consents before the diner meeting."
+  answer: A
+  why_right: >-
+    Ask first whether the person is a current or a former constituent. For a former constituent,
+    consent of the organization's lawyer is not required. The route driver left the bakery chain
+    more than a year before the suit and delivers flowers now, so the three-prong test for current
+    constituents never comes into play and the chain's firm has nothing to clear. He has retained
+    no lawyer of his own in the matter, so there is no second lawyer whose consent would be needed
+    either. Attorney may take him to the diner and ask about schedules and training. One limit outlives
+    the employment: Attorney may not ask what the driver told the chain's lawyers, because that privilege
+    belongs to the chain. (Chapter 16, section 16.2.2)
+  why_wrong:
+    B: >-
+      Present workers raise a different question altogether. A current constituent who supervises
+      or regularly consults with company counsel about the matter, who can obligate the company,
+      or whose act may be imputed to it is off limits absent consent. A permission stated for the
+      chain's workers at large runs far wider than that.
+    C: >-
+      That prohibition is real: the organization's privilege survives the employment, and the driver
+      cannot waive what belongs to the chain. It closes one line of questions rather than the meeting.
+      Schedules he ran and training he received are his own experience, and he may describe them.
+    D: >-
+      Clearing an interview with the organization's lawyer is a step reserved for a current constituent
+      who satisfies one of the three prongs. The route driver left the chain more than a year before
+      the suit was filed, so the chain's firm has nothing here to withhold and nothing to give.
+- id: bank-0323
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Alpha represents a county water authority sued by a rancher over a diverted creek. The rancher
+    has counsel of record. When a culvert on the rancher's land began to give way, Alpha asked the
+    trial court for leave to speak with the rancher directly about closing the gate above the culvert
+    before the spring melt. The rancher's lawyer opposed the request and argued it at a hearing.
+    The judge signed an order permitting Alpha to speak with the rancher about the culvert and the
+    gate. Alpha telephoned the rancher that afternoon, described the risk to the culvert, and asked
+    him to close the gate. The rancher hung up and complained to his lawyer, who filed a grievance
+    the following week. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because the rancher's lawyer opposed the application and never agreed to the call."
+    B: "Yes, because a court order permits the contact only when the other lawyer is unreachable."
+    C: >-
+      No, because a lawyer may advise his own client about a communication the client is legally
+      free to make on his own.
+    D: "No, because a court order is one of the three things that permit the contact."
+  answer: D
+  why_right: >-
+    While representing a client, a lawyer communicates with a known represented person through that
+    person's lawyer — unless the other lawyer consents, a law authorizes the communication, or a
+    court order permits it. The three releases stand independently of one another. Alpha applied
+    to the trial court, the rancher's lawyer was heard in opposition, and the judge signed an order
+    allowing Alpha to raise the culvert and the gate with the rancher. That order is the third release,
+    and it does its work whatever opposing counsel thinks of it. Alpha stayed inside the subjects
+    the order named. Alpha is not subject to discipline. (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      Opposition from the other lawyer is what made the application necessary. The three releases
+      are alternatives, so a lawyer refused consent may ask the court instead, and Alpha did exactly
+      that before dialing the rancher.
+    B: >-
+      An order of the court is a release in its own right, and nothing conditions it on the other
+      lawyer being out of touch. The three routes stand as alternatives and no order of preference
+      runs among them, so a lawyer may go to the judge while opposing counsel sits in the same courtroom
+      arguing against it.
+    C: >-
+      Advising a client about a call the client may lawfully make is proper, and parties may speak
+      to each other directly. Alpha placed this call personally, which is the conduct the rule reaches;
+      the order rather than anyone's client is what permits it.
+- id: bank-0325
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A pallet of stone tile fell from a forklift at a furniture warehouse and injured a delivery driver,
+    who sued the warehouse company. The company answered through its regular litigation counsel.
+    Attorney, for the driver, wanted to know how the racks had been loaded that week and went to
+    see a picker who works the third aisle on the night shift. The picker reports to a shift lead,
+    who reports to the operations chief. The operations chief sits in on the weekly calls with the
+    company's lawyer about the case, and the shift lead can approve rack repairs up to a set amount
+    on her own signature. The picker was off duty the day the pallet fell, and the company has told
+    the court that the forklift operator's handling of the pallet is conduct for which it answers.
+    Attorney met the picker at his home and asked him how the racks are usually loaded. Is Attorney
+    subject to discipline?
+  options:
+    A: >-
+      Yes, because every employee of a represented organization is off limits to opposing counsel
+      once its lawyer has appeared in the case.
+    B: >-
+      Yes, because the operations chief joins the weekly calls with the company's lawyer about the
+      case.
+    C: "No, if the picker had already been interviewed by the company's own lawyer."
+    D: "No, unless the picker's own act in the matter can be charged to the company."
+  answer: D
+  why_right: >-
+    For a current constituent of a represented organization, consent of the organization's lawyer
+    is required where the person supervises, directs or regularly consults with that lawyer about
+    the matter, has authority to obligate the organization in the matter, or has taken an act or
+    omission in the matter that may be imputed to the organization for civil or criminal liability.
+    The prongs are disjunctive, and the picker answers to none of them. He works the third aisle
+    under a shift lead, he approves nothing, and he was off duty when the pallet fell, so no act
+    of his is imputed to the company. The people who do fit the prongs are the operations chief and
+    the forklift operator, and neither is the man Attorney went to see. (Chapter 16, section 16.2.2)
+  why_wrong:
+    A: >-
+      Employment alone has never been the measure. The rule reaches a constituent tied to the organization's
+      legal position by one of three prongs, and a blanket bar on speaking to anyone who draws a
+      paycheck would put the whole night shift beyond reach.
+    B: >-
+      Regular consultation with company counsel about the matter does bring a constituent inside
+      the rule, and the operations chief who sits in on those calls is squarely there. Attorney went
+      to the third aisle instead, and each person's own position is what the prongs are applied to.
+    C: >-
+      An earlier interview by company counsel would change nothing about which constituents are covered.
+      Supervision, authority and imputation are what the prongs look for, and a conversation the
+      picker may already have had with the company's lawyer appears in none of them.
+- id: bank-0326
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  - "8.4(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represents a homeowner whose retaining wall collapsed onto a neighbor's driveway. The
+    neighbor has sued and has a lawyer of record. Attorney hired an investigator and told her, "I
+    want the neighbor talking about how much rain fell that week, and my name kept out of it." The
+    investigator knocked on the neighbor's door and drew out a long account of the storm. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because the investigator acts as a lawyer and needed consent."
+    B: "Yes, because a lawyer may not do through another what he may not do himself."
+    C: "No, because rainfall is a separate matter."
+    D: "No, if the neighbor's lawyer had already refused a request for consent."
+  answer: B
+  why_right: >-
+    The prohibition binds the lawyer, and a lawyer may not make a forbidden communication through
+    the acts of another; sending an investigator to do what the lawyer may not do violates Rule 8.4(a)
+    as well. Attorney knew the neighbor had a lawyer of record in the suit, and how much rain fell
+    that week is the subject of the representation, since the collapse of the wall is what the case
+    is about. Routing the questions through an investigator and keeping his own name off them is
+    the evasion the rule forecloses. Attorney is subject to discipline. (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      The investigator's own standing is beside the point, and no rule turns an investigator into
+      a lawyer. Responsibility runs to Attorney, who ordered the visit; that is why the acts of another
+      are treated as the lawyer's own.
+    C: >-
+      Contact about a genuinely separate matter is unrestricted, so the neighbor could have been
+      asked about a boundary hedge or an unrelated sale. How much rain fell during the storm that
+      toppled the wall is the case itself.
+    D: >-
+      A refusal by the neighbor's lawyer is not the trigger, and no request was required before the
+      prohibition attached. Consent from that lawyer, a law, or a court order is what would permit
+      the contact, and asking first could only have produced one of them.
+- id: bank-0327
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Beta represents a winery in a coverage fight with its crop insurer over a hailstorm claim. The
+    insurer's outside counsel handles the file. On a Thursday Beta wrote to that counsel asking to
+    email the insurer's adjuster directly with the harvest weights, so the two firms could stop retyping
+    numbers for each other. Counsel wrote back the same afternoon: "Go ahead on the weights." Beta
+    emailed the adjuster a spreadsheet of weights and a line asking her to confirm the tonnage, and
+    copied counsel. The adjuster answered with a correction to one block of rows. Was it proper for
+    Beta to send the message?
+  options:
+    A: "Yes, because an adjuster handling a claim is not a person the rule protects."
+    B: "Yes, because the lawyer for the insurer agreed to the email and to its subject."
+    C: "No, because a represented person cannot authorize direct contact by agreeing to it."
+    D: "No, because consent to reach a company's staff must come from the company itself."
+  answer: B
+  why_right: >-
+    The prohibition lifts when the other lawyer consents. Beta asked the insurer's outside counsel
+    for permission to email the adjuster about the harvest weights, counsel gave it that afternoon,
+    and the message Beta sent stayed on the weights and the tonnage. Consent from the lawyer who
+    represents the insurer is the first of the three releases, and it covers contact with the insurer's
+    people on the subject consented to. Copying counsel on the email keeps that consent in plain
+    view. Sending the message was proper. (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      Claims adjusters enjoy no exemption. An insurer with counsel in the matter is a represented
+      party, and its adjuster is one of the people through whom it acts. What makes this email permissible
+      is the consent Beta obtained, not the adjuster's job title.
+    C: >-
+      That principle is sound, and it defeats the lawyer who treats an invitation from the other
+      side as a license. Permission here came from the lawyer who represents the insurer, which is
+      the release the rule names; the adjuster's own view was never the source of authority.
+    D: >-
+      An organization speaks through its lawyer for this purpose, and the lawyer's consent is what
+      the rule asks for. Requiring a separate blessing from the insurer itself would add a step the
+      rule has never contained.
+- id: bank-0328
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney represents a landowner in a boundary dispute over a shed that crosses the survey line.
+    Attorney telephoned the man on the other side of the line, who said early in the call, "My brother-in-law
+    practices law and he read my survey over dinner." Attorney wonders briefly about the remark and
+    wants to keep asking about the shed's footings. May Attorney continue the conversation?
+  options:
+    A: "Yes, unless knowledge that a lawyer acts for him arrives during the conversation."
+    B: "Yes, if the brother-in-law has filed nothing."
+    C: "No, because a lawyer who learns of the representation must end the call."
+    D: "No, because a person who has taken a lawyer's advice about the dispute is represented."
+  answer: A
+  why_right: >-
+    The prohibition reaches only a person the lawyer knows to be represented by another lawyer in
+    the matter. Knowing means actual knowledge, which may be inferred from the circumstances; suspicion
+    by itself falls short. What Attorney has been told is that a relative who practices law read
+    a survey over dinner, and what Attorney has beyond that is a moment's wondering. A reading at
+    the dinner table is not a representation in the boundary dispute, and wondering is not knowing.
+    Attorney may keep asking about the footings, and must stop the moment he learns that a lawyer
+    acts for the man in this dispute. (Chapter 16, section 16.2.1)
+  why_wrong:
+    B: >-
+      Filings are one way a representation becomes obvious and are not the measure of it. A lawyer
+      retained quietly and never seen in the file still counts, so an empty docket neither permits
+      the conversation nor forbids it.
+    C: >-
+      Breaking off is exactly right once the lawyer learns of the representation, and continuing
+      past that moment is the violation. The duty has yet to be triggered here, because what Attorney
+      holds is a dinner story and a moment's doubt.
+    D: >-
+      A relative's reading over a meal puts no lawyer into the matter. Protection runs to a person
+      who has counsel in the matter rather than to everyone who has ever asked a lawyer a question,
+      and treating one conversation as a representation would stretch the word past use.
+- id: bank-0329
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A season-ticket holder fell on a wet ramp at a minor-league ballpark and sued the concessions
+    operator that runs the ramp-level stands. The operator is defended by a firm that has appeared
+    in the case. Attorney, for the ticket holder, wants an hour with the operator's former director
+    of ramp services, who resigned eight months after the fall and now consults for a bowling alliance.
+    The former director wrote to Attorney offering to explain how the mop schedule worked. She has
+    since retained her own lawyer for this case, and he wrote to Attorney last week asking to be
+    present at any meeting with her. The operator's firm has been asked for nothing. Attorney would
+    rather meet her alone at her consulting office, and plans to ask about the mop schedule and about
+    the two ramp inspections that preceded the fall. Is it proper for Attorney to interview the former
+    director alone?
+  options:
+    A: "Yes, because an employee's resignation removes the need for the company lawyer's consent."
+    B: "Yes, because a departed employee speaks only for herself once the payroll ends."
+    C: "No, because her own lawyer in this case has withheld his consent."
+    D: "No, unless the operator's firm clears the meeting in advance."
+  answer: C
+  why_right: >-
+    Current or former comes first. For a former constituent the consent of the organization's lawyer
+    is not required, so the concessions operator's firm has nothing to clear. That settles only the
+    organization's side of it. A former constituent who is represented in the matter by her own counsel
+    remains a represented person in her own right, and communication with her about the subject of
+    the representation needs that counsel's consent. The former director of ramp services retained
+    a lawyer for this case, and he has asked to be present. A meeting alone, about the mop schedule
+    and the ramp inspections, would go forward without the one consent that is required. (Chapter
+    16, section 16.2.2)
+  why_wrong:
+    A: >-
+      On the organization's side that is accurate: a resignation frees the interview from the company
+      counsel's consent, and many interviews properly begin there. It answers about the wrong lawyer.
+      The director's own counsel appeared for her in this case, and his consent is the one still
+      missing.
+    B: >-
+      A departure does end the organization's claim on the conversation. It hardly follows that the
+      person becomes unrepresented, and a rule tying representation to payroll status would let anyone
+      who hires counsel be treated as fair game the day she quits.
+    D: >-
+      The operator's firm speaks for the operator, and its clearance would add nothing here. Consent
+      must come from the lawyer who represents the person being contacted, which since the resignation
+      means the lawyer she retained for this case.
+- id: bank-0330
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney represents a stable owner in a fight over a boarded horse that went lame. Attorney telephoned
+    the horse's owner to work out who pays the veterinary bills. The horse's owner talked for 10
+    minutes about the lameness, the farrier, and a bill for $3,400, and then said, "The woman handling
+    this for me wants everything in writing from now on — she took the file last month." Until that
+    sentence Attorney had understood the horse's owner to be handling the dispute herself. Attorney's
+    notes from the call already run three pages, and the stable owner is waiting in the next room
+    for a report on it. Attorney would like to finish the last two items on his list, both about
+    the farrier's visits, and then close the call politely. Must Attorney end the call?
+  options:
+    A: "Yes, because a call to an opposing party is improper whether or not counsel is known."
+    B: "Yes, because a lawyer must break off as soon as he learns that the person has counsel."
+    C: "No, unless the horse's owner asks Attorney to stop talking."
+    D: >-
+      No, because the parties to a matter are free to speak with each other about their own dispute
+      at any hour.
+  answer: B
+  why_right: >-
+    A lawyer must terminate a communication at once if, after it has begun, the lawyer learns that
+    the person is one with whom communication is not permitted. Starting this call was proper: Attorney
+    understood the horse's owner to be handling the dispute herself, and the prohibition reaches
+    only a person the lawyer knows to be represented. That understanding ended with one sentence
+    — a woman took the file last month and wants everything in writing. From that moment the veterinary
+    bills are a subject Attorney may raise only with her lawyer, or with a law or a court order behind
+    him. The two farrier questions must wait. (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      The opening minutes were clean. Knowledge is what the prohibition runs on, and Attorney had
+      none when he dialed; a flat ban on calling an opposing party regardless of what the lawyer
+      knows would sweep in every unrepresented adversary in the state.
+    C: >-
+      Permission from the person on the other end is the one release the rule declines to recognize.
+      Her silence about stopping does not extend the conversation, and her express blessing would
+      not extend it either.
+    D: >-
+      Parties may indeed deal with each other directly, and the stable owner could telephone the
+      horse's owner this afternoon. Attorney is a lawyer representing a client in the matter, which
+      is precisely the person the rule restrains.
+- id: bank-0324
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  - "8.4(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Two orchard owners have spent a year in litigation over an irrigation ditch, and each has a lawyer.
+    Attorney's client telephoned one morning and said, "I see him at the packing shed every Tuesday.
+    My thought is to walk over and offer to split the ditch repair down the middle." Attorney told
+    the client to go ahead and to keep the offer to the cost of the repair. The client made the offer
+    at the shed the following week. Is it proper for Attorney to give that advice?
+  options:
+    A: "Yes, if opposing counsel is warned first."
+    B: "Yes, because parties may speak with each other and a lawyer may advise about it."
+    C: "No, because a lawyer may not use a client to make a barred communication."
+    D: "No, because a represented person may be approached only by counsel of record."
+  answer: B
+  why_right: >-
+    The anti-contact rule binds lawyers rather than parties. Parties to a matter may communicate
+    directly with each other, and a lawyer is not prohibited from advising a client about a communication
+    the client is legally entitled to make. The client here wants to make his own offer to a neighbor
+    he sees weekly, about the cost of repairing the ditch at the center of the suit — a conversation
+    the rule leaves to the two of them. Attorney supplied advice about that conversation and approached
+    the other owner not at all. Giving the advice is proper. (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      Warning the other side's lawyer is a courtesy the rule declines to turn into a condition. What
+      a client may lawfully do he may do unannounced, and advice about it stands or falls on the
+      client's own freedom to speak.
+    C: >-
+      Using another person to carry a communication the lawyer is barred from making does violate
+      the rules, and an investigator sent in the lawyer's place is the standard illustration. A client's
+      own settlement talk with an opposing party is a communication the client is entitled to make,
+      so nothing forbidden is being routed through him.
+    D: >-
+      Counsel of record hold no monopoly on talking. The restriction runs against lawyers who are
+      representing clients in the matter, and it leaves the parties themselves free to deal with
+      each other about their own dispute.
+- id: bank-0331
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Alpha represents a landscaping firm suing a country club over an unpaid design fee, and the club
+    has counsel in the suit. The greenkeeper approved that design work and signed the purchase order
+    for it. He and Alpha sit together on the board of a turf growers' association. At the association's
+    spring meeting the two spent an hour planning the summer field day and its budget, and shook
+    hands over the schedule. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because the greenkeeper signed the order."
+    B: >-
+      Yes, because a lawyer must clear contact with an opposing party's staff through its counsel.
+    C: >-
+      No, because the two men were meeting as association board members rather than as adversaries.
+    D: "No, because the field day lies outside the subject of the representation."
+  answer: D
+  why_right: >-
+    Only communication about the subject of the representation is restricted; unrelated contact is
+    not. Alpha represents the landscaping firm in a dispute over a design fee, and the club has counsel
+    in that dispute. The hour at the turf association went to next summer's field day and its budget,
+    which the two of them owe each other as board members. Whether the greenkeeper could obligate
+    the club, or took an act the club must answer for, sorts which constituents may be reached about
+    the fee. It does not extend the rule to a subject the fee dispute never touched. Alpha is not
+    subject to discipline. (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      Signing the purchase order does give the greenkeeper authority to obligate the club, and an
+      hour spent on the design fee would have needed the club's counsel's consent first. The three
+      prongs sort which constituents are covered once a conversation reaches the matter. This one
+      never reached it.
+    B: >-
+      No rule funnels every exchange with an opposing party's employees through its lawyer. Lawyers
+      buy from opposing companies and serve beside their employees on trade boards without asking
+      anyone's permission. What the restriction attaches to is the subject of the representation.
+    C: >-
+      The hour is unrestricted, though not because two board members shed their day jobs when they
+      sit down together. Alpha remained the landscaping firm's lawyer and the greenkeeper remained
+      the club's greenkeeper. What keeps the conversation clear of the rule is what it was about.
+- id: bank-0332
+  tier: bank
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  primary_rule: "4.2"
+  rules:
+  - "4.2"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney practices immigration law, and the pool suit is his first construction case. The shell
+    of the swimming pool at his house cracked along two seams last spring, and the contractor who
+    poured it refused to come back. Attorney filed suit in his own name and has appeared for himself
+    since; Defendant answered in June through counsel. The county requires a permit for a pool of
+    that size, and the building department's file carries an inspection sheet signed the week after
+    the pour. Attorney has hired a structural engineer to look at the seams. In August the two men
+    met by chance at a hardware store, and Attorney asked Defendant what such repairs had cost on
+    his other jobs, whether the pour had been rushed, and what it would take to end the case that
+    week. Defendant talked for 20 minutes and said he would think about the offer. As they parted
+    Attorney told Defendant to talk to his own lawyer if he liked. Attorney wrote to Defendant's
+    counsel the next morning describing the conversation. The pool cost $41,000, the deep end holds
+    22,000 gallons, and trial is set for the spring. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because settlement terms must be exchanged in writing once counsel has appeared."
+    B: "Yes, because a lawyer who represents himself in a matter is representing a client."
+    C: "No, because parties to a matter may deal with each other directly about it."
+    D: >-
+      No, unless Defendant's lawyer had told Attorney in advance that all contact must come through
+      him.
+  answer: B
+  why_right: >-
+    Rule 4.2 applies only when a lawyer is representing a client, and a lawyer who is a pro se party
+    in a matter is representing himself and is therefore representing a client. Its constraints reach
+    that lawyer's communications with persons he knows to be represented in the matter. Attorney
+    filed the pool suit for himself and has appeared for himself since, and counsel entered the case
+    for Defendant in June. What the repairs cost, whether the pour was rushed and what it would take
+    to settle are the subject of that representation. Consent from Defendant's counsel, a law, or
+    a court order would have permitted the conversation at the hardware store; a letter written the
+    next morning is none of the three. Attorney is subject to discipline. (Chapter 16, section 16.2.1)
+  why_wrong:
+    A: >-
+      Nothing requires that settlement figures travel in writing once a lawyer has appeared; offers
+      are made across counsel tables and over the telephone every day. Attorney's trouble is whom
+      he spoke to and the consent he lacked, not the form the conversation took.
+    C: >-
+      Direct dealing between the parties themselves is unrestricted, and had Attorney hired someone
+      to try the case, he and Defendant could have talked pools all afternoon. He appeared for himself
+      instead, which makes him a lawyer representing a client in the matter.
+    D: >-
+      A warning from Defendant's counsel is not what starts the prohibition. Knowledge of the representation
+      is, and Attorney has had it since the answer came in through that counsel in June; consent,
+      a law, or a court order is what would have permitted the talk.

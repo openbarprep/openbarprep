@@ -1,0 +1,32 @@
+# Security headers for the files Cloudflare serves without running the worker
+# (/_next/static, /diagrams, /files). Same list as src/lib/security-headers.ts;
+# tests/app/security-headers.test.ts keeps the two in step.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' https:; connect-src 'self' https://cloudflareinsights.com; frame-src 'self' https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+# How long a browser may keep a file before asking again (F4-06). Cloudflare
+# applies every rule whose path matches, so these files get the list above AND
+# their own Cache-Control; only Cache-Control is set here, so nothing above is
+# repeated. Without these lines Cloudflare sends "max-age=0, must-revalidate"
+# and a returning reader's browser asks about every file on every page.
+#
+# Next names every file under /_next/static/ after its content, so a changed
+# file is a new name: a year, and "immutable" (never ask again). This is the
+# line the OpenNext Cloudflare docs give ("Static assets caching").
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# The PDFs keep their names when they are rebuilt, so a day: a corrected PDF
+# reaches a returning reader by the next day at the latest.
+/files/*
+  Cache-Control: public, max-age=86400
+
+# The diagrams keep their names too, and a chapter's fix may come with a
+# diagram's: a day, the same as the PDFs, not a year.
+/diagrams/*
+  Cache-Control: public, max-age=86400

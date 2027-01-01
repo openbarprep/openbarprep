@@ -1,0 +1,446 @@
+questions:
+- id: ch03-e01
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(c)"
+  rules:
+  - "5.4(c)"
+  - "5.4"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Union retained and paid Attorney to represent Employee, a discharged member, at a grievance arbitration.
+    Employee signed the engagement letter and was the only client. While preparing, Attorney concluded
+    that the strongest defense was that Union officers had misapplied the seniority list. The business
+    agent who authorized the fee then instructed Attorney in writing to drop that line of defense,
+    explaining that it would embarrass Union during an organizing campaign. Attorney believed the
+    argument was material to Employee's case but abandoned it and never mentioned the instruction
+    to Employee. The arbitrator upheld the discharge. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because one who pays for another's representation may not direct professional judgment.
+    B: "Yes, unless the instruction was reasonable given the organizing campaign then underway."
+    C: "No, because Union arranged and paid for the representation of its member."
+    D: "No, because choosing which defenses to present is a matter of hearing tactics."
+  answer: A
+  why_right: >-
+    A lawyer may not permit a person who recommends, employs, or pays the lawyer to render legal
+    services for another to direct or regulate that judgment. Rule 5.4(c). Union paid the fee, and
+    its business agent ordered Attorney to abandon a defense Attorney judged material to Employee's
+    case. The rule carries no consent exception. Attorney is subject to discipline. (Chapter 3, section
+    3.1)
+  why_wrong:
+    B: >-
+      Making the violation turn on the payer's motive misstates the test. The payer's reason is irrelevant;
+      ask only what choice the instruction removed from the lawyer. The rule contains no consent
+      exception.
+    C: >-
+      Treating the payment arrangement as authority to give the instruction inverts the rule. Payment
+      by someone other than the client triggers the rule; it is not a defense to it. The payer's
+      money buys no say over professional judgment.
+    D: >-
+      This answer hands the decision to the wrong person. Attorney may take direction from the client
+      about the representation, but this instruction came from the payer, not from Employee, who
+      was never told of it.
+- id: ch03-e02
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.1"
+  primary_rule: "5.4(a)(3)"
+  rules:
+  - "5.4(a)(3)"
+  - "5.4(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney runs a solo practice handling residential construction disputes. Paralegal, a nonlawyer,
+    drafts pleadings and manages discovery for every file in the office. At the close of the year
+    Attorney reviewed the books and decided to reward Paralegal for an unusually heavy workload.
+    The office has never had a retirement plan or any firm-wide bonus program. Instead, Attorney
+    wrote Paralegal a single year-end check equal to four percent of the fees collected on the one
+    contested arbitration that had produced the office's largest bill. Attorney paid Paralegal no
+    other year-end compensation and entered the payment in the office ledger as a performance bonus.
+    Is it proper for Attorney to pay Paralegal in this way?
+  options:
+    A: "Yes, because nonlawyer employees may share in compensation plans funded by legal fees."
+    B: "Yes, because the payment fairly reflected the work Paralegal performed that year."
+    C: "No, because a nonlawyer employee may never receive a bonus paid from client fees."
+    D: "No, because a share of one matter's fee is fee sharing with a nonlawyer."
+  answer: D
+  why_right: >-
+    A lawyer may not share legal fees with a nonlawyer outside the four listed exceptions. Rule 5.4(a).
+    One covers nonlawyer employees in a compensation or retirement plan: a bonus drawn from the firm's
+    overall profits is permitted, never a percentage of any specific fee. Attorney had no plan and
+    pegged the check to four percent of one matter's fees. The payment is not proper. (Chapter 3,
+    section 3.1)
+  why_wrong:
+    A: >-
+      This answer stops at the first half of the exception. It covers nonlawyer employees included
+      in a compensation or retirement plan, which is where firm-wide profit bonuses sit. Attorney
+      had no such plan and measured the check against a single matter's fees.
+    B: >-
+      Fairness of the amount has no role. The payment is measured by how it was calculated, not by
+      whether it matched the work, so a proportionate figure drawn from one matter's fee is still
+      a share of that fee.
+    C: >-
+      This turns a limited prohibition into an absolute one. A bonus drawn from the firm's overall
+      profits is permitted even though those profits are built out of legal fees. What is forbidden
+      is a percentage of a specific matter.
+- id: ch03-e03
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.2.1"
+  primary_rule: "5.1(a)"
+  rules:
+  - "5.1(a)"
+  - "5.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney is the managing partner of a four-lawyer firm that handles employment claims with short
+    filing windows. The firm has no docketing system of any kind. Each lawyer keeps deadlines on
+    a personal wall calendar, and nobody reviews anyone else's dates. Attorney knows that two of
+    the four lawyers were admitted within the past year and that the firm's caseload has doubled.
+    Attorney has considered installing a shared calendar but decided the firm was small enough to
+    manage without one. In six years no client has ever missed a filing deadline. A bar audit of
+    the firm's practice-management measures turned up the absence. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a manager must build measures giving reasonable assurance of firm compliance."
+    B: "Yes, because a partner answers for every rule violation committed inside the firm."
+    C: "No, because no client has ever been harmed by the firm's informal practice."
+    D: "No, because the rules prescribe no particular form of docketing or calendar system."
+  answer: A
+  why_right: >-
+    Managers must make reasonable efforts to establish measures giving reasonable assurance that
+    the firm complies with the Rules, and calendar and deadline controls are among those measures.
+    Rule 5.1(a). Attorney manages a firm whose caseload has doubled, with two lawyers admitted this
+    year, and has established nothing. Absence of harm does not cure absence of the system. Attorney
+    is subject to discipline. (Chapter 3, section 3.2.1)
+  why_wrong:
+    B: >-
+      The result is right, the reasoning is not. Responsibility for another lawyer's violation runs
+      along two tracks: ordering or ratifying the conduct, or status plus knowledge in time and a
+      failure to act. Attorney is disciplined for the missing system, not for anyone else's conduct.
+    C: >-
+      Six lucky years are not a defense. A firm with no compliance system but a clean track record
+      still breaches this duty, because the duty attaches to what the manager built, not to how the
+      files happened to turn out.
+    D: >-
+      Reading freedom of form as freedom from the duty is the error. No particular format is required,
+      and the formality of the measures scales with firm size. That flexibility governs which measures
+      a manager chooses, not whether to have any.
+- id: ch03-e04
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.2.1"
+  primary_rule: "5.1(c)(2)"
+  rules:
+  - "5.1(c)(2)"
+  - "5.1(c)(1)"
+  - "5.1"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Alpha is a partner at a litigation firm with three practice groups. Beta, an associate in the
+    products group, missed a statutory notice deadline in a client matter in a way that violated
+    the Rules. Alpha has never supervised Beta, does not sit in that group, and had no part in the
+    missed deadline. A paralegal mentioned the lapse to Alpha over lunch, at a point when a protective
+    filing would still have preserved the client's claim. Alpha said nothing to Beta, nothing to
+    the group's head, and nothing to anyone else, and took no step of any kind. The claim was lost
+    two weeks later. Is Alpha subject to discipline?
+  options:
+    A: "Yes, because a partner answers for any violation by a lawyer in the firm."
+    B: "Yes, because Alpha was a partner and let a curable violation go unaddressed."
+    C: "No, because Alpha neither ordered the conduct nor ratified it with knowledge."
+    D: "No, because Alpha had no supervisory authority over Beta or the products group."
+  answer: B
+  why_right: >-
+    Responsibility for another lawyer's violation runs along two tracks. The second is status plus
+    knowledge: partner or comparable managerial authority in the law firm in which the other lawyer
+    practices, or direct supervisory authority over that person, plus knowledge of the conduct in
+    time to avoid or mitigate its consequences and a failure to take reasonable remedial action.
+    Rule 5.1(c)(2). Alpha is a partner where Beta practices, learned of the lapse while the claim
+    could still be saved, and did nothing. Alpha is subject to discipline. (Chapter 3, section 3.2.1)
+  why_wrong:
+    A: >-
+      This answer drops the rule's elements. A partner does not answer automatically for what other
+      lawyers in the firm do; the rule requires knowledge of the conduct while its consequences can
+      still be avoided or mitigated, together with a failure to take reasonable remedial action.
+    C: >-
+      Treating one route as the whole rule is the error. This describes the other track, which turns
+      on ordering the conduct or ratifying it with knowledge of the specific conduct. Responsibility
+      runs along either track, and Alpha satisfies the second.
+    D: >-
+      This answer demands a link the rule does not require. Direct supervisory authority is one way
+      to satisfy the status limb; being a partner in the law firm where the other lawyer practices
+      is another, and the two stand in the alternative.
+- id: ch03-e05
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.2.1"
+  primary_rule: "5.3(c)"
+  rules:
+  - "5.3(c)"
+  - "5.3"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney is a second-year associate at a firm of thirty lawyers and holds no managerial post.
+    Paralegal, a nonlawyer the firm employs in its records room, pulled several damaging invoices
+    out of a discovery production and locked them in a drawer, conduct that would have violated the
+    Rules had a lawyer done it. Attorney had nothing to do with that production and never directed
+    Paralegal about anything. Attorney learned of the concealment by overhearing Paralegal describe
+    it, at a point when the production could still have been corrected, and thought the whole thing
+    regrettable but said nothing and did nothing. The supervising partner learned of it a month later.
+    Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney knew of the concealment while it could still be corrected."
+    B: "Yes, because a firm's lawyers answer for the conduct of its nonlawyer staff."
+    C: "No, because a nonlawyer owes no professional duties to the firm's clients."
+    D: "No, because Attorney neither directed the conduct nor held any authority over Paralegal."
+  answer: D
+  why_right: >-
+    Two tracks govern responsibility for a nonlawyer's conduct: ordering or ratifying it with knowledge
+    of the specific conduct, or being a partner or comparable manager in the law firm in which the
+    nonlawyer is employed, or a direct supervisor of that person, and knowing in time to avoid or
+    mitigate the consequences while failing to take reasonable remedial action. Rule 5.3(c). Attorney
+    neither ordered nor ratified, and as an associate with no authority over Paralegal fails the
+    status limb. Attorney is not subject to discipline. (Chapter 3, section 3.2.1)
+  why_wrong:
+    A: >-
+      This answer rests on half of a two-part test. Knowledge at a curable moment is one element
+      of the second track; the status limb has to be satisfied first, and Attorney is an associate
+      with no authority over Paralegal.
+    B: >-
+      Firm-wide responsibility is not what the rule creates. It reaches the lawyer who ordered or
+      ratified the conduct, and the partner, comparable manager, or direct supervisor who knew in
+      time and failed to act. Attorney answers to none of those descriptions.
+    C: >-
+      Right result, wrong reason. Nonlawyers carry no professional duties to clients, but that is
+      not why Attorney escapes discipline. What matters is whether a lawyer is responsible for the
+      nonlawyer's conduct, and that turns on the two tracks the rule states.
+- id: ch03-e06
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.2.2"
+  primary_rule: "5.2(b)"
+  rules:
+  - "5.2(b)"
+  - "5.2(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Associate is a lawyer in her second year at a firm and was assigned to represent Buyer in the
+    purchase of a small bakery chain. Before starting, Associate found that the firm had represented
+    Seller four years earlier in an unrelated trademark filing, and raised the question with Partner,
+    who supervised the matter. Partner pulled the old file, compared the two engagements, and concluded
+    that the earlier work was unrelated enough that the firm could take Buyer. Reasonable lawyers
+    could have come out either way on that question. Associate accepted the resolution and did the
+    work. A disciplinary complaint later argued that the firm should have declined the matter. Is
+    Associate subject to discipline?
+  options:
+    A: "Yes, because a subordinate stays bound by the Rules despite a supervisor's direction."
+    B: >-
+      Yes, because Associate should have checked the conflict question independently before proceeding.
+    C: >-
+      No, because Associate followed a supervisor's reasonable resolution of an arguable question.
+    D: "No, because Partner, not Associate, decided that the firm could take the matter."
+  answer: C
+  why_right: >-
+    A subordinate lawyer who acts on a supervisor's reasonable resolution of a genuinely arguable
+    question of professional conduct is not subject to discipline. Rule 5.2(b). Whether the firm's
+    four-year-old trademark work for Seller barred taking Buyer was a point on which reasonable lawyers
+    could differ, and Partner pulled the old file and compared the engagements before deciding. The
+    pivot is arguable versus clear. Associate is not subject to discipline. (Chapter 3, section 3.2.2)
+  why_wrong:
+    A: >-
+      Reciting the general rule without the safe harbor misses it. A subordinate is fully bound by
+      the Rules notwithstanding direction from a supervising lawyer, Rule 5.2(a), but the safe harbor
+      for a reasonable resolution of a genuinely arguable question covers this case.
+    B: >-
+      This answer invents an independent verification requirement. A subordinate has no duty to re-decide
+      an ethics question a supervisor has already resolved reasonably; the safe harbor exists so
+      an arguable question can be settled once and acted on.
+    D: >-
+      Wrong ground. Who made the decision is not what protects Associate; the safe harbor protects
+      a subordinate who acts on a reasonable resolution of a genuinely arguable question, whatever
+      exposure the supervisor may carry.
+- id: ch03-e07
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.2.2"
+  primary_rule: "5.2(a)"
+  rules:
+  - "5.2(a)"
+  - "5.2(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Associate is a first-year lawyer at a firm representing a freight company in a contract suit.
+    Two days before a document production was due, Partner directed Associate to pull the warehouse
+    shipping logs from the files and feed them into the shredder, saying the logs made the client's
+    delivery dates look invented. Partner added that the logs had not been named in any request and
+    that Partner had thought the question through and was comfortable with the answer. Associate
+    asked twice whether this was acceptable and was told to stop asking. Associate shredded the logs,
+    and the production went out without them. Is Associate subject to discipline?
+  options:
+    A: "Yes, because destroying documents is a clear violation the safe harbor never covers."
+    B: >-
+      Yes, unless Associate reasonably believed the instruction came within the supervisor's authority.
+    C: >-
+      No, because Associate acted on the supervising lawyer's considered resolution of the question.
+    D: "No, because the shipping logs had not been named in any document request."
+  answer: A
+  why_right: >-
+    A subordinate lawyer stays bound by the Rules despite a supervising lawyer's direction. Rule
+    5.2(a). The safe harbor covers a supervisor's reasonable resolution of a genuinely arguable question
+    and offers no protection for clear violations, among them destroying or concealing documents.
+    Associate shredded the very records that undercut the client's story, two days before they were
+    due to be produced. Associate is subject to discipline. (Chapter 3, section 3.2.2)
+  why_wrong:
+    B: >-
+      The condition is invented. A subordinate's belief about the scope of a supervisor's authority
+      is not the test; what matters is whether the ethical point was genuinely arguable and the resolution
+      reasonable. Orders from above are never a defense to a clear violation.
+    C: >-
+      Confidence is not the test. The safe harbor asks whether the ethical point was genuinely arguable
+      and whether the resolution was reasonable, and destroying documents is the standard example
+      of conduct that admits no reasonable professional debate.
+    D: >-
+      This answer rests on a factual detail with no work to do. Destroying or concealing documents
+      sits among the clear violations the safe harbor does not touch, and no distinction turns on
+      the wording of a request.
+- id: ch03-e08
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.3.1"
+  primary_rule: "5.6(b)"
+  rules:
+  - "5.6(b)"
+  - "5.6"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Beta represents a homeowner in a nuisance suit against a regional water utility, and the case
+    is set for mediation. Alpha, who defends the utility, offers a settlement well above what the
+    homeowner expected, on one written condition: Beta must agree never to accept another matter
+    against the utility. Beta believes the money is an excellent outcome for the homeowner and worries
+    that refusing the term will cost the client the deal. Beta explains the condition to the homeowner,
+    who tells Beta to take the money. Beta signs the agreement containing the promise. Was it proper
+    for Beta to accept that condition?
+  options:
+    A: "Yes, because the homeowner was told of the condition and instructed Beta to accept."
+    B: "Yes, because the restriction reached only future matters against a single defendant."
+    C: "No, unless Alpha also faces discipline for proposing the restriction to Beta."
+    D: "No, because a settlement may not be conditioned on restricting a lawyer's practice."
+  answer: D
+  why_right: >-
+    No settlement may be conditioned on a restriction of the lawyer's right to practice, and both
+    the lawyer who proposes the restriction and the lawyer who accepts it are subject to discipline.
+    Rule 5.6(b). The condition here is money for Beta's promise never to take another matter against
+    the utility. The homeowner's approval does not save it, because such a promise spends the public's
+    access to counsel. Accepting the condition was not proper. (Chapter 3, section 3.3.1)
+  why_wrong:
+    A: >-
+      Approval does not cure a restriction the rule forbids. The promise spends something the settling
+      parties do not own, the access of future clients to counsel of their choice, so the client
+      in front of the lawyer cannot consent it away.
+    B: >-
+      The limit offered here does not exist. The rule bars conditioning a settlement on a restriction
+      of the lawyer's right to practice and draws no line by how many opponents or matters the promise
+      covers.
+    C: >-
+      Hinging the accepting lawyer's answer on the proposing lawyer's is the error. Both the lawyer
+      who proposes the restriction and the lawyer who accepts it are subject to discipline, so Beta's
+      position does not depend on what happens to Alpha.
+- id: ch03-e09
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.3.2"
+  primary_rule: "1.17(b)"
+  rules:
+  - "1.17(b)"
+  - "1.17(c)"
+  - "1.17"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Alpha has run a workers' compensation practice for eighteen years and is winding down to take
+    a teaching post. Alpha agrees to sell the whole compensation practice to Beta, a lawyer across
+    town, and to stop taking new compensation matters in the area. Alpha prepares written notice
+    to every client covering the sale, the right to other counsel or to the file, and the ninety-day
+    consent window, and Beta agrees to keep each existing fee agreement unchanged. Alpha then sets
+    aside nine of the largest ongoing compensation files, which Alpha intends to keep handling personally
+    for the income. Beta signs a writing approving that arrangement. May Alpha complete the sale
+    on these terms?
+  options:
+    A: "Yes, because every client received the written notice and the ninety-day window."
+    B: "Yes, because Beta approved the retained files in a signed writing."
+    C: "No, because the entire practice area must go to the purchasing lawyer."
+    D: "No, because Alpha must obtain each client's written consent before any file transfers."
+  answer: C
+  why_right: >-
+    A sale of a law practice must satisfy four conditions, all required. The second is that the
+    entire practice or practice area go to one or more lawyers or firms, with no cherry-picking.
+    Rule 1.17(b). Retaining even one matter that should transfer breaks the rule, and Alpha set
+    aside nine ongoing files inside the area being sold. Alpha may not complete the sale. (Chapter
+    3, section 3.3.2)
+  why_wrong:
+    A: >-
+      One condition is not the whole test. Notice is one of the four, and Alpha satisfied it, which
+      says nothing about the separate requirement that the entire practice area be sold. Alpha fails
+      that one by keeping nine files inside the area.
+    B: >-
+      The parties' agreement is not decisive. The condition protects the clients whose matters are
+      being handed over, not the contracting lawyers, so Beta cannot sign it away. Retaining even
+      one matter that should transfer breaks the rule.
+    D: >-
+      This answer demands an affirmative consent the rule does not require. Written notice is what
+      is required: each client is told of the sale, of the right to other counsel or to take the
+      file, and that ninety days' silence counts as consent.
+- id: ch03-e10
+  tier: chapter-end
+  chapter: "05-ch03.md"
+  section: "3.3.3"
+  primary_rule: "5.7(a)(1)"
+  rules:
+  - "5.7(a)(1)"
+  - "5.7"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Attorney practices elder law and also offers a benefits-application service that prepares long-term-care
+    paperwork for families. The service has no separate office, uses the same reception desk and
+    the same staff, and is billed on the firm's letterhead. When a family comes in about a parent's
+    estate plan, Attorney describes the legal work and the application service in the same meeting,
+    as two parts of one engagement. Attorney never tells the family that the application work is
+    not legal service or that the protections of a client-lawyer relationship do not extend to it.
+    A dispute later arises over information the family gave the application staff. Which of the following
+    is correct about the application service?
+  options:
+    A: "The Rules reach it only if it amounts to the practice of law."
+    B: "The Rules do not reach it, because a nonlawyer may lawfully perform it."
+    C: "The Rules reach it, because it is not distinct from the legal work."
+    D: "The Rules reach it only if the family relied on the shared letterhead."
+  answer: C
+  why_right: >-
+    The Model Rules govern a lawyer's law-related services when the services are provided in circumstances
+    not distinct from the lawyer's legal services. Rule 5.7(a)(1). The client's reasonable understanding
+    controls, and a service run from the same office and pitched as part of the same engagement is
+    not distinct. Attorney uses the same reception desk and staff, bills on firm letterhead, and
+    sells the service in the estate-plan meeting. The Model Rules govern it. (Chapter 3, section
+    3.3.3)
+  why_wrong:
+    A: >-
+      This asks the wrong thing. Law-related services are by definition not legal services; title
+      work, financial planning, and accounting sit alongside legal work. The rule exists to carry
+      the Model Rules into work that is not itself the practice of law.
+    B: >-
+      Work that is not legal work is exactly what this rule addresses, so its nature is no exit.
+      Clients assume the client-lawyer protections follow them across that threshold, and two triggers
+      carry the Model Rules over. The first is present here.
+    D: >-
+      Reliance is not the trigger. The first trigger asks whether the services were provided in circumstances
+      not distinct from the legal work, judged by what the client would reasonably understand, without
+      asking what any particular family relied on.

@@ -1,0 +1,415 @@
+questions:
+- id: sim4-51
+  tier: sim
+  chapter: "06-ch04.md"
+  section: "4.1.3"
+  primary_rule: "1.14"
+  rules:
+  - "1.14"
+  - "1.14(b)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    On Friday evening the owner of a falconry-supply company calls Attorney, who has represented the
+    company for years but never the owner's father. The father has advanced dementia. A stranger has
+    had him sign a deed to his home, and the deed will be recorded when the county office opens on
+    Monday. The father cannot follow what has happened or take part in hiring a lawyer. The owner asks
+    Attorney to protect him. Attorney reasonably believes that the father has no lawyer, agent or
+    guardian to act for him, and that the home could not be recovered once the deed is recorded. May
+    Attorney ask a court over the weekend for an order holding off the recording?
+  options:
+    A: "Yes, if the request goes no further than needed to avoid immediate, irreparable harm."
+    B: "Yes, only if the father first shows a full and certain understanding of the request."
+    C: "No, because Attorney has never represented the father in any matter before this weekend."
+    D: "No, unless the father first pays Attorney's usual retainer for a new client."
+  answer: A
+  why_right: >-
+    In an emergency a lawyer may take legal action for a person with decision-making limitations (the
+    older text: seriously diminished capacity) who cannot form a client-lawyer relationship, where that
+    person or someone acting in good faith on the person's behalf has consulted the lawyer and the lawyer
+    reasonably believes no other lawyer, agent or representative is available. The action is limited
+    to what is reasonably necessary to maintain the status quo or avoid imminent and irreparable harm.
+    A deed about to be recorded, a father who cannot hire a lawyer, a family member asking in good faith
+    and no one else to act fit that emergency, and an order that holds things still only keeps the status
+    quo. (Chapter 4, section 4.1.3)
+  why_wrong:
+    B: >-
+      The emergency comments are written for a person who cannot make or communicate a considered decision.
+      Asking the father for full and certain understanding first would close the door to the very people
+      they were built for. What counts is the lawyer's reasonable belief about the danger and about who
+      else could act.
+    C: >-
+      The exception exists precisely because no client-lawyer relationship with the father exists yet.
+      Requiring a prior relationship before it can apply would erase the exception it describes.
+    D: >-
+      A lawyer acting in such an emergency ordinarily seeks no compensation at all. Making the father's
+      protection wait for a retainer runs against the very purpose of the exception.
+- id: sim4-52
+  tier: sim
+  chapter: "06-ch04.md"
+  section: "4.2.2"
+  primary_rule: "apparent authority"
+  rules:
+  - "apparent authority"
+  - "1.2(a)"
+  call_family: which
+  difficulty: 3
+  stem: >-
+    The owner of a stone quarry retained Attorney to defend a breach-of-contract claim brought by a
+    hauling company, and wrote to the hauling company's lawyer confirming that Attorney held authority
+    to settle the claim for up to sixty thousand dollars. Weeks later the owner fired Attorney by phone
+    and told nobody else. Before word reached the hauling company's lawyer, Attorney signed a fifty
+    thousand dollar settlement on the quarry's behalf, and that lawyer had no reason to think anything
+    had changed. Which of the following best describes the quarry's position?
+  options:
+    A: "The quarry is not bound, because firing Attorney ended every kind of authority at once."
+    B: "The quarry is not bound, unless it ratifies the settlement after learning what Attorney signed."
+    C: "The quarry is bound, because the hauling company had no notice that Attorney's authority ended."
+    D: "The quarry is bound, and the owner has no claim against Attorney for signing."
+  answer: C
+  why_right: >-
+    Actual authority ends when the client fires the lawyer, but an outsider may go on relying on
+    apparent authority until that person knows, or should know, that it stopped. The owner's own
+    letter was the signal that created the appearance of settlement authority, and the owner told
+    nobody but Attorney when it ended. The hauling company's lawyer had no reason to think anything
+    had changed, so the quarry is bound and its remedy runs against Attorney. (Chapter 4, section
+    4.2.2)
+  why_wrong:
+    A: >-
+      Discharge ends the lawyer's actual authority at once, but it does not reach a third party who has
+      heard nothing about it. Apparent authority runs until that party has actual or constructive
+      notice of termination, which is exactly the notice the hauling company never received.
+    B: >-
+      Ratification is how a client adopts an act the lawyer had no apparent authority to take. Here the
+      appearance of authority had not been terminated as to the hauling company, so the quarry is bound
+      whether or not it later ratifies anything.
+    D: >-
+      The quarry is bound, but that is only half the picture. A client bound by an act the lawyer lacked
+      actual authority to take keeps a claim against the lawyer, and a lawyer whose actual authority ends
+      must promptly notify third parties who are relying on it.
+- id: sim4-53
+  tier: sim
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(a)(2)"
+  rules:
+  - "1.16(a)(2)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney represents a soap-making cooperative in a trademark dispute. Partway through discovery,
+    Attorney is prescribed a new medication after a diagnosis that, her own doctor warns her, causes
+    periods of significant memory lapse and slowed judgment for several months. Attorney has already
+    forgotten one deposition date and nearly missed a discovery deadline as a result. The cooperative's
+    board has no idea anything is wrong and is satisfied with Attorney's work so far. Must Attorney
+    withdraw from the representation?
+  options:
+    A: "Yes, unless the cooperative's board consents to Attorney continuing once it learns of the diagnosis."
+    B: "Yes, because a condition that materially impairs the ability to represent the client requires withdrawal."
+    C: "No, because the cooperative has not complained about Attorney's work."
+    D: "No, if Attorney's paralegal can track the deadlines Attorney might otherwise forget."
+  answer: B
+  why_right: >-
+    A lawyer must withdraw from a representation where the lawyer's own physical or mental condition
+    materially impairs the ability to represent the client. This ground is mandatory and carries no
+    consent-based cure: a client cannot waive a lawyer's incapacity into competence. Attorney's medication
+    has already caused a forgotten deposition date and a near-missed deadline, which is the impairment
+    materializing in exactly the way the diagnosis warned about. (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      This mandatory ground has no consent exception; a client's willingness to keep the lawyer on
+      does not cure a condition that materially impairs the lawyer's own ability to represent the client.
+    C: >-
+      The board's satisfaction reflects what it knows, not what is actually happening. The duty to
+      withdraw is triggered by the impairment itself, already shown by the missed date and the near-missed
+      deadline, regardless of whether the client has complained.
+    D: >-
+      A paralegal's calendar tracking might catch some missed dates, but it does not address Attorney's
+      own impaired judgment on the substance of the case. The mandatory ground looks at Attorney's capacity
+      to represent the client, not at whether staff can patch around it.
+- id: sim4-54
+  tier: sim
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(3)"
+  rules:
+  - "1.6(b)(3)"
+  - "1.6(b)(2)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney drafted the investor subscription agreements for a kite manufacturer's expansion round,
+    agreements that promised each investor a share of proceeds from a licensing deal that Attorney
+    later learned never existed. Six investors wired a total of $340,000 based on those agreements
+    before the fraud came to light, and the licensing deal was fictional from the start. The manufacturer's
+    owner told Attorney privately, "It's done, there's nothing left to stop, just don't say anything."
+    May Attorney reveal what happened to the six investors?
+  options:
+    A: "No, because the confidentiality exception reaches only a fraud that has not yet caused injury."
+    B: "No, unless a court first orders Attorney to disclose what the agreements were used for."
+    C: "Yes, unless the six investors could have discovered the fraud through their own ordinary diligence."
+    D: >-
+      Yes, because Attorney's own agreements carried out the fraud and the investors' loss can still
+      be mitigated.
+  answer: D
+  why_right: >-
+    Rule 1.6(b)(3) permits disclosure to prevent, mitigate, or rectify substantial financial injury
+    to another that is reasonably certain to result, or that has already resulted, from a client's
+    crime or fraud in which the client used the lawyer's services. The rule reaches injury already
+    done, not only injury still ahead. Attorney's own subscription agreements were the instrument of
+    the fraud, the six investors already wired their money based on them, and disclosure now could
+    still help recover or limit the loss. Both the services-nexus and the injury elements are satisfied.
+    (Chapter 7, section 7.2.2)
+  why_wrong:
+    A: >-
+      This is the trap the paragraph is written to avoid: it expressly covers harm that has already
+      resulted, not only harm still to come. Treating a completed fraud as automatically outside the
+      exception ignores the rectifying function the paragraph adds alongside preventing and mitigating.
+    B: >-
+      A court order is a separate route to disclosure under a different paragraph, not a precondition
+      to this one. Permission here opens as soon as the services-nexus and financial-injury elements
+      are met, whether or not any court has spoken.
+    C: >-
+      What diligence the investors might have exercised has no bearing on whether Attorney may speak.
+      The paragraph asks about the client's use of the lawyer's services and the resulting financial
+      injury, not about how avoidable that injury was on the investors' side.
+- id: sim4-55
+  tier: sim
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(c)"
+  rules:
+  - "1.6(c)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney represents a bowling alley chain and stores all of its client files, including a sensitive
+    earnout dispute, on a cloud drive that the whole firm accesses with a shared password nobody has
+    changed in six years. A hacker recently exploited that exact password on an unrelated site, though
+    nothing suggests the bowling alley's files were actually viewed. Is Attorney subject to discipline
+    for continuing to rely on the shared, unchanged password?
+  options:
+    A: "No, unless the hacker is shown to have actually opened the bowling alley's file."
+    B: "Yes, if the safeguards fall short of what the file's sensitivity and the known risk require."
+    C: "No, because no rule requires a law firm to use any particular data-security method."
+    D: "Yes, only if the chain's owner specifically asked Attorney to use stronger security."
+  answer: B
+  why_right: >-
+    A lawyer must make reasonable efforts to prevent inadvertent or unauthorized disclosure of, or
+    unauthorized access to, information relating to a client's representation, and reasonableness is
+    measured against factors including the sensitivity of the information and the difficulty and cost
+    of additional safeguards, not against whether an intrusion has actually happened yet. A shared,
+    unrotated password protecting a sensitive earnout file, already compromised on an unrelated site,
+    is exactly the exposure this duty asks a lawyer to reduce before it becomes an actual breach. (Chapter
+    7, section 7.1)
+  why_wrong:
+    A: >-
+      Proof that the file was actually opened would show a breach has already happened; the duty to
+      take reasonable preventive measures is judged before any breach is confirmed, not only after one occurs.
+    C: >-
+      No rule mandates a specific technology, but the flexibility to choose a method is not a license
+      to use no safeguard suited to the sensitivity of what is being protected and the risk already known.
+    D: >-
+      The duty to take reasonable precautions runs from the lawyer's own judgment, not from whether
+      the client happens to raise the subject. A client may ask for more or consent to less, but the
+      baseline duty applies whether or not the client says anything.
+- id: sim4-56
+  tier: sim
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney's website for her solo practice states, "I have never lost a case for an alpaca-wool mill
+    client," truthfully describing her record in the four such disputes she has handled, all of which
+    resolved by settlement before any verdict. The website adds no explanation of what "lost" means
+    or how the four matters actually ended. Is the statement proper?
+  options:
+    A: "Yes, because every fact stated on the website is literally true."
+    B: "Yes, if alpaca-wool mills are a small enough market that readers can find the real record themselves."
+    C: "No, unless the website qualifies the claim so it raises no unjustified expectation of results."
+    D: "No, because a lawyer may never mention a personal record of past results."
+  answer: C
+  why_right: >-
+    A statement can be literally true and still be misleading if it omits a fact necessary to keep
+    it from creating an unjustified expectation of results. "Never lost a case," standing alone, invites
+    a reader to picture trial wins, when in fact all four matters settled before any verdict was reached.
+    Qualifying language, such as noting that all four matters settled and that prior results do not
+    guarantee a similar outcome, is what keeps the claim from creating an unjustified expectation of
+    results. (Chapter 21, section 21.1.1)
+  why_wrong:
+    A: >-
+      Literal truth of each fact stated does not end the analysis; a truthful statement can still mislead
+      by what it leaves out. The rule against misleading communications reaches omissions as much as
+      false statements.
+    B: >-
+      Whether a determined reader could eventually track down the real record does not cure a website
+      statement that, on its own terms, creates an unjustified expectation. The qualifying language
+      has to sit with the claim; the duty is not discharged by leaving it correctable elsewhere.
+    D: >-
+      Mentioning a truthful record of past results is ordinarily permitted; the rule does not forbid
+      it outright. What the rule requires is enough context that the statement does not create an unjustified
+      expectation.
+- id: sim4-57
+  tier: sim
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(f)"
+  rules:
+  - "1.8(f)"
+  - "1.8(f)(2)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A candle-making franchise association agreed to pay Attorney's fees to defend one of its
+    franchisees in a contaminated wax suit. Attorney explained the arrangement and the franchisee gave
+    informed consent to it. The association's general counsel then told Attorney that no motion could
+    be filed in the case without the association's written sign-off first, and Attorney accepted that
+    condition and carried on. Is Attorney's arrangement proper?
+  options:
+    A: "Yes, because the franchisee gave informed consent to the association paying Attorney's fees."
+    B: "Yes, if the sign-off requirement is put in writing and shown to the franchisee."
+    C: "No, because a lawyer may not accept fees from anyone other than the client."
+    D: "No, because the paying association may not hold a veto over what Attorney files."
+  answer: D
+  why_right: >-
+    A lawyer may accept compensation for representing a client from someone other than the client
+    only where the client gives informed consent, there is no interference with the lawyer's
+    independent professional judgment or with the client-lawyer relationship, and client
+    confidentiality is maintained. A payer who must approve every motion is running the case, and
+    that stays forbidden even after the client consents to the payment. The franchisee's consent
+    covers who pays, not a veto over what gets filed. (Chapter 10, section 10.2)
+  why_wrong:
+    A: >-
+      Informed consent satisfies only the first of the three conditions. It does not reach the separate
+      requirement that the payer not interfere with the lawyer's independent judgment, and a sign-off
+      requirement covering every motion is exactly that interference.
+    B: >-
+      Writing the condition down and showing it to the franchisee documents the problem instead of
+      curing it. The client's consent cannot let the payer run the case, so a clearer record of that
+      consent cannot either.
+    C: >-
+      Third-party payment of a client's legal fees is permitted, and common, once the three conditions
+      are satisfied. What fails here is the control the association attached to its payment, not the
+      fact that someone other than the client is paying.
+- id: sim4-58
+  tier: sim
+  chapter: "16-ch14.md"
+  section: "14.1.3"
+  primary_rule: "3.4(e)"
+  rules:
+  - "3.4(e)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    At the closing argument in a contract trial involving a vinyl-record pressing plant, Attorney tells
+    the jury, "I have known this plant's manager for six years, and I promise you, she does not lie
+    about production numbers." The plant's own production log, already in evidence, is the only proof
+    of the numbers Attorney is vouching for. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not state a personal opinion about a witness's credibility at trial."
+    B: "Yes, unless the production log independently supports what the manager said."
+    C: "No, because Attorney genuinely believes the manager's numbers are accurate."
+    D: "No, since closing argument is where a lawyer may urge the jury to trust a party's own witnesses."
+  answer: A
+  why_right: >-
+    A lawyer may not state a personal opinion about the credibility of a witness at trial, whether
+    in questioning, argument, or any other stage of the proceeding. Telling the jury, on the strength
+    of a personal relationship, that a witness does not lie is exactly that kind of personal vouching,
+    separate from arguing that the evidence itself supports the witness's numbers. The prohibition
+    targets the act of inserting personal opinion, not whether the underlying evidence happens to back
+    the witness up. (Chapter 14, section 14.1.3)
+  why_wrong:
+    B: >-
+      Whether the production log corroborates the manager's numbers speaks to the strength of the evidence,
+      not to whether Attorney was entitled to add a personal promise about her honesty on top of it.
+      The vouching problem exists regardless of how well-supported the underlying testimony turns out to be.
+    C: >-
+      Sincerity is not a defense to this rule. A lawyer who genuinely believes a witness is honest still
+      may not tell the jury so as a personal assurance; the rule bars inserting personal opinion about
+      credibility even when the lawyer means every word.
+    D: >-
+      Closing argument does let a lawyer urge the jury toward conclusions the evidence supports, such
+      as arguing that the production log corroborates the manager's account. It does not permit a personal
+      promise of a witness's honesty, which is a different and prohibited kind of statement.
+- id: sim4-59
+  tier: sim
+  chapter: "03-ch01.md"
+  section: "1.2.2"
+  primary_rule: "8.4(g)"
+  rules:
+  - "8.4(g)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney is defending a bagpipe manufacturer in an employment case. During a settlement conference,
+    Attorney tells opposing counsel, a woman, "I don't know why they let women handle labor cases,
+    you people always take these things too personally." Opposing counsel says nothing and the conference
+    proceeds. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the remark is sex-based harassment in conduct related to practicing law."
+    B: "Yes, unless opposing counsel later says the comment did not bother her."
+    C: "No, because no ruling or sanction resulted from the settlement conference."
+    D: "No, unless opposing counsel files a formal complaint about the remark."
+  answer: A
+  why_right: >-
+    Professional misconduct includes harassment or discrimination on the basis of sex, and other enumerated
+    grounds, in conduct related to the practice of law, that the lawyer knows or reasonably should
+    know is such. This is a freestanding basis for discipline, complete once the conduct occurs, and
+    it does not depend on any ruling, sanction, or complaint following from it. A demeaning remark about
+    women handling labor cases, made to opposing counsel in a settlement conference, is conduct related
+    to the practice of law falling squarely within it. (Chapter 1, section 1.2.2)
+  why_wrong:
+    B: >-
+      Whether the remark bothered its target afterward does not change whether it was harassment when
+      made. The violation is complete at the moment of the conduct, regardless of how opposing counsel
+      later characterizes her own reaction.
+    C: >-
+      No ruling or sanction is required to complete this violation; it turns on the conduct itself,
+      not on any downstream consequence in the matter. A settlement conference that otherwise proceeded
+      normally does not erase what was said during it.
+    D: >-
+      A formal complaint is what starts a disciplinary proceeding; it is not an element of the misconduct
+      itself. The remark either was or was not harassment related to the practice of law at the moment
+      it was made, independent of whether anyone later files a complaint.
+- id: sim4-60
+  tier: sim
+  chapter: "14-ch12.md"
+  section: "12.3.1"
+  primary_rule: "1.8(h)(1)"
+  rules:
+  - "1.8(h)(1)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney's engagement letter for a sign-painting company includes a standard clause capping any
+    malpractice recovery against Attorney at $20,000, regardless of the size of the underlying matter.
+    The company's owner reads and signs the letter without consulting anyone else about it, and Attorney
+    never suggests that he do so. Was it proper for Attorney to include the cap on these facts?
+  options:
+    A: "Yes, because the owner read and signed the clause without objecting to it."
+    B: "Yes, if $20,000 was a reasonable cap for a matter of this size."
+    C: "No, unless the owner was independently represented in agreeing to the cap."
+    D: "No, because a prospective cap on malpractice liability is never enforceable in any form."
+  answer: C
+  why_right: >-
+    A lawyer must not prospectively limit liability to a client for malpractice unless the client is
+    independently represented in making the agreement; the client's own informed consent, without
+    independent representation, is not enough. The owner read and signed the letter on his own, with
+    no suggestion from Attorney that he consult anyone else, which is precisely the gap this rule closes.
+    (Chapter 12, section 12.3.1)
+  why_wrong:
+    A: >-
+      Reading and signing the clause shows the owner's own consent, but this rule requires more than
+      client consent: it requires independent representation in making the agreement, which never happened here.
+    B: >-
+      Reasonableness of the dollar figure is not the test this rule applies to a prospective liability
+      cap. However reasonable $20,000 might be for a matter of this size, the rule still requires independent
+      representation before the cap can bind the client.
+    D: >-
+      This overstates the rule. A prospective cap is allowed where the client is independently represented
+      in making the agreement. What failed here is that the owner had no lawyer of his own, not that
+      every cap fails.

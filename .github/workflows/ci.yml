@@ -1,0 +1,50 @@
+name: ci
+# Push runs only for main, so a branch with an open pull request is not tested twice at once on the one shared test account.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+      NEXT_PUBLIC_SITE_URL: http://localhost:3000
+      # The robot check on sign-up, reset and "send a new link" (Stage 8 B).
+      # Cloudflare's PUBLISHED test keys, which always pass: not secrets.
+      # No test submits those forms, so no email is ever sent from here.
+      NEXT_PUBLIC_TURNSTILE_SITE_KEY: 1x00000000000000000000AA
+      TURNSTILE_SECRET_KEY: 1x0000000000000000000000000000000AA
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run lint
+      - run: npm run validate-content
+      # The compiled course content is committed, so the deploy never depends
+      # on somebody remembering a step. This is the check that it is current:
+      # it recompiles in memory and fails on any file that differs, is missing,
+      # or is left over — the same thing `npm run compile-content && git diff
+      # --exit-code courses/` would say, without dirtying the tree.
+      - run: npm run check-content-compiled
+      - run: npm test
+      # Again with the compiled folder ignored, so the fallback path — a
+      # checkout with no compile step, and a dev server reading edited YAML —
+      # is covered by the same unit tests (the whole suite) rather than by hope.
+      - run: npm run test:sources
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
+      # Nothing is uploaded when a run fails, on purpose: a browser report can
+      # hold what a test typed, the test account's password included.

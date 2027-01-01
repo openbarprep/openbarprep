@@ -1,0 +1,428 @@
+questions:
+- id: ch18-e01
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.1.1"
+  primary_rule: "2.1"
+  rules:
+  - "2.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney advised Client, a company that rents electric cargo bicycles, about a proposed automatic-renewal
+    billing plan for its riders. Attorney concluded that the plan broke no statute but that the consumer-protection
+    division had begun a sweep of automatic-renewal programs and would very likely open a file on
+    this one. Client had spent a year building the plan and made plain that it wanted to launch.
+    In a written opinion Attorney wrote that no statute barred the plan, that no ruling had ever
+    condemned a plan of this kind, and that the launch should go smoothly. Every sentence Attorney
+    wrote was accurate. Attorney left the enforcement assessment out. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney had to weigh the economic cost of delaying the launch."
+    B: "Yes, because the opinion's overall picture of the risk was not candid."
+    C: "No, because each statement in Attorney's written opinion was factually accurate."
+    D: "No, because Client never asked Attorney to assess enforcement risk."
+  answer: B
+  why_right: >-
+    Rule 2.1 requires independent professional judgment and candid advice. Candor runs to the overall
+    conclusion, not just the individual premises, so accurate sentences that combine into a misleading
+    picture of the risk still violate the rule. Attorney knew the consumer-protection division would
+    likely open a file and still wrote an opinion promising a smooth launch. Attorney is subject
+    to discipline. (Chapter 18, section 18.1.1)
+  why_wrong:
+    A: >-
+      The right result on a ground the rule doesn't supply. Referring to moral, economic, social
+      and political factors is permitted, not required. The violation is the shaded bottom line about
+      legal risk, not a missing cost estimate.
+    C: >-
+      Accuracy sentence by sentence is not the test. Candor runs to the overall conclusion, not just
+      the individual premises, so true statements arranged to leave a false impression of the risk
+      still violate the rule.
+    D: >-
+      Nothing in the rule waits for a client's request. A lawyer may volunteer advice the client
+      didn't ask for, and offering it may be required where the client is contemplating action likely
+      to bring substantial adverse legal consequences.
+- id: ch18-e02
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.1.1"
+  primary_rule: "2.1"
+  rules:
+  - "2.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney was retained to advise Client, a family bakery, on a fifteen-year lease for a second
+    storefront in a fading shopping district. Attorney read the lease, gave Client a full and candid
+    account of every term, and warned that one renewal clause could be enforced harshly. Attorney
+    privately believed the location was a poor economic bet and that the move sat badly with Client's
+    stated promise to stay in its own neighborhood. Attorney mentioned neither belief. Client signed
+    the lease and lost money when the district emptied further. Client now says the advice should
+    have covered the economics and the broken promise. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the advice omitted the economic risk of the chosen location."
+    B: "Yes, because Attorney knew the move conflicted with Client's stated commitment."
+    C: "No, because referring to economic and moral factors is permitted, not required."
+    D: "No, unless Client had asked Attorney for purely technical legal advice."
+  why_right: >-
+    Rule 2.1 has two halves. Independent professional judgment and candid advice are required; referring
+    to moral, economic, social and political factors is permitted, not required. Attorney gave a
+    full and candid account of the lease, including the harsh renewal clause. The unspoken views
+    about the location's economics and Client's promise sit in the permitted half. Attorney is not
+    subject to discipline. (Chapter 18, section 18.1.1)
+  answer: C
+  why_wrong:
+    A: >-
+      Economic commentary is optional. A lawyer may refer to moral, economic, social and political
+      factors, but nothing requires it. Attorney's legal analysis of the lease was full and candid,
+      which is what the rule demands.
+    B: >-
+      Whether the move squared with Client's promise to its neighborhood is a moral or social judgment,
+      and those sit in the permitted column. What is required is independent professional judgment
+      and a candid bottom line on the law.
+    D: >-
+      The permission to refer to broader factors doesn't switch on or off according to the kind of
+      advice a client asked for. It stands flatly, with no condition about a request for purely technical
+      advice.
+- id: ch18-e03
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.1.2"
+  primary_rule: "2.3"
+  rules:
+  - "2.3"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney represented Client, the owner of a riverside warehouse, in a sale. At Client's request
+    Attorney prepared a title opinion addressed to Buyer, who would rely on it in deciding whether
+    to close. Attorney reasonably believed that writing the opinion sat comfortably alongside the
+    rest of the work he did for Client. While searching the records Attorney found an unreleased
+    easement running through the loading yard that had never been disclosed to anyone. An accurate
+    opinion would describe the easement, and Buyer would then cut the price or walk away. Attorney
+    was about to send the opinion out. Must Attorney obtain Client's informed consent before providing
+    the opinion to Buyer?
+  options:
+    A: >-
+      Yes, because the accurate opinion would materially and adversely affect Client's interests.
+    B: "Yes, unless Attorney states in the report that the records search was limited."
+    C: >-
+      No, because Attorney reasonably believed the evaluation was compatible with the representation.
+    D: "No, because Client requested the opinion and knew Buyer would rely on it."
+  answer: A
+  why_right: >-
+    Compatibility and adverse-impact consent are sequential gates under Rule 2.3. Where the lawyer
+    knows or reasonably should know the evaluation is likely to materially and adversely affect the
+    client's interests, the lawyer may not provide it without the client's informed consent. The
+    easement costs Client the price or the sale, so Attorney must obtain that consent. (Chapter 18,
+    section 18.1.2)
+  why_wrong:
+    B: >-
+      Describing limitations belongs to a different part of the rule. Limits material to the evaluation
+      should be described in the report, and a lawyer may never knowingly state a material fact or
+      law falsely in one. That is no substitute for consent.
+    C: >-
+      Reasonable belief in compatibility clears the first gate only. The two requirements are sequential,
+      and a reasonable belief that the evaluation fits alongside the rest of the relationship doesn't
+      satisfy the separate consent requirement.
+    D: >-
+      Client asked for the opinion and knows a third party will read it, but that is what makes this
+      an evaluation for a third party's use, not what excuses consent. Client must be adequately
+      informed of the important possible effects, including what the evaluation will reveal.
+- id: ch18-e04
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.1.2"
+  primary_rule: "2.3"
+  rules:
+  - "2.3"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney was defending Client, a scrap-metal dealer, against charges that Client had falsified
+    weight tickets on a long run of shipments. While that case was pending, a company considering
+    the purchase of Client's business asked for a lawyer's opinion on the very shipping contracts
+    behind those tickets. Client told Attorney to write it, saying an opinion from the lawyer who
+    knew the file best would carry the most weight. Attorney thought he could write an honest opinion
+    and that Client would not be hurt by it. Attorney prepared the opinion and sent it to the prospective
+    purchaser. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because Client directed Attorney to prepare the opinion for the purchaser."
+    B: "Yes, because Attorney believed the opinion would not harm Client's interests."
+    C: "No, because the person relying on the opinion was not Attorney's client."
+    D: >-
+      No, because evaluating the transaction Attorney defends is incompatible with that representation.
+  answer: D
+  why_right: >-
+    Rule 2.3 asks first whether providing an evaluation for a third party is compatible with other
+    aspects of the lawyer's relationship with the client. A lawyer defending a client against charges
+    of fraud normally cannot perform an evaluation for others concerning the same or a related transaction.
+    Attorney was defending Client on the weight tickets and then evaluated those same contracts,
+    so his conduct was not proper. (Chapter 18, section 18.1.2)
+  why_wrong:
+    A: >-
+      A client's instruction doesn't settle compatibility. The gate is the lawyer's own reasonable
+      belief that the evaluation is compatible with the rest of the relationship, and that belief
+      is normally unavailable in the fraud-defense situation.
+    B: >-
+      Absence of harm is not the standard. Compatibility asks whether writing the evaluation fits
+      alongside the lawyer's other work for the client, and defending Client against charges about
+      the very shipments being evaluated doesn't.
+    C: >-
+      Right result by the wrong route. That the reader isn't the lawyer's client is what makes the
+      document an evaluation for a third party rather than ordinary advice. The defect is the clash
+      with Attorney's role as defense counsel.
+- id: ch18-e05
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.2"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Client in negotiating the sale of Client's chain of dog-grooming salons.
+    Across the table, Attorney told Buyer's lawyer that the salons had never been cited by the county
+    health inspector, when Attorney knew a citation had issued eight months earlier and been paid.
+    In the same conversation Attorney said Client would not take a penny under four million dollars,
+    although Client had told Attorney it would accept three and a half. Buyer's lawyer had no way
+    to check either statement that afternoon. The parties signed at four million. Is Attorney subject
+    to discipline?
+  options:
+    A: "Yes, because Attorney misstated the lowest price Client was willing to accept."
+    B: "Yes, because the denial of any health citation was a knowingly false fact."
+    C: "No, because both statements were part of an ordinary commercial negotiation."
+    D: "No, unless Buyer's lawyer actually relied on the statement about the citation."
+  answer: B
+  why_right: >-
+    Rule 4.1(a) bars knowingly making a false statement of material fact or law to a third person
+    in the representation, and the negotiation setting is no cover. A party's intentions as to an
+    acceptable figure are ordinarily not material fact, while specific objective assertions about
+    facts, conditions, or history are. Attorney knew the denial of any health citation was false,
+    so Attorney is subject to discipline. (Chapter 18, section 18.2)
+  why_wrong:
+    A: >-
+      The price statement is the one part of the conversation the rule leaves alone. A party's intentions
+      as to an acceptable figure are ordinarily not material fact, so overstating Client's floor
+      is posture rather than a prohibited assertion.
+    C: >-
+      The setting supplies no defense. Price talk is protected, but a flat denial that any citation
+      ever issued is a specific objective assertion about the salons' history, and Attorney knew
+      better when he made it.
+    D: >-
+      Reliance isn't an element. Rule 4.1(a) prohibits knowingly making a false statement of material
+      fact to a third person, and what the listener then does with it is irrelevant.
+- id: ch18-e06
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.2"
+  primary_rule: "4.1"
+  rules:
+  - "4.1"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney represented Client, a maker of industrial floor polishers, in settlement talks over
+    a canceled distribution contract. Attorney knew that Client's only plant would shut for four
+    months next spring, a fact that would have strengthened the other side's hand considerably had
+    it been known. Neither Attorney nor Client had ever said anything to the other side about the
+    plant, and nothing either of them had done had left the other side with a wrong impression about
+    it. Opposing counsel asked no question that touched the subject. Attorney answered every question
+    truthfully, said nothing about the shutdown, and settled the case. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because opposing counsel bore the whole risk of an incomplete investigation."
+    B: "Yes, because there is generally no duty to volunteer unfavourable facts."
+    C: "No, because Attorney knew the shutdown would have strengthened the other side."
+    D: "No, because a lawyer must correct any material gap in the other side's knowledge."
+  answer: B
+  why_right: >-
+    A negotiating lawyer generally has no duty to volunteer unfavorable facts or to correct the other
+    side's misapprehension. Two things bring the duty back: Rule 4.1(b) disclosure, necessary to
+    keep from assisting a client's crime or fraud, and a misapprehension traceable to something the
+    lawyer or the client said or did. Neither is here. Attorney's conduct was proper. (Chapter 18,
+    section 18.2)
+  why_wrong:
+    A: >-
+      The result is right but the reason is invented. The answer rests on the absence of a general
+      duty to volunteer, not on any principle putting investigative risk on the other side.
+    C: >-
+      Knowing that a fact would help the other side is what makes it unfavorable, not what creates
+      a duty to hand it over. A negotiating lawyer generally need not volunteer such facts, and nothing
+      here switches that off.
+    D: >-
+      There is no unconditional duty to fill gaps in the other side's knowledge. The duty to correct
+      revives only where the misapprehension traces back to something the lawyer or the client said
+      or did.
+- id: ch18-e07
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.2"
+  primary_rule: "4.1(a)"
+  rules:
+  - "4.1(a)"
+  - "4.1"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney represented Client in the sale of a warehouse to Buyer. Early in the talks Buyer's lawyer
+    asked whether any environmental order had ever been entered against the property, and Attorney
+    answered truthfully that none had. Two months later, while the parties were still papering the
+    deal, the state entered a cleanup order against the site, and Client forwarded it to Attorney
+    the same day. Buyer's lawyer asked no further question on the subject and kept working from Attorney's
+    earlier answer. Attorney said nothing and the sale closed on the original terms. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because Attorney's own earlier answer created the misapprehension he left standing."
+    B: "Yes, because Client's failure to disclose the order is charged to Attorney."
+    C: "No, because Attorney's answer was true at the moment Attorney gave it."
+    D: "No, because a negotiating lawyer need not volunteer facts against the client."
+  answer: A
+  why_right: >-
+    A negotiating lawyer generally need not volunteer unfavorable facts or correct the other side's
+    misapprehension. Where the misapprehension traces back to something the lawyer or the client
+    said or did, the duty to correct revives. Attorney's own answer about environmental orders left
+    the wrong picture standing, and Attorney learned it had gone stale while the deal was open. Attorney
+    is subject to discipline. (Chapter 18, section 18.2)
+  why_wrong:
+    B: >-
+      The violation is Attorney's own and doesn't depend on charging Client's conduct to him. Client
+      sent the order along the day it arrived. What the rule reaches is Attorney's failure to correct
+      a picture Attorney had painted.
+    C: >-
+      Truth at the moment of speaking doesn't end the matter. The duty to correct revives where the
+      misapprehension traces back to something the lawyer said, and Attorney's earlier answer is
+      that source.
+    D: >-
+      The baseline is stated correctly and then applied to the wrong facts. There is generally no
+      duty to volunteer, but the duty to correct returns where the misapprehension came from the
+      lawyer's own words.
+- id: ch18-e08
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.3"
+  primary_rule: "2.4(b)"
+  rules:
+  - "2.4(b)"
+  - "2.4"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney was appointed to mediate a boundary dispute between Neighbor and a developer. The developer
+    came with counsel; Neighbor came alone and had never sat in a mediation before. Neighbor twice
+    called Attorney her lawyer during the first session and asked Attorney what she should accept.
+    Attorney could see that Neighbor took him for her own counsel. Attorney answered that the session
+    was going well, moved on to the next issue, and never said whether he represented Neighbor or
+    explained how his role differed from that of a lawyer for a party. The mediation ended in a signed
+    agreement. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney never told Neighbor that he was not representing her."
+    B: "Yes, because a lawyer may not mediate between represented and unrepresented parties."
+    C: "No, because Neighbor was free to bring counsel to the mediation."
+    D: "No, unless Neighbor's misunderstanding actually changed the terms she agreed to."
+  answer: A
+  why_right: >-
+    Rule 2.4(b) requires a lawyer serving as a third-party neutral to tell unrepresented parties
+    the lawyer is not representing them, and to explain the difference between neutral and counsel
+    where the lawyer knows or reasonably should know a party doesn't understand it. Neighbor twice
+    called Attorney her lawyer. Attorney saw the confusion and did neither, so Attorney is subject
+    to discipline. (Chapter 18, section 18.3)
+  why_wrong:
+    B: >-
+      No such bar exists. A neutral may serve where one side has counsel and the other does not;
+      that is the common case the warning requirement is written for. What that situation calls for
+      is the disclaimer.
+    C: >-
+      Whether a party could have hired counsel is beside the point. The duty attaches because the
+      party is unrepresented, and it is the neutral who must speak. Attorney had to tell Neighbor
+      he wasn't representing her.
+    D: >-
+      The duty doesn't wait on proof that the confusion changed the outcome. The obligation to disclaim
+      the role, and to explain it where a party misunderstands it, is owed at the time.
+- id: ch18-e09
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.3"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  - "1.12(c)"
+  - "1.12"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney served as the mediator in a dispute between Owner and Developer over the cost of repairing
+    a shared parking structure. The mediation settled every issue except how those costs would be
+    split, which the parties left open. Eight months later Developer filed an arbitration over that
+    same split and asked Attorney to appear as its counsel. Attorney had run every session of the
+    mediation and had heard each side privately. Attorney's firm proposes to screen Attorney from
+    the file, apportion him no fee, and send prompt written notice to both parties and the arbitration
+    panel. Owner has refused to consent to anything. May Attorney represent Developer in the arbitration?
+  options:
+    A: "Yes, because the firm's screen, the fee bar, and the notice are satisfied."
+    B: "Yes, because the arbitration is a new proceeding between the same two parties."
+    C: "No, unless Attorney withdraws from the firm before entering an appearance."
+    D: "No, because every party must give informed consent confirmed in writing."
+  answer: D
+  why_right: >-
+    Rule 1.12(a) bars a lawyer who served as a neutral from thereafter representing anyone in connection
+    with the matter in which the lawyer participated personally and substantially, unless all parties
+    to the proceeding give informed consent, confirmed in writing. Attorney ran every session, and
+    the arbitration turns on the split the mediation left open. Owner has refused, so Attorney may
+    not represent Developer. (Chapter 18, section 18.3)
+  why_wrong:
+    A: >-
+      A timely screen, no apportioned fee, and prompt written notice cure the conflict imputed to
+      the firm's other lawyers. They do nothing for the former neutral personally, and Attorney can't
+      screen himself back into the same file.
+    B: >-
+      A fresh docket number doesn't make a fresh matter. What counts is whether this is the matter
+      the lawyer mediated, and the arbitration is about the one issue the mediation left unresolved.
+    C: >-
+      Leaving the firm isn't the cure the rule offers. The former neutral's disqualification is personal
+      and travels with the lawyer; it is lifted only by informed consent from all parties to the
+      proceeding, confirmed in writing.
+- id: ch18-e10
+  tier: chapter-end
+  chapter: "20-ch18.md"
+  section: "18.3"
+  primary_rule: "1.12(c)"
+  rules:
+  - "1.12(c)"
+  - "1.12(a)"
+  - "1.12"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney served as the sole neutral arbitrator in a franchise dispute between Buyer and Seller,
+    and issued an award on every claim. A year later Seller asked Attorney's firm to handle a fresh
+    suit arising out of the same franchise agreement and the same award. Partner, who works in the
+    firm's litigation group, took the file. On the day Partner opened it, the firm walled Attorney
+    off from the matter entirely and agreed that Attorney would receive no part of any fee earned
+    on it. Neither Buyer nor the arbitration tribunal was ever told that the firm had taken the case
+    or that Attorney had been screened. Was it proper for Partner to continue the representation?
+  options:
+    A: "Yes, because Attorney was screened promptly and received no part of the fee."
+    B: "Yes, because Attorney's disqualification is personal and is not imputed to Partner."
+    C: "No, because written notice never reached the parties and the tribunal."
+    D: "No, because Attorney's participation in the matter was personal and substantial."
+  answer: C
+  why_right: >-
+    The firm's imputed conflict may be cured by proper screening under Rule 1.12(c), on three conditions:
+    the disqualified lawyer is timely screened, apportioned no fee, and written notice is promptly
+    given to the parties and any appropriate tribunal. The firm met the first two and never the third,
+    so the imputed conflict stands. It was not proper for Partner to continue. (Chapter 18, section
+    18.3)
+  why_wrong:
+    A: >-
+      Two of the three conditions aren't enough. Prompt written notice to the parties and any appropriate
+      tribunal sits alongside the screen and the fee bar rather than after them, and without it the
+      imputed conflict isn't cured.
+    B: >-
+      The former neutral's disqualification does reach the rest of the firm. The conflict is imputed
+      to other lawyers in the firm and may be cured by proper screening, so Partner is in the matter
+      only on the strength of that screen.
+    D: >-
+      Personal and substantial participation is what disqualifies Attorney, not Partner. Partner's
+      problem is the imputed conflict, which the firm could have cured by screening Attorney, denying
+      him any fee, and giving prompt written notice.

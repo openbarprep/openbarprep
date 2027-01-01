@@ -1,0 +1,430 @@
+questions:
+- id: ch04-e01
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.1.1"
+  primary_rule: "1.18"
+  rules:
+  - "1.18"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    Attorney practices commercial-lease work and publishes a general office address in a bar directory.
+    Tenant, who had never spoken to anyone at the office, sent an unsolicited email setting out a
+    rent-abatement fight in detail and attaching the lease and a note of the lowest figure Tenant
+    would take. Attorney had invited nothing, ran no intake questionnaire, and never answered the
+    message. Two months later Owner, the landlord in that same dispute, retained Attorney to press
+    the claim against Tenant. Tenant learned of the retention and asked the court to remove Attorney
+    from the case. Is Attorney subject to disqualification?
+  options:
+    A: >-
+      Yes, because Tenant disclosed information that could be significantly harmful in this matter.
+    B: "Yes, unless Owner and Tenant each give informed consent confirmed in writing."
+    C: "No, because Tenant's unsolicited email was not a consultation with Attorney."
+    D: "No, if Attorney is timely screened and takes no part of the fee."
+  answer: C
+  why_right: >-
+    Rule 1.18 duties attach only to a person who consults with a lawyer, and information sent unilaterally,
+    with no reasonable expectation that the lawyer was willing to discuss forming a relationship,
+    is not a consultation. Attorney invited nothing and never replied, so Tenant never became a prospective
+    client and no bar arose. Attorney is not subject to disqualification. (Chapter 4, section 4.1.1)
+  why_wrong:
+    A: >-
+      The significantly-harmful test operates only once the person is a prospective client, and it
+      decides whether disqualification follows from a consultation. Tenant never became one, so how
+      damaging the email was never enters the analysis.
+    B: >-
+      Informed consent confirmed in writing from both the affected client and the prospective client
+      cures a disqualification that already exists. No consultation occurred here, so no bar arose
+      and there is nothing for either to consent to.
+    D: >-
+      Timely screening with no share of the fee, plus prompt written notice, cures the imputation
+      of a disqualified lawyer's conflict to that lawyer's firm. It is no route for the consulting
+      lawyer personally, and Attorney is the lawyer acting.
+- id: ch04-e02
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.1.1"
+  primary_rule: "1.2"
+  rules:
+  - "1.2"
+  - "1.18"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Attorney took a call from Buyer about a soured equipment purchase. Attorney told Buyer to send
+    over the purchase file and the correspondence, and promised to call back the following week after
+    reading them. Buyer sent the whole file that afternoon and, waiting on the promised call, let
+    a contractual demand deadline pass without acting. Attorney never called, never wrote, and never
+    sent an engagement letter or a bill. No fee was discussed and none was paid. Buyer now insists
+    Attorney had been acting as Buyer's lawyer from the day of the call. Which of the following best
+    describes whether a client-lawyer relationship arose?
+  options:
+    A: "No relationship arose, because no signed engagement letter or fee agreement exists."
+    B: "A relationship arose, because Attorney's instruction induced Buyer's reasonable reliance."
+    C: "No relationship arose, because Attorney never read the file or gave advice."
+    D: "A relationship arose, because anyone who telephones a lawyer becomes that lawyer's client."
+  answer: B
+  why_right: >-
+    A client-lawyer relationship forms by express agreement, by conduct that induces reasonable reliance
+    the lawyer knows or should know of, or by court appointment. No signed document is required.
+    Attorney directed Buyer to send the file and promised to telephone, and Buyer waited on that
+    promise past a deadline. That is lawyer conduct to point at. A relationship arose. (Chapter 4,
+    section 4.1.1)
+  why_wrong:
+    A: >-
+      This invents a formality the rules do not impose. A relationship can arise by express agreement,
+      by conduct inducing reasonable reliance, or by court appointment; no signed document is required,
+      and a fee neither creates nor defeats it.
+    C: >-
+      This sets the bar at work performed rather than reliance induced. The implied route asks whether
+      the lawyer's conduct induced reasonable reliance the lawyer knew or should have known of, and
+      Attorney's instruction and promise did that before a page was read.
+    D: >-
+      Contact alone creates nothing. Had Buyer left a message Attorney never invited and never answered,
+      there would be no reliance to protect and no relationship. What changes these facts is Attorney's
+      own instruction and promise.
+- id: ch04-e03
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.1.2"
+  primary_rule: "6.2"
+  rules:
+  - "6.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A trial court appointed Attorney to defend Defendant, who is charged with cruelty to animals
+    at a boarding kennel. Attorney has no conflict, no scheduling difficulty, and no financial hardship
+    from the appointment, and the court's fee schedule covers the expected hours. Attorney finds
+    the alleged conduct disgusting and moved to be relieved on the ground that the cause is offensive.
+    Attorney claimed no inability to prepare the defense, to examine witnesses, or to argue the case,
+    and told the court the representation would be competent. The court asked Attorney to justify
+    the request. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because distaste that is not likely to impair the representation is not good cause."
+    B: "Yes, unless the appointment would impose an unreasonable financial burden on Attorney."
+    C: "No, because a lawyer may decline any appointment the lawyer finds repugnant."
+    D: "No, if Attorney's objection to the cause is sincere and deeply held."
+  answer: A
+  why_right: >-
+    A lawyer may not seek to avoid a tribunal appointment except for good cause. Rule 6.2 gives three
+    illustrations, not a closed list: a likely rule or law violation, a likely unreasonable
+    financial burden, or a client or cause so repugnant that it is likely to impair the
+    relationship or the lawyer's ability to represent the client. Mere distaste does not
+    qualify. Attorney has neither
+    of the first two, and the concession of competent representation sinks the third. Attorney is
+    subject to discipline. (Chapter 4, section 4.1.2)
+  why_wrong:
+    B: >-
+      An unreasonable financial burden is a real ground, but the facts remove it: the fee schedule
+      covers the expected hours and Attorney claims no hardship. This rests on a ground these facts
+      negate.
+    C: >-
+      This drops the impairment requirement. Repugnance is good cause only where it is likely
+      to impair the relationship or the lawyer's ability to represent the client, and Attorney
+      told the court the
+      representation would be competent.
+    D: >-
+      This swaps a test about impairment for a test about feeling. The measure is the effect of the
+      repugnance on the representation, not the depth of the lawyer's conviction, and a deeply felt
+      objection that impairs nothing leaves the lawyer appointed.
+- id: ch04-e04
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.1.2"
+  primary_rule: "6.1"
+  rules:
+  - "6.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney spent the past year on corporate financing work for paying clients and recorded no pro
+    bono hours at all. Attorney turned down two requests from a legal services office, gave nothing
+    to organizations serving people of limited means, and did no work at a reduced fee. A colleague
+    reported the shortfall, and the disciplinary authority opened a file after confirming that Attorney
+    had performed no free or reduced-fee services during the year. Attorney does not dispute the
+    figures and says the practice was too busy. No other misconduct is alleged against Attorney.
+    Is Attorney subject to discipline?
+  options:
+    A: "Yes, because every lawyer must render fifty hours of pro bono work annually."
+    B: "Yes, because a whole year of no service is serious enough to sanction."
+    C: "No, unless the disciplinary authority first issues a written warning to Attorney."
+    D: "No, because the yearly pro bono target is aspirational rather than mandatory."
+  answer: D
+  why_right: >-
+    Rule 6.1's 50-hour pro bono target is aspirational, and a lawyer who falls short isn't subject
+    to discipline. Attorney's year is exactly that shortfall — no free hours, no reduced-fee work,
+    nothing given to organizations serving people of limited means. No other misconduct is alleged.
+    Attorney is not subject to discipline. (Chapter 4, section 4.1.2)
+  why_wrong:
+    A: >-
+      This reads a mandatory obligation into an aspirational standard. The rule sets the hours as
+      a target a lawyer should aspire to meet, not a duty the disciplinary authority enforces, and
+      no lawyer is disciplined for missing the number.
+    B: >-
+      This invents a severity trigger the rule does not contain. Severity does not convert an aspirational
+      standard into a disciplinable one, and there is no threshold of shortfall — a year at zero
+      included — at which the target starts carrying a sanction.
+    C: >-
+      The conclusion is right and the reason is wrong. Attorney escapes discipline because the pro
+      bono target is aspirational, not because a warning procedure was skipped, and no such warning
+      step exists in the rules.
+- id: ch04-e05
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.1.3"
+  primary_rule: "1.14"
+  rules:
+  - "1.14"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Attorney has handled property matters for Client, who is seventy-nine, for a decade. Client now
+    directs Attorney to sign a rental cottage over to a new acquaintance for a fraction of its value.
+    Over recent months Client has lost the thread of the same conversation again and again, cannot
+    follow Attorney's explanation of what the transfer would cost, even in plain words, and could not recover the cottage
+    once it is gone. Attorney reasonably believes that Client has decision-making limitations, that Client
+    faces substantial financial harm unless something is done, and that Client cannot adequately
+    act in Client's own interest. Client's niece urges Attorney to seek a guardianship at once. Must
+    Attorney take protective action?
+  options:
+    A: "Yes, because all three conditions for protective action are satisfied here."
+    B: "Yes, because a relative has asked Attorney to seek a guardianship."
+    C: "No, because protective action stays permitted rather than required even here."
+    D: "No, because Client's directions bind Attorney whatever Client's capacity."
+  answer: C
+  why_right: >-
+    Rule 1.14 lets the lawyer take reasonably necessary protective action where the lawyer reasonably
+    believes all three are present: decision-making limitations (the older text: diminished capacity); risk of substantial physical, financial
+    or other harm unless action is taken; and inability to act adequately in the client's own interest.
+    Attorney reasonably believes all three, so protective action is open. The rule says may, not
+    must, so Attorney need not take it. (Chapter 4, section 4.1.3)
+  why_wrong:
+    A: >-
+      Satisfying the three conditions unlocks protective action; it does not compel it. The rule
+      stays permissive at full strength, so a lawyer who reasonably believes all three and still
+      does nothing has not broken it.
+    B: >-
+      This locates the duty in the wrong person. The conditions that open protective action are the
+      client's trouble with decisions, the risk of harm, and the client's ability to act; a family member's urging
+      is none of them and creates no obligation.
+    D: >-
+      This reads the permission out of the rule. Maintaining an ordinary relationship as far as reasonably
+      possible is the baseline, but the rule expressly allows protective action once the three conditions
+      are reasonably believed, so Client's instructions do not close off protective action.
+- id: ch04-e06
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2"
+  rules:
+  - "1.2"
+  - "1.4"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represents Client in a suit over a shipment of restaurant equipment damaged in transit.
+    Two weeks before trial the defense offered sixty thousand dollars to end the case. Client had
+    never said what any offer would be worth and had never authorized Attorney to accept or reject
+    one. Attorney, sure the claim was worth three times that figure and that Client would refuse
+    it anyway, turned the offer down at the meeting and said nothing to Client about it. The jury
+    later returned a verdict of forty thousand dollars, and Client learned of the offer from the
+    mediator. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because every settlement offer must be conveyed to the client."
+    B: "No, because rejecting an inadequate offer is a tactical call for Attorney."
+    C: "No, because Client suffered no loss traceable to the missing communication."
+    D: "No, unless Client had told Attorney that such an offer was acceptable."
+  answer: A
+  why_right: >-
+    Whether to accept a settlement offer is the client's decision under Rule 1.2, and Rule 1.4 requires
+    the lawyer to convey every offer so the client can make it. The exception is narrow: the client
+    previously indicated the proposal would be acceptable or unacceptable, or authorized the lawyer
+    to accept or reject. Client did neither, and Attorney's confidence about value is beside the
+    point. Attorney is subject to discipline. (Chapter 4, section 4.2.1)
+  why_wrong:
+    B: >-
+      This files a client decision under the lawyer's authority. The lawyer owns technical, legal
+      and tactical means — which arguments to make, which witnesses to call — but accepting or rejecting
+      a settlement is the client's own decision.
+    C: >-
+      This measures the breach by what followed it. The verdict came in below the offer, so the premise
+      is doubtful, and outcome is not the test: the violation was complete when the offer went unconveyed.
+    D: >-
+      The condition named here never happened. Client had never said what any offer would be worth
+      and had never authorized Attorney to accept or reject one, so the exception was never in play
+      and the duty applied in full.
+- id: ch04-e07
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.2.2"
+  primary_rule: "1.2"
+  rules:
+  - "1.2"
+  call_family: civil
+  difficulty: 3
+  stem: >-
+    Attorney appeared for Client in a boundary dispute with a neighboring farm. On a Friday Client
+    telephoned Attorney, ended the engagement, and told Attorney to do nothing further; neither of
+    them told opposing counsel or the court. On Monday, with no word of the discharge having reached
+    anyone, Attorney signed a stipulation withdrawing Client's objection to the farm's survey,
+    so that the court could receive it in evidence. The stipulation conceded nothing else.
+    Client had never approved it and would have refused it. Opposing counsel knew nothing of the
+    discharge and relied
+    on Attorney's continuing role in the case. The court received the survey, found it
+    persuasive, and entered judgment
+    giving the disputed strip to the farm. Is Attorney subject to civil liability?
+  options:
+    A: "Yes, only if the court later sets the stipulation aside."
+    B: "Yes, because Client is bound and may pursue a malpractice claim."
+    C: "No, because the stipulation is void once actual authority had ended."
+    D: "No, unless Client filed a notice substituting new counsel before Monday."
+  answer: B
+  why_right: >-
+    Retaining a lawyer creates apparent authority, except for the decisions reserved to the client
+    — settlement, plea, jury waiver, testimony in a criminal case. Withdrawing an objection to survey
+    evidence is none of those, so the retainer covered it, and that authority runs until the third
+    party has actual or constructive notice it ended. Attorney notified no one. The client is bound
+    and may have a malpractice claim. Attorney is subject to civil liability. (Chapter 4, section
+    4.2.2)
+  why_wrong:
+    A: >-
+      This conditions liability on relief the law forecloses. Where apparent authority exists without
+      actual authority, the client is bound and looks to the lawyer, so making Attorney's exposure
+      depend on an unwinding that will not happen leaves Client with no remedy.
+    C: >-
+      This collapses two kinds of authority that end on different events. Discharge ends actual authority,
+      but apparent authority runs until the third party has notice; opposing counsel had none, so
+      the stipulation stands and Client is bound.
+    D: >-
+      This treats one optional method as the required one. A substitution filing is one way to give
+      notice; any actual notice reaching opposing counsel before Monday would have ended the apparent
+      authority, and no notice of any kind was given.
+- id: ch04-e08
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.2.3"
+  primary_rule: "1.2"
+  rules:
+  - "1.2"
+  - "1.0"
+  - "2.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney advises Client, who sells refurbished printing presses. Client plans to list a press
+    as factory-reconditioned although Client knows it was rebuilt in a shed from salvaged parts,
+    and asked Attorney about doing so. Attorney explained that the description would be a knowing
+    misrepresentation to buyers, that it would expose Client to fraud liability, and that the state
+    trading officers open very few files a year. Client then asked whether to go ahead given those
+    odds. Attorney answered that it was Client's call and that nobody checks these listings. Client
+    ran the listing. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney's answer recommended rather than merely described the fraud."
+    B: "No, because discussing the legal consequences of proposed conduct is permitted."
+    C: "No, unless Attorney drafted the listing or handled the sale proceeds."
+    D: "No, because Attorney never told Client in terms to make the sale."
+  answer: A
+  why_right: >-
+    Rule 1.2(d) forbids counseling or assisting a client in conduct the lawyer knows is criminal
+    or fraudulent. Discussing the legal consequences of a proposed course, including that a statute
+    is rarely enforced, is permitted; advising violation is not. Attorney's second answer came straight
+    after Client asked whether to go ahead, and framed the low odds as a green light. Attorney is
+    subject to discipline. (Chapter 4, section 4.2.3)
+  why_wrong:
+    B: >-
+      Explaining consequences is permitted, including saying a statute is rarely enforced, and had
+      Attorney stopped there this would be right. The problem is the reply to what Client asked next,
+      which recommended the course rather than describing it.
+    C: >-
+      This narrows a prohibition on advice to a prohibition on hands-on help. Assisting the conduct
+      is one way to violate the rule; counseling it is the other, and counseling needs no drafting
+      and no money.
+    D: >-
+      This asks for wording the rule never requires. Telling a client it is the client's call and
+      that nobody checks, put directly to whether to proceed, communicates a recommendation as clearly
+      as an instruction would.
+- id: ch04-e09
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.1.2"
+  primary_rule: "1.16"
+  rules:
+  - "1.16"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney has acted for Client, a scrap-metal dealer, on routine supply contracts for two years
+    without incident. Midway through a new deal Client asked Attorney to close the sale through a
+    shell company in another state, to leave the buyer's name off every document, and to accept payment
+    from an account belonging to someone Client would not identify. Client offered no business reason
+    for any of it and turned evasive when asked a general question about the buyer. Attorney thought
+    the requests odd, asked nothing further, and carried on drafting the closing papers. Was it proper
+    for Attorney to continue without further inquiry?
+  options:
+    A: "Yes, because a lawyer may rely on a long-standing client's instructions."
+    B: "Yes, unless Attorney knew the transaction was criminal or fraudulent."
+    C: "No, because the duty to inquire and assess runs through the representation."
+    D: "No, unless Attorney withdraws once the closing papers are signed."
+  answer: C
+  why_right: >-
+    Rule 1.16(a) opens with a general duty: the lawyer shall inquire into and assess the facts and
+    circumstances of each representation to determine whether the lawyer may accept or continue it.
+    Comment [1] carries that obligation throughout the representation, and a change in the facts
+    may trigger further inquiry. The facts changed mid-matter, Client turned evasive, and Attorney
+    made no inquiry. Continuing was not proper. (Chapter 4, section 4.1.2)
+  why_wrong:
+    A: >-
+      This treats past dealings as a substitute for the inquiry the rule requires. A history of routine
+      work is a reason to be surprised by these requests, not a reason to skip asking; the duty attaches
+      to each representation and follows the facts as they change.
+    B: >-
+      This makes the duty depend on the very thing inquiry exists to establish. Knowledge of crime
+      or fraud is one thing the inquiry may reveal, not the condition that starts it, and a lawyer
+      who never asks would never acquire it.
+    D: >-
+      This offers a later exit in place of the inquiry then required. Withdrawal after the papers
+      are signed comes too late; the duty was to inquire and assess when the requests changed, before
+      the drafting continued.
+- id: ch04-e10
+  tier: chapter-end
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4"
+  rules:
+  - "1.4"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represented Client in an appeal, which ended when the appellate court affirmed the judgment
+    below. Client paid the final bill, collected the file, and told Attorney the relationship was
+    over. Four months later, going through the closed file for an unrelated reason, Attorney found
+    that a supplemental brief had been filed a day after the deadline and struck, and that the striking
+    had cost Client one of the arguments on appeal. Attorney had not noticed the error while the
+    representation was running and has said nothing to Client about it since. Was Attorney's silence
+    proper?
+  options:
+    A: "Yes, because the duty to disclose a material error runs to current clients."
+    B: "Yes, if Attorney reasonably believed the struck brief changed no outcome."
+    C: "No, because a lawyer must report every error to the client affected."
+    D: "No, unless Client had already learned of the struck brief from someone else."
+  answer: A
+  why_right: >-
+    ABA Formal Opinion 481 (2018), reading Rule 1.4, draws the line: a lawyer must promptly inform a current client of a
+    material error in that client's representation, and need not inform a former client of an error
+    discovered only after the relationship has ended. Client had ended the relationship before Attorney
+    found the struck brief. Attorney's silence was proper. (Chapter 4, section 4.2.4)
+  why_wrong:
+    B: >-
+      The error was material by the facts themselves, since it cost Client an argument on appeal,
+      so this rests on a premise the facts contradict. Even in a current representation the duty
+      turns on materiality, not on the lawyer's optimism about consequences.
+    C: >-
+      This extends a current-client duty to everyone a lawyer has ever acted for. The obligation
+      to speak up about a material error is owed to a current client, and an error found only after
+      the relationship has ended falls outside it.
+    D: >-
+      This hangs the result on an outside fact the rule never consults. What Client knows from other
+      sources neither creates nor removes the obligation, which ran to a current client and had lapsed
+      before the error came to light.

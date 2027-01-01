@@ -1,0 +1,1224 @@
+questions:
+- id: bank-0431
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    A lawyer for a historical preservation nonprofit is negotiating a facade restoration contract
+    on the nonprofit's behalf. The lawyer personally owns a minority stake in the construction
+    supply company that is bidding to provide the restoration materials for that same project.
+    Must the lawyer disclose the stake to the nonprofit before continuing to negotiate the
+    contract?
+  options:
+    A: "Yes, because the lawyer's own financial stake in the matter can materially limit the representation."
+    B: "No, unless the supply company's bid turns out to be the one the nonprofit accepts."
+    C: "No, because the stake is the lawyer's own property and has nothing to do with the nonprofit."
+    D: "Yes, unless the nonprofit's director already knows the lawyer invests in construction suppliers generally."
+  answer: A
+  why_right: >-
+    A lawyer's own financial stake in a matter can create a significant risk of materially
+    limiting the representation and must be disclosed to the client, since the client cannot
+    evaluate a pull on the lawyer's judgment that the client has no way to see from the outside.
+    Owning a stake in the very supply company bidding on the project the lawyer is negotiating is
+    exactly that kind of personal interest, so disclosure is required regardless of how the
+    bidding turns out. (Chapter 8, section 8.1.3)
+  why_wrong:
+    B: >-
+      Waiting to see which bid is accepted gets the timing backwards. The interest that must be
+      disclosed exists the moment the lawyer holds the stake and is negotiating the contract, not
+      only if that bidder eventually wins.
+    C: >-
+      Personal ownership is precisely why the interest can distort the lawyer's judgment on the
+      nonprofit's behalf. That the stake is the lawyer's own property is the reason disclosure is
+      required, not a reason to excuse it.
+    D: >-
+      A general awareness that the lawyer invests in the industry is not disclosure of a stake in
+      this particular bidder on this particular contract. What the client needs is the specific
+      interest.
+
+- id: bank-0432
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    A lawyer represents a warehouse owner arguing, in one case, that a fire-code provision does
+    not apply retroactively to older buildings. In a separate, unrelated case for a different
+    client before a different tribunal, the same lawyer wants to argue that the identical
+    fire-code provision does apply retroactively, to invalidate a neighbor's structure. The two cases
+    share no parties and no overlapping facts. Is it proper for the lawyer to take both positions?
+  options:
+    A: "No, because a lawyer may never argue inconsistent interpretations of the same legal provision for different clients."
+    B: "Yes, unless one ruling would create precedent likely to seriously weaken the other client's position."
+    C: "No, unless both clients expressly waive the inconsistency in a writing signed by each."
+    D: "Yes, because the two cases involve completely different clients before different tribunals."
+  answer: B
+  why_right: >-
+    Taking inconsistent legal positions for different clients in separate, unrelated cases is
+    ordinarily permitted. A conflict arises only where there is a significant risk that a decision
+    favoring one client will create a precedent likely to seriously weaken the position taken for
+    the other, for example where the two matters sit close enough that one ruling could bind or
+    persuade the other tribunal. Nothing here suggests that kind of overlap. (Chapter 8, section
+    8.1.3)
+  why_wrong:
+    A: >-
+      An outright ban overstates the rule. Lawyers routinely argue different interpretations of
+      the same statute for different clients, and that practice is ordinarily permitted absent the
+      narrow precedent-risk exception.
+    C: >-
+      No waiver step is built in here, because taking inconsistent positions in separate matters
+      is ordinarily permitted in the first place. Consent becomes relevant only if the
+      significant-risk exception is triggered.
+    D: >-
+      Different clients before different tribunals is true of nearly every case a firm handles and
+      cannot be the deciding factor by itself. What matters is whether one outcome would seriously
+      weaken the other position.
+
+- id: bank-0433
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(c)(1)"
+  rules:
+  - "1.9(c)(1)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    A lawyer represented a caterer years ago in a licensing dispute that was fully litigated,
+    published as a court opinion, and covered so widely by local news that the caterer's pricing
+    details became common knowledge across the local restaurant trade. The same lawyer now
+    represents a competitor negotiating against that caterer and privately relies on those pricing
+    figures to negotiate more effectively, telling no one outside the negotiation where the
+    figures came from. Is the lawyer subject to discipline for using the figures this way?
+  options:
+    A: "Yes, because using a former client's information to its disadvantage is never permitted."
+    B: "Yes, unless the caterer had already stopped operating by the time of the negotiation."
+    C: "No, unless the pricing figures fail to qualify as generally known in the relevant trade."
+    D: "Yes, because a published court opinion is not enough by itself to make information generally known."
+  answer: C
+  why_right: >-
+    A lawyer may use information that has become generally known adversely to a former client,
+    even though revealing such information is never excused merely because it is generally known.
+    Being technically public, such as sitting in a docket entry, is not the same as being
+    generally known, but information that becomes common knowledge across the relevant trade
+    clears that higher bar. The pricing figures here went beyond a bare public filing and became
+    common knowledge throughout the local restaurant trade, so using them adversely was permitted.
+    (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      Generally known information does carry a use exception, even though revealing such
+      information to others would remain barred. An absolute prohibition on any adverse use
+      ignores that carve-out.
+    B: >-
+      Whether the caterer is still operating has no bearing on whether the information qualifies
+      as generally known; that status turns on how widely the information is actually known, not
+      on the former client's current business activity.
+    D: >-
+      That statement correctly describes a docket entry or opinion sitting alone in a public
+      record, but it does not fit these facts, where the pricing information moved well past the
+      opinion itself and became common knowledge across the trade.
+
+- id: bank-0434
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(d)(2)"
+  rules:
+  - "1.18(d)(2)"
+  - "1.18(c)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A person telephoned a lawyer at a firm about a potential wrongful termination claim and, in
+    his opening sentences, blurted out that he had concealed a serious disciplinary record from
+    the employer. The lawyer recognized a conflict at once, since the firm represents the
+    employer, and ended the call there, taking care to hear nothing beyond what deciding whether
+    to take the case required. The firm timely screened that lawyer, gave the lawyer no part of
+    any fee from the matter, and promptly sent the person written notice. May the firm now
+    represent the employer against this person without the person's consent?
+  options:
+    A: "No, because only informed consent from both the person and the employer can cure a conflict like this."
+    B: "No, unless the person is paid a share of any fee the firm earns."
+    C: "Yes, if the employer alone consents to the firm's continued representation."
+    D: "Yes, because the consulting lawyer was timely screened, took no fee, and notice was sent."
+  answer: D
+  why_right: >-
+    A prospective-client conflict can be cured either by informed consent from both affected
+    persons or by screening, and screening under this route does not require the prospective
+    client's consent at all. The screening cure requires that the consulting lawyer took
+    reasonable measures to avoid exposure to more disqualifying information than was necessary,
+    that the lawyer is timely screened and receives no part of the fee, and that written notice is
+    promptly given. All three conditions were satisfied here. (Chapter 8, section 8.2.2)
+  why_wrong:
+    A: >-
+      Consent from both persons is one route to a cure, but screening is an independent
+      alternative that does not require the prospective client's consent at all, which is exactly
+      what the firm used here.
+    B: >-
+      Paying the prospective client a share of any fee has no place in this cure; the requirement
+      runs the other way, that the consulting lawyer receive no part of the fee from the matter.
+    C: >-
+      The employer's consent plays no role in the screening cure, which operates on its own once
+      the three screening conditions are satisfied, without needing anyone's consent.
+
+- id: bank-0435
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)"
+  rules:
+  - "1.7(b)"
+  - "1.7(b)(1)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    Two siblings jointly retained one lawyer to contest a will naming their cousin as sole
+    beneficiary, each signing a conflict waiver at intake. Midway through the case, investigation
+    revealed that one sibling had signed an older release waiving any claim to the estate, while
+    the other sibling has no such document and a strong claim that can be advanced only by
+    enforcing that release against the first sibling. Is disqualification required regardless of
+    the waivers signed at intake?
+  options:
+    A: "Yes, because no lawyer could reasonably believe competent and diligent representation of both remains possible."
+    B: "No, if both siblings reaffirm their waivers after learning about the release."
+    C: "No, because the waivers signed at intake addressed exactly this kind of risk."
+    D: "Yes, unless the lawyer can show the older release does not actually bar the first sibling's claim."
+  answer: A
+  why_right: >-
+    Waiver of a concurrent conflict requires, among other conditions, that the lawyer reasonably
+    believe competent and diligent representation of each client remains possible; where that
+    belief is unreasonable, no consent can cure the problem. Advancing the second sibling's strong
+    claim requires enforcing the release against the first sibling's own interest, so no single
+    lawyer can advance both positions at once. Consent is irrelevant once that threshold condition
+    fails. (Chapter 8, section 8.1.1)
+  why_wrong:
+    B: >-
+      A conflict that fails this threshold condition cannot be reaffirmed into validity. Once
+      competent and diligent representation of both is not reasonably possible, no consent,
+      however freshly given, changes that.
+    C: >-
+      Waivers signed before this divergence came to light could not have addressed a risk that had
+      not yet materialized in this specific form, and even a broader waiver could not reach a
+      conflict this condition rules out entirely.
+    D: >-
+      The divergence exists the moment advancing one sibling's claim requires enforcing the
+      release against the other, regardless of how a later challenge to the release's validity
+      might turn out.
+
+- id: bank-0436
+  tier: bank
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Two roommates are charged together with running an unlicensed food cart business without
+    health permits. One roommate handled the money and the permit paperwork, while the other only
+    helped with food preparation and knew nothing about the licensing side. A single lawyer is
+    asked to represent both roommates from arraignment through trial. Is it proper for the lawyer
+    to accept joint representation of both defendants?
+  options:
+    A: "Yes, because criminal co-defendants may always be jointly represented if each of them gives informed consent."
+    B: "No, unless the lawyer reasonably believes both can be competently represented and both give written consent."
+    C: "No, because a lawyer may never represent two people charged together in a criminal case."
+    D: "Yes, unless the prosecutor formally objects to the joint representation at arraignment."
+  answer: B
+  why_right: >-
+    A lawyer ordinarily should not represent two criminal co-defendants, because their interests
+    are very likely to diverge given different defenses, differing culpability, or the risk that
+    one will blame the other. That risk is squarely present here, since one roommate handled the
+    money and permits and the other did not. Joint representation is not an outright ban, but it
+    is proper only where the lawyer can reasonably believe each client will get competent and
+    diligent representation and each gives informed consent confirmed in writing. (Chapter 8,
+    section 8.1.3)
+  why_wrong:
+    A: >-
+      Consent alone does not resolve the underlying risk that these particular co-defendants'
+      interests will diverge. The lawyer's own reasonable belief that both can be competently
+      represented is a separate condition that consent cannot supply.
+    C: >-
+      The caution against representing criminal co-defendants is strong but not absolute, so a
+      flat never overstates a rule that instead asks whether these interests are likely to diverge
+      on the particular facts.
+    D: >-
+      The prosecutor's view has no role in this analysis, which turns on whether the two
+      defendants' own interests are likely to diverge, not on what the opposing party thinks of
+      the arrangement.
+
+- id: bank-0437
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)(1)"
+  rules:
+  - "1.10(a)(1)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    A lawyer at a mid-size firm is in a long-term romantic relationship with opposing counsel in a
+    commercial lease dispute the firm is handling. Three other lawyers at the firm are assigned to
+    the file, none of whom has any relationship with opposing counsel, and each works the file
+    independently of the lawyer in the relationship. Is the entire firm disqualified from the
+    lease dispute?
+  options:
+    A: "Yes, because any personal relationship with opposing counsel automatically disqualifies the entire firm."
+    B: "No, because a close personal relationship with opposing counsel is never a conflict at all."
+    C: "No, unless the relationship also significantly risks materially limiting the other lawyers' representation."
+    D: "Yes, unless the relationship is disclosed to the client before the case begins."
+  answer: C
+  why_right: >-
+    A conflict resting solely on one lawyer's personal interest, such as a close personal
+    relationship with opposing counsel, is not imputed to the rest of the firm where it presents
+    no significant risk of materially limiting the other lawyers' representation. The three other
+    lawyers here work the file independently and have no connection to opposing counsel, so absent
+    some further showing of risk to their own work, the firm is not automatically disqualified.
+    (Chapter 9, section 9.1)
+  why_wrong:
+    A: >-
+      Automatic firm-wide disqualification overstates the rule, which treats a purely personal
+      conflict as one that stays with the individual lawyer unless it also threatens the other
+      lawyers' independence.
+    B: >-
+      The relationship is a real conflict for the individual lawyer involved; the question is only
+      whether that conflict spreads to the rest of the firm, not whether it exists at all.
+    D: >-
+      Disclosure to the client is not what determines imputation here; what determines it is
+      whether the relationship poses a significant risk to the other lawyers' own representation.
+
+- id: bank-0438
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(c)"
+  rules:
+  - "1.11(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A lawyer who worked for a state agency learned confidential information about a business's
+    licensing status that the agency is barred from disclosing and that is not otherwise public.
+    After the lawyer moved to private practice, a client asked the new firm to take a matter
+    adverse to that business in which the information could be used to the business's material
+    disadvantage. The firm assigned the matter to a different lawyer, timely screened the lawyer
+    who holds the information, and apportioned that lawyer no part of the fee, but sent no notice
+    to the agency. Is it proper for the firm to continue the representation?
+  options:
+    A: "No, because a lawyer's confidential-government-information conflict is never imputed to the firm at all."
+    B: "No, unless the business itself consents to the firm's continued representation."
+    C: "Yes, because timely screening and fee-withholding cure this conflict without agency notice."
+    D: "No, because the firm never gave the appropriate government agency any written notice of the screen."
+  answer: C
+  why_right: >-
+    Where a lawyer knows he holds confidential government information, acquired while a public
+    officer or employee, that could be used to a
+    person's material disadvantage, that lawyer may not handle the adverse matter, but the
+    resulting imputed disqualification of the firm is cured by timely screening and apportioning
+    the lawyer no part of the fee. Unlike the ordinary former-government-lawyer cure, written
+    notice to the agency is not required for this protection. The firm screened in time, withheld
+    the fee, and gave the matter to another lawyer. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      The conflict is imputed by default; it takes a proper screen and fee-withholding to cure it,
+      not an automatic exemption from imputation in the first place.
+    B: >-
+      The business's consent plays no role in this particular cure, which operates through
+      screening and fee-withholding alone.
+    D: >-
+      Written notice to the agency is exactly what this cure does not require, which is the
+      feature that distinguishes it from the ordinary former-government-lawyer screening rule.
+
+- id: bank-0439
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(d)"
+  rules:
+  - "1.11(d)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A government antitrust attorney is personally and substantially investigating a proposed
+    merger between two companies. During the investigation, the attorney begins negotiating for a
+    job with the law firm representing one of the merging companies in that same investigation. Is
+    the attorney subject to discipline?
+  options:
+    A: "Yes, because the attorney is negotiating with counsel for a party in a matter handled personally."
+    B: "No, unless the attorney accepts the job offer before the investigation concludes."
+    C: "No, because a government lawyer may freely seek private employment at any point during service."
+    D: "Yes, unless opposing counsel in the merger investigation raises the issue with the agency first."
+  answer: A
+  why_right: >-
+    A lawyer currently in government service may not negotiate for private employment with any
+    person who is a party, or counsel for a party, in a matter the lawyer is participating in
+    personally and substantially. The attorney here is personally investigating the merger and has
+    begun job talks with the very firm representing one of the merging parties in that
+    investigation, which is the negotiation the rule forbids. (Chapter 9, section 9.2.1)
+  why_wrong:
+    B: >-
+      The violation is in the negotiating itself, not in accepting an offer; waiting to see
+      whether an offer is accepted misplaces the moment the rule is triggered.
+    C: >-
+      Government lawyers may seek private employment generally, but not by negotiating with a
+      party or that party's counsel in a matter they are currently handling personally and
+      substantially, which is exactly what happened here.
+    D: >-
+      Whether opposing counsel notices or objects has no bearing on whether the attorney's own
+      negotiation violated the rule, which turns on the attorney's conduct, not on a third party's
+      reaction to it.
+
+- id: bank-0440
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(b)"
+  rules:
+  - "1.12(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A lawyer serving as a law clerk to a trial judge is assigned to a complex antitrust case.
+    Midway through the case, the clerk begins discussing a possible associate position with the
+    law firm representing one of the parties in that case. The clerk says nothing to the judge
+    about the discussions. Was it proper for the clerk to begin those discussions?
+  options:
+    A: "Yes, because law clerks may always negotiate for private employment during a pending case."
+    B: "No, unless the clerk notified the judge before the discussions began."
+    C: "No, because a law clerk may never negotiate for employment with a party appearing before the court."
+    D: "Yes, if the judge is unaware of which firm the clerk is speaking with."
+  answer: B
+  why_right: >-
+    A judge, adjudicative officer, arbitrator, mediator, or other neutral may not negotiate for
+    employment with a party or counsel for a party in a matter the person is handling personally
+    and substantially. A law clerk gets a narrow exception and may negotiate for such employment,
+    but only after first notifying the judge. This clerk began discussions with a party's firm in
+    the pending case without any prior notice to the judge, which falls outside that exception.
+    (Chapter 9, section 9.2.2)
+  why_wrong:
+    A: >-
+      The general prohibition applies to law clerks too, subject only to the narrow exception that
+      requires notifying the judge first; an unqualified permission ignores that requirement.
+    C: >-
+      An absolute ban misstates the rule, which does allow a clerk to negotiate for such
+      employment, but only after first notifying the judge, not never under any circumstances.
+    D: >-
+      Whether the judge happens to know which firm is involved is not the trigger; what the
+      exception requires is that the clerk notify the judge of the negotiation before it begins.
+
+- id: bank-0441
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.3.1"
+  primary_rule: "1.13(g)"
+  rules:
+  - "1.13(g)"
+  - "1.7(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A lawyer represents a small manufacturing company and is asked to represent its chief
+    executive personally in a dispute that also involves the company. The chief executive signs
+    all of the company's retainer agreements. She signs one written consent on the company's
+    behalf approving the dual representation and a second written consent in her own name. No
+    other officer, no director, and no shareholder is consulted. Is it proper for the lawyer to
+    take on the dual representation?
+  options:
+    A: "No, because a lawyer for an organization may never also represent one of its officers."
+    B: "Yes, because the chief executive signed for the company and for herself in writing."
+    C: "No, unless an official other than the chief executive, or the shareholders, consents for the company."
+    D: "Yes, unless the opposing party objects to the lawyer appearing for both the company and the executive."
+  answer: C
+  why_right: >-
+    A lawyer representing an organization may also represent one of its constituents, but that
+    dual representation remains subject to the full concurrent-conflict analysis. Where that
+    analysis requires the organization's consent, the consent must be given by an appropriate
+    official of the organization other than the individual who is to be represented, or by the
+    shareholders. The chief executive cannot supply the company's consent to her own dual
+    representation, so the arrangement is not proper as structured. (Chapter 9, section 9.3.1)
+  why_wrong:
+    A: >-
+      Dual representation of an organization and one of its constituents is expressly permitted
+      subject to the ordinary conflict analysis, not barred outright.
+    B: >-
+      Signing both consents herself is precisely the defect. The organization's consent must come
+      from someone other than the individual being represented, or from the shareholders, so her
+      signature on the company's side is worth nothing here.
+    D: >-
+      The opposing party's view has no role in this analysis. What matters is who is authorized to
+      give the organization's informed consent to the dual representation.
+
+- id: bank-0442
+  tier: bank
+  chapter: "11-ch09.md"
+  section: "9.3.1"
+  primary_rule: "1.7"
+  rules:
+  - "1.7"
+  - "1.13(a)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A lawyer represents a regional grocery chain on employment matters. A wholly separate
+    subsidiary of the chain's parent company, with no shared management and no information-sharing
+    arrangement with the grocery chain, is sued by an unrelated party. Nothing in the lawyer's
+    engagement says anything about affiliates. The same lawyer is asked to represent the plaintiff
+    against that subsidiary. May the lawyer take the plaintiff's case against the subsidiary?
+  options:
+    A: "Yes, because a lawyer may take any matter adverse to a client's affiliate without exception."
+    B: "No, unless the grocery chain gives informed consent confirmed in writing to the new representation."
+    C: "No, because representing one company automatically makes every entity in its corporate family a client."
+    D: "Yes, unless the circumstances show the affiliate should also be treated as the lawyer's client."
+  answer: D
+  why_right: >-
+    Representing an organization does not, by virtue of that representation alone, necessarily
+    make its parent, subsidiary, or other affiliate a client, so a lawyer is not automatically
+    barred from taking a matter adverse to an affiliate. The bar arises only where the
+    circumstances show the affiliate should also be considered a client, where there is an
+    understanding that the lawyer will avoid such adverse work, or where the lawyer's duties to
+    either client would likely limit the other representation materially. Nothing here suggests
+    any of those. (Chapter 9, section 9.3.1)
+  why_wrong:
+    A: >-
+      An unqualified permission goes too far. Circumstances such as an understanding to avoid
+      adverse work, or a real risk of materially limiting either representation, can make the
+      affiliate off-limits.
+    B: >-
+      Consent would be needed only if the affiliate counted as a client or the adverse work would
+      materially limit the existing representation. On these facts neither is true, so there is no
+      conflict for the grocery chain to waive.
+    C: >-
+      Corporate affiliation alone does not automatically extend client status to every related
+      entity; the rule requires something more before an affiliate is treated as a client too.
+
+- id: bank-0443
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(c)"
+  rules:
+  - "1.8(c)"
+  - "1.7(a)(2)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    An elderly client, without any prompting from the lawyer, tells the lawyer that she wants to
+    name the lawyer as executor of her estate in her upcoming will, a role that pays a customary
+    executor's commission. The lawyer neither encourages nor discourages the idea and drafts the
+    will provision naming the lawyer as executor. Is drafting that provision proper?
+  options:
+    A: "No, because a lawyer may never prepare a client's will naming the lawyer as a fiduciary."
+    B: "No, unless the client is a relative of the lawyer or of the recipient."
+    C: "Yes, because seeking appointment as executor is tested as a conflict, not as a gift."
+    D: "Yes, unless the commission the lawyer would earn falls below a set dollar threshold."
+  answer: C
+  why_right: >-
+    The rule against soliciting a substantial gift or drafting an instrument that gives the lawyer
+    a substantial gift does not bar a lawyer from seeking appointment as executor or another
+    potentially lucrative fiduciary position. That question is tested instead under the
+    concurrent-conflict rule, asking whether the lawyer's own interest in the appointment creates
+    a significant risk of materially limiting the advice given about who should serve. This client
+    raised the idea unprompted and the lawyer did nothing to push it. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      An outright ban misstates the rule, which specifically carves out seeking appointment as
+      executor from the general prohibition on drafting gift instruments for the lawyer's benefit.
+    B: >-
+      Whether the client is a relative matters to the separate question of drafting an instrument
+      giving the lawyer a substantial personal gift; it has no bearing on the distinct
+      executor-appointment analysis at issue here.
+    D: >-
+      No dollar threshold appears in this analysis; the fiduciary-appointment question turns on
+      whether the lawyer's interest in serving creates a significant risk to the advice given, not
+      on the size of the commission.
+
+- id: bank-0444
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(d)"
+  rules:
+  - "1.8(d)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A defense lawyer represents a client accused of a high-profile art forgery scheme. The trial
+    ends in a conviction and the lawyer continues to represent the client on appeal. While that
+    appeal is still pending, a publisher offers the lawyer a book deal based substantially on
+    information from the case, and the lawyer signs it. Is the lawyer subject to discipline?
+  options:
+    A: "Yes, because a lawyer may never acquire literary rights based on a client's case."
+    B: "Yes, unless the lawyer's representation, including the appeal, had already ended before the deal."
+    C: "No, because the book deal does not affect the client's interest in the outcome of the case."
+    D: "No, unless the client specifically objects to the book deal before it is signed."
+  answer: B
+  why_right: >-
+    Prior to the conclusion of the representation, a lawyer may not make or negotiate an agreement
+    giving the lawyer literary or media rights to an account based substantially on information
+    relating to the representation. The trigger is the end of the lawyer's own representation, and
+    this lawyer is still representing the client on the pending appeal, so signing the book deal
+    now falls inside the prohibited window. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      The rule is not a permanent ban; a lawyer may acquire such rights once the representation,
+      including any appeal the lawyer is handling, has concluded.
+    C: >-
+      The concern the rule addresses is exactly that such a deal gives the lawyer a financial
+      stake in how the case is portrayed, which can pull against the client's own interest in the
+      outcome, whatever the lawyer's intentions.
+    D: >-
+      The client's objection is not the trigger for this rule; the timing of the deal relative to
+      the conclusion of the representation is what determines whether it was permitted.
+
+- id: bank-0445
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(i)"
+  rules:
+  - "1.8(i)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A lawyer is litigating a dispute over who owns a working tugboat. As part of the pay for that
+    case, the lawyer accepts a one-tenth share in the tugboat itself. Was it proper for the lawyer
+    to accept that share?
+  options:
+    A: "Yes, because a lawyer may always take a share of a client's property as a fee."
+    B: "Yes, unless the litigation ultimately settles rather than going to trial."
+    C: "No, because a lawyer may never acquire any interest in the subject matter of litigation."
+    D: "No, unless the interest is a lien authorized by law or a proper contingent fee."
+  answer: D
+  why_right: >-
+    A lawyer may not acquire a proprietary interest in the cause of action or the subject matter of
+    litigation the lawyer is conducting, apart from two narrow exceptions: a lien authorized by law
+    to secure the lawyer's fee or expenses, and a contingent fee in a civil case meeting the
+    reasonableness and writing requirements. A one-tenth share in the tugboat, taken as pay for the
+    suit over who owns it, fits neither exception. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Always goes too far. A share of a client's property can be a lawful fee for work outside a
+      lawsuit, if the rule on business deals with clients is met. It is off limits when the property
+      is what the lawyer is litigating over.
+    B: >-
+      Whether the case settles or goes to trial does not change whether the share fits one of the
+      two narrow exceptions, and here it fits neither.
+    C: >-
+      An absolute ban overstates the rule, which does allow a lien authorized by law or a proper
+      contingent fee; the problem here is that an outright share in the tugboat is neither of those.
+
+- id: bank-0446
+  tier: bank
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(j)"
+  rules:
+  - "1.8(j)"
+  - "1.7(a)(2)"
+  - "1.10(a)(1)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    A lawyer at a firm begins a romantic and sexual relationship with a current client after the
+    representation began. The lawyer's partner at the firm continues working on unrelated matters
+    for the same client. Is the firm as a whole disqualified from continuing to represent the
+    client?
+  options:
+    A: "Yes, because the sexual-relations bar always spreads to every other lawyer in the firm."
+    B: "No, because a violation of the sexual-relations rule never concerns any other lawyer there."
+    C: "Yes, unless the involved lawyer immediately withdraws from representing this particular client."
+    D: "No, unless the relationship also significantly risks materially limiting the other lawyers' representation."
+  answer: D
+  why_right: >-
+    The bar on sexual relations with a client is personal to the involved lawyer and is the one
+    paragraph that is not imputed to the firm. The same facts, however, ordinarily also create a
+    personal-interest conflict under the concurrent-conflict rule, and that conflict is imputed to
+    the firm unless it presents no significant risk of materially limiting the other lawyers'
+    representation. The firm's position turns on that separate significant-risk question. (Chapter
+    10, section 10.2)
+  why_wrong:
+    A: >-
+      The sexual-relations bar itself is expressly personal to the involved lawyer and does not
+      automatically spread to the firm; what can spread is the related personal-interest conflict,
+      subject to its own significant-risk test.
+    B: >-
+      The same facts almost always create a related personal-interest conflict, and that
+      conflict's imputation to the firm is very much at issue, even though the sexual-relations
+      bar itself stays personal.
+    C: >-
+      Withdrawal by the involved lawyer does not, by itself, answer whether the relationship poses
+      a significant risk to the other lawyers' independent representation, which is the actual
+      test for the firm.
+
+- id: bank-0447
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.2.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    A lawyer is subpoenaed to reveal the name of a client who anonymously retained the lawyer to
+    explore purchasing a competitor's assets. Revealing the client's identity on these particular
+    facts would itself disclose that the client sought legal advice on a hostile takeover strategy
+    that is not yet public. Must the lawyer reveal the client's identity?
+  options:
+    A: "No, because naming the client would itself disclose a privileged communication about the takeover."
+    B: "Yes, because client identity and fee arrangements are never protected from compelled disclosure."
+    C: "Yes, because a subpoena always overrides any privilege that might otherwise apply."
+    D: "No, unless the client's business competitor specifically demands the name in writing."
+  answer: A
+  why_right: >-
+    Who the client is, and what the client pays, are generally outside the privilege. The exception
+    is narrow: where the name alone would give away what was said in confidence, the name is
+    protected too. Naming this client would disclose that the client sought legal advice about a
+    hostile takeover strategy, which is exactly the communication the narrow exception was built to
+    protect, so the lawyer need not reveal the name. (Chapter 6, section 6.2.1)
+  why_wrong:
+    B: >-
+      Identity and fee arrangements are generally unprotected, but never is too strong. The narrow
+      exception, where naming the client would itself expose a privileged communication, is what
+      protects identity here.
+    C: >-
+      A subpoena does not override genuine privilege; it can compel disclosure of unprivileged
+      material, but privilege remains a valid ground to withhold what a subpoena seeks.
+    D: >-
+      Who is asking for the name has no bearing on whether the narrow identity exception applies;
+      what matters is whether revealing the name would itself disclose a privileged communication.
+
+- id: bank-0448
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.1.2"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    During a confidential call between a client and a lawyer about a business dispute, the
+    lawyer's paralegal listens in to take notes for the file. Separately, the client's teenage
+    child, home from school, wanders into the next room and overhears part of the call without
+    either party noticing. Which of the following best describes whether the call remains
+    privileged?
+  options:
+    A: "All of it loses privilege, because any third person hearing the call destroys privilege entirely."
+    B: "None of it loses privilege, because the paralegal is a privilege-preserving agent and the child an eavesdropper."
+    C: "Only the portion the child overheard loses privilege, because any eavesdropper unnecessary to the call destroys it."
+    D: "Only the portion the paralegal heard loses privilege, because a paralegal may not receive privileged communications."
+  answer: B
+  why_right: >-
+    A person whose help the lawyer needs does not break the privilege, so the paralegal's presence
+    on the call changes nothing. A listener nobody knows about does not end it either, though a
+    court may keep that listener from testifying, so the child in the next room does not strip the
+    call of its protection. What would end it is an outsider who is allowed to sit in and is not
+    needed. (Chapter 6, section 6.1.2)
+  why_wrong:
+    A: >-
+      A blanket rule that any third person destroys privilege sweeps in agents like the paralegal,
+      who are specifically recognized as preserving it rather than destroying it.
+    C: >-
+      An unnoticed listener does not end the privilege. An outsider who is let in on the call, and
+      is not needed there, is the one who does.
+    D: >-
+      A paralegal is exactly the kind of agent whose presence preserves privilege rather than
+      undermining it, so this option gets the paralegal's role backwards.
+
+- id: bank-0449
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.2.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Two former business partners were jointly represented by one lawyer years ago in forming their
+    partnership agreement. The partnership has since dissolved acrimoniously, and the two former
+    partners are now suing each other over the winding-up accounting. One partner tries to block
+    the other from testifying about what was said to the lawyer during the joint partnership
+    formation meetings, invoking privilege. Which of the following best states whether that
+    privilege claim is valid?
+  options:
+    A: "Valid, because privilege survives even between former joint clients suing each other."
+    B: "Valid, unless a court specifically orders that the privilege be waived by both parties."
+    C: "Not valid, because privilege disappears entirely once any joint representation comes to an end."
+    D: "Not valid, unless the communication falls outside what the two discussed during the joint representation."
+  answer: D
+  why_right: >-
+    When two clients who shared the lawyer sue each other in a civil case, neither can use the
+    privilege to keep out what was said in the shared matter. The formation meetings are exactly
+    what the two discussed together during that joint representation, so the privilege claim fails
+    as to that subject, though a genuinely separate communication outside the scope of the joint
+    representation could still be independently privileged. (Chapter 6, section 6.2.1)
+  why_wrong:
+    A: >-
+      This is precisely the situation the exception targets; privilege does not survive between
+      former joint clients suing each other over matters from their joint representation.
+    B: >-
+      No court order is needed to remove the privilege here; the exception for former joint
+      clients operates on its own once they are litigating against each other over the joint
+      matter.
+    C: >-
+      Privilege does not vanish for all purposes once a joint representation ends; it remains
+      effective against outsiders, and only the exception between the former joint clients
+      themselves removes it here.
+
+- id: bank-0450
+  tier: bank
+  chapter: "08-ch06.md"
+  section: "6.3.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    An insurer's non-lawyer claims investigator, hired by defense counsel to prepare for
+    anticipated litigation, drafts a summary memo of witness interviews after a workplace
+    accident. Defense counsel later voluntarily shows an unredacted copy of that memo, which holds
+    no mental impressions, to opposing counsel during settlement talks. Counsel separately
+    prepared, and never showed anyone, a different memo containing counsel's own mental
+    impressions about trial strategy. Which of the following best describes the effect of
+    disclosing the first memo?
+  options:
+    A: "It waives protection for all related material in the file, including the strategy memo."
+    B: "It waives protection for the strategy memo unless the claims investigator personally objects to the disclosure."
+    C: "It has no effect on the strategy memo, because a non-lawyer investigator's material is never work product."
+    D: "It has no effect on the strategy memo's protection, unless the attorney voluntarily discloses that memo too."
+  answer: D
+  why_right: >-
+    Work product created by any agent working on the client's behalf, lawyer or not, is protected
+    equally, so the investigator's non-lawyer status is beside the point. Work product is usually
+    waived by the attorney (the client can waive it too), and waiving ordinary work product does not
+    waive opinion work product. The attorney's own mental impressions remain protected unless that separate document
+    is itself disclosed. (Chapter 6, section 6.3.1)
+  why_wrong:
+    A: >-
+      Waiver of one document's ordinary work product does not spread to a different document
+      holding the attorney's mental impressions; the two tiers of protection are waived
+      independently.
+    B: >-
+      The investigator has no power to waive or preserve protection; that power sits with the
+      attorney (and the client), not with the person who created the underlying material.
+    C: >-
+      Material prepared by a non-lawyer agent working on the client's behalf is protected exactly
+      as if a lawyer had prepared it, so this option misstates the doctrine's reach.
+
+- id: bank-0451
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  - "1.6(b)(1)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    A lawyer learns that a storage tank at a client's plant is leaking a chemical, and that
+    serious illness among people living nearby is reasonably certain unless the leak is stopped.
+    The lawyer could report the leak to health authorities under a permitted exception. Instead
+    the lawyer spends a day persuading the client to shut the tank down and warn the neighbors,
+    which the client then does, so no report is ever needed. Was it proper for the lawyer to try
+    persuasion first?
+  options:
+    A: "Yes, because a lawyer should first try having the client act so disclosure becomes unnecessary."
+    B: "No, because any delay before using a permitted exception is itself a violation."
+    C: "Yes, unless the day spent on persuasion itself increased the risk to the neighbors."
+    D: "No, unless the client agreed in advance to be persuaded before any deadline passed."
+  answer: A
+  why_right: >-
+    Whenever feasible, a lawyer should first try to convince the client to act in a way that
+    removes the need to reveal anything at all, and any adverse disclosure that follows must be no
+    greater than the lawyer reasonably believes necessary. The day this lawyer spent on persuasion
+    succeeded and removed the need for any disclosure, which is exactly the approach the rule
+    favors. (Chapter 7, section 7.1)
+  why_wrong:
+    B: >-
+      A brief, reasonable attempt at persuasion before using a permitted exception is not itself a
+      violation; the rule specifically encourages that step wherever it is feasible.
+    C: >-
+      Nothing in the rule conditions the propriety of trying persuasion first on a separate
+      showing about increased risk, and on these facts the attempt worked and the harm was
+      averted.
+    D: >-
+      No advance agreement from the client is required before a lawyer may try to persuade the
+      client to act voluntarily; that step does not depend on the client's prior consent to be
+      persuaded.
+
+- id: bank-0452
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    During a heated moment in a divorce case, a client tells the lawyer that he is going to run
+    his ex-spouse off the road that night and that he means it. May the lawyer disclose this to
+    prevent the threatened harm, even though the threat comes from the lawyer's own client rather
+    than an outsider?
+  options:
+    A: "No, because the exception does not reach threats made by the lawyer's own client."
+    B: "Yes, if the lawyer reasonably believes the threat is genuine and the harm reasonably certain."
+    C: "No, unless the lawyer's own services were somehow used to plan the threatened act."
+    D: "Yes, because any statement made in anger during a case automatically qualifies."
+  answer: B
+  why_right: >-
+    The exception for reasonably certain death or substantial bodily harm covers threats from any
+    source, including a client threatening someone else, and it requires no connection between the
+    lawyer's services and the threat. What it does require is that death or substantial bodily
+    harm be reasonably certain, so a lawyer who reasonably believes this statement reflects a
+    genuine, serious threat may disclose it. (Chapter 7, section 7.2.1)
+  why_wrong:
+    A: >-
+      This exception explicitly reaches threats from any source, including the client's own
+      threats against others, so excluding client threats gets the rule backwards.
+    C: >-
+      A services nexus is required for the financial-harm exceptions, not for the exception
+      covering death or substantial bodily harm, which needs no connection to the lawyer's own
+      work at all.
+    D: >-
+      Not every angry statement automatically qualifies. The standard is reasonably certain death
+      or substantial bodily harm, which an offhand remark the lawyer does not take seriously would
+      not meet.
+
+- id: bank-0453
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(2)"
+  rules:
+  - "1.6(b)(2)"
+  - "1.6(b)(3)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A lawyer handles routine employment matters for a company. While doing that work the lawyer
+    learns that the company's owner is defrauding outside investors, using offering documents a
+    different firm drafted years ago. The lawyer had no hand in those documents, and nothing the
+    lawyer has done has played any part in the scheme. Several investors have already lost large
+    sums and more money is still coming in. May the lawyer reveal what she learned to the
+    defrauded investors?
+  options:
+    A: "Yes, if the fraud is reasonably certain to cause substantial injury to the investors' property."
+    B: "Yes, because a lawyer may always reveal a client's ongoing fraud to the people it harms."
+    C: "No, unless the client used the lawyer's own services to further the fraud on the investors."
+    D: "No, because the financial-harm exceptions reach only injury that has not yet occurred."
+  answer: C
+  why_right: >-
+    Both financial-harm exceptions, the one that prevents a client's crime or fraud and the one
+    that mitigates or rectifies injury already done, share a services nexus: the client must have
+    used or be using the lawyer's own services in furtherance of the wrongdoing. Here the offering
+    documents came from a different firm years ago and nothing the lawyer did advanced the scheme,
+    so neither prong opens and the confidentiality duty holds. (Chapter 7, section 7.2.2)
+  why_wrong:
+    A: >-
+      Substantial financial injury is only one element. Finding it in the facts does not excuse
+      checking the services nexus, which these facts defeat.
+    B: >-
+      There is no general permission to reveal a client's fraud to those it harms. The
+      financial-harm exceptions are narrow and both require that the client have used the lawyer's services.
+    D: >-
+      One of the two prongs reaches injury that has already resulted, not only injury still to
+      come, so this misstates the reach of the rectify prong. The real defect here is the missing
+      services nexus.
+
+- id: bank-0454
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(7)"
+  rules:
+  - "1.6(b)(7)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A lawyer is in early, purely exploratory talks about possibly joining a new firm, with nothing
+    substantive scheduled yet. Before any real hiring discussion has begun, the lawyer
+    preemptively emails the prospective new firm a full list of client names and matter summaries,
+    in case it becomes useful later. Is the lawyer subject to discipline?
+  options:
+    A: "No, because a lawyer may always share client information when considering a move to a new firm."
+    B: "No, unless the new firm turns out to represent one of the disclosed clients' adversaries."
+    C: "Yes, because no conflicts-check exception ever permits disclosing client information during a firm transition."
+    D: "Yes, unless substantive discussions about the new relationship had already begun before the disclosure."
+  answer: D
+  why_right: >-
+    A lawyer may reveal limited information to detect and resolve conflicts of interest when
+    changing firms, but only where substantive discussions about the new relationship have already
+    begun, and even then disclosure is limited to what conflicts detection actually requires and
+    must not compromise privilege or prejudice the client. Sending a full list of client names and
+    matter summaries before any substantive discussion had begun falls outside that narrow
+    exception. (Chapter 7, section 7.2.3)
+  why_wrong:
+    A: >-
+      The permission to share such information is conditioned on substantive discussions having
+      already begun, among other limits, not a general license to share client information any
+      time a move is being considered.
+    B: >-
+      Whether the new firm happens to represent an adversary of a disclosed client does not create
+      or excuse the violation; the problem is that the disclosure was premature and overbroad
+      regardless of that coincidence.
+    C: >-
+      The conflicts-check exception does exist and can permit some disclosure once its conditions
+      are met; the issue here is that those conditions, particularly substantive discussions
+      having begun, were not satisfied.
+
+- id: bank-0455
+  tier: bank
+  chapter: "09-ch07.md"
+  section: "7.3.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  - "3.3"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    A criminal defense lawyer discovers mid-trial that the client lied on the stand about an
+    alibi. The lawyer urges correction, which the client refuses, then moves to withdraw, which
+    the court denies, and then discloses the false testimony to the tribunal as required. The jury
+    nonetheless acquits the client. A month later, at a public event, someone asks the lawyer to
+    confirm whether the client really lied at trial. Must the lawyer stay silent about it now?
+  options:
+    A: "Yes, because the disclosure duty ended with the acquittal and confidentiality still protects the information."
+    B: "No, because the earlier disclosure to the tribunal already stripped the matter of confidentiality."
+    C: "Yes, unless the client has since died or a court later reopened the criminal case."
+    D: "No, because an acquittal is a public record open to comment by anyone involved."
+  answer: A
+  why_right: >-
+    The perjury disclosure duty ends when the proceeding concludes, and an acquittal ends a
+    criminal proceeding because double jeopardy bars any retrial. Once that duty ends, the
+    underlying confidentiality duty, which is broader and outlasts the matter, still bars
+    voluntary disclosure of information relating to the representation, so the lawyer must decline
+    to confirm anything at the public event. (Chapter 7, section 7.3.1)
+  why_wrong:
+    B: >-
+      The earlier disclosure was a narrow, required communication to the tribunal alone. It did
+      not strip the matter of confidentiality for all other purposes, including casual public
+      comment.
+    C: >-
+      Neither condition helps. Confidentiality survives the client's death, and an acquittal
+      cannot be reopened because the Double Jeopardy Clause bars retrial, so there is no case to
+      return to.
+    D: >-
+      Being a matter of public record does not lift the confidentiality duty, since publicly
+      available information is not the same as information the lawyer is free to discuss, and the
+      duty continues to bind the lawyer regardless.
+
+- id: bank-0456
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  primary_rule: "1.15(b)"
+  rules:
+  - "1.15(b)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    A lawyer deposits a small amount of firm money into the client trust account solely to cover a
+    monthly bank maintenance fee charged against the pooled trust account, keeping a log showing
+    that this amount belongs to the firm. Is this deposit proper?
+  options:
+    A: "No, because a lawyer may never deposit personal or firm funds into the client trust account for any reason."
+    B: "Yes, unless the amount deposited exceeds what is minimally necessary to cover the bank service charges."
+    C: "Yes, because any small deposit of firm money into trust is permitted so long as it is later documented."
+    D: "No, unless the client is notified in advance that firm money will be deposited into the trust account."
+  answer: B
+  why_right: >-
+    A lawyer may deposit personal or firm funds into the trust account solely to pay bank
+    service charges, only in the amount necessary for that purpose, with records showing which
+    part of
+    the funds belongs to the lawyer. Depositing a small, documented amount to cover the monthly
+    maintenance fee fits within that narrow exception, so long as the amount does not exceed what
+    the charges actually require. (Chapter 20, section 20.1.1)
+  why_wrong:
+    A: >-
+      An absolute ban overstates the rule, which carves out exactly this situation, a deposit
+      solely to cover bank service charges in the amount necessary.
+    C: >-
+      The exception is not any small deposit; it is specifically limited to bank service
+      charges in the amount necessary, not any purpose a lawyer might later document.
+    D: >-
+      No client notice requirement appears in this narrow exception; what it requires is that the
+      deposit be limited to bank charges and that records show which part is the lawyer's own
+      money.
+
+- id: bank-0457
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.1"
+  primary_rule: "1.15(a)"
+  rules:
+  - "1.15(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    A lawyer holds a client's rare coin collection during a probate matter, storing it in an
+    unlocked desk drawer without any inventory list or label identifying it as the client's,
+    alongside the lawyer's own coin collection. Nothing is lost or damaged, and the collection is
+    returned intact when probate closes. Is the lawyer subject to discipline?
+  options:
+    A: "No, because the collection was ultimately returned to the client undamaged."
+    B: "No, unless the client can show a specific coin went missing while in the lawyer's possession."
+    C: "Yes, because the property was never identified and segregated as the client's at receipt."
+    D: "Yes, unless the lawyer's own coin collection was clearly more valuable than the client's."
+  answer: C
+  why_right: >-
+    Any property of a client received in connection with a representation must be identified as
+    belonging to that person, labeled and inventoried, kept physically separate from the lawyer's
+    own property, and appropriately safeguarded at the standard of a professional fiduciary. That
+    duty is not conditioned on any later loss or harm. The collection sat unlabeled among the
+    lawyer's own coins from the moment it was received, so the violation occurred at receipt
+    regardless of its safe return. (Chapter 20, section 20.2.1)
+  why_wrong:
+    A: >-
+      A safe eventual return does not cure the failure to identify and segregate the property at
+      the time it was received; the duty is not conditioned on the outcome.
+    B: >-
+      No showing of an actual loss is required to establish this violation; the failure to label
+      and segregate the property is itself the violation, independent of whether anything went
+      missing.
+    D: >-
+      The relative value of the two collections has no bearing on whether the client's property
+      was properly identified and segregated at receipt.
+
+- id: bank-0458
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.2.2"
+  primary_rule: "1.15(d)"
+  rules:
+  - "1.15(d)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    A lawyer receives a check from an opposing party made out to the lawyer's client to satisfy a
+    small judgment. The lawyer sits on the check for two weeks before telling the client it
+    arrived, and once the client asks for an account of the money, the lawyer refuses to give
+    one, saying it is not the client's business. Which of the following best describes the
+    lawyer's duties here?
+  options:
+    A: "Only the notification duty was breached, since an accounting is never owed on funds already received."
+    B: "Only the accounting duty was breached, since two weeks is a reasonable delay for a small payment."
+    C: "Neither duty was breached, unless the client can show the delay caused a financial loss."
+    D: "Both the duty to notify promptly and the duty to account once the client asked were breached."
+  answer: D
+  why_right: >-
+    Notification of receiving funds must be prompt and arises automatically, with no waiting for
+    convenience, while an accounting must be rendered promptly once the client requests one.
+    Waiting two weeks to tell the client the check arrived breaches the notification duty, and
+    refusing to account for the money once asked breaches the separate accounting duty that
+    arose the moment the client made that request. (Chapter 20, section 20.2.2)
+  why_wrong:
+    A: >-
+      The accounting duty did arise here, the moment the client asked for an account of the
+      money, and the lawyer's refusal breached that separate duty.
+    B: >-
+      Two weeks is not prompt notification regardless of the payment's size, and the size of a
+      judgment has no bearing on how quickly the client must be told that funds arrived.
+    C: >-
+      Neither duty requires a showing of financial loss; the delay in notifying and the refusal to
+      account are each violations on their own terms.
+
+- id: bank-0459
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.3.1"
+  primary_rule: "1.15"
+  rules:
+  - "1.15"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    A person considering hiring a lawyer for a real estate deal sends the lawyer a deposit to hold
+    while deciding whether to formally retain the lawyer, then decides not to proceed and asks for
+    the money back a month later; in the meantime the lawyer deposited it directly into the firm's
+    operating account. Separately, a neighbor of the lawyer, with no consultation about any legal
+    matter, asks the lawyer to hold escrow money for an entirely personal land sale between
+    neighbors, and the lawyer deposits that money into the operating account too. Which deposit,
+    if either, violated the safekeeping rule?
+  options:
+    A: "The deposit from the prospective client, because that money was trust property even though no representation formed."
+    B: "The deposit from the neighbor, because any funds a lawyer holds for anyone must go into trust."
+    C: "Both deposits, because a lawyer must treat all outside funds identically regardless of context."
+    D: "Neither deposit, unless the amounts involved were large enough to matter."
+  answer: A
+  why_right: >-
+    Property of a prospective client is trust property, and a deposit taken from a person who does
+    not go on to retain the lawyer is still covered, so the money from the person considering
+    representation should have gone into trust rather than the operating account. Funds received
+    entirely outside any representation or prospective-client consultation, such as a personal
+    favor between neighbors with no legal matter involved, fall outside the rule altogether.
+    (Chapter 20, section 20.3.1)
+  why_wrong:
+    B: >-
+      The neighbor's escrow arrangement has no representation nexus at all, since no legal matter
+      or consultation was ever involved, which places it outside the safekeeping rule entirely.
+    C: >-
+      Treating both deposits identically ignores the very distinction the rule draws, between
+      funds connected to a representation or prospective-client consultation and funds received in
+      a purely personal capacity.
+    D: >-
+      The size of the amounts is not the test; what determines coverage is whether the funds were
+      connected to a representation or prospective-client consultation, which only the first
+      deposit was.
+
+- id: bank-0460
+  tier: bank
+  chapter: "22-ch20.md"
+  section: "20.3.3"
+  primary_rule: "1.15(e)"
+  rules:
+  - "1.15(e)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    After a settlement, a former romantic partner of the client, with no contract, lien, or other
+    legal basis of any kind, sends the lawyer a letter demanding a share of the settlement before
+    any funds are released, resting only on a personal grudge and a claim that the client owes
+    money from years ago. Must the lawyer withhold that portion from the client pending
+    resolution?
+  options:
+    A: "Yes, because any third party asserting an interest in settlement funds must be paid before the client."
+    B: "No, unless the demand reflects a non-frivolous legal claim to the specific settlement funds."
+    C: "Yes, unless the client denies owing the former partner anything at all."
+    D: "No, because a lawyer may never withhold settlement funds from a client based on a third party's letter."
+  answer: B
+  why_right: >-
+    A lawyer must refuse to surrender funds to the client only where a third party asserts a
+    lawful claim to those specific funds, applicable law gives the lawyer a duty to protect the
+    claim, and the claim is not frivolous. A bare personal grudge with no contract, lien, or other
+    legal basis is frivolous, so no withholding duty arises and the funds may be released to the
+    client. (Chapter 20, section 20.3.3)
+  why_wrong:
+    A: >-
+      Not every third-party demand triggers a withholding duty, and no rule puts third parties
+      ahead of the client. Only a non-frivolous lawful claim the lawyer has a duty to protect does
+      that, and a personal grudge is not one.
+    C: >-
+      The client's own denial of owing the former partner anything is not what determines the
+      withholding duty; whether the underlying claim is frivolous under applicable law is what
+      matters.
+    D: >-
+      A lawyer can be required to withhold funds when a third party's non-frivolous claim to those
+      specific funds exists; an absolute rule against ever withholding overstates the lawyer's
+      freedom here.

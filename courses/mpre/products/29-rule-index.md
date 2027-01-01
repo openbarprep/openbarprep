@@ -1,0 +1,104 @@
+# Rule index
+
+Every rule the book cites, with the chapter that teaches it in bold and every other chapter that mentions it after it. A chapter teaches a rule when the rule sits in a heading, a rule-box label, or a run-in label; the other chapters cite the rule inside another rule's teaching.
+
+## Rules of Professional Conduct
+
+- **Rule 1.0** Terminology — **1.1.3, 4.2.5**; also 1.1.2, 4.2.3, 4.2.4, 8.1.1, 8.3.1, 9.1, 21.1.2
+- **Rule 1.1** Competence — **11.1.1, 11.1.2**; also 22.1.2
+- **Rule 1.2** Scope of Representation & Allocation of Authority Between Client & Lawyer — **4.2.1, 4.2.2, 4.2.3**; also 4.1.1, 4.2.4, 8.3.1, 12.3.1, 14.1.4
+- **Rule 1.3** Diligence — **11.2.1, 11.2.2**; also 4.2.1, 5.2.2
+- **Rule 1.4** Communication — **4.2.4**; also 4.2.1, 7.3.3, 11.2.1, 12.3.2, 14.1.4
+- **Rule 1.5** Fees — **5.1.1, 5.1.2, 5.1.3**; also 4.2.5, 5.1.4, 8.3.1, 10.1.2, 11.1.1, 20.1.2, 20.2.2, 21.2.2
+- **Rule 1.6** Confidentiality of Information — **6.1.1, 7.1, 7.2.1, 7.2.2, 7.2.3**; also 1.1.2, 1.1.3, 1.3.1, 3.3.2, 4.1.3, 6.2.1, 7.3.1, 7.3.3, 8.3.1, 9.3.1, 10.2, 13.2, 13.2.3, 16.1, 18.1.2, 18.2, 19.4.1, 19.4.2, 22.1.2
+- **Rule 1.7** Conflict of Interest: Current Clients — **8.1.1, 8.1.2, 8.1.3**; also 4.1.3, 4.2.5, 8.3, 8.3.1, 9.1, 9.2.1, 9.3.1, 9.3.2, 10.1.2, 10.2, 15.2, 19.4.1, 22.1.2, 22.2.1
+- **Rule 1.8** Current Clients: Specific Rules — **10.1.1, 10.1.2, 10.2, 12.3.1, 12.3.2**; also 3.3.3, 4.2.4, 4.2.5, 5.1.1, 5.2.3, 7.1, 8.1.1, 8.1.3, 8.3.1, 9.3.1, 12.2.1
+- **Rule 1.9** Duties to Former Clients — **8.2.1**; also 4.1.1, 4.1.3, 4.2.5, 6.1.1, 7.1, 8.2.2, 8.3, 8.3.1, 9.1, 9.2.1, 9.3.2, 15.2, 22.1.2
+- **Rule 1.10** Imputation of Conflicts of Interest: General Rule — **9.1**; also 8.2.1, 8.2.2, 8.3, 8.3.1, 9.2.2, 10.2, 15.2, 18.3, 21.1.2, 22.1.2
+- **Rule 1.11** Special Conflicts of Interest for Former & Current Government Officers & Employees — **9.2.1**; also 4.2.5, 8.3, 8.3.1, 9.1, 9.2.2, 18.3
+- **Rule 1.12** Former Judge, Arbitrator, Mediator or Other Third-Party Neutral — **9.2.2, 18.3**; also 4.2.5, 8.3.1, 18.1.2, 23.1.1
+- **Rule 1.13** Organization as Client — **9.3.1, 19.4.1, 19.4.2**; also 7.1, 7.3.3, 16.1, 16.2.2, 17.1.1
+- **Rule 1.14** Client with Decision-Making Limitations (before 2026: Client with Diminished Capacity) — **4.1.3**; also 5.2.1, 7.3.3
+- **Rule 1.15** Safekeeping Property — **5.1.2, 5.2.2, 20.1.1, 20.1.2, 20.2.1, 20.2.2, 20.2.3, 20.3.1, 20.3.2, 20.3.3**
+- **Rule 1.16** Declining or Terminating Representation — **5.2.1, 5.2.2**; also 1.2.2, 4.1.2, 4.1.3, 4.2.1, 5.1.2, 7.3.1, 7.3.3, 8.1.1, 9.3.1, 11.2.1, 20.1.2, 20.2.3, 22.1.3, 22.3.4
+- **Rule 1.17** Sale of Law Practice — **3.3.2**; also 3.3.1, 5.1.4, 5.2.3, 8.3.1, 21.2.2
+- **Rule 1.18** Duties to Prospective Client — **4.1.1, 8.2.2**; also 4.2.5, 6.1.1, 7.1, 8.3, 8.3.1, 9.1, 12.2.2
+- **Rule 2.1** Advisor — **4.2.3, 18.1.1**
+- **Rule 2.3** Evaluation for Use by Third Persons — **18.1.2**; also 8.3.1
+- **Rule 2.4** Lawyer Serving as Third-Party Neutral — **18.3**
+- **Rule 3.1** Meritorious Claims & Contentions — **13.1.1**
+- **Rule 3.2** Expediting Litigation — **13.1.2**
+- **Rule 3.3** Candor Toward the Tribunal — **7.3.1, 13.2, 13.2.1, 13.2.2, 13.2.3, 13.2.4, 13.2.5**; also 1.1.3, 5.2.1, 7.1, 7.3.3, 9.3.1, 9.3.2, 13.1.1, 14.2.1, 19.3
+- **Rule 3.4** Fairness to Opposing Party & Counsel — **7.3.2, 14.1.1, 14.1.2, 14.1.3, 14.1.4**; also 6.2.1, 17.1.2, 19.3
+- **Rule 3.5** Impartiality & Decorum of the Tribunal — **14.2.1, 14.2.2**; also 9.3.2, 13.2.5, 17.1.2, 19.3
+- **Rule 3.6** Trial Publicity — **15.1.1, 15.1.2**; also 13.2.5, 17.1.2
+- **Rule 3.7** Lawyer as Witness — **9.3.2, 15.2**
+- **Rule 3.8** Special Responsibilities of a Prosecutor — **15.3.1, 15.3.2, 19.1.1, 19.1.2, 19.2.1, 19.2.2**; also 7.3.3, 13.2.5, 15.1.2
+- **Rule 3.9** Advocate in Nonadjudicative Proceedings — **19.3**
+- **Rule 4.1** Truthfulness in Statements to Others — **16.1, 18.2**; also 7.1, 7.3.3, 9.3.1, 18.1.2, 19.4.2
+- **Rule 4.2** Communication with Person Represented by Counsel — **16.2.1, 16.2.2**; also 8.3.1, 17.1.1, 17.1.2
+- **Rule 4.3** Dealing with Unrepresented Person — **17.1.1**
+- **Rule 4.4** Respect for Rights of Third Persons — **14.1.4, 17.1.2**; also 1.1.3, 7.3.3, 16.2.2, 22.1.3
+- **Rule 5.1** Responsibilities of Partners, Managers, and Supervisory Lawyers — **3.2.1**; also 21.3.2
+- **Rule 5.2** Responsibilities of a Subordinate Lawyer — **3.2.2**
+- **Rule 5.3** Responsibilities Regarding Nonlawyer Assistance — **2.1.1, 3.2.1**; also 21.3.2
+- **Rule 5.4** Professional Independence of a Lawyer — **3.1**; also 5.1.4, 8.3.1, 21.2.2
+- **Rule 5.5** Unauthorized Practice of Law; Multijurisdictional Practice of Law — **2.1.1, 2.2.1, 2.2.2**
+- **Rule 5.6** Restrictions on Right to Practice — **3.3.1, 5.2.3**; also 8.3.1
+- **Rule 5.7** Responsibilities Regarding Law-related Services — **3.3.3**
+- **Rule 6.1** Voluntary Pro Bono Publico Service — **22.1.1**; also 4.1.2
+- **Rule 6.2** Accepting Appointments — **22.1.3**; also 4.1.1, 4.1.2, 5.2.2
+- **Rule 6.3** Membership in Legal Services Organization — **22.2.1**
+- **Rule 6.4** Law Reform Activities Affecting Client Interests — **22.2.1**
+- **Rule 6.5** Nonprofit & Court-Annexed Limited Legal Services Programs — **22.1.2**
+- **Rule 7.1** Communications Concerning a Lawyer's Services — **21.1.1, 21.1.2**; also 2.2.1, 21.2.2, 21.2.3, 21.3.1, 21.3.3
+- **Rule 7.2** Communications Concerning a Lawyer's Services: Specific Rules — **21.2.1, 21.2.2, 21.2.3**; also 5.1.3, 5.1.4, 21.3.3
+- **Rule 7.3** Solicitation of Clients — **21.3.1, 21.3.2, 21.3.3**
+- **Rule 7.6** Political Contributions to Obtain Government Legal Engagements or Appointments by Judges — **22.3.2**
+- **Rule 8.1** Bar Admission & Disciplinary Matters — **1.1.2**; also 1.1.3, 1.3.1, 7.1
+- **Rule 8.2** Judicial & Legal Officials — **22.3.1**; also 14.2.1, 17.1.2, 22.3.3
+- **Rule 8.3** Reporting Professional Misconduct — **1.3.1**; also 7.1, 7.3.3, 14.1.4, 23.2.2
+- **Rule 8.4** Misconduct — **1.2.2, 22.3.3, 22.3.4**; also 1.1.1, 3.2.1, 4.2.3, 11.2.1, 14.1.4, 14.2.1, 15.1.1, 16.1, 16.2.1, 18.1.1, 23.1.1
+- **Rule 8.5** Disciplinary Authority; Choice of Law — **1.2.1**; also 2.2.1
+
+## Code of Judicial Conduct
+
+- **CJC Rule 1.1** Compliance with the Law — **23.1.1**
+- **CJC Rule 1.2** Promoting Confidence in the Judiciary — **23.1.2**
+- **CJC Rule 1.3** Avoiding Abuse of the Prestige of Judicial Office — **23.1.2**
+- **CJC Rule 2.1** Giving Precedence to the Duties of Judicial Office — **23.2**
+- **CJC Rule 2.2** Impartiality and Fairness — **23.2.1**; also 23.2
+- **CJC Rule 2.3** Bias, Prejudice, and Harassment — **23.2.1**; also 23.2
+- **CJC Rule 2.4** External Influences on Judicial Conduct — **23.1.2**; also 23.2, 23.2.1
+- **CJC Rule 2.5** Competence, Diligence, and Cooperation — **23.2.1**; also 23.2
+- **CJC Rule 2.6** Ensuring the Right to Be Heard — **23.2.1, 23.4.2**; also 23.2
+- **CJC Rule 2.7** Responsibility to Decide — **23.2.1**; also 23.2
+- **CJC Rule 2.8** Decorum, Demeanor, and Communication with Jurors — **23.2.1**; also 23.2
+- **CJC Rule 2.9** Ex Parte Communications — **23.4.1**; also 14.2.1
+- **CJC Rule 2.10** Judicial Statements on Pending and Impending Cases — **23.4.2**
+- **CJC Rule 2.11** Disqualification — **24.1.1, 24.1.2**; also 8.3.1, 23.2.3, 24.2
+- **CJC Rule 2.12** Supervisory Duties — **23.2.3**; also 23.2
+- **CJC Rule 2.13** Administrative Appointments — **23.2.3**; also 23.2
+- **CJC Rule 2.14** Disability and Impairment — **23.2.3**; also 23.2
+- **CJC Rule 2.15** Responding to Judicial and Lawyer Misconduct — **23.2.2**; also 7.3.3, 23.2
+- **CJC Rule 2.16** Cooperation with Disciplinary Authorities — **23.2.2**; also 23.2
+- **CJC Rule 3.1** Extrajudicial Activities in General — **24.2**
+- **CJC Rule 3.2** Appearances before Governmental Bodies and Consultation with Government Officials — **24.2**
+- **CJC Rule 3.3** Testifying as a Character Witness — **24.2**
+- **CJC Rule 3.4** Appointments to Governmental Positions — **24.2**
+- **CJC Rule 3.5** Use of Nonpublic Information — **24.2**
+- **CJC Rule 3.6** Affiliation with Discriminatory Organizations — **24.2**
+- **CJC Rule 3.7** Participation in Educational, Religious, Charitable, Fraternal, or Civic Organizations and Activities — **24.2**; also 23.1.2, 23.3
+- **CJC Rule 3.8** Appointments to Fiduciary Positions — **24.2**; also 23.1.1
+- **CJC Rule 3.9** Service as Arbitrator or Mediator — **24.2**; also 23.1.1
+- **CJC Rule 3.10** Practice of Law — **24.2**
+- **CJC Rule 3.11** Financial, Business, or Remunerative Activities — **24.2**
+- **CJC Rule 3.12** Compensation for Extrajudicial Activities — **24.2**
+- **CJC Rule 3.13** Acceptance and Reporting of Gifts, Loans, Bequests, Benefits, or Other Things of Value — **24.2**; also 14.2.1
+- **CJC Rule 3.14** Reimbursement of Expenses and Waivers of Fees or Charges — **23.3, 24.2**
+- **CJC Rule 3.15** Reporting Requirements — **23.3, 24.2**
+- **CJC Rule 4.1** Political and Campaign Activities of Judges and Judicial Candidates in General — **24.3**; also 23.3
+- **CJC Rule 4.2** Political and Campaign Activities of Judicial Candidates in Public Elections — **23.3, 24.3**
+- **CJC Rule 4.3** Activities of Candidates for Appointive Judicial Office — **24.3**
+- **CJC Rule 4.4** Campaign Committees — **24.3**
+- **CJC Rule 4.5** Activities of Judges Who Become Candidates for Nonjudicial Office — **24.3**

@@ -1,0 +1,227 @@
+cards:
+- id: "ch16-k01"
+  chapter: "18-ch16.md"
+  section: "16.1"
+  rule: "4.1(a)"
+  kind: rule
+  front: >-
+    In the course of representing a client, what does Rule 4.1 forbid a lawyer from knowingly saying to a third person?
+  back: >-
+    A lawyer shall not, in the course of representing a client, knowingly make a false statement of
+    material fact or law to a third person. Rule 4.1 extends the lawyer's honesty duty to any third
+    person in the representation: opposing counsel, opposing parties, and non-lawyers on the other
+    side of a deal. (Chapter 16, section 16.1)
+- id: "ch16-k02"
+  chapter: "18-ch16.md"
+  section: "16.1"
+  rule: "4.1(a)"
+  kind: consequence
+  front: >-
+    At what point does a knowing false statement of material fact to a third person become disciplinable under Rule 4.1?
+  back: >-
+    A knowing false statement of material fact or law to any third person is disciplinable the moment
+    it is made. No reliance or completed transaction is required, and no harm need follow.
+    (Chapter 16, section 16.1)
+- id: "ch16-k03"
+  chapter: "18-ch16.md"
+  section: "16.1"
+  rule: "4.1(a)"
+  kind: rule
+  front: >-
+    How can a lawyer breach Rule 4.1 through a lie that never left the lawyer's own mouth?
+  back: >-
+    The lie need not leave the lawyer's own mouth. When the lawyer endorses or otherwise adopts what
+    someone else has said, knowing it to be untrue, that endorsement itself is a Rule 4.1 breach;
+    origin does not matter, only that the lawyer has ratified a falsehood. (Chapter 16, section 16.1)
+- id: "ch16-k04"
+  chapter: "18-ch16.md"
+  section: "16.1"
+  rule: "4.1 cmt [1]"
+  kind: rule
+  front: >-
+    Beyond an outright lie, what further way of making a misrepresentation does Comment [1] to Rule 4.1 name?
+  back: >-
+    Comment [1] names one more way a misrepresentation happens: a partially true but misleading
+    statement, or an omission that is the equivalent of an affirmative false statement.
+    (Chapter 16, section 16.1)
+- id: "ch16-k05"
+  chapter: "18-ch16.md"
+  section: "16.1"
+  rule: "4.1(a)"
+  kind: exception
+  front: >-
+    Which negotiating conventions ordinarily are not statements of material fact under Rule 4.1?
+  back: >-
+    Puffery: estimates of price or value on the subject of a transaction; a party's stated settlement
+    intentions (e.g., "my client will not take less than $X"), even when false; the existence of an
+    undisclosed principal, except where nondisclosure itself constitutes fraud. (Chapter 16, section 16.1)
+- id: "ch16-k06"
+  chapter: "18-ch16.md"
+  section: "16.1"
+  rule: "4.1(a)"
+  kind: trap
+  front: >-
+    Which assertions does puffery leave unprotected when a lawyer speaks across the negotiating table?
+  back: >-
+    Puffery does not protect specific assertions about historical facts or conditions. A specific
+    assertion about prior incidents is a statement of material fact, not a protected negotiating
+    posture. (Chapter 16, section 16.1)
+- id: "ch16-k07"
+  chapter: "18-ch16.md"
+  section: "16.1"
+  rule: "4.1(b)"
+  kind: condition
+  front: >-
+    When does a lawyer's silence toward a third person violate Rule 4.1?
+  back: >-
+    Silence violates Rule 4.1 when disclosure of a material fact to a third person is necessary to
+    keep from assisting a client's crime or fraud — unless Rule 1.6 forbids the disclosure.
+    (Chapter 16, section 16.1)
+- id: "ch16-k08"
+  chapter: "18-ch16.md"
+  section: "16.1"
+  rule: "4.1 cmt [3]"
+  kind: consequence
+  front: >-
+    What must a lawyer do when Rule 1.6 blocks the disclosure Rule 4.1 would otherwise require?
+  back: >-
+    The lawyer must withdraw. Noisy withdrawal (Rule 4.1 cmt [3]): sometimes it may be necessary for
+    the lawyer also to give notice of the fact of withdrawal and to disaffirm an opinion, document,
+    affirmation or the like — as where the lawyer's own opinion letter is still circulating and still
+    being relied on. (Chapter 16, section 16.1)
+- id: "ch16-k09"
+  chapter: "18-ch16.md"
+  section: "16.1"
+  rule: "4.1"
+  kind: exception
+  front: >-
+    When does a lawyer's duty to correct the other side's misapprehension revive under Rule 4.1?
+  back: >-
+    Rule 4.1 generally does not require a lawyer to disclose unfavorable facts or to correct every
+    mistaken assumption the other side holds. When the opposing party's misapprehension traces back
+    to something the lawyer or the client has said or done, the duty to correct revives; silence in
+    that setting can itself become a false statement. (Chapter 16, section 16.1)
+- id: "ch16-k10"
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  rule: "4.2"
+  kind: rule
+  front: >-
+    In representing a client, what communication does Rule 4.2 forbid a lawyer to make?
+  back: >-
+    In representing a client, a lawyer shall not communicate about the subject of the representation
+    with a person the lawyer knows to be represented by another lawyer in the matter, unless: the
+    other lawyer gives consent; the communication is authorized by law; or a court order permits it.
+    (Chapter 16, section 16.2.1)
+- id: "ch16-k11"
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  rule: "4.2"
+  kind: condition
+  front: >-
+    What level of knowledge that the other person is represented does Rule 4.2 require?
+  back: >-
+    "Knows" is actual knowledge, inferred from circumstances; suspicion alone is insufficient — but a
+    lawyer cannot avoid knowledge by closing her eyes to the obvious, and deliberate ignorance is
+    treated as knowledge. (Chapter 16, section 16.2.1)
+- id: "ch16-k12"
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  rule: "4.2"
+  kind: trap
+  front: >-
+    What effect does a represented person's own invitation to talk have on Rule 4.2's prohibition?
+  back: >-
+    The represented person can't waive the restriction. A represented person who initiates or agrees
+    to contact can't authorize it; only the other lawyer's consent, authorization by law, or a court
+    order releases the prohibition. (Chapter 16, section 16.2.1)
+- id: "ch16-k13"
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  rule: "4.2"
+  kind: condition
+  front: >-
+    How far does Rule 4.2 reach when a lawyer contacts a represented person about a wholly unrelated topic?
+  back: >-
+    Only communication about the subject of the representation is restricted; unrelated contact is
+    not. (Chapter 16, section 16.2.1)
+- id: "ch16-k14"
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  rule: "4.2"
+  kind: condition
+  front: >-
+    In a conversation that straddles the moment a lawyer learns of the representation, which part violates Rule 4.2?
+  back: >-
+    Continuing after learning of the representation is the violation; starting the conversation is
+    not. The minutes before the disclosure are not a violation, because the lawyer lacked actual
+    knowledge. (Chapter 16, section 16.2.1)
+- id: "ch16-k15"
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  rule: "4.2"
+  kind: distinction
+  front: >-
+    What does Rule 4.2 permit a lawyer to do about a communication the lawyer's own client is legally entitled to make?
+  back: >-
+    The anti-contact rule binds the lawyer, not the client. Parties to a matter may communicate
+    directly with each other, and a lawyer is not prohibited from advising a client concerning a
+    communication the client is legally entitled to make. (Chapter 16, section 16.2.1)
+- id: "ch16-k16"
+  chapter: "18-ch16.md"
+  section: "16.2.1"
+  rule: "4.2"
+  kind: consequence
+  front: >-
+    Which rule does a lawyer violate by sending an investigator to make a contact Rule 4.2 forbids?
+  back: >-
+    A lawyer may not accomplish a prohibited communication through another person — sending an
+    investigator to do what the lawyer may not do violates Rule 8.4(a).
+    (Chapter 16, section 16.2.1)
+- id: "ch16-k17"
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  rule: "4.2"
+  kind: rule
+  front: >-
+    Under Rule 4.2, contact with which current constituents of a represented organization requires consent?
+  back: >-
+    One who supervises, directs, or regularly consults with the organization's lawyer about the
+    matter; one with authority to obligate the organization with respect to the matter; or one who
+    has taken an act or omission in connection with the matter that may be imputed to the
+    organization for purposes of civil or criminal liability. (Chapter 16, section 16.2.2)
+- id: "ch16-k18"
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  rule: "4.2"
+  kind: condition
+  front: >-
+    How many prongs of the current-constituent test must be satisfied before the organization's counsel's consent is required?
+  back: >-
+    The three prongs are disjunctive: satisfying any one triggers the restriction. A current
+    constituent satisfying any single prong is covered even without management authority or access
+    to counsel. (Chapter 16, section 16.2.2)
+- id: "ch16-k19"
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  rule: "4.2 cmt [7]"
+  kind: distinction
+  front: >-
+    Whose consent must a lawyer obtain before communicating with a former constituent of a represented organization?
+  back: >-
+    For former constituents the consent of the organization's lawyer is not required, though a former
+    constituent with their own counsel in the matter is still a represented person under Rule 4.2,
+    and that counsel's consent is required. (Chapter 16, section 16.2.2)
+- id: "ch16-k20"
+  chapter: "18-ch16.md"
+  section: "16.2.2"
+  rule: "4.2 cmt [7]"
+  kind: trap
+  front: >-
+    What may a lawyer not ask a former constituent, even in a permitted conversation?
+  back: >-
+    Even in a permitted conversation the lawyer may not seek information protected by the
+    organization's attorney-client privilege; asking what the former constituent disclosed to the
+    organization's lawyers during the matter is forbidden. That privilege belongs to the
+    organization, so the former constituent's own consent does not waive it.
+    (Chapter 16, section 16.2.2)

@@ -1,0 +1,418 @@
+questions:
+- id: ch24-e01
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.1.1"
+  primary_rule: "CJC 2.11"
+  rules:
+  - "CJC 2.11"
+  - "CJC 2.11(B)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Judge was assigned a breach-of-contract suit in which Corporation is the named defendant. Reviewing
+    a brokerage statement the week before the first hearing, Judge noticed that a personal account
+    still held four hundred shares of Corporation's common stock, bought years earlier and never
+    sold. The shares are worth several thousand dollars, and the damages sought are large enough
+    to move the price of the stock either way. No party knows of the holding, and nobody has filed
+    anything asking Judge to leave the case. Judge, confident of deciding on the evidence alone and
+    unwilling to disturb a trial date, kept the assignment and said nothing. Is Judge subject to
+    disqualification?
+  options:
+    A: "Yes, because Judge owns more than a trivial stake in a party to the proceeding."
+    B: "No, unless a party files a timely motion asking Judge to step aside."
+    C: "No, because Judge can decide the case on the evidence alone."
+    D: "No, because Judge acquired the shares long before this suit was filed."
+  answer: A
+  why_right: >-
+    Economic interest is one of the six enumerated grounds for mandatory disqualification: a legal
+    or equitable stake beyond de minimis in the subject matter or in a party. Four holdings are
+    carved out, and a party's shares are none of them. De minimis means an insignificant interest
+    that could not raise a reasonable question about impartiality. Four hundred shares worth several
+    thousand dollars, in a case large enough to move their price, are well past that, and recusal is
+    self-executing. (Chapter 24, section 24.1.1)
+  why_wrong:
+    B: >-
+      A motion is not what triggers the duty. Recusal is required on the judge's own initiative,
+      no motion needed. That no party knows of the shares leaves the ground exactly where the rule
+      put it.
+    C: >-
+      Absence of actual bias answers a different ground. Personal bias or prejudice concerning a
+      party or a party's lawyer stands on its own in the list. The ownership ground turns on holding
+      a stake beyond de minimis in a party.
+    D: >-
+      When the shares were bought is not part of the test. The ground asks whether the judge now
+      owns an interest beyond de minimis in a party, and Judge still holds this stock while the case
+      is pending.
+- id: ch24-e02
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.1.1"
+  primary_rule: "CJC 2.11"
+  rules:
+  - "CJC 2.11"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Judge is presiding over a wrongful-termination suit that Plaintiff filed against a former employer.
+    Lead trial counsel for Plaintiff is Alpha, who is Judge's first cousin; the two meet at family
+    gatherings once or twice a year and have no other dealings. Judge holds no stake in the case,
+    has heard nothing about it outside the courtroom, and leans toward neither side. Counsel for
+    Defendant learned of the kinship and moved to have Judge removed from the matter. Judge reviewed
+    the file and found nothing else in it that a reasonable observer could question. Must Judge step
+    aside?
+  options:
+    A: "Yes, because a lawyer of record is Judge's blood relative."
+    B: "Yes, if the kinship is close enough to make family gatherings routine."
+    C: "No, because Judge leans toward neither side of the case."
+    D: "No, because a first cousin falls outside the kinship band the rule names."
+  answer: D
+  why_right: >-
+    Family membership is one of the six enumerated grounds: recusal follows when the judge knows
+    that the judge, a spouse or domestic partner, or a person within the third degree of relationship
+    to either of them is a party, is counsel, holds more than a de minimis interest the outcome could
+    substantially affect, or is a likely material witness. Cousins fall outside that band, so a cousin
+    appearing as counsel does not trigger recusal. (Chapter 24, section 24.1.1)
+  why_wrong:
+    A: >-
+      Blood relation alone is not the test. The ground works from a fixed band of relatives and asks
+      whether the lawyer of record sits inside it. Cousins are outside the third-degree list.
+    B: >-
+      How often the relatives meet does not move the line. The ground is drawn by degree of kinship,
+      not by closeness or contact. And recusal is self-executing, so a motion neither creates nor
+      removes a ground.
+    C: >-
+      The conclusion is right for the wrong reason. Having no leaning disposes of a different ground,
+      personal bias or prejudice concerning a party or a party's lawyer, and says nothing about where
+      a first cousin sits.
+- id: ch24-e03
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.1.2"
+  primary_rule: "CJC 2.11(C)"
+  rules:
+  - "CJC 2.11(C)"
+  - "CJC 2.11"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Judge disclosed on the record that the law firm representing Defendant had given her election
+    campaign more than the amount the state allows before a judge's continued service comes into
+    question. Both sides said they were content to go ahead anyway. With Judge seated on the bench
+    and the courtroom staff at their stations, counsel for each side spoke with their clients across
+    the room and then stated for the record that every party and every lawyer wanted Judge to keep
+    the case. Judge entered that agreement in the record and set a trial date. Nobody has suggested
+    that Judge favors either side. Was it proper for Judge to continue presiding?
+  options:
+    A: "Yes, because every party and every lawyer agreed on the record."
+    B: "Yes, if Judge is satisfied the contribution will not affect any ruling."
+    C: "No, because the parties conferred without leaving the presence of Judge and staff."
+    D: "No, because a contribution above the threshold can never be waived."
+  answer: C
+  why_right: >-
+    The waiver runs in beats. On the record, the judge explains the potential disqualifying basis.
+    The parties and counsel then confer with the judge and court staff absent from the room. They
+    return with unanimous agreement, entered in the record. Beat two is the tested detail, and here
+    the conferring happened in the courtroom with Judge on the bench. (Chapter 24, section 24.1.2)
+  why_wrong:
+    A: >-
+      Unanimous agreement is necessary but not enough. It is the last beat of a sequence that also
+      requires the parties and their lawyers to talk the matter over with the judge and court personnel
+      out of the room.
+    B: >-
+      The judge's own confidence is not a step in the procedure. Weighing whether the contribution
+      would sway a ruling appears nowhere in the sequence, and the conferral away from the bench
+      would still be missing.
+    D: >-
+      Campaign contributions can be waived. The carve-out from this procedure names bias or prejudice
+      and nothing else, so every other ground is open to remittal. The defect is the way this waiver
+      was gathered.
+- id: ch24-e04
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.2"
+  primary_rule: "CJC 3.6"
+  rules:
+  - "CJC 3.6"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    A retiring colleague's farewell dinner was held at a private club that takes members only from
+    certain national backgrounds, a practice Judge knew of before the invitation arrived. Judge has
+    never belonged to the club, had never eaten or met there before that night, and has no plan to
+    return. The dinner marked thirty years on the bench and drew judges, court staff, and family.
+    Judge went, spoke for two minutes about the colleague's work, and left when the speeches ended.
+    Nothing about the evening suggested that Judge approved of the way the club picks its members.
+    Was it proper for Judge to attend the dinner?
+  options:
+    A: "Yes, because the dinner honored a colleague's service on the bench."
+    B: "Yes, because one visit could not reasonably be read as endorsing the club's practices."
+    C: "No, because Judge knowingly used the facilities of a discriminating organization."
+    D: "No, unless Judge first asked the club to change its membership policy."
+  answer: B
+  why_right: >-
+    CJC Rule 3.6 bars membership in an organization that engages in invidious discrimination, and
+    even without membership a judge may not enjoy the benefits or use the facilities of one the judge
+    knows practices it. A one-off attendance at an event hosted in such a facility escapes the rule,
+    so long as the presence could not reasonably be read as an endorsement. Judge went once. (Chapter
+    24, section 24.2)
+  why_wrong:
+    A: >-
+      The purpose of the gathering is not the test. The escape turns on whether the judge's presence
+      could reasonably be read as approving how the organization picks its members, not on what the
+      occasion was for.
+    C: >-
+      Use of the facilities is where the rule starts, not where it ends. The ban comes paired with
+      the isolated-event escape, and that escape is what separates one appearance from the membership
+      and repeated use the rule aims at.
+    D: >-
+      No such condition exists. A judge who discovers invidious discrimination must resign the membership
+      immediately, and Judge holds no membership to give up. A duty to lobby the organization first
+      appears nowhere in the rule.
+- id: ch24-e05
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.2"
+  primary_rule: "CJC 3.7"
+  rules:
+  - "CJC 3.7"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Judge sits on the honorary board of a nonprofit that runs a free health clinic in the county.
+    To help fill the clinic's annual appeal, Judge telephoned twenty lawyers who try civil cases
+    in Judge's own courtroom and asked each of them for three hundred dollars for the clinic's general
+    fund. Each lawyer was told that a refusal would be taken in good part, none had a matter pending
+    that week, and eleven of them gave nothing at all. The clinic's work has no connection to the
+    courts, to the law, or to the administration of justice. Was it proper for Judge to make the
+    calls?
+  options:
+    A: "Yes, because a judge may help a charity raise the money it needs."
+    B: "Yes, if none of the lawyers felt pressure to give."
+    C: "No, because Judge asked lawyers who appear in court for contributions."
+    D: "No, if the clinic's work is unrelated to the law or the courts."
+  answer: C
+  why_right: >-
+    A judge may take part in the work of a charitable organization, including planning a fund-raiser
+    and managing and investing its funds. Asking for money is the narrow part. CJC Rule 3.7 permits
+    a request for contributions only from the judge's own family, or from judges the judge has no
+    supervisory or appellate power over. Judge telephoned twenty lawyers who try cases in this courtroom.
+    (Chapter 24, section 24.2)
+  why_wrong:
+    A: >-
+      The permission is real but narrower than this. A judge may plan a fund-raiser, manage its funds,
+      or usher and serve food at the event, and mere attendance is not a violation. Judge made the
+      request.
+    B: >-
+      Felt pressure is not part of the rule. The line around who may be asked is drawn in advance,
+      precisely so that nobody has to prove the effect of a request that comes from the bench.
+    D: >-
+      The conclusion is right, but the condition is not what decides it. The law and the legal system
+      matter to requesting membership, and to taking part in an event that serves a fund-raising
+      purpose. Whom a judge may ask for contributions is fixed by the family-and-fellow-judges limit.
+- id: ch24-e06
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.2"
+  primary_rule: "CJC 3.13"
+  rules:
+  - "CJC 3.13"
+  - "CJC 3.15"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Alpha tries commercial cases in Judge's court several times a year and expects to be back next
+    term. For Judge's birthday Alpha sent two seats for a sold-out concert, worth several times the
+    figure the state sets for public reporting of gifts. Judge accepted the seats, wrote a note of
+    thanks, used them, and filed nothing with the clerk. The concert had no connection to the courts
+    or to the law, and no matter involving Alpha was on the docket that month. Which of the following
+    best describes Judge's obligation?
+  options:
+    A: "Judge had to refuse the seats, whatever their value or the occasion."
+    B: "Judge could accept the seats and had to report them publicly."
+    C: "Judge could accept the seats with no report, because they were not money."
+    D: "Judge could accept the seats with no report, because they marked a birthday."
+  answer: B
+  why_right: >-
+    Gifts fall into two lists: permitted without reporting, and permitted with it. Anything of value
+    from a party or other person, including a lawyer, who has come or is likely to come before the
+    judge sits on the report-required list, unless the law or CJC Rule 3.13(A) bars acceptance. A
+    public report is owed once the value passes the designated threshold. Alpha appears in this court.
+    (Chapter 24, section 24.2)
+  why_wrong:
+    A: >-
+      Refusal was not required on these facts. Gifts from lawyers likely to appear before the court
+      sit on the report-required list, not the prohibited one. Acceptance turns into a violation
+      only where the law or CJC Rule 3.13(A) bars it.
+    C: >-
+      The form of the gift does not decide the duty. The reporting obligation runs on anything of
+      value whose worth exceeds the designated threshold, and concert seats are a thing of value
+      like any other.
+    D: >-
+      Ordinary social hospitality does sit on the no-report list, but that is not what arrived here.
+      What drives the analysis is who sent the seats: a lawyer who tries cases in this court and
+      expects to be back.
+- id: ch24-e07
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.2"
+  primary_rule: "CJC 3.9"
+  rules:
+  - "CJC 3.9"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Judge serves full time on a state trial court. A trade association asked Judge to sit as the
+    paid arbitrator in a contract dispute between two of its members, promising that every hearing
+    would fall on a weekend or a holiday. No statute, court rule, or other law in the state lets
+    a sitting judge take private arbitration work. Judge went through the docket, satisfied that
+    the assignment would delay nothing and cost the court nothing, and agreed to serve for a fee.
+    Neither member of the association has ever had business before Judge's court. Is Judge subject
+    to discipline?
+  options:
+    A: "Yes, unless Judge donates the arbitration fee to the trade association."
+    B: "Yes, because a full-time judge may not arbitrate privately without authorization by law."
+    C: "No, because the hearings fall outside court hours and delay no case."
+    D: "No, if neither party to the arbitration is likely to appear before Judge."
+  answer: B
+  why_right: >-
+    Outside their official duties, full-time judges cannot serve as arbitrators or mediators absent
+    express authorization by law, which includes court rules. The permission has to come from the
+    law itself, and nothing turns on weekend hearings or a docket that can spare the judge. No law
+    in this state authorizes private arbitration work, and Judge agreed to serve for a fee. (Chapter
+    24, section 24.2)
+  why_wrong:
+    A: >-
+      A fee is not what makes the service improper. A full-time judge may not act as an arbitrator
+      or mediator at all absent express authorization by law, and the rule attaches no condition
+      about payment.
+    C: >-
+      Scheduling does not save the assignment. Interference with judicial work belongs to the separate
+      five-part filter on extrajudicial activities. This service stays closed unless the law expressly
+      opens it, and weekends supply no authorization.
+    D: >-
+      Who the disputants are does not answer this rule. The one inquiry is whether the private service
+      is expressly authorized by law. Likelihood of appearing before the judge matters elsewhere,
+      as it does when a gift has to be reported.
+- id: ch24-e08
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.3"
+  primary_rule: "CJC 4.1"
+  rules:
+  - "CJC 4.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Judge is running for re-election to the trial bench and has an authorized campaign committee
+    that handles fund-raising. Wanting something warmer than a committee letter, Judge recorded a
+    two-minute video asking for money for the campaign and sent it as a private message to sixty
+    lawyers in the county through a professional networking site. The committee neither wrote, reviewed,
+    nor sent the video, and learned of it only afterward. None of the sixty lawyers had a case before
+    Judge, and the video broke no state election-finance law. Is Judge subject to discipline?
+  options:
+    A: "Yes, because Judge did the asking instead of leaving it to the committee."
+    B: "No, because the ban reaches only requests made in person or by telephone."
+    C: "No, if the lawyers were free to ignore the message without consequence."
+    D: "No, because the request traveled over a private site rather than court channels."
+  answer: A
+  why_right: >-
+    Only the authorized campaign committee may request campaign contributions; a judge or candidate
+    may never personally solicit them by any medium. CJC Rule 4.1 defines personal solicitation as
+    a direct request — in person, by letter, by telephone, or by any medium — for financial support
+    or in-kind services, and the ban is about who makes the request, not how it is transmitted. Judge
+    did the asking. (Chapter 24, section 24.3)
+  why_wrong:
+    B: >-
+      The ban is not limited to in-person requests; it reaches any medium. A recorded video sent
+      as a private message is a direct request for money in the same way a letter or a telephone
+      call is.
+    C: >-
+      A free choice to decline does not convert the request. The rule takes the asking out of the
+      candidate's hands, so the reaction of the people asked never enters the analysis.
+    D: >-
+      The channel is not the point. A separate prohibition covers using court staff, facilities,
+      or resources in a campaign, but the solicitation ban stands on its own and reaches every medium.
+- id: ch24-e09
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.3"
+  primary_rule: "CJC 4.1"
+  rules:
+  - "CJC 4.1"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Judge is a candidate in a contested partisan election for a seat on the state court of appeals.
+    At a televised forum a questioner asked how Judge would handle firearms appeals. Judge answered
+    that a broad reading of the right to bear arms is the correct one and promised to rule for gun
+    owners in every firearms case that reaches the court. The campaign manager told reporters afterward
+    that the remark described a philosophy of interpretation rather than a promise about any particular
+    case. Firearms appeals reach that court several times a year. Is Judge subject to discipline?
+  options:
+    A: "Yes, because Judge promised an outcome in a class of cases likely to arrive."
+    B: "No, because a candidate may state personal views on legal and political questions."
+    C: "No, because voters in a partisan race may hear a candidate's platform."
+    D: "No, unless a firearms appeal was already pending before the court."
+  answer: A
+  why_right: >-
+    A judge or judicial candidate may not make pledges, promises, or commitments inconsistent with
+    the impartial performance of adjudicative duties regarding cases, controversies, or issues
+    likely to come before the court. A promise to be tough on drunk drivers is the model of the
+    forbidden kind. Any pledge to rule
+    a particular way on categories of cases violates CJC Rule 4.1 regardless of election type. Judge
+    promised an outcome in every firearms case. (Chapter 24, section 24.3)
+  why_wrong:
+    B: >-
+      The permission is narrower than the promise. A judge or candidate may voice personal opinions
+      on legal and political topics, and reading the right broadly would have been within it. The
+      commitment that followed is the problem.
+    C: >-
+      A partisan race changes nothing here. Judicial pledges on categories of cases are prohibited
+      regardless of election type. A partisan contest widens other permissions, such as using a political
+      organization's endorsement, and leaves this ban untouched.
+    D: >-
+      A pending case is not required. The rule reaches cases likely to come before the court, which
+      is why a promise about a whole category counts, and firearms appeals reach this court several
+      times a year.
+- id: ch24-e10
+  tier: chapter-end
+  chapter: "26-ch24.md"
+  section: "24.3"
+  primary_rule: "CJC 4.2"
+  rules:
+  - "CJC 4.2"
+  - "CJC 4.1"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Judge is a candidate for re-election to the trial bench, and the primary is nine weeks away,
+    inside the period the state fixes for judicial campaign activity. The county party committee
+    held its annual fund-raising dinner. Judge bought two tickets at the printed price and went with
+    a spouse. Judge holds no office in the party, made no speech on its behalf, and endorsed nobody
+    for any other office. No court staff, stationery, or equipment went into the evening, and every
+    request for money came from Judge's own campaign committee. Is Judge subject to discipline?
+  options:
+    A: "Yes, because judges may not attend events sponsored by a political organization."
+    B: "Yes, unless the party committee invited every judicial candidate on the ballot."
+    C: "No, because a candidate may buy tickets to such an event inside the window."
+    D: "No, if Judge bought the tickets with personal rather than campaign money."
+  answer: C
+  why_right: >-
+    Attending or purchasing tickets for dinners or events sponsored by a political organization sits
+    among the acts a judge or judicial candidate may not do, and CJC Rule 4.2 permits both inside
+    the campaign window — buying the ticket, not merely showing up. The primary is nine weeks off,
+    within the period the state fixes, and Judge is a candidate. (Chapter 24, section 24.3)
+  why_wrong:
+    A: >-
+      The prohibition is real but limited in time. In the same breath the public-elections rule permits
+      attendance and ticket purchase inside the campaign window. This dinner fell nine weeks before
+      the primary.
+    B: >-
+      An even-handed guest list is not a condition the rules impose. What matters is whether the
+      candidate is inside the designated period before the primary, and inside it the purchase and
+      the attendance are both open.
+    D: >-
+      Which pocket paid is not the test. The permission turns on the timing and on the judge's standing
+      as a candidate. A separate prohibition covers using campaign contributions for the judge's
+      private benefit, which is not in play.

@@ -1,0 +1,310 @@
+cards:
+- id: "ch08-k01"
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  rule: "1.7(a)(1)"
+  kind: rule
+  front: >-
+    When is a representation directly adverse to another current client under Rule 1.7(a)(1)?
+  back: >-
+    Direct adversity exists when one current client is literally on the opposing side from another
+    current client, even in an unrelated matter — suing Client A on Client B's behalf while
+    representing Client A separately is the plain case. (Chapter 8, section 8.1.2)
+- id: "ch08-k02"
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  rule: "1.7(a)(2)"
+  kind: trap
+  front: >-
+    What becomes of the rest of the firm when one lawyer has a personal conflict, such as a family
+    relationship with opposing counsel?
+  back: >-
+    A personal conflict, such as a family relationship with opposing counsel, is generally personal
+    to the individual lawyer and ordinarily not imputed to the firm, so long as it does not present
+    a significant risk of materially limiting the remaining lawyers. (Chapter 8, section 8.1.3)
+- id: "ch08-k03"
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  rule: "1.7(a)(1)"
+  kind: trap
+  front: >-
+    How does Rule 1.7 treat two competing businesses the same lawyer represents in unrelated litigation?
+  back: >-
+    Mere economic adversity is not a conflict: representing two competing businesses in unrelated
+    litigation does not ordinarily create one, and only direct opposition in a matter counts as
+    direct adversity under Rule 1.7(a)(1). (Chapter 8, section 8.1.2)
+- id: "ch08-k04"
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  rule: "1.7(a)(1)"
+  kind: trap
+  front: >-
+    What is the conflicts status of an unnamed member of a class the lawyer represents?
+  back: >-
+    Unnamed class members are ordinarily not considered clients for conflict-of-interest purposes. A
+    lawyer generally does not need consent from an unnamed class member before representing an
+    adverse party in a separate, unrelated matter. (Chapter 8, section 8.1.2)
+- id: "ch08-k05"
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  rule: "1.7(a)(2)"
+  kind: rule
+  front: >-
+    When does a significant risk of material limitation create a concurrent conflict under Rule 1.7(a)(2)?
+  back: >-
+    A concurrent conflict exists when there is a significant risk that representation of one or more
+    clients will be materially limited by the lawyer's responsibilities to another client, a former
+    client, a third person, or by a personal interest of the lawyer. (Chapter 8, section 8.1.1)
+- id: "ch08-k06"
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  rule: "1.7(b)"
+  kind: mnemonic
+  front: >-
+    Which four conditions does the mnemonic CLAW name for waiving a concurrent conflict?
+  back: >-
+    C: the lawyer reasonably believes Competent and diligent representation of each affected client
+    is possible; L: the representation is Lawful; A: the clients are not Against each other, meaning
+    no claim by one client against another client in the same litigation or other proceeding before
+    a tribunal; W: each affected client's informed consent has Written confirmation. (Chapter 8,
+    section 8.1.1)
+- id: "ch08-k07"
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  rule: "1.7(b)(3)"
+  kind: exception
+  front: >-
+    What becomes of a conflict where one client asserts a claim against another client the lawyer
+    represents in the same litigation?
+  back: >-
+    Asserting a claim by one client against another client represented by the lawyer in the same
+    litigation or other proceeding before a tribunal is never waivable, even with both clients'
+    consent. (Chapter 8, section 8.1.1)
+- id: "ch08-k08"
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  rule: "1.7(b)(1)"
+  kind: exception
+  front: >-
+    What is signed consent worth where no lawyer could competently and diligently represent each
+    affected client?
+  back: >-
+    A conflict where the lawyer cannot reasonably believe they can provide competent and diligent
+    representation to each affected client is non-waivable. Where that belief fails, consent is
+    irrelevant; the attorney must withdraw. (Chapter 8, section 8.1.1)
+- id: "ch08-k09"
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  rule: "1.7(b)(4)"
+  kind: trap
+  front: >-
+    How may a client give informed consent under Rule 1.7 when no signature is obtained?
+  back: >-
+    A signature isn't required. Rules 1.8(a) and 1.8(g) require one; Rule 1.7 does not. The client
+    may give informed consent orally, so long as the lawyer promptly transmits a writing confirming
+    it (Rule 1.0(b)). Oral consent alone is not enough. (Chapter 8, section 8.1.1)
+- id: "ch08-k10"
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  rule: "1.7(b)"
+  kind: rule
+  front: >-
+    What decides whether a client's advance consent to a conflict that has not arisen yet is effective?
+  back: >-
+    How well the client understood the material risks the waiver entails: the more fully the lawyer
+    explains the types of future matters and their foreseeable harm, the likelier it works. A
+    general, open-ended consent is ordinarily ineffective; the strong case is consent from a client
+    who is an experienced user of the legal services involved, is reasonably informed about the
+    risk, and is independently represented by other counsel, with the consent limited to future
+    conflicts unrelated to the representation (Comment [22]). (Chapter 8, section 8.1.1)
+- id: "ch08-k11"
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  rule: "1.7(a)(2)"
+  kind: rule
+  front: >-
+    What does Comment [23] say about one lawyer representing two criminal co-defendants?
+  back: >-
+    A lawyer ordinarily should not represent two criminal co-defendants. Interests are very likely to
+    diverge: different defenses, the risk one blames the other, differing culpability.
+    (Chapter 8, section 8.1.3)
+- id: "ch08-k12"
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  rule: "1.7(a)(2)"
+  kind: rule
+  front: >-
+    What must a lawyer advise jointly represented clients about privilege at the outset?
+  back: >-
+    The lawyer must advise all jointly-represented clients that if future litigation arises between
+    them, attorney-client privilege will not protect their joint communications.
+    (Chapter 8, section 8.1.3)
+- id: "ch08-k13"
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  rule: "1.9(a)"
+  kind: rule
+  front: >-
+    What matter may a lawyer not take against a former client under Rule 1.9(a)?
+  back: >-
+    A lawyer who formerly represented a client shall not thereafter represent another person in the
+    same or substantially related matter in which that person's interests are materially adverse to
+    the former client's interests, unless the former client gives informed consent, confirmed in
+    writing. (Chapter 8, section 8.2.1)
+- id: "ch08-k14"
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  rule: "1.9(a)"
+  kind: condition
+  front: >-
+    What makes a new matter substantially related to a former representation under Rule 1.9?
+  back: >-
+    The matters involve the same transaction or legal dispute; or there is a substantial risk that
+    confidential factual information normally obtained in the prior representation would materially
+    advance the new client's position (Comment [3]). (Chapter 8, section 8.2.1)
+- id: "ch08-k15"
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  rule: "1.9(a)"
+  kind: trap
+  front: >-
+    How many of the two substantially-related tests must hold before Rule 1.9(a) bars the new
+    matter?
+  back: >-
+    Either test of substantially related alone is sufficient; both need not be present. (Chapter 8,
+    section 8.2.1)
+- id: "ch08-k16"
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  rule: "1.9(b)"
+  kind: condition
+  front: >-
+    What three requirements trigger Rule 1.9(b) for a lateral lawyer?
+  back: >-
+    The matter is the same or substantially related; the new client's interests are materially
+    adverse to the former firm's client; and the lawyer actually acquired confidential information
+    material to the matter while at the former firm. That client's informed consent, confirmed in
+    writing, cures the conflict. (Chapter 8, section 8.2.1)
+- id: "ch08-k17"
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  rule: "1.9(b)"
+  kind: trap
+  front: >-
+    What triggers Rule 1.9(b) where a lateral was never assigned to the matter at the old firm?
+  back: >-
+    Actual acquisition, not team assignment, triggers Rule 1.9(b). Absence of actual acquisition
+    defeats disqualification under Rule 1.9(b), and "not assigned to the matter" is a red herring.
+    (Chapter 8, section 8.2.1)
+- id: "ch08-k18"
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  rule: "1.9(c)"
+  kind: rule
+  front: >-
+    What does Rule 1.9(c) bar a lawyer from doing with information relating to a former representation?
+  back: >-
+    A lawyer who formerly represented a client, or whose present or former firm did, shall not use
+    information relating to the representation to the disadvantage of the former client, or reveal
+    such information, except as the Rules would permit or require for a current client (and, for
+    use only, once the information is generally known). (Chapter 8, section 8.2.1)
+- id: "ch08-k19"
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  rule: "1.9(c)(1)"
+  kind: exception
+  front: >-
+    What may a lawyer do with generally known information about a former client?
+  back: >-
+    A lawyer may use generally known information adversely to a former client under Rule 1.9(c)(1).
+    That exception does not permit revealing it, and information is not generally known merely
+    because it is publicly available. (Chapter 8, section 8.2.1)
+- id: "ch08-k20"
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  rule: "1.18(a)"
+  kind: rule
+  front: >-
+    Who counts as a prospective client under Rule 1.18(a)?
+  back: >-
+    A person who consults with a lawyer about the possibility of forming a client-lawyer relationship
+    is a prospective client, even if no representation results. No engagement letter is required for
+    that status. (Chapter 8, section 8.2.2)
+- id: "ch08-k21"
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  rule: "1.18(a)"
+  kind: exception
+  front: >-
+    When has someone who sends a lawyer information about their problem not consulted at all?
+  back: >-
+    Someone who sends information unilaterally, with no reasonable expectation that the lawyer is
+    willing to discuss forming a relationship — a reply to an advertisement that merely lists
+    credentials — has not consulted. (Chapter 8, section 8.2.2)
+- id: "ch08-k22"
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  rule: "1.18(b)"
+  kind: rule
+  front: >-
+    What may a lawyer do with information learned from a prospective client?
+  back: >-
+    A lawyer who learned information from a prospective client shall not use or reveal that
+    information except as Rule 1.9 would permit with respect to information of a former client.
+    (Chapter 8, section 8.2.2)
+- id: "ch08-k23"
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  rule: "1.18(c)"
+  kind: rule
+  front: >-
+    When does what a lawyer heard at a consultation bar the lawyer from taking the matter the other way?
+  back: >-
+    A lawyer shall not represent a client with interests materially adverse to those of a prospective
+    client in the same or substantially related matter if the lawyer received information that could
+    be significantly harmful to the prospective client. (Chapter 8, section 8.2.2)
+- id: "ch08-k24"
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  rule: "1.18(c)"
+  kind: distinction
+  front: >-
+    How does the Rule 1.18(c) information standard compare with the substantially-related test for
+    former clients?
+  back: >-
+    "Significantly harmful" is a higher standard than the substantially-related test for
+    former-client conflicts: the information must be capable of causing significant harm, not merely
+    of being relevant. (Chapter 8, section 8.2.2)
+- id: "ch08-k25"
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  rule: "1.18(d)"
+  kind: rule
+  front: >-
+    Which two cures overcome a prospective-client disqualification under Rule 1.18?
+  back: >-
+    Informed consent from both the affected client and the prospective client, confirmed in writing;
+    or screening under Rule 1.18(d)(2), which is available without the prospective client's consent.
+    (Chapter 8, section 8.2.2)
+- id: "ch08-k26"
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  rule: "1.18(d)(2)"
+  kind: distinction
+  front: >-
+    Whose disqualification does screening under Rule 1.18(d)(2) cure?
+  back: >-
+    Screening cures the firm's imputed disqualification, not the consulting lawyer's own; that lawyer
+    stays out of the matter. (Chapter 8, section 8.2.2)
+- id: "ch08-k27"
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  rule: "1.18(d)(2)"
+  kind: condition
+  front: >-
+    Which three conditions make screening available under Rule 1.18(d)(2)?
+  back: >-
+    The consulting lawyer took reasonable measures to avoid exposure to more disqualifying
+    information than was reasonably necessary to determine whether to represent the prospective
+    client; that lawyer is timely screened and receives no part of the fee; and written notice is
+    promptly given to the prospective client. (Chapter 8, section 8.2.2)

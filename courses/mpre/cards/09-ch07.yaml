@@ -1,0 +1,348 @@
+cards:
+- id: "ch07-k01"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6(a)"
+  kind: rule
+  front: >-
+    Under Rule 1.6(a), what three things permit a lawyer to reveal information relating to the representation?
+  back: >-
+    A lawyer shall not reveal information relating to the representation unless the client
+    gives informed consent, disclosure is impliedly authorized to carry out the representation,
+    or a specific Rule 1.6(b) exception applies. (Chapter 7, section 7.1)
+- id: "ch07-k02"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6"
+  kind: rule
+  front: >-
+    Under Rule 1.6, what does "information relating to the representation" cover?
+  back: >-
+    Everything connected to the matter from any source: client communications, witness
+    information, documents, and anything gathered from any other origin. (Chapter 7, section 7.1)
+- id: "ch07-k03"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6"
+  kind: rule
+  front: >-
+    Which rule enforces the continuing confidentiality duty owed to a former client?
+  back: >-
+    Rule 1.9(c)(2). The duty survives termination of the representation and is enforced
+    as to former clients through that rule. (Chapter 7, section 7.1)
+- id: "ch07-k04"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6"
+  kind: rule
+  front: >-
+    How does the death of the client or of the lawyer affect the Rule 1.6 duty?
+  back: >-
+    The duty survives both the client's death and the lawyer's death. (Chapter 7, section 7.1)
+- id: "ch07-k05"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6(a)"
+  kind: condition
+  front: >-
+    On what basis may lawyers within a firm share a client's information with one another without fresh consent?
+  back: >-
+    Implied authority. Lawyers within a firm may share client information in the normal
+    course of practice unless the client has specifically restricted that sharing. (Chapter 7, section 7.1)
+- id: "ch07-k06"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6"
+  kind: trap
+  front: >-
+    Why doesn't a published opinion or an open court docket free a lawyer to name a former client?
+  back: >-
+    Publicly accessible isn't the same as generally known, and the matter stays protected
+    either way. Rule 1.6 has no generally-known exception; Rule 1.9(c)(1)'s carve-out frees
+    adverse use against a former client, never disclosure (ABA Formal Op. 479). (Chapter 7, section 7.1)
+- id: "ch07-k07"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6"
+  kind: condition
+  front: >-
+    How much may a lawyer reveal when an adverse disclosure is permitted?
+  back: >-
+    Any adverse disclosure must be no greater than the lawyer reasonably believes
+    necessary. (Chapter 7, section 7.1)
+- id: "ch07-k08"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6"
+  kind: condition
+  front: >-
+    What should a lawyer try first, whenever that is feasible, before revealing anything?
+  back: >-
+    Convince the client to act in a way that removes the need to reveal anything at
+    all. (Chapter 7, section 7.1)
+- id: "ch07-k09"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6(c)"
+  kind: rule
+  front: >-
+    What does Rule 1.6(c) require a lawyer to do about disclosure of and access to client information?
+  back: >-
+    A lawyer shall make reasonable efforts to prevent inadvertent or unauthorized disclosure
+    of, or unauthorized access to, representation-related information. (Chapter 7, section 7.1)
+- id: "ch07-k10"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6(c)"
+  kind: condition
+  front: >-
+    When does a method of communication call for no special security measures?
+  back: >-
+    When it affords a reasonable expectation of privacy; special circumstances, however,
+    may warrant special precautions (Comment [19]). (Chapter 7, section 7.1)
+- id: "ch07-k11"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6(b)"
+  kind: mnemonic
+  front: >-
+    Which five hooks hold the seven Rule 1.6(b) exceptions, and what hangs on each?
+  back: >-
+    Body, money, lawyer, judge, move. Body: reasonably certain death or substantial bodily harm.
+    Money: the client's crime or fraud using the lawyer's services, to prevent it or to repair the
+    substantial financial harm. Lawyer: ethics advice for the lawyer, and the lawyer's self-defense. Judge: a
+    court order or other law. Move: conflict checks when a lawyer changes firms or firms combine.
+    (Chapter 7, section 7.1)
+- id: "ch07-k12"
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  rule: "1.6(b)(1)"
+  kind: rule
+  front: >-
+    Under Rule 1.6(b)(1), what harm may a lawyer reveal information to prevent?
+  back: >-
+    A lawyer may reveal information to prevent reasonably certain death or substantial
+    bodily harm. (Chapter 7, section 7.2.1)
+- id: "ch07-k13"
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  rule: "1.6(b)(1)"
+  kind: condition
+  front: >-
+    What does "reasonably certain" mean under Rule 1.6(b)(1)?
+  back: >-
+    Death need not be imminent, and reasonably certain substantial bodily harm also qualifies. It
+    includes a present and substantial threat of harm at a later date if the lawyer does nothing
+    (Comment [6]). (Chapter 7, section 7.2.1)
+- id: "ch07-k15"
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  rule: "1.6(b)(1)"
+  kind: trap
+  front: >-
+    What choice does a lawyer keep once the Rule 1.6(b)(1) threshold is met?
+  back: >-
+    The exception is permissive, not mandatory: the lawyer may choose not to use it
+    without violating Rule 1.6. (Chapter 7, section 7.2.1)
+- id: "ch07-k16"
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  rule: "1.6(b)(2)"
+  kind: exception
+  front: >-
+    Under Rule 1.6(b)(2), what future conduct of a client may a lawyer reveal information to prevent?
+  back: >-
+    A crime or fraud that is reasonably certain to result in substantial injury to the
+    financial interests or property of another, in furtherance of which the client has
+    used or is using the lawyer's services. (Chapter 7, section 7.2.2)
+- id: "ch07-k17"
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  rule: "1.6(b)(3)"
+  kind: exception
+  front: >-
+    What three things may a lawyer reveal information to do about financial injury under Rule 1.6(b)(3)?
+  back: >-
+    Prevent, mitigate, or rectify substantial injury to the financial interests or property
+    of another that is reasonably certain to result or has resulted from the client's crime
+    or fraud in furtherance of which the client used the lawyer's services. (Chapter 7, section 7.2.2)
+- id: "ch07-k18"
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  rule: "1.6(b)(3)"
+  kind: condition
+  front: >-
+    At what stage of the client's crime or fraud does the Rule 1.6(b)(3) prong remain available?
+  back: >-
+    This prong applies even after the crime or fraud is complete (Comment [8]). (Chapter 7, section 7.2.2)
+- id: "ch07-k19"
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  rule: "1.6(b)(2)"
+  kind: condition
+  front: >-
+    What element do both financial harm exceptions share that Rule 1.6(b)(1) does not require?
+  back: >-
+    A services nexus: the client's misconduct must have leveraged, or must still be
+    leveraging, the lawyer's own work to advance the wrongdoing. (Chapter 7, section 7.2.2)
+- id: "ch07-k20"
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  rule: "1.6(b)(3)"
+  kind: trap
+  front: >-
+    What kind of client fraud sits outside both Rule 1.6(b)(2) and Rule 1.6(b)(3)?
+  back: >-
+    Independent client fraud unconnected to any assistance from the lawyer. If the client
+    completed a fraud independently before this retainer, the new lawyer's work was not
+    used to further it. (Chapter 7, section 7.2.2)
+- id: "ch07-k21"
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  rule: "1.6(b)(5)"
+  kind: exception
+  front: >-
+    Under Rule 1.6(b)(5), what three purposes let a lawyer reveal information in the lawyer's own defense?
+  back: >-
+    To establish a claim or defense in a controversy between the lawyer and the client;
+    to establish a defense to a criminal charge or civil claim against the lawyer based
+    upon conduct in which the client was involved; or to respond to allegations in any
+    proceeding concerning the lawyer's representation of the client. (Chapter 7, section 7.2.3)
+- id: "ch07-k22"
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  rule: "1.6(b)(5)"
+  kind: condition
+  front: >-
+    At what moment does the right to respond under Rule 1.6(b)(5) arise?
+  back: >-
+    When someone asserts that the lawyer took part in the wrong (Comment [10]); the lawyer need not
+    await the commencement of an action or proceeding, and may respond directly to the third person
+    who made the assertion. (Chapter 7, section 7.2.3)
+- id: "ch07-k23"
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  rule: "1.6(b)(5)"
+  kind: trap
+  front: >-
+    How does ABA Formal Opinion 496 treat a negative online review of the lawyer or the lawyer's
+    services?
+  back: >-
+    Public criticism, such as a negative online review, is not in itself a controversy
+    between that lawyer and the client that permits disclosure under Rule 1.6(b)(5). (Chapter 7, section 7.2.3)
+- id: "ch07-k24"
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  rule: "1.6(b)(6)"
+  kind: condition
+  front: >-
+    Under Rule 1.6(b)(6), what steps come before a lawyer turns over information a court order
+    compels?
+  back: >-
+    Absent the client's informed consent to do otherwise, the lawyer should assert every
+    non-frivolous objection available (Comment [15]): challenging the tribunal's authority to
+    compel, or asserting that privilege shields what is being sought. After an adverse ruling, the
+    lawyer must consult the client about appeal. If the client declines to appeal, the lawyer may
+    comply. (Chapter 7, section 7.2.3)
+- id: "ch07-k25"
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  rule: "1.6(b)(7)"
+  kind: condition
+  front: >-
+    What must already have happened before any conflicts-check disclosure on a firm change under Rule 1.6(b)(7)?
+  back: >-
+    Substantive discussions about the new relationship must already have begun before any
+    disclosure. (Chapter 7, section 7.2.3)
+- id: "ch07-k26"
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  rule: "1.6(b)(4)"
+  kind: exception
+  front: >-
+    Under Rule 1.6(b)(4), what may a lawyer reveal information to secure?
+  back: >-
+    Legal ethics advice about the lawyer's own compliance with the rules, using hypotheticals
+    to minimize disclosure and not revealing the client's identity beyond what is
+    necessary. (Chapter 7, section 7.2.3)
+- id: "ch07-k27"
+  chapter: "09-ch07.md"
+  section: "7.1"
+  rule: "1.6(b)"
+  kind: distinction
+  front: >-
+    Once a Rule 1.6(b) exception permits disclosure, which rule can then require it, and when?
+  back: >-
+    All seven Rule 1.6(b) exceptions are permissive as to Rule 1.6 itself. Once Rule 1.6(b)
+    permits disclosure, disclosure is no longer prohibited by Rule 1.6, and Rule 4.1(b) then
+    requires it where disclosure is necessary to avoid assisting a client's crime or
+    fraud. (Chapter 7, section 7.1)
+- id: "ch07-k28"
+  chapter: "09-ch07.md"
+  section: "7.3.3"
+  rule: "3.3(a)(2)"
+  kind: distinction
+  front: >-
+    May or must? The lawyer knows of legal authority in the controlling jurisdiction that is
+    directly adverse to the client's position, and opposing counsel has not disclosed it.
+  back: >-
+    Must disclose it, under Rule 3.3(a)(2). The duty runs to the tribunal and is not a Rule 1.6
+    question: it concerns law, not client information. (Chapter 7, section 7.3.3)
+- id: "ch07-k29"
+  chapter: "09-ch07.md"
+  section: "7.3.3"
+  rule: "4.1(b)"
+  kind: distinction
+  front: >-
+    May or must? In a statement to a third person, the lawyer's silence would assist the client's fraud.
+  back: >-
+    Must disclose a material fact when disclosure is necessary to avoid assisting the client's crime
+    or fraud, unless Rule 1.6 forbids it (Rule 4.1(b)). Once Rule 1.6(b)(2) or (3) permits disclosure,
+    Rule 4.1(b) makes it a must where disclosure is necessary to avoid assisting the client's crime or
+    fraud; if Rule 1.6 still forbids it, the lawyer withdraws. (Chapter 7, section 7.3.3)
+- id: "ch07-k30"
+  chapter: "09-ch07.md"
+  section: "7.3.3"
+  rule: "1.13(b)"
+  kind: distinction
+  front: >-
+    May or must? An organization's lawyer knows an officer, in a matter related to the
+    representation, is violating a legal duty to the organization, or breaking the law in a way that
+    might be imputed to it, and substantial injury to it is likely: reporting up, and reporting out.
+  back: >-
+    Reporting up is a must (Rule 1.13(b)), unless the lawyer reasonably believes it is not necessary
+    in the organization's best interest. Reporting outside is only a may (Rule 1.13(c)), after the
+    highest authority fails to act on a clear violation of law, and only to the extent reasonably
+    believed necessary to prevent substantial injury; never when the lawyer was hired to investigate
+    or defend the alleged violation. (Chapter 7, section 7.3.3)
+- id: "ch07-k31"
+  chapter: "09-ch07.md"
+  section: "7.3.3"
+  rule: "8.3(a)"
+  kind: distinction
+  front: >-
+    May or must? The lawyer knows another lawyer committed a violation raising a substantial question as to honesty, trustworthiness or fitness.
+  back: >-
+    Must inform the appropriate professional authority (Rule 8.3(a)), unless the information is protected by
+    Rule 1.6 or was gained in an approved lawyers assistance program (Rule 8.3(c)).
+    (Chapter 7, section 7.3.3)
+- id: "ch07-k32"
+  chapter: "09-ch07.md"
+  section: "7.3.3"
+  rule: "4.4(b)"
+  kind: distinction
+  front: >-
+    May or must? A document arrives that the lawyer knows or reasonably should know was sent by mistake.
+  back: >-
+    Must promptly notify the sender (Rule 4.4(b)), and the Rules require nothing more: whether to
+    return it, or whether privilege is waived, is a question for other law. (Chapter 7, section 7.3.3)
+- id: "ch07-k33"
+  chapter: "09-ch07.md"
+  section: "7.3.3"
+  rule: "1.14(b)"
+  kind: distinction
+  front: >-
+    May or must? A client with decision-making limitations is at risk of substantial harm and cannot act in the client's own interest.
+  back: >-
+    May take reasonably necessary protective action (Rule 1.14(b)); nothing compels it. The older
+    text says "diminished capacity"; the verb is the same. (Chapter 7, section 7.3.3)

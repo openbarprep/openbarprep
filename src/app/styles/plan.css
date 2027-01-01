@@ -1,0 +1,182 @@
+/* The plan: the two questions a reader answers once on the way in, and
+   changes from Settings afterwards. Same grammar as the practice hub — mono
+   labels, hairline rows, amber only for what the reader has chosen. */
+
+/* The onboarding question is a sentence, not the one-word title the other
+   study screens carry, so it takes the chapter map's heading: the same 42px
+   and the same tight leading, which the bare `h1` does not set — left to the
+   body's 1.55 the second line fell a long way from the first. */
+.planh1 {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: 1.05;
+  margin: 0;
+}
+
+.planform { display: flex; flex-direction: column; gap: 28px; }
+
+/* A fieldset is the group semantics a radio set needs; everything else about
+   one (the border, the inset legend) is undone here, because a box around the
+   plans would be the only box on the page. */
+.planset { border: 0; margin: 0; padding: 0; min-width: 0; }
+/* A step below the page's own heading, on both screens that carry it: on
+   Start it is the second of two questions under a 42px h1, and on Settings it
+   sits inside a section whose title is a mono label. At 26px it outweighed
+   that label and read as the section's heading rather than as its content. */
+.planq {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -.02em;
+  padding: 0;
+  margin: 0 0 14px;
+}
+
+.planrows { border-top: 1px solid var(--g200); }
+
+/* One plan per hairline row: the key, the name, its line. The whole row is
+   the control, so the label carries the grid and the radio itself is taken
+   out of the drawing. */
+.planrow {
+  display: grid;
+  grid-template-columns: 34px auto auto minmax(0, 1fr) 24px;
+  gap: 0 10px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--g200);
+  padding: 14px 2px;
+  cursor: pointer;
+  transition: background .12s ease;
+}
+.planrow:hover { background: var(--g50); }
+/* The radio is still the control a keyboard and a screen reader use; it is
+   only its drawing that goes. Kept at 1px rather than `display: none` so it
+   stays focusable and stays in the tab order. */
+.planradio {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  margin: 0;
+  pointer-events: none;
+}
+.planrow:has(.planradio:focus-visible) {
+  outline: 2px solid var(--sig);
+  outline-offset: 2px;
+}
+.plankey {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  /* 13px mono is text, and --g500 is 3.95:1 — under AA. The mono label voice
+     is --g700 everywhere else on the site; this row was the exception. */
+  color: var(--g700);
+  border-left: 2px solid transparent;
+  padding-left: 10px;
+}
+.planname {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .04em;
+  color: var(--g900);
+}
+/* A separator sits inside a line of words and is read with them. --g300 is
+   1.56:1 — a border colour, used on text, on the row a reader is choosing a
+   plan from. Separators are --g600 across the site now; the ramp and the
+   measured ratios are at the top of products.css. */
+.plansep { color: var(--g600); }
+.planline {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600);
+}
+/* The one amber thing on the screen, and it says only which row the reader
+   is on: the bar at the key and the tick at the end. The name goes ink and
+   heavier, which is weight, not colour. */
+.planmk {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  text-align: right;
+  color: transparent;
+}
+.planrow-on .plankey {
+  color: var(--ink);
+  font-weight: 600;
+  border-left: 3px solid var(--sig);
+  padding-left: 9px;
+}
+.planrow-on .planname { color: var(--ink); font-weight: 700; }
+.planrow-on .planmk { color: var(--sig); }
+
+/* A plan that would end after the exam (F3-12): greyed, not choosable, and
+   the line under it says why. The line takes the row's full width under the
+   name. `--g600` is the quietest grey that still reads as text. */
+.planrow-off { cursor: not-allowed; }
+.planrow-off:hover { background: none; }
+.planrow-off .plankey,
+.planrow-off .planname,
+.planrow-off .planline { color: var(--g400); }
+.planwhy {
+  grid-column: 2 / -1;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600);
+  padding-top: 4px;
+}
+
+/* What this guards against: Safari draws today's date, greyed, in an EMPTY
+   date box, which reads as a date already chosen (F3-12, the 7 Oct sighting
+   on Start). That is a guess: it fits what Safari is known to do, but it has
+   not yet been seen in Safari itself.
+
+   So the box's text is hidden only when all three hold:
+   - the box is truly empty: `data-empty` is set by `EnrollmentForm` only when
+     the value is "" AND the browser holds no half-typed date (`badInput`), so
+     a date typed in part (only the month, say) stays on screen;
+   - the reader is not in the box (`:not(:focus)`);
+   - the browser is Safari or another WebKit browser. `font:
+     -apple-system-body` is a WebKit-only value, so Chrome and Firefox skip
+     this block and keep their own "mm/dd/yyyy" hint and calendar icon.
+   Safari's calendar button stays. */
+@supports (font: -apple-system-body) {
+  #examDate[data-empty="true"]:not(:focus) { color: transparent; }
+  #examDate[data-empty="true"]:not(:focus)::-webkit-datetime-edit { color: transparent; }
+}
+.plandate-note {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--g600);
+  margin: -20px 0 0;
+}
+
+.plannote {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--g600);
+  max-width: var(--read);
+  margin: -14px 0 0;
+}
+
+.planact { display: flex; align-items: center; gap: 16px; }
+.plansaved {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g600);
+  margin: 0;
+}
+
+/* On a phone the line drops under the name rather than squeezing beside it,
+   and the separator between them goes with it. */
+@media (max-width: 640px) {
+  .planrow {
+    grid-template-columns: 30px minmax(0, 1fr) 24px;
+    gap: 4px 8px;
+  }
+  .plansep { display: none; }
+  .planline { grid-column: 2 / 3; }
+  .planwhy { grid-column: 2 / 3; }
+  .planmk { grid-row: 1; grid-column: 3; }
+  .planh1 { font-size: 33px; }
+}

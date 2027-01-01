@@ -1,0 +1,1335 @@
+questions:
+- id: bank-0188
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(1)"
+  rules:
+  - "1.4(a)(1)"
+  - "1.4"
+  - "1.2(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented Client in a suit against a snow-removal contractor. Three weeks before trial
+    the contractor's lawyer offered $40,000 to close the file. Attorney, who valued the case at four
+    times that, telephoned the contractor's lawyer the same afternoon and said, "We will see you
+    at trial." Client heard of the offer for the first time after the verdict. Is Attorney subject
+    to discipline?
+  options:
+    A: "Yes, because the decision to settle belongs to Client."
+    B: "Yes, because Client recovered less at trial than the rejected offer would have paid."
+    C: "No, because trial tactics are Attorney's responsibility."
+    D: "No, because the offer fell well below the reasonable value of Client's claim."
+  answer: A
+  why_right: >-
+    The client decides whether to accept a settlement offer, and Rule 1.2(a) commits that decision
+    to the client alone. Rule 1.4 turns the allocation into a working duty: every settlement offer
+    and every proffered plea bargain must be communicated, and the only exception is a client who
+    has already indicated that the proposal would be acceptable or unacceptable, or who has authorized
+    the lawyer to accept or reject it. Client gave no such instruction. A lawyer's own valuation
+    of the claim appears nowhere in either rule; the duty to convey is unconditional within its scope.
+    Rejecting the offer in silence took a decision that belonged to Client. Attorney is subject to
+    discipline. (Chapter 4, section 4.2.4)
+  why_wrong:
+    B: >-
+      Nothing in Rule 1.4 conditions the duty to convey on the outcome. The violation was complete
+      the afternoon the offer was rejected, before any verdict existed. A better result at trial
+      would not have cured the failure to communicate, and a worse one does not create it. This choice
+      grafts a harm requirement onto a rule that carries none.
+    C: >-
+      Trial tactics do belong to the lawyer: which arguments to press, which witnesses to call, how
+      to conduct cross-examination. Accepting or rejecting money to end the case is not tactics.
+      It is the objective of the representation, and Rule 1.2(a) assigns it to the client. Accurate
+      law, aimed at the wrong decision.
+    D: >-
+      Soundness of the valuation is beside the point. A lawyer may advise strongly that an offer
+      is too low and may recommend rejection, but the choice stays with the client after that advice
+      is heard. Conditioning the duty on the quality of the lawyer's judgment would hand back to
+      the lawyer the very decision the rule removes.
+- id: bank-0189
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.3"
+  primary_rule: "1.2(d)"
+  rules:
+  - "1.2(d)"
+  - "2.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client operates a scuba charter boat certificated for twenty-six passengers and asked Attorney
+    whether it could carry four more on a single busy weekend. Attorney set out the penalty schedule,
+    described the risk that the certificate would be pulled, and said the harbor is inspected about
+    twice a season. Client then asked, "Do you recommend it?" Attorney answered that the trip would
+    break the certificate and that a recommendation to overload the boat was one thing Attorney would
+    withhold. Client sailed with the extra passengers two days later. The harbor inspector spent
+    that weekend at the far end of the coast. Was it proper for Attorney to answer Client's question?
+  options:
+    A: "Yes, unless Client relied on the inspection frequency Attorney supplied."
+    B: >-
+      Yes, because Attorney described the legal consequences and declined to recommend the trip Client
+      proposed.
+    C: "No, because Attorney supplied the detection odds Client needed."
+    D: "No, because a lawyer may not counsel conduct the lawyer knows is criminal."
+  answer: B
+  why_right: >-
+    A lawyer shall not counsel a client to engage in, or assist a client in, conduct the lawyer knows
+    is criminal or fraudulent. Rule 1.2(d) preserves two things alongside that prohibition: discussing
+    the legal consequences of any proposed course of conduct, and making a good faith effort to determine
+    the validity, scope, meaning or application of the law. Explaining what follows from illegal
+    conduct, including how often a requirement is enforced, is permitted and is often what a candid
+    advisor owes. What crosses the line is advising the violation. Attorney named the violation and
+    refused to recommend it, and Client's decision to sail anyway does not convert an explanation
+    into assistance. (Chapter 4, section 4.2.3)
+  why_wrong:
+    A: >-
+      Reliance changes nothing. Rule 1.2(d) draws its line at what the lawyer counsels or assists,
+      not at what the client does with an accurate account of the law. A client who acts on a correct
+      description of enforcement practice has used the advice; the lawyer has not thereby become
+      a party to the course of action.
+    C: >-
+      Telling a client how often a requirement is enforced is part of describing the legal consequences
+      of a proposed course of conduct, which Rule 1.2(d) expressly preserves. Enforcement odds become
+      a problem when they are offered as a reason to proceed. Attorney supplied the figure and then
+      refused to recommend the trip.
+    D: >-
+      That prohibition is stated correctly and sits at the center of Rule 1.2(d). It does not reach
+      this conduct, because Attorney counseled nothing. There is a difference between presenting
+      an analysis of the legal aspects of questionable conduct and recommending the means by which
+      a violation might be carried out with impunity.
+- id: bank-0190
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.1.3"
+  primary_rule: "1.14(b)"
+  rules:
+  - "1.14(b)"
+  - "1.14(a)"
+  - "1.6(a)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Client is 90 and follows long explanations poorly; Attorney repeats the same point three or four
+    times before it lands. Client has instructed Attorney to add a $200 yearly gift to a bird sanctuary
+    to a will leaving several million dollars to Daughter and Son. Attorney thinks the gift out of
+    character and is weighing a call to Daughter, to describe the instruction and ask her to talk
+    Client round. May Attorney telephone Daughter about the instruction?
+  options:
+    A: "Yes, because protective action allows disclosure of client information."
+    B: "Yes, because the gift makes no sense."
+    C: "No, because the instruction puts nothing substantial at risk."
+    D: "No, because a lawyer may reveal a client's instructions only with the client's consent."
+  answer: C
+  why_right: >-
+    Protective action under Rule 1.14(b) becomes available only where the lawyer reasonably believes
+    three things at once: that the client has decision-making limitations (the older text: diminished
+    capacity), that substantial physical, financial or other harm will follow unless action is taken,
+    and that the client cannot adequately act in the client's own interest. Trouble with decisions
+    by itself unlocks nothing. A two-hundred-dollar
+    annual gift out of an estate of several million puts no substantial interest at risk, so the
+    second condition fails and the permission never opens. With no protective action authorized,
+    telling Daughter what Client instructed would be an ordinary revelation of information relating
+    to the representation. Attorney may not telephone her. (Chapter 4, section 4.1.3)
+  why_wrong:
+    A: >-
+      Disclosure that accompanies protective action runs only as far as protecting the client reasonably
+      requires, and it depends on the protective action being permitted in the first place. Rule
+      1.14(c) is a permission attached to Rule 1.14(b), not a standing exception to confidentiality
+      for every client who has trouble with decisions.
+    B: >-
+      A gift that seems out of character is worth raising with the client, and a lawyer may press
+      candid advice hard. It does not open the door to telling a relative what the client instructed.
+      A lawyer's own view that an instruction is unwise is not one of the three conditions Rule 1.14(b)
+      requires, and disapproval is not a permission to reveal.
+    D: >-
+      Confidentiality has routes that do not run through the client at all. Protective action, where
+      its conditions are met, permits disclosure to the extent reasonably necessary
+      to protect the client, and other exceptions operate without agreement as well, so a permission
+      fenced by consent alone describes a narrower rule than the profession has. What blocks the
+      telephone call is the missing risk of substantial harm.
+- id: bank-0191
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(a)"
+  rules:
+  - "1.2(a)"
+  - "1.4(a)(2)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Client hired Attorney to defend a claim that a hand-built canoe was defective. Twice before trial
+    Client said, "Those three customers should testify." Attorney called the shop foreman instead,
+    who had kept the glue schedule for eleven years, and told Client of the change before resting.
+    Was it proper for Attorney to call the foreman?
+  options:
+    A: "Yes, if Attorney's judgment about the foreman proved correct."
+    B: "Yes, because which witnesses to call is a tactical decision."
+    C: "No, because a lawyer abides by a client's decisions about objectives."
+    D: "No, unless Client had agreed beforehand."
+  answer: B
+  why_right: >-
+    The client owns the objectives; the lawyer owns the means. Rule 1.2(a) commits to the client
+    the decisions that set the destination of the matter, and settled practice adds whether to appeal.
+    Which witnesses to call, which arguments to press and how to conduct cross-examination are technical,
+    legal and tactical judgments belonging to the lawyer. Passing over the three customers in favor
+    of the foreman is a choice of route, not of destination. Attorney also consulted Client about
+    the change, which is what Rule 1.4(a)(2) asks on a question of means. Calling the foreman was
+    proper. (Chapter 4, section 4.2.1)
+  why_wrong:
+    A: >-
+      Whether the tactical judgment turned out well does not control. Authority over means does not
+      depend on the result: a call that belongs to the lawyer stays the lawyer's even when it disappoints,
+      and one that belongs to the client stays the client's even when the lawyer would have chosen
+      better.
+    C: >-
+      Objectives are the client's, and the proposition is stated accurately. It reaches whether to
+      sue, whether to accept a settlement, what plea to enter, whether to waive a jury trial, whether
+      a criminal defendant testifies, and whether to appeal. A preference about the witness list
+      is not an objective; it is a means of pursuing one.
+    D: >-
+      Advance agreement is not required for a decision already assigned to the lawyer. Consultation
+      about means is required, and Attorney consulted. Turning that consultation into a veto would
+      move tactical judgment to the client, which is the reverse of the allocation Rule 1.2(a) sets
+      up.
+- id: bank-0192
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(4)"
+  rules:
+  - "1.4(a)(4)"
+  - "1.4(a)(3)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Client, a rare-book bindery, asked Attorney in writing three times over five weeks how the license
+    appeal was progressing. Attorney, busy with other matters, set each message aside for a quieter
+    day that kept receding. The appeal had stood where the last filing left it since February. Was
+    it proper for Attorney to leave the three inquiries unanswered?
+  options:
+    A: "Yes, because the appeal had stood still since the last filing."
+    B: "Yes, because a lawyer may delay news the client would take badly."
+    C: "No, unless the silence left the appeal no worse off."
+    D: "No, because a client's reasonable requests for information call for a prompt response."
+  answer: D
+  why_right: >-
+    Rule 1.4(a)(4) requires a lawyer to comply promptly with a client's reasonable requests for information.
+    It runs beside the duty to keep a client reasonably informed about the status of the matter,
+    significant developments included, and neither duty waits on the arrival of news. Three written
+    inquiries over five weeks are reasonable requests, and five weeks of silence complies with none
+    of them. That the appeal had not moved is itself the answer Client was owed, and one sentence
+    would have supplied it. Leaving the three inquiries unanswered was improper. (Chapter 4, section
+    4.2.4)
+  why_wrong:
+    A: >-
+      An absence of developments is information, and Client was entitled to have it. Nothing in Rule
+      1.4 excuses a lawyer from answering because the answer would be short, and a client who hears
+      nothing cannot tell a quiet file from a neglected one.
+    B: >-
+      Postponing a communication is permitted in narrow circumstances, as when a treating physician
+      warns that immediate disclosure would push the client into an imprudent reaction. That permission
+      protects the client from the news, and it never covers a lawyer's own convenience or press
+      of other work. A docket update threatens Client with nothing.
+    C: >-
+      Discipline under Rule 1.4 does not wait on proof of loss. The duty runs to communication itself,
+      and a lawyer who ignores reasonable inquiries has breached it whether or not the case is worse
+      for the silence. A setback would matter to a malpractice claim; it is no part of the professional
+      obligation.
+- id: bank-0193
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(c)"
+  rules:
+  - "1.2(c)"
+  - "1.2(a)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Client telephoned Attorney about a letter from a state agency demanding repayment of eleven years
+    of disability benefits, with interest, on the theory that Client had understated rental income.
+    The letter gave Client thirty days to answer, and nineteen of them have gone. The letter ran
+    to forty pages and attached a spreadsheet Client found impenetrable. Attorney offered a flat
+    fee of ninety dollars for a single fifteen-minute telephone call, at the end of which Attorney
+    would say whether to pay or to contest, and the engagement would then end. Attorney's letter
+    said plainly that fifteen minutes would not reach the attachments, that the advice would rest
+    only on what Client could describe out loud, and that Client was free to hire another lawyer
+    for a full review. Client, living on the benefit itself, read the letter twice, asked two questions
+    about it, and agreed. The call is booked for Thursday. Is it proper for Attorney to advise Client
+    on those terms?
+  options:
+    A: >-
+      Yes, because Client read the terms twice, asked about them, and agreed to buy exactly the advice
+      the fee described.
+    B: "Yes, because the expenses to be incurred are Client's decision to make."
+    C: "No, because fifteen minutes cannot yield advice Client could safely act on."
+    D: "No, unless Attorney had first read the spreadsheet the agency attached."
+  answer: C
+  why_right: >-
+    A lawyer may limit the scope of a representation only where two conditions are both satisfied:
+    the limitation is reasonable under the circumstances, and the client gives informed consent.
+    Reasonableness is the objective condition, and a limitation that is objectively unreasonable
+    is impermissible even with consent. Eleven years of benefits, a forty-page demand and a spreadsheet
+    nobody had read cannot be weighed in fifteen minutes of listening, so the advice Attorney sold
+    was advice Attorney had no way to give. The reasonableness condition fails. Client's agreement
+    was as informed as agreement gets and cannot supply what the other condition lacks. (Chapter
+    4, section 4.2.1)
+  why_wrong:
+    A: >-
+      Understanding and agreement satisfy the consent condition, and Client's consent here was thorough.
+      Rule 1.2(c) sets two conditions and demands both. An objectively unreasonable limitation stays
+      impermissible however carefully the client was told about it, which is why consent is listed
+      alongside reasonableness rather than in place of it.
+    B: >-
+      The expenses to be incurred are the client's to decide, and Client's choice to buy ninety dollars
+      of help rather than a full review was Client's to make. That decision governs what a client
+      is willing to spend. It does not certify that what the money bought was a permissible limitation,
+      which Rule 1.2(c) measures by reasonableness and consent together.
+    D: >-
+      Reading the attachments would have helped, and no rule makes a document review the test of
+      a valid scope limitation. The measure is whether the limitation is reasonable under the circumstances.
+      Framing the defect as one missing step also suggests the arrangement could be cured by adding
+      it, when the trouble is the size of the task against the time bought.
+- id: bank-0194
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(b)"
+  rules:
+  - "1.4(b)"
+  - "1.2(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Client, a warehouse picker, in a workplace injury claim. The insurer offered
+    $90,000. The offer carried two conditions: Client would give up all future medical claims arising
+    from the same injury, and Client would resign and stay off the payroll of the company and every
+    affiliate. Attorney telephoned Client, said the offer was $90,000, said it was a good number
+    for a claim of this kind, and asked whether to accept. The two conditions stayed inside Attorney's
+    file. Client said yes and signed the papers Attorney sent. Four months later a supervisor at
+    an affiliate withdrew a job offer, and Client learned of the resignation term. Is Attorney subject
+    to discipline?
+  options:
+    A: "Yes, because the resignation term reduced the value of the offer."
+    B: "Yes, because Client could not decide without knowing the conditions."
+    C: "No, because Attorney conveyed the offer and Client accepted it."
+    D: "No, because how to conduct the negotiation was Attorney's decision."
+  answer: B
+  why_right: >-
+    Rule 1.4(b) requires a lawyer to explain a matter to the extent reasonably necessary to permit
+    the client to make informed decisions regarding the representation. Whether to accept a settlement
+    is the client's decision under Rule 1.2(a), and a decision taken without the terms is not the
+    client's decision in any real sense. A waiver of all future medical claims and a permanent bar
+    on re-employment with the company and its affiliates are what Client was being asked to give
+    up, not details of how the claim would be run. Attorney supplied a figure and an opinion and
+    withheld both conditions. Attorney is subject to discipline. (Chapter 4, section 4.2.4)
+  why_wrong:
+    A: >-
+      Value is not the measure. Rule 1.4(b) asks what the client needed in order to decide, and a
+      term that closes off a career is material whether or not anyone can price it. Making discipline
+      depend on proof that the omitted condition lowered the offer would add a harm element the communication
+      rules do not carry.
+    C: >-
+      Conveying the headline figure satisfies the duty to communicate the offer and leaves the explaining
+      duty untouched. The two work together: a client who hears the number and none of the conditions
+      has been told an offer exists without being put in a position to decide about it. Acceptance
+      obtained that way is not informed acceptance.
+    D: >-
+      Technical, legal and tactical decisions do belong to the lawyer, and how to run a negotiation
+      is one of them. That authority governs the route rather than the destination. Whether to accept
+      this settlement was Client's to decide, and the two conditions attached to the offer are the
+      substance of that decision, not tactics for reaching it.
+- id: bank-0195
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(a)"
+  rules:
+  - "1.2(a)"
+  - "1.4(a)(2)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney was appointed to defend Client on a charge of stealing copper wire from a rail yard.
+    The prosecutor offered a plea to a lesser count carrying probation. Attorney is certain the offer
+    is the best result available and has said so twice. Client answered both times, "I want a jury
+    to hear this." The trial is set for the spring. May Attorney enter the plea over Client's objection?
+  options:
+    A: "Yes, because no competent lawyer would advise Client to refuse this offer."
+    B: "Yes, because avoiding jail serves Client's interests."
+    C: "No, because a lawyer must consult the client about the means used."
+    D: "No, because the plea to be entered is Client's decision."
+  answer: D
+  why_right: >-
+    In a criminal case the lawyer shall abide by the client's decision, after consultation with the
+    lawyer, as to the plea to be entered, whether to waive jury trial and whether the client will
+    testify. Those three sit in Rule 1.2(a)'s own text beside the decision whether to settle a matter.
+    They are reserved decisions: retaining a lawyer creates no authority, actual or apparent, to
+    make them for the client. Attorney may press the advice hard, and a candid advisor should say
+    what the client does not want to hear. What Attorney may not do is enter a plea Client has refused.
+    (Chapter 4, section 4.2.1)
+  why_wrong:
+    A: >-
+      Strength of the advice is not a source of authority. However clear the recommendation, the
+      plea decision stays with the accused. A rule that transferred it whenever the lawyer's judgment
+      looked unassailable would transfer it in exactly the cases where a client most needs to be
+      heard.
+    B: >-
+      Serving the client's interests is what the advice is for, and Attorney's assessment may well
+      be right. Interests are not the test. Rule 1.2(a) hands the plea decision to the client after
+      consultation, and a client who understands the advice and rejects it has made the very decision
+      the rule assigns.
+    C: >-
+      Consultation about means is required and is accurately described. It does not reach the plea.
+      Means are the technical, legal and tactical choices a lawyer makes in pursuing the client's
+      objectives; the plea is one of the decisions taken out of the lawyer's hands altogether, so
+      consulting about it would not have been enough.
+- id: bank-0196
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(3)"
+  rules:
+  - "1.4(a)(3)"
+  - "1.4"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client sued a scaffolding company after a fall that killed Client's brother. Six weeks before
+    the depositions Client was admitted to a cardiac unit with an unstable arrhythmia. Attorney received
+    a defense expert's report concluding that the brother had disabled a guardrail latch before climbing,
+    which if accepted would end the case. Attorney telephoned the treating cardiologist, who said,
+    "Two weeks of stable medication first; news of that kind today would very likely set the arrhythmia
+    off again and leave Client too distressed to weigh a decision sensibly." The case sat quiet through
+    that fortnight, with every deadline still ahead of it. Attorney waited eleven days, then went
+    to the hospital and walked Client through the report line by line. Was it proper for Attorney
+    to wait eleven days?
+  options:
+    A: "Yes, if Client approved the delay after the event."
+    B: "Yes, because a physician advised that immediate disclosure would likely make Client react imprudently."
+    C: "No, because information may not be kept from a client."
+    D: >-
+      No, because a development that could end the case must reach the client the day it arrives.
+  answer: B
+  why_right: >-
+    Rule 1.4(a)(3) requires a lawyer to keep the client reasonably informed about the status of the
+    matter, significant developments included. A lawyer may nonetheless be justified in delaying
+    transmission of information when the client would be likely to react imprudently to an immediate
+    communication, the standing example being a diagnosis the examining physician says would harm
+    the client if disclosed now. The permission is narrow. It covers delay and never permanent withholding,
+    and it may not be used to serve the lawyer's own interest or convenience. A treating physician
+    gave a specific warning tied to how Client would react and to a two-week horizon; Attorney waited
+    days and then explained the report in full. That is delay, and it was proper. (Chapter 4, section
+    4.2.4)
+  why_wrong:
+    A: >-
+      Approval after the event neither creates the permission nor cures its absence. What justified
+      the wait was the physician's warning at the moment the report arrived. A lawyer who guesses
+      wrong is not rescued by a client who later says the wait was fine, and a lawyer who waited
+      on medical advice needs no such blessing.
+    C: >-
+      Put as an absolute this overshoots. Delay is permitted where immediate communication would
+      likely provoke an imprudent reaction, and a court order governing litigation may forbid passing
+      material on at all. Permanent withholding is a different thing and is not allowed. Attorney
+      withheld nothing; the report was delivered and explained.
+    D: >-
+      Significant developments do have to reach the client, and a defense expert's report of this
+      kind is plainly one. Attaching a same-day deadline to that duty overstates it. The obligation
+      is subject to a narrow permission to postpone a communication that would prompt an imprudent
+      reaction, which is the situation the cardiologist described, and it was met eleven days later.
+- id: bank-0197
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.2"
+  primary_rule: "1.2"
+  rules:
+  - "1.2"
+  - "1.2(a)"
+  call_family: civil
+  difficulty: 3
+  stem: >-
+    Client, the owner of a piano-moving company, retained Attorney to defend a claim brought by a
+    customer whose instrument arrived cracked. The instrument was a nineteenth-century square piano
+    insured for $90,000. The mediation ran a full day. Early in it Client told the mediator and the
+    customer's lawyer, in the room and in front of everyone, "Attorney speaks for me on any settlement."
+    The parties broke up at six o'clock still $20,000 apart. Two days later Client sent Attorney
+    an email discharging Attorney and saying that a new lawyer would appear the following week. Attorney
+    read the email, filed it, and left the customer's lawyer to hear of the change from someone else.
+    The next morning the customer's lawyer telephoned to revive the mediator's last proposal, $62,000,
+    and Attorney accepted it and signed the paperwork that afternoon. The customer's lawyer was still
+    working on the understanding formed in the mediation room. Client, whose authority to Attorney
+    had topped out at $40,000, refused to pay. Is Attorney subject to civil liability?
+  options:
+    A: "Yes, because Attorney accepted an offer Client had not authorized."
+    B: "Yes, because a lawyer must obtain written authority before settling a client's case."
+    C: "No, because a discharged lawyer's authority ends at that moment."
+    D: "No, because a client is bound by an act within the lawyer's apparent authority."
+  answer: A
+  why_right: >-
+    A lawyer is the client's agent. Actual authority is what the client said the lawyer may do, plus
+    what the job itself calls for, and it ends when the client discharges the lawyer. Apparent
+    authority comes from the client's own signals, and an outsider may rely on it until that person
+    knows, or should know, that it has ended. Client's statement in the mediation room was such a
+    signal, the discharge email was not notice to the customer's lawyer, and on termination Attorney
+    was the one who had to notify relying third parties. So Client is bound. Where apparent
+    authority exists but actual authority is lacking, the client's remedy runs against the lawyer.
+    (Chapter 4, section 4.2.2)
+  why_wrong:
+    B: >-
+      No writing is required. Authority to settle may be given in conversation, and oral consent
+      generally suffices; a writing is required where a specific rule calls for one, as with a conflict
+      waiver or a contingent fee agreement. What exposes Attorney is accepting $62,000 with no authority
+      at all, in any form, after the discharge had ended the actual authority Client once gave.
+    C: >-
+      Actual authority did end with the discharge, which is why Attorney had no right to accept.
+      Apparent authority is a separate question measured from the third party's position, and it
+      persists until that party has actual or constructive notice. Ending both at the instant of
+      discharge would let clients undo deals struck with people who had no way of knowing.
+    D: >-
+      Being bound is precisely the client's position when the lawyer acted within apparent authority
+      and outside actual authority; the client cannot unwind the deal and takes a claim against the
+      lawyer instead. This proposition names the reason for liability and offers it as a defense.
+      The customer's lawyer had heard nothing to displace what Client had said in the mediation room,
+      so the settlement holds and the loss lands on Attorney.
+- id: bank-0198
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(1)"
+  rules:
+  - "1.4(a)(1)"
+  - "1.5(e)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney sued a drainage contractor for Client, whose cemetery-monument workshop had flooded.
+    When Attorney's mother fell ill, a lawyer at another firm covered the last two months. The two
+    lawyers agreed in writing that each would be responsible for the whole case and that they would
+    split the fee evenly. Attorney meant to mention it to Client and never did. Must Attorney have
+    told Client about the fee arrangement?
+  options:
+    A: "Yes, if the second lawyer's half exceeded the work she performed."
+    B: "Yes, because Client's agreement to the division was required."
+    C: "No, because both lawyers took responsibility for the whole case."
+    D: "No, because choosing how to staff the matter is Attorney's call."
+  answer: B
+  why_right: >-
+    Rule 1.4(a)(1) requires a lawyer to promptly inform the client of any decision or circumstance
+    with respect to which the client's informed consent is required by the Rules. Dividing a fee
+    with a lawyer outside the firm is such a circumstance: the division may be made only if the
+    client agrees to the arrangement, including the share each lawyer will receive, and the
+    agreement is confirmed in writing. That makes the client's agreement a condition, and a
+    condition a client is never told about cannot be met. Neither the lawyers' own agreement nor
+    Attorney's good intentions supply what was missing. Attorney had to tell Client. (Chapter 4,
+    section 4.2.4)
+  why_wrong:
+    A: >-
+      Proportion between share and services is one way a fee division may be structured. Joint
+      responsibility for the representation is the other, and these two lawyers chose it, so the
+      size of her half is not the difficulty. What failed here is that Client was never in a
+      position to agree at all.
+    C: >-
+      Joint responsibility meets the first of the three conditions. It does not replace the client's
+      agreement to the arrangement and to each lawyer's share, confirmed in writing.
+    D: >-
+      Staffing decisions are ordinarily the lawyer's to make, and finding cover during a family
+      illness was sensible. That authority covers the means of pursuing a client's objectives. It
+      does not cover an arrangement the Rules make conditional on the client's own agreement, so the
+      proposition is accurate about staffing and aimed at the wrong feature of the arrangement.
+- id: bank-0199
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(b)"
+  rules:
+  - "1.2(b)"
+  - "6.2"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    A county bar committee keeps a rota for cases the local firms decline, and it assigned Attorney
+    to a group that plans to march through a neighborhood carrying banners most residents find repellent.
+    The route would pass two schools and a synagogue on a weekend morning, and the city has refused
+    a permit, saying the traffic would be unmanageable. The group's own lawyer withdrew last month
+    for reasons the committee treated as personal. Attorney finds the banners repellent too, and
+    said as much to the committee chair before taking the file. Attorney has now filed a challenge
+    to the permit refusal. Three long-standing clients have written to say they will close their
+    files if Attorney stays in the case. Is it proper for Attorney to stay in the case?
+  options:
+    A: "Yes, because representation does not constitute an endorsement of a client's views."
+    B: "Yes, because an appointed lawyer may not avoid a case without good cause."
+    C: "No, because Attorney shares the residents' own view of the banners."
+    D: "No, because the departures will cost the firm significant income."
+  answer: A
+  why_right: >-
+    Rule 1.2(b) states it directly: a lawyer's representation of a client, including representation
+    by appointment, does not constitute an endorsement of the client's political, economic, social
+    or moral views or activities. The rule exists so that legal representation is not denied to people
+    whose cause is controversial or the subject of popular disapproval. Attorney's private distaste
+    for the banners is not a professional problem, and the reaction of other clients is no measure
+    of whether a representation was proper. Nothing about the permit challenge violates a rule. Staying
+    in the case is proper. (Chapter 4, section 4.2.1)
+  why_wrong:
+    B: >-
+      Tribunal appointments do carry that obligation: a lawyer may not seek to avoid an appointment
+      except for good cause, illustrated by a likely violation of law, an unreasonable financial
+      burden, or a client or cause so repugnant that it is likely to impair the relationship
+      or the lawyer's ability to represent the client. A bar committee's assignment is not a
+      tribunal appointment, and in any event Attorney took the case rather than refusing it.
+    C: >-
+      Sharing the public's distaste is the ordinary condition of unpopular representation, not a
+      disqualification from it. If a lawyer's own view of a client's message made the work improper,
+      the causes that most need counsel would be the ones no lawyer could take. Moral distaste is
+      not a professional bar.
+    D: >-
+      Lost business is a real cost and changes nothing. Propriety under Rule 1.2 is measured by what
+      the lawyer did in the representation, not by what other clients thought of it. Making the answer
+      depend on the size of the fallout would put the propriety of an unpopular case in everyone's
+      hands but the lawyer's.
+- id: bank-0200
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4"
+  rules:
+  - "1.4"
+  - "1.4(b)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney closed a trademark file for Client, a costume rental house, after the registration issued
+    and the engagement letter's tasks were complete. Eleven months later, while training a new associate
+    on a different matter, Attorney saw that the goods description filed for Client had left out
+    an entire category the business sells, which will narrow the protection if the mark is ever enforced.
+    Attorney's last work for Client was that closing letter. Must Attorney tell Client about the
+    omission?
+  options:
+    A: "Yes, because the omission narrows Client's protection."
+    B: "Yes, because a lawyer must promptly report a material error."
+    C: "No, unless a new filing can still widen the description."
+    D: "No, because the representation had ended before Attorney found the error."
+  answer: D
+  why_right: >-
+    A lawyer must promptly inform a current client of a material error in that client's representation
+    (ABA Formal Opinion 481 (2018), reading Rule 1.4).
+    That duty belongs to a live client-lawyer relationship: where the lawyer discovers the error
+    only after the relationship has ended, Rule 1.4 does not require the lawyer to inform the former
+    client. Attorney's work was finished, every task in the engagement letter was done, and the file
+    had been closed for eleven months when the narrowed goods description surfaced. Attorney represents
+    Client in nothing. The error is real and the obligation to speak lapsed with the relationship.
+    Attorney need not tell Client. (Chapter 4, section 4.2.4)
+  why_wrong:
+    A: >-
+      Narrowed protection is precisely what makes the error material, and materiality is what triggers
+      the duty to speak to a current client. It does not extend that duty in time. A serious error
+      discovered after the file has closed is still an error discovered after the file has closed.
+    B: >-
+      For a current client that is right, and a lawyer who sat on a material error mid-matter would
+      answer for it. The obligation is tied to a continuing relationship and does not reach an error
+      a lawyer discovers only once the representation has ended. Correct rule, wrong moment.
+    C: >-
+      Whether the filing can be repaired might shape what a thoughtful lawyer chooses to do, and
+      telling Client would be a kindness. The disclosure duty does not switch on and off with the
+      availability of a fix. It turns on whether the relationship was live when the error came to
+      light.
+- id: bank-0201
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.3"
+  primary_rule: "1.2(d)"
+  rules:
+  - "1.2(d)"
+  - "1.0(d)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney formed a limited liability company for Client and drafted the subscription documents
+    Client used to raise money from twelve investors for a wind-turbine blade repair venture. Client
+    paid the agreed flat fee, which Attorney banked before the closing. The venture rented a yard
+    on the edge of a container port and hired four technicians from a shipyard that had just closed.
+    Client told Attorney the venture had signed maintenance contracts with two regional utilities
+    and produced signed contracts on utility letterhead, complete with purchase order numbers, a
+    schedule of rates and a countersigned variation page. Attorney read both contracts twice and
+    found them regular in every respect. Attorney knew that six years earlier a former partner had
+    sued Client over an inflated customer list, a suit that settled quietly and that Client described
+    as a shakedown. Two of the twelve investors were Client's cousins, and one of them asked Attorney
+    at the closing, "Do utilities pay reliably?" Attorney said they usually do. Attorney did not
+    check with either utility. The subscription documents described the two contracts as signed and
+    in force. Both were forgeries, the maintenance work existed only on paper, and the investors
+    lost their money. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because a careful lawyer holding contracts of that size would have telephoned both utilities
+      before letting the closing go ahead.
+    B: >-
+      Yes, because a lawyer may not assist a client in conduct that the lawyer knows is criminal
+      or fraudulent.
+    C: "No, because Attorney did not know the contracts were fabricated."
+    D: "No, unless the forgeries were the kind of thing a reasonable inspection would have caught."
+  answer: C
+  why_right: >-
+    Rule 1.2(d) forbids a lawyer to counsel a client to engage in, or assist a client in, conduct
+    the lawyer knows is criminal or fraudulent. Knowledge is the trigger. Merely negligent conduct
+    does not satisfy it, and the fact that a client uses a lawyer's work in a course of action that
+    turns out to be fraudulent does not of itself make the lawyer a party to that course. Attorney
+    was shown signed contracts that looked regular and had nothing in this matter to cast doubt on
+    them; a settled six-year-old suit about a different accusation is not knowledge that these contracts
+    were forged. Attorney is not subject to discipline. (Chapter 4, section 4.2.3)
+  why_wrong:
+    A: >-
+      Ordinary care is the language of malpractice, and a failure to verify may well support a civil
+      claim on these facts. The disciplinary prohibition on assisting a crime or fraud is keyed to
+      knowledge, not to carelessness. Reading the standard down to negligence would turn every missed
+      red flag into assistance in a client's fraud.
+    B: >-
+      The prohibition is quoted accurately and it is the right rule for this territory. It bites
+      only where the lawyer knows the conduct is criminal or fraudulent. Attorney had documents that
+      appeared genuine and a six-year-old settled suit about something else, which is suspicion at
+      most.
+    D: >-
+      Detectability is a stricter test than the rule uses and would rescue only the lawyer nobody
+      could fault. Rule 1.2(d) asks what the lawyer knew. A forgery a diligent lawyer might have
+      caught still leaves the lawyer who missed it outside the prohibition, so the answer does not
+      depend on how good the forgery was.
+- id: bank-0202
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(2)"
+  rules:
+  - "1.4(a)(2)"
+  - "1.2(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, a tree nursery, retained Attorney to recover the price of four consignments of rootstock
+    a landscaping firm refused on delivery. Two routes were open. A county action would take about
+    a year and would reach the storage and spoilage losses Client had also run up. A statutory fast-track
+    demand would produce an award within ten weeks but caps recovery at the invoice value of the
+    goods. Attorney weighed the two, picked the fast-track demand, and served it the same week, keeping
+    the reasoning in the file. Client, who was told only that the case was moving, first heard of
+    the cap when the award arrived at the invoice value. Attorney's monthly bills went out on time
+    throughout. Was it proper for Attorney to serve the fast-track demand?
+  options:
+    A: "Yes, if the fast-track route was the sounder choice."
+    B: "Yes, because which procedure to use is a tactical decision."
+    C: "No, unless Attorney had consulted Client about the choice between the routes."
+    D: "No, because picking one procedure over the other was Client's decision to make."
+  answer: C
+  why_right: >-
+    Rule 1.4(a)(2) requires a lawyer to consult reasonably with the client about the means by which
+    the client's objectives are to be accomplished. Technical, legal and tactical decisions belong
+    to the lawyer, and that authority settles who chooses; it does not stand in for the consultation
+    the rule separately requires. Which of two procedures to use is a means question, and this one
+    decided whether Client could still reach the storage and spoilage losses. Attorney picked the
+    route, served the demand and left the cap unmentioned until the award landed, so the consultation
+    never happened. Serving the demand on those terms was improper. (Chapter 4, section 4.2.4)
+  why_wrong:
+    A: >-
+      Soundness is not the measure. A consultation duty is judged by whether the lawyer consulted,
+      and the stronger the case for a route the more a client might have wanted a say in taking it.
+      A good call made in silence is still a call made in silence.
+    B: >-
+      Which procedure to use is a tactical decision, and that is a correct account of where the authority
+      sits. Authority to decide and freedom from consulting are different things. Rule 1.4(a)(2)
+      fastens the duty to consult onto the very decisions the lawyer gets to make, so the lawyer's
+      ownership of means decides nothing here.
+    D: >-
+      The choice of route did not belong to Client. Clients own the objectives — whether to settle,
+      what plea to enter, whether to waive a jury trial, whether to testify in a criminal case, whether
+      to appeal, and what expenses to incur — while lawyers own the technical, legal and tactical
+      means. Attorney's fault lies in the silence, not in making the choice.
+- id: bank-0203
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(a)"
+  rules:
+  - "1.2(a)"
+  - "1.4(a)(2)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Client brought a civil suit against a paddleboard rental operator over a shoulder injury. Client
+    wants badly to testify. Attorney, who has watched Client contradict himself on dates in two practice
+    sessions, intends to prove the injury through the treating surgeon and the rental agreement alone.
+    Attorney has explained the reasoning twice. Client answered the second time, "The jury should
+    hear it from me." The trial starts in three weeks. May Attorney rest the case before Client testifies?
+  options:
+    A: "Yes, because whether a civil client takes the stand is a tactical decision for the lawyer."
+    B: "Yes, if Client approves the trial plan before the hearing."
+    C: "No, because a criminal defendant alone decides whether to testify."
+    D: "No, because a client of any kind decides whether to take the stand."
+  answer: A
+  why_right: >-
+    Rule 1.2(a) reserves decisions to the client in a criminal case after consultation with the lawyer:
+    what plea to enter, whether to waive jury trial and whether the client will testify. In any matter
+    the client also decides whether to accept a settlement. Whether a client takes the stand is on
+    that list only for the accused. In a civil case, putting the client on the stand is a technical
+    and tactical judgment belonging to the lawyer, like which witnesses to call and how to conduct
+    cross-examination. Attorney consulted Client about it twice, which is what Rule 1.4(a)(2) asks.
+    Attorney may rest before Client testifies. (Chapter 4, section 4.2.1)
+  why_wrong:
+    B: >-
+      Advance approval would be pleasant and is not a condition. A decision the rules place with
+      the lawyer needs no sign-off from the client, and one placed with the client is not saved by
+      sign-off from the lawyer. What a lawyer owes on a tactical question is consultation, which
+      Attorney gave twice.
+    C: >-
+      In a criminal case that is precisely the rule, and it sits in the same sentence as the plea
+      and the jury-trial waiver. It is confined to the accused. Carrying it across to a civil plaintiff
+      would take from the lawyer a judgment about proof that the allocation of authority leaves with
+      the lawyer.
+    D: >-
+      Put that broadly the proposition is simply wrong. Rule 1.2(a) reserves the decision whether
+      to testify to the accused in a criminal case, and it stops there. In a civil matter whether
+      to put the client on the stand is a judgment about proof, and it belongs to the lawyer running
+      the case.
+- id: bank-0204
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(3)"
+  rules:
+  - "1.4(a)(3)"
+  - "1.4(a)(1)"
+  - "1.2(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    On a Friday the agency's lawyer sent Attorney a proposal in Client's administrative appeal over
+    a water-discharge permit: the agency would withdraw the violation notice if Client, an oyster
+    hatchery, accepted a discharge cap 30 percent below the present one for three years. Attorney
+    thinks the cap would cripple the hatchery and is confident Client would refuse it out of hand.
+    Attorney also has a report, received the same week, showing that the agency's own sampling equipment
+    was out of calibration for the whole sampling period, which strengthens the appeal considerably.
+    The hearing is six weeks away, and the agency's lawyer has asked for an answer by the end of
+    the month. Which of the following best states what Attorney must do?
+  options:
+    A: "Convey the proposal now and report the calibration finding after the hearing."
+    B: "Convey the proposal and report the calibration finding now."
+    C: >-
+      Report the calibration finding now and convey the proposal only if Client asks about settlement.
+    D: "Report the calibration finding now and reject the proposal on Client's behalf."
+  answer: B
+  why_right: >-
+    Two duties run at once. Every settlement proposal must be communicated to the client unless the
+    client has previously indicated that a proposal of that kind would be acceptable or unacceptable,
+    or has authorized the lawyer to accept or reject it; a lawyer's confidence about the answer is
+    not among the exceptions. Rule 1.4(a)(3) separately requires the lawyer to keep the client reasonably
+    informed about the status of the matter, significant developments included, and a calibration
+    failure in the agency's own sampling is such a development, and one that bears on what the proposal
+    is worth. With six weeks to the hearing, both go to Client now. (Chapter 4, section 4.2.4)
+  why_wrong:
+    A: >-
+      Deferring the calibration finding to the hearing leaves Client to answer the proposal in the
+      dark. A lawyer must keep the client reasonably informed about the status of the matter, significant
+      developments included, and sampling equipment out of calibration bears on what the appeal is
+      worth. An answer is due at the end of the month, so a development held back until the hearing
+      arrives after the decision has been taken.
+    C: >-
+      Waiting to be asked reverses the duty. Regular communication is what keeps a client from having
+      to ask, and the obligation to pass on a proposal arises when the proposal arrives rather than
+      when the client raises the subject. No rule conditions notice of an offer on the client's curiosity.
+    D: >-
+      Rejecting on the client's behalf takes the decision out of Client's hands. Whether to accept
+      a proposal is the client's, and a lawyer's prediction about the answer is not one of the exceptions
+      to conveying it — those require a prior indication from the client or prior authority to accept
+      or reject.
+- id: bank-0205
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(c)"
+  rules:
+  - "1.2(c)"
+  - "1.1"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    A tenants' advice clinic runs a weekend program in which volunteer lawyers help people fill in
+    the answer form for eviction cases. The clinic's sign at the door says the help stops at the
+    form. Attorney volunteered for a session, met Client for forty minutes, went through the notice
+    and the dates, and completed the form. Attorney's written sheet, which Client read aloud and
+    signed, listed what the forty minutes would cover and put the hearing, any dealings with the
+    landlord and any reading of the lease outside it. When Client asked how the hearing itself would
+    go, Attorney handed over the clinic's printed leaflet on hearing procedure. Client took a copy
+    home. Is it proper for Attorney to help on those terms?
+  options:
+    A: "Yes, unless the lease held a defense Attorney never read."
+    B: "Yes, because the limited task was reasonable and Client agreed to it."
+    C: "No, because a client's agreement alone cannot justify a limitation."
+    D: >-
+      No, because a representation may not be carved into pieces, however clearly the pieces are
+      described.
+  answer: B
+  why_right: >-
+    Rule 1.2(c) permits a lawyer to limit the scope of a representation where two conditions are
+    both satisfied: the limitation is reasonable under the circumstances, and the client gives informed
+    consent. Both are met. Filling in an answer form is a discrete task that forty minutes can finish,
+    so what Client received is a whole service rather than a fragment of one, and that is what makes
+    the limit reasonable. Attorney set out in writing what was excluded — the hearing, any dealings
+    with the landlord, any reading of the lease — and Client signed it, so Client agreed against
+    a stated list. Helping on those terms is proper. (Chapter 4, section 4.2.1)
+  why_wrong:
+    A: >-
+      An unread lease might hold a defense, and a fuller representation would have looked for one.
+      That is what limiting a scope means. A limitation excludes work that might otherwise have been
+      done, and it is judged by whether the exclusion makes the remaining service unreasonable, not
+      by whether anything was left undone.
+    C: >-
+      Standing alone that is a correct statement: consent does not rescue a limitation which is objectively
+      unreasonable, and reasonableness is a separate condition for exactly that reason. It decides
+      nothing here, because this limitation satisfies both conditions rather than leaning on Client's
+      agreement to cover a gap.
+    D: >-
+      Dividing a representation is allowed. Rule 1.2(c) exists to permit it, on two conditions: the
+      limitation must be reasonable under the circumstances and the client must give informed consent.
+      A rule that sets conditions on limiting a scope would have nothing to do if scope could never
+      be limited at all.
+- id: bank-0206
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(3)"
+  rules:
+  - "1.4(a)(3)"
+  - "1.4(a)(4)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    On a Tuesday the court struck Client's principal brief in a licensing appeal for running eleven
+    pages over the limit and gave fourteen days to refile a shorter one. Attorney has run the appeal
+    from the start, has the cuts already marked on a printout, and expects to refile on the Friday.
+    Client, who telephones about the case most weeks, last spoke to Attorney on the Monday before
+    the order and sounded content with the progress. Must Attorney tell Client about the order?
+  options:
+    A: "Yes, because the order is a significant development in the matter."
+    B: "Yes, if Client had asked to hear about court orders."
+    C: "No, because tactical decisions in an appeal belong to Attorney."
+    D: "No, unless the refiled brief is late."
+  answer: A
+  why_right: >-
+    Rule 1.4(a)(3) requires a lawyer to keep the client reasonably informed about the status of the
+    matter, and significant developments affecting the timing or the substance of the representation
+    are what that covers. An order striking the principal brief and resetting the schedule is such
+    a development. That the lawyer expects to repair it does not remove it from the client's view:
+    regular communication is what lets a client participate in the representation and raise questions
+    about cost, timing and strategy while they can still be answered. Attorney must tell Client about
+    the order. (Chapter 4, section 4.2.4)
+  why_wrong:
+    B: >-
+      A request would add a second obligation, prompt compliance with reasonable requests for information.
+      It is not what makes this reportable. Status duties run without prompting, and a client who
+      never thinks to ask about court orders is entitled to hear about them anyway.
+    C: >-
+      Deciding how to cut a brief to meet a page limit is Attorney's to make, and the authority is
+      correctly described. Authority over the response has nothing to do with whether the client
+      hears about the order. Deciding and reporting are separate obligations, and a lawyer owes both.
+    D: >-
+      A missed deadline would turn a fixable problem into a serious one and would certainly have
+      to be reported. Waiting to see whether the repair works postpones the client's knowledge past
+      the point where anything useful could be said about it. This development was significant when
+      the order issued.
+- id: bank-0207
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.3"
+  primary_rule: "1.2(d)"
+  rules:
+  - "1.2(d)"
+  - "2.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney drafted the standard-form purchase agreements used by Client, a dealer in reclaimed
+    church pews and architectural salvage, and revised them twice a year for a modest annual fee.
+    Client's business had grown from a single barn to four warehouses in six years, and most buyers
+    were dealers who signed without inspecting a piece. In the third year a buyer's lawyer produced
+    a parish inventory listing eleven pieces Client had sold as still belonging to the church. Client
+    admitted to Attorney that the pieces were taken, said the parish would count them as long gone,
+    and asked Attorney to keep the paperwork coming, since buyers want a written agreement. Attorney
+    told Client the taking was theft and refused to give any opinion about title. Client has eight
+    more pieces from the same church under offer and has sent Attorney the details for the next set
+    of agreements. Is it proper for Attorney to go on drafting the agreements?
+  options:
+    A: "Yes, because Attorney refused to give any opinion on title."
+    B: "Yes, because the buyers can still recover their money from Client."
+    C: >-
+      No, because a lawyer must not counsel a client to commit theft, whatever the lawyer's view
+      of the parish's loss.
+    D: "No, because Attorney kept supplying the paperwork the sales required."
+  answer: D
+  why_right: >-
+    Rule 1.2(d) has two halves, and the second one bites here: a lawyer shall not counsel a client
+    to engage in, or assist a client in, conduct the lawyer knows is criminal or fraudulent. Assistance
+    is enough, and no advice to proceed is needed. Once Client admitted the pieces had been taken,
+    Attorney knew that further sales of salvage from that church were sales of stolen property, and
+    the purchase agreements Attorney keeps drafting are the instrument those sales run on. Refusing
+    to opine on title withholds one service while continuing to supply another. Going on with the
+    agreements is improper. (Chapter 4, section 4.2.3)
+  why_wrong:
+    A: >-
+      Withholding a title opinion removes one form of help and leaves the rest in place. The prohibition
+      covers assisting as well as counseling, so a lawyer who declines to bless a transaction and
+      then supplies the document that carries it out has stopped short of the line in one respect
+      and crossed it in another.
+    B: >-
+      Recovery by the buyers would matter to their civil claims and not to Attorney's position. Rule
+      1.2(d) contains no requirement that anyone be left out of pocket. It is breached when a lawyer
+      assists conduct the lawyer knows to be criminal, whether or not the victims are later made
+      whole.
+    C: >-
+      Counseling a client to commit a crime is prohibited, and the statement is accurate as far as
+      it goes. Attorney did the opposite, naming the taking as theft and refusing to endorse it.
+      What this proposition leaves out is the other half of the rule, which forbids assisting conduct
+      the lawyer knows is criminal.
+- id: bank-0208
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.1.3"
+  primary_rule: "1.14(b)"
+  rules:
+  - "1.14(b)"
+  - "1.14(a)"
+  - "2.1"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Client, who is seventy-six and has used Attorney for thirty years, has begun signing documents
+    Attorney must read back three times before Client can say what they do. The two of them meet
+    in the same corner of the same cafe they have used since the practice opened. Client now wants
+    to guarantee a nephew's restaurant loan in an amount equal to most of Client's remaining savings;
+    the nephew's two earlier ventures both failed, one of them inside a year. Client cannot follow
+    Attorney's account of what a guarantee does, cannot say what would happen if the restaurant closed,
+    and would lose the savings if it did. Attorney explains the danger again, records the advice
+    in a letter, and files a copy with the will. Must Attorney take protective action?
+  options:
+    A: "Yes, because all three conditions for protective action are present."
+    B: "Yes, because an ordinary client-lawyer relationship must be maintained where possible."
+    C: "No, because protective action is permitted rather than required."
+    D: "No, unless the guarantee is signed."
+  answer: C
+  why_right: >-
+    Where a lawyer reasonably believes that a client has decision-making limitations (the older text: diminished capacity), that substantial physical,
+    financial or other harm will follow unless action is taken, and that the client cannot adequately
+    act in the client's own interest, Rule 1.14(b) says the lawyer may take reasonably necessary
+    protective action. May, not must. All three conditions are satisfied here, and satisfying them
+    opens a permission rather than imposing a duty. Attorney is free to consult a person or entity
+    able to protect Client, or in an appropriate case to seek a guardian ad litem, conservator or
+    guardian, and equally free to advise Client plainly and leave the decision where it lies. (Chapter
+    4, section 4.1.3)
+  why_wrong:
+    A: >-
+      All three conditions are indeed present, which is why protective action is available to Attorney.
+      Their presence unlocks the permission; it does not convert the permission into an obligation.
+      Reading Rule 1.14(b) as mandatory whenever its conditions are met would leave a lawyer no room
+      to respect a client who is being unwise rather than incapable.
+    B: >-
+      Maintaining an ordinary client-lawyer relationship as far as reasonably possible is the general
+      duty Rule 1.14 opens with, and Attorney is discharging it by advising Client and recording
+      the advice. That duty points away from intervention rather than toward it, so it cannot supply
+      an obligation to override Client's plan.
+    D: >-
+      Waiting for the guarantee to be signed would postpone any protective step until after the harm
+      the rule contemplates preventing. Timing is not what makes the answer no. The permission exists
+      now and Attorney may use it now; what the rule does not do is compel Attorney to use it at
+      all.
+- id: bank-0209
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(1)"
+  rules:
+  - "1.4(a)(1)"
+  - "1.2(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, a stained-glass conservation studio, sued a courier over a shattered panel. At the first
+    meeting Client handed Attorney a signed note fixing the floor at the panel's insured value of
+    $90,000 and directing that anything under it be turned down on the spot, because the studio's
+    owner travels constantly and dislikes being interrupted for figures that go nowhere. Over eight
+    months four offers arrived, the highest of them $61,000, and Attorney turned each one down the
+    day it came. Attorney's monthly status letters described the state of the case, the discovery
+    timetable and the trial window. The courier's insurer has since replaced the adjuster twice.
+    Was it proper for Attorney to refuse the four offers?
+  options:
+    A: "Yes, because the four offers were all below the panel's insured value."
+    B: "Yes, if Client had said in advance how offers of that kind were to be answered."
+    C: >-
+      No, because every settlement offer must reach the client, whatever the lawyer thinks of its
+      size.
+    D: "No, unless Client repeated the instruction each time an offer arrived."
+  answer: B
+  why_right: >-
+    A lawyer must communicate every settlement offer and every proffered plea bargain, and Rule 1.4(a)(1)
+    makes the same point about decisions the client is entitled to make. The duty carries one recognized
+    exception: the client has previously indicated that a proposal of that kind would be acceptable
+    or unacceptable, or has authorized the lawyer to accept or reject it. Client gave exactly that
+    instruction in writing at the outset and fixed the line at $90,000. Every offer Attorney refused
+    fell below it, and Client heard about the state of the matter each month. Refusing the four offers
+    was proper. (Chapter 4, section 4.2.4)
+  why_wrong:
+    A: >-
+      The offers were below the insured value and the conclusion happens to be right, but the ground
+      offered is not one the rules use. Size alone never excuses silence, and a lawyer convinced
+      an offer is derisory must still pass it on. What excuses Attorney is the prior instruction;
+      without it each of the four rejections would be a violation.
+    C: >-
+      As a general statement that is how the duty runs, and it is deliberately unconditional in the
+      ordinary case. It carries an exception for a client who has already said how proposals of that
+      kind should be answered, or who has given the lawyer authority to answer them. Client did both,
+      which takes these offers outside the general rule.
+    D: >-
+      Renewing the instruction offer by offer would defeat the purpose of giving it. The exception
+      is written around a client who has previously indicated how proposals of a kind should be answered,
+      and Client did so before the first one arrived. Demanding fresh confirmation each time would
+      restore the interruptions the instruction was meant to prevent.
+- id: bank-0210
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(a)"
+  rules:
+  - "1.2(a)"
+  - "1.4(a)(1)"
+  - "1.2"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney represents Client, a llama trekking outfitter, in a dispute with a saddle maker. Client
+    is three days into a three-week trek beyond the reach of a telephone mast, and the file holds
+    a single instruction, about which photographs to use. On Tuesday the saddle maker's lawyer offers
+    a settlement Attorney considers excellent, and says the offer lapses on Friday. Attorney can
+    reach Client's office manager, who has run the business for eleven years and says the owner would
+    take it in a heartbeat. Client returns the following Tuesday. May Attorney sign the release before
+    Friday?
+  options:
+    A: "Yes, because the office manager has run Client's business for eleven years."
+    B: "Yes, because the offer is plainly the best Client will get."
+    C: "No, because a client bound by an unauthorized settlement is left with a malpractice claim."
+    D: "No, because whether to settle is Client's decision alone."
+  answer: D
+  why_right: >-
+    Rule 1.2(a) says a lawyer shall abide by a client's decision whether to settle a matter. That
+    decision belongs to the client and is one of the decisions no retainer transfers to the lawyer,
+    however good the offer or short the deadline. Client left no instruction and authorized nobody
+    to answer for the matter, and an office manager's confidence about what the owner would do is
+    a prediction rather than the client's decision. A deadline that expires before Client returns
+    may cost a good settlement, and Attorney may say so forcefully once Client is back. Signing before
+    Friday is not permitted. (Chapter 4, section 4.2.1)
+  why_wrong:
+    A: >-
+      Long service and good judgment do not make a manager the client for this purpose. The decision
+      belongs to the person whose matter it is, and authority to make it comes from that person and
+      nobody else. A prediction about what the owner would say is not the owner having said it.
+    B: >-
+      Quality of the offer is what makes the decision worth putting to the client quickly. It is
+      no substitute for putting it. If the strength of a proposal could transfer the choice to the
+      lawyer, a client would lose the decision in exactly the cases where it matters most.
+    C: >-
+      Agency law can leave a client bound by a settlement the lawyer had no authority to make, and
+      the remedy then runs against the lawyer. That is what follows a signature Attorney was not
+      entitled to give. Whether Attorney may give it is a different question, and it is answered
+      by who holds the decision to settle.
+- id: bank-0211
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(5)"
+  rules:
+  - "1.4(a)(5)"
+  - "1.2(d)"
+  - "1.0(d)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, a rooftop-farming venture, retained Attorney to close a bank loan for a second greenhouse.
+    At the first meeting Client explained that the financial statement going to the lender would
+    carry a $240,000 receivable from a related company that Client had written off two years earlier,
+    and asked Attorney to draft the loan papers around that figure so the bank would lend against
+    it. Attorney drafted the papers on the written-down figure instead and sent them to the lender
+    with a covering letter about the closing date. The subject did not come up at the three meetings
+    that followed, all of which ran to the build schedule. The signature package reached Client on
+    a Thursday, three weeks later. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because Attorney refused to draft the false figure."
+    B: "Yes, unless the loan Attorney closed left Client worse off than the plan Client proposed."
+    C: "No, because a lawyer may not assist a client's fraud."
+    D: "No, because Attorney had to tell Client what could not be done."
+  answer: D
+  why_right: >-
+    Rule 1.4(a)(5) requires a lawyer to consult with the client about any relevant limitation on
+    the lawyer's conduct when the lawyer knows that the client expects assistance the Rules of Professional
+    Conduct or other law do not permit. Conduct is fraudulent where it is fraudulent under the substantive
+    or procedural law of the applicable jurisdiction and has a purpose to deceive, and papering a
+    loan around a receivable Client had already written off, so the lender would advance money against
+    it, is both. Attorney knew what Client expected and knew it could not be supplied. Declining
+    in silence leaves a client planning around help that is never coming. (Chapter 4, section 4.2.4)
+  why_wrong:
+    A: >-
+      Refusing was right, and it is where the analysis starts rather than where it ends. The bar
+      on assisting known fraud tells Attorney what not to draft; Rule 1.4(a)(5) separately tells
+      Attorney to raise that limit with a client who is expecting the help. A lawyer who quietly
+      declines has met one duty and skipped the other.
+    B: >-
+      Whether the closed loan left Client better or worse off settles nothing. Consultation about
+      a limit on the lawyer's own conduct exists so that a client can make decisions about the representation,
+      including whether to keep this lawyer, and a client who hears nothing about the rejected plan
+      has made no decision at all.
+    C: >-
+      Correct, and it is why Attorney could not do what Client asked. It explains the refusal rather
+      than the silence. What was breached is the separate requirement to consult a client about the
+      limits on the lawyer's conduct once the lawyer knows the client expects the impermissible.
+- id: bank-0212
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.1.3"
+  primary_rule: "1.14(c)"
+  rules:
+  - "1.14(c)"
+  - "1.14(b)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, who is 83, retained Attorney to fight an eviction from a rented flat. Over four visits
+    Attorney found Client unable to hold the sequence of the tenancy in mind, unable to say what
+    the notices meant, and unable to arrange the rent payments that would end the case; the landlord's
+    agent had already changed the locks once, and the flat has been Client's home since 1974. Attorney
+    concluded that Client would lose the home within weeks unless someone stepped in, telephoned
+    the council's adult social care team, described the eviction, the missed payments and Client's
+    difficulty with the notices, and asked for a support worker. The intake officer's questions ran
+    to the tenancy and the rent arrears. In the same conversation Attorney also described a decade-old
+    shoplifting conviction Client had mentioned in passing, a bitter estrangement between Client
+    and Son, and the size of Client's pension. Was Attorney's conduct proper?
+  options:
+    A: >-
+      Yes, because a lawyer who may take protective action may consult a person able to protect the
+      client.
+    B: "Yes, because the social care team will keep the information confidential."
+    C: "No, because the extra details were not needed to protect Client."
+    D: "No, because Client never agreed to any contact with the council."
+  answer: C
+  why_right: >-
+    Information relating to the representation of a client with decision-making limitations is protected
+    by Rule 1.6. Rule 1.14(c) makes one adjustment: a lawyer taking protective action
+    may reveal information, but only to the extent reasonably necessary to protect the client. The
+    permission is measured by the protective purpose. Consulting the social care team about the eviction,
+    the missed payments and Client's difficulty with the notices served that purpose. An old conviction,
+    a family estrangement and the size of a pension did not, and nobody had asked for them. Attorney
+    went past what protecting Client required. (Chapter 4, section 4.1.3)
+  why_wrong:
+    A: >-
+      Consulting a person or entity able to protect the client is exactly what protective action
+      allows, and telephoning the social care team fell inside it. That answers whether Attorney
+      could speak, not how much Attorney could say. The size of the disclosure is measured separately,
+      against what protecting Client reasonably required.
+    B: >-
+      Discretion on the listener's side is welcome and is not the measure. What Rule 1.14(c) allows
+      is a disclosure sized to the protective purpose, and information serving no protective purpose
+      is outside the permission the moment it leaves the lawyer's mouth. A promise of confidentiality
+      from the recipient does not enlarge it.
+    D: >-
+      Agreement would have made the whole conversation easy, and a client able to give it should
+      be asked. Rule 1.14(b) exists precisely because some clients cannot, and it authorizes the
+      lawyer to act without that agreement. What went wrong is the volume of what Attorney said,
+      not the decision to consult the team at all.
+- id: bank-0213
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(a)"
+  rules:
+  - "1.2(a)"
+  - "1.3"
+  call_family: which
+  difficulty: 1
+  stem: >-
+    Attorney represented Client at a two-day trial over a disputed easement across a gravel access
+    road, and the court ruled against Client. Attorney believes an appeal would fail and would cost
+    more than the easement is worth, and has told Client so twice. Client wants to appeal anyway.
+    Which of these decisions is Client's to make?
+  options:
+    A: "How to order the argument in the brief."
+    B: "Which issues to raise on appeal."
+    C: "Whether to ask for oral argument."
+    D: "Whether to take an appeal."
+  answer: D
+  why_right: >-
+    The client owns the objectives of a representation and the lawyer owns the means. Whether to
+    appeal is the client's call, resting on settled practice rather than on Rule 1.2's own words;
+    the nearest textual support is the requirement that a lawyer consult the client about the possibility
+    of appeal after an adverse result, if they have not agreed that the lawyer will handle the
+    appeal, before relinquishing responsibility for the matter. Which issues
+    to raise, whether to request oral argument and how to organize a brief are technical, legal and
+    tactical judgments, and those belong to the lawyer. Attorney may advise against the appeal in
+    the strongest terms and must still take Client's decision on whether to bring it. (Chapter 4,
+    section 4.2.1)
+  why_wrong:
+    B: >-
+      Issue selection is the classic exercise of professional judgment on appeal: deciding which
+      grounds are strong enough to press and which would dilute the brief. It is a means of pursuing
+      the client's objective rather than the objective itself, and it sits with the lawyer alongside
+      the choice of witnesses at trial.
+    C: >-
+      Requesting argument is a tactical judgment about how best to present a case that has already
+      been decided upon. Whether a hearing helps depends on the record, the court and the issues,
+      which is the kind of assessment a client hires a lawyer to make.
+    A: >-
+      Ordering an argument is drafting, and drafting is the lawyer's work. A client may of course
+      say what matters most and deserves to be heard on it, but the structure of a brief is not a
+      decision that Rule 1.2(a) or settled practice takes away from the lawyer.
+- id: bank-0214
+  tier: bank
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(b)"
+  rules:
+  - "1.4(b)"
+  - "1.4(a)(2)"
+  - "1.2(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Client, a mobile veterinary practice, retained Attorney to recover payment for eight months of
+    unpaid farm calls. Before filing, Attorney met Client for an hour, went through the debtor's
+    last two annual accounts line by line, and told Client that the debtor's only real asset was
+    a leased van, that a judgment would probably be uncollectable, and that running the case would
+    cost about $11,000. The sequence of motions and the order of the depositions stayed on Attorney's
+    own worksheet. Client said, "Do it anyway." Judgment was entered for Client in the spring, and
+    the van went back to the leasing company a week later. Was it proper for Attorney to file the
+    case?
+  options:
+    A: "Yes, because Client had what a decision whether to sue reasonably required."
+    B: "Yes, because Client did not ask for more detail."
+    C: "No, because Attorney never explained how the case would be run."
+    D: "No, unless something can still be collected on the judgment."
+  answer: A
+  why_right: >-
+    Rule 1.4(b) requires a lawyer to explain a matter to the extent reasonably necessary to permit
+    the client to make informed decisions regarding the representation. What is reasonably necessary
+    is measured by the decision in front of the client, not by the volume of the account. The decision
+    here was whether to spend $11,000 chasing a debtor, and Attorney went through the accounts, named
+    the only asset and said a judgment would probably be uncollectable. Which motion comes first
+    is a technical and tactical choice within Attorney's own authority. Client decided with what
+    that decision required, so filing on that footing was proper. (Chapter 4, section 4.2.4)
+  why_wrong:
+    B: >-
+      Asking is not the trigger. Rule 1.4(b) measures an explanation against what a client needs
+      in order to decide, and a lawyer who left out something decisive would not be rescued by the
+      client's failure to ask for it. Attorney's explanation holds up because it covered the decision,
+      not because Client stayed quiet.
+    C: >-
+      A lawyer must reasonably consult with the client about the means by which the client's objectives
+      are to be accomplished, and that duty is real. It was met here: Attorney went through the accounts,
+      the likely cost and the prospects of collection. Which motions to file in what order is a tactical
+      decision belonging to Attorney, and describing it is no part of explaining the matter.
+    D: >-
+      An uncollectable judgment is the outcome Attorney predicted, and Client sued with that prediction
+      in hand. Rule 1.4(b) asks what the client was told before deciding, not what the collection
+      eventually yields. Making the adequacy of an explanation depend on the result would graft a
+      harm element onto a communication duty that carries none.

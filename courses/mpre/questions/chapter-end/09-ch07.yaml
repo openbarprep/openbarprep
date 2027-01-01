@@ -1,0 +1,426 @@
+questions:
+- id: ch07-e01
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney joined a firm as a partner and took over a long-running commercial arbitration for one
+    of the firm's established clients. The matter was staffed with Associate, who had worked the
+    file for two years and remained assigned to it. To bring the file current, Attorney gave Associate
+    access to the client's entire document set, including candid internal memoranda about the dispute.
+    Attorney did not ask the client for separate permission before doing so. Nothing in the engagement
+    letter or in any later instruction from the client limited who inside the firm could see the
+    file. Associate used the materials only to prepare the arbitration briefing. Is Attorney subject
+    to discipline?
+  options:
+    A: "Yes, because the client never gave express permission for the file to circulate."
+    B: "Yes, unless the client had already approved sharing the file with firm associates."
+    C: "No, because firm lawyers may share client information absent a client restriction."
+    D: "No, because Associate used the materials only for the client's own matter."
+  answer: C
+  why_right: >-
+    Rule 1.6(a) bars a lawyer from revealing information relating to the representation unless the
+    client gives informed consent, the disclosure is impliedly authorized to carry out the representation,
+    or a Rule 1.6(b) exception applies. Lawyers within a firm may share client information in the
+    normal course of practice unless the client has specifically restricted that sharing, and nothing
+    restricted it here. Attorney is not subject to discipline. (Chapter 7, section 7.1)
+  why_wrong:
+    A: >-
+      Consent is treated as the only doorway. Implied authority is a separate branch of the rule,
+      and it covers disclosures appropriate to carrying out the representation, including handing
+      the file to a lawyer already staffed on the matter.
+    B: >-
+      The default is inverted. Within-firm sharing is permitted in the ordinary course of practice
+      unless the client has restricted it, so advance client approval is not the condition this choice
+      makes it.
+    D: >-
+      The conclusion is right on a ground the rule does not use. Implied authority at the moment
+      of the disclosure is what permits the sharing, not Associate's later restraint in using the
+      materials.
+- id: ch07-e02
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents Client, a regional grocery chain, in a pending reorganization. The petition
+    and the schedules of assets sit in the court file and can be pulled by anyone who visits the
+    clerk's office or pays for online access. No newspaper has written about the case, and the reorganization
+    has drawn no attention in the industry. At a bar association panel on retail insolvency, Attorney
+    identified Client by name and walked the audience through the chain's worst store-level losses,
+    adding that the numbers were already in the public file. Client had not authorized the presentation
+    and heard about it afterward from a supplier. Was Attorney's disclosure proper?
+  options:
+    A: "Yes, because the reorganization papers sit in an open court file."
+    B: "Yes, if the client suffered no measurable harm from the presentation."
+    C: "No, because a lawyer may not discuss client matters at professional panels."
+    D: >-
+      No, because representation-related information stays protected though it is publicly accessible.
+  answer: D
+  why_right: >-
+    Rule 1.6(a) bars a lawyer from revealing information relating to the representation absent informed
+    consent, implied authorization, or a Rule 1.6(b) exception, and it carries no generally-known
+    exception: publicly accessible is not the same as generally known. The filings drew no press
+    and no industry attention. A lawyer may draw on client matters when presenting only if the client
+    stays unnamed, and Attorney named Client. The disclosure was not proper. (Chapter 7, section
+    7.1)
+  why_wrong:
+    A: >-
+      Accessibility in a court file strips nothing of protection. The duty reaches everything connected
+      to the matter whatever its source, and a filing nobody has noticed is accessible and still
+      obscure.
+    B: >-
+      This argues from harm rather than from the rule. Rule 1.6(a) turns on consent, implied authorization,
+      or an exception, never on whether the client can show a loss.
+    C: >-
+      The conclusion is right, and the rule is stated far too broadly. A lawyer may draw on client
+      matters when teaching, lecturing, or presenting, provided the client stays unnamed; naming
+      Client made this improper, not the venue.
+- id: ch07-e03
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  - "1.6(a)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney was retained by Client, a machine-tool maker, for the single purpose of registering
+    trademarks. During a meeting about a filing deadline, Client mentioned that a coolant line in
+    one of its plants had begun venting a chemical into the ventilation system, and that workers
+    on the night shift were reasonably certain to suffer serious lung injury if nothing changed.
+    Client added that the company had decided against repairs because they cost too much. Attorney's
+    engagement has never touched the plant, the coolant line, or any safety question. Attorney now
+    wants to alert the state occupational safety agency. May Attorney reveal what Client said?
+  options:
+    A: "Yes, and Attorney must disclose, because lives are reasonably certain to be lost."
+    B: "Yes, because a threat of serious bodily harm needs no link to Attorney's work."
+    C: "No, because Attorney's services were confined to the trademark filings."
+    D: "No, unless Client first refuses a request to fix the coolant line."
+  answer: B
+  why_right: >-
+    Rule 1.6(b)(1) lets a lawyer reveal information to prevent reasonably certain death or substantial
+    bodily harm. The threat may come from any source, and there is no services-used requirement:
+    unlike the financial-harm exceptions, this one does not ask whether the lawyer's work was connected
+    to the danger, so the narrow trademark engagement drops out. Serious lung injury to the night
+    shift is reasonably certain. Attorney may reveal what Client said. (Chapter 7, section 7.2.1)
+  why_wrong:
+    A: >-
+      A permission becomes a command. Every exception in this group is permissive, and a lawyer may
+      choose not to use one without violating the confidentiality rule; the gravity of the threat
+      does not change may into must.
+    C: >-
+      This applies the wrong prong's requirement. The services-used element belongs to the financial-harm
+      exceptions; the physical-harm exception carries no such element, and the threat may come from
+      any source.
+    D: >-
+      A condition is invented. A lawyer should, whenever feasible, first try to persuade the client
+      to act so that no disclosure is needed, but that is guidance about minimizing disclosure, not
+      a precondition to the permission.
+- id: ch07-e04
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented Client in a dispute with a former business partner over a dissolved catering
+    venture. In a preparation session, Client described a plan to disable the brakes on the partner's
+    delivery van, and Attorney concluded that serious bodily injury was reasonably certain if the
+    plan went forward. Attorney urged Client to drop it, and Client would not say either way. Attorney
+    weighed telling the police and decided against it, worried that a call would end the representation.
+    Client later carried out the plan and the partner was badly hurt. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a threat to human safety turns the permission into a command."
+    B: "Yes, unless Attorney reasonably believed the police would not have acted."
+    C: "No, because the exception grants discretion that Attorney was free to decline."
+    D: "No, because the partner's injury flowed from Client's own independent act."
+  answer: C
+  why_right: >-
+    Rule 1.6(b)(1) says a lawyer may reveal information to prevent reasonably certain death or substantial
+    bodily harm. The verb carries the weight: the exception is permissive, and a lawyer may choose
+    not to use it without violating the confidentiality rule. Attorney reached the reasonably-certain
+    threshold and still declined to speak, which sits inside the discretion the exception confers.
+    Attorney is not subject to discipline. (Chapter 7, section 7.2.1)
+  why_wrong:
+    A: >-
+      A discretionary permission is read as a duty. No lawyer must report a threat to life under
+      this exception, and a lawyer who declines to use it does not violate the confidentiality rule.
+    B: >-
+      Discipline is made to turn on a prediction the rule never asks for. The exception asks whether
+      the harm is reasonably certain, not whether the authorities would have acted, and it leaves
+      the decision to the lawyer either way.
+    D: >-
+      The conclusion is right on the wrong ground. Attorney is clear because the exception is permissive,
+      not because Client is the one who acted; a mandatory duty would not be excused by the client's
+      independent act.
+- id: ch07-e05
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(3)"
+  rules:
+  - "1.6(b)(3)"
+  - "1.6(b)(2)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney drafted the offering circular and the subscription agreements for Client, who was raising
+    money for a chain of veterinary clinics. Months after the raise closed, Attorney learned that
+    Client had put invented occupancy figures into the circular and had sent that circular to every
+    person who bought in. The money has been spent and no further units are being sold. Several buyers
+    are weighing whether to sue in time to recover anything. Attorney wants to tell those buyers
+    enough about the figures to let them act. Would it be proper for Attorney to reveal that information?
+  options:
+    A: "Yes, because Client used Attorney's documents to work a fraud now complete."
+    B: "Yes, because the exception reaches any client fraud causing substantial financial loss."
+    C: "No, because a fraud that has run its course can no longer be addressed."
+    D: "No, unless Client gives informed consent to the disclosure of the figures."
+  answer: A
+  why_right: >-
+    Rule 1.6(b)(3) lets a lawyer reveal information to prevent, mitigate, or rectify substantial
+    injury to another's financial interests or property that is reasonably certain to result or has
+    resulted from the client's crime or fraud in furtherance of which the client used the lawyer's
+    services, and it applies even after the crime or fraud is complete. Client used Attorney's own
+    circular and agreements to advance the fraud, and the buyers' injury is substantial. It would
+    be proper. (Chapter 7, section 7.2.2)
+  why_wrong:
+    B: >-
+      This states half of the rule. Both financial-harm prongs require that the client used or is
+      using the lawyer's services in furtherance of the crime or fraud, so a client fraud unconnected
+      to the lawyer sits outside both, however large the loss.
+    C: >-
+      A door the rule leaves open is closed. The rectify prong applies after the crime or fraud is
+      finished and reaches injury that has already resulted; only the prevent-future prong is limited
+      to conduct still ahead.
+    D: >-
+      Consent is made a gate on an exception. The exceptions operate on their own terms, and if consent
+      were required none of them would do any work, since a consenting client makes the exception
+      unnecessary.
+- id: ch07-e06
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(5)"
+  rules:
+  - "1.6(b)(5)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney handled a boundary dispute for Client and closed the file after a settlement Client
+    thought too small. Client then posted a one-star review on a lawyer-rating site, writing that
+    Attorney had sold the case out and had ignored an appraisal. No claim, complaint, or bar grievance
+    has been filed anywhere, and Client has accused Attorney of nothing outside the review. Attorney
+    drafted a public reply on the same site setting out the appraisal figures, the settlement authority
+    Client had given, and Client's own instruction to end the matter quickly. The reply has not yet
+    been posted. Would it be proper for Attorney to post the reply?
+  options:
+    A: "Yes, because a lawyer may answer an accusation about the representation."
+    B: "Yes, if the reply says no more than the review put at issue."
+    C: "No, unless Client had first filed a grievance with the disciplinary authority."
+    D: "No, because public criticism alone is not a controversy with the client."
+  answer: D
+  why_right: >-
+    Rule 1.6(b)(5) lets a lawyer reveal information to establish a claim or defense in a controversy
+    between the lawyer and the client. One line is drawn expressly: public criticism, such as a negative
+    online review, is not in itself a controversy between that lawyer and the client. No claim, complaint,
+    or grievance exists here beyond the review. Posting the reply would not be proper. (Chapter 7,
+    section 7.2.3)
+  why_wrong:
+    A: >-
+      The permission is stated too broadly. It runs to a controversy with the client, a criminal
+      charge or civil claim against the lawyer, or allegations in a proceeding concerning the representation,
+      and a star rating on a review site is none of those.
+    B: >-
+      A limit is applied without a permission. Confining a disclosure to what is reasonably necessary
+      matters only once some exception has opened the door, and none has opened here.
+    C: >-
+      This rests on a precondition the rule does not impose. The right to respond arises when an
+      assertion of the lawyer's complicity has been made, so a grievance is one possible trigger,
+      not the required one.
+- id: ch07-e07
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(7)"
+  rules:
+  - "1.6(b)(7)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney, a solo practitioner, hoped to move a practice into a larger firm and went to a networking
+    dinner the firm hosted for possible lateral candidates. Nothing was said that evening about a
+    position, about compensation, about timing, or about whether the firm was hiring at all. The
+    next morning Attorney emailed the firm's hiring partner a spreadsheet naming every current client,
+    describing each matter in detail, and flagging one client's criminal exposure that had not yet
+    become public, so that the firm could start a conflicts check. The firm never made an offer.
+    Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may never share client names outside the firm."
+    B: "Yes, because no substantive job discussions had begun before Attorney sent the list."
+    C: "No, because a conflicts check is the very purpose the exception serves."
+    D: "No, if the firm agreed to use the spreadsheet only for conflicts."
+  answer: B
+  why_right: >-
+    Rule 1.6(b)(7) lets a lawyer reveal limited information to detect and resolve conflicts of interest
+    when changing firms, when two firms merge, or when a practice is purchased. Four conditions attach,
+    and the first is that substantive discussions about the new relationship must already have begun.
+    Nothing about a position was discussed, and detailed matter descriptions and an unpublicized
+    criminal exposure exceed the minimum needed to detect conflicts. Attorney is subject to discipline.
+    (Chapter 7, section 7.2.3)
+  why_wrong:
+    A: >-
+      Stated as an unqualified ban, this would erase Rule 1.6(b)(7) and make every lateral conflicts
+      check a violation. The exception exists so that a lawyer on the move can name clients to a
+      prospective firm; the problem here is timing and volume.
+    C: >-
+      A good purpose is treated as the whole test. Detecting conflicts is what the permission is
+      for, but it is gated on substantive discussions having already begun and on the disclosure
+      staying at the minimum needed.
+    D: >-
+      One condition is satisfied and the rest ignored. Confining the material to the conflicts analysis
+      supplies neither the substantive discussions that had to precede any disclosure nor a cut in
+      the detail Attorney sent.
+- id: ch07-e08
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.3.1"
+  primary_rule: "3.3(a)(3)"
+  rules:
+  - "3.3(a)(3)"
+  - "3.3(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney represented Client at a bench trial over an unpaid equipment lease. On the stand, Client
+    testified that a repair invoice had been mailed on a date Attorney knew, from documents already
+    in the file, to be false. Attorney said nothing to Client during the recess that followed and
+    made no attempt to have the testimony corrected. Instead, at the start of the afternoon session,
+    Attorney told the judge that Client's testimony about the mailing date was untrue. Attorney never
+    moved to withdraw. The trial is continuing. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney first had to urge Client to correct the testimony."
+    B: "Yes, because a lawyer may never reveal a client's testimony to the judge."
+    C: "No, because candor to the tribunal displaces the duty of confidentiality."
+    D: "No, if Attorney actually knew rather than merely suspected the testimony was false."
+  answer: A
+  why_right: >-
+    The perjury protocol runs in order. The lawyer first urges the client to rectify the false
+    testimony. If the client refuses, and withdrawal is not permitted or would not undo the false
+    evidence already before the tribunal, the lawyer must disclose it, even though disclosure
+    reveals confidential information. Attorney went straight to the judge without urging correction,
+    so nothing yet showed that disclosure was necessary. Attorney is subject to discipline. (Chapter
+    7, section 7.3.1)
+  why_wrong:
+    B: >-
+      A disclosure the protocol can require is denied. Once the client refuses, and withdrawal is
+      not permitted or would not undo the harm, disclosure to the tribunal is required even though
+      it reveals confidential information; the error was the sequence, not speaking to the judge at
+      all.
+    C: >-
+      The override is treated as a license to skip the sequence. Candor does displace
+      confidentiality at step three, but a disclosure that would eventually have been required is
+      not excused for coming before the client was asked to correct the testimony.
+    D: >-
+      The trigger is turned into a defense. Actual knowledge starts the protocol, and Attorney had
+      it, which is what made the steps apply and skipping the first one a violation.
+- id: ch07-e09
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.3.1"
+  primary_rule: "3.3(c)"
+  rules:
+  - "3.3(c)"
+  - "3.3(a)(3)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney defended Client on a charge of receiving stolen property. Client testified that the
+    goods had been bought at a weekend market, and the jury returned a verdict of not guilty. Two
+    weeks after the verdict, Client told Attorney over lunch that the market story had been invented
+    and that Client had known the goods were stolen when they were taken in. Attorney had believed
+    the testimony throughout the trial and learned of its falsity only at that lunch. The prosecutor
+    has since asked Attorney whether anything about the case should be revisited. Must Attorney disclose
+    the false testimony to the trial court?
+  options:
+    A: "Yes, because candor to the tribunal survives the end of the case."
+    B: "Yes, unless Client gives informed consent to keep the testimony uncorrected."
+    C: "No, because the acquittal closed the proceeding and ended the duty."
+    D: "No, because Attorney lacked actual knowledge while Client was on the stand."
+  answer: C
+  why_right: >-
+    Rule 3.3(c) states that the duties in paragraphs (a) and (b) continue to the conclusion of the
+    proceeding. In a criminal case an acquittal ends the proceeding, because the Double Jeopardy
+    Clause bars any retrial and no tribunal is left before which to correct the record. Perjury discovered
+    afterward creates no disclosure obligation, and Attorney learned of the falsity two weeks after
+    the verdict. Attorney is not required to disclose. (Chapter 7, section 7.3.1)
+  why_wrong:
+    A: >-
+      The duty is treated as open-ended. It continues to the conclusion of the proceeding and no
+      further, and the closing events are affirmance on appeal, expiry of the appeal window, or acquittal
+      in a criminal case.
+    B: >-
+      This gates on the wrong thing. While the duty is live, disclosure is mandatory whether or not
+      the client agrees; once the duty has ended, no consent is needed.
+    D: >-
+      The conclusion is right by the wrong route. Attorney is free of the duty because the acquittal
+      closed the proceeding, not because knowledge arrived late; learning the truth after a guilty
+      verdict with an appeal still open would engage the protocol.
+- id: ch07-e10
+  tier: chapter-end
+  chapter: "09-ch07.md"
+  section: "7.3.2"
+  primary_rule: "3.4(a)"
+  rules:
+  - "3.4(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Client, charged with arson at a warehouse, handed Attorney a scorched fuel canister taken from
+    the loading dock before the fire investigators arrived. Attorney photographed the canister, had
+    it weighed, and had the residue inside it identified by a laboratory, all of which took about
+    three weeks. Attorney then put the canister in a locked drawer and left it there. Fourteen months
+    later the canister is still in the drawer. Attorney has neither offered it back to Client nor
+    produced it to the authorities, reasoning that the prosecution can build its own case. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not take physical evidence from a client at all."
+    B: "Yes, because holding it past the information-gathering window is indefinite retention."
+    C: "No, because the drawer keeps the canister safe and nobody has demanded it."
+    D: "No, unless the authorities serve a subpoena that reaches the canister."
+  answer: B
+  why_right: >-
+    The rules for handling physical evidence a lawyer receives from a client are the majority
+    approach drawn from case law, not Rule 3.4(a)'s own text. Under that approach the lawyer may
+    keep the object only as long as it takes to examine it for the case, must then move it on, in most
+    courts to the proper authorities, and may not keep it indefinitely. The testing
+    ended after three weeks and the canister has sat fourteen months. Attorney is subject to
+    discipline. (Chapter 7, section 7.3.2)
+  why_wrong:
+    A: >-
+      The approach is overstated as a ban. A lawyer may receive physical evidence from a client and
+      may hold it only as long as it takes to examine it for the case, which is the temporary window
+      Attorney overran.
+    C: >-
+      Careful custody is substituted for the duty to hand the object on. Once the information gathering
+      is done the lawyer must move the object on, and intent does not matter: locking evidence away
+      is still indefinite retention.
+    D: >-
+      This rests on a condition the approach does not impose. The obligation to hand the object
+      on arises when the permitted information gathering ends, not when someone with
+      process asks for it.

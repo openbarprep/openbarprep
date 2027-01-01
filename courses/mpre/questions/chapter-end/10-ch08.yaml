@@ -1,0 +1,440 @@
+questions:
+- id: ch08-e01
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(3)"
+  rules:
+  - "1.7(b)(3)"
+  - "1.7(b)"
+  - "1.7(a)(1)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented Developer in zoning work and at the same time represented Contractor on
+    an unrelated payroll audit. A stalled building project soured the relationship between them,
+    and Developer sued Contractor in state court over that project. Each of them asked Attorney to
+    handle the suit on their own behalf, and each signed a detailed written consent describing the
+    risks of the arrangement. Attorney reasonably believed the suit could be handled competently
+    for both, and no law forbade the representation. Attorney then filed a complaint for Developer
+    and an answer for Contractor in the same action. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because one client's claim is being pressed against another client in one lawsuit."
+    B: "Yes, because Attorney never asked the trial court to approve appearing for both sides."
+    C: "No, because each client gave written consent after a full description of the risks."
+    D: >-
+      No, because Attorney reasonably believed the suit could be handled competently for each client.
+  answer: A
+  why_right: >-
+    Rule 1.7(b) permits a waiver only when all four CLAW conditions hold. The A condition is that no
+    claim is asserted by one client against another client the lawyer represents in the same
+    litigation or other proceeding before a tribunal. Attorney appears for both sides of one lawsuit
+    between two current clients. That condition is unconsentable, so Attorney had to decline.
+    (Chapter 8, section 8.1.1)
+  why_wrong:
+    B: >-
+      Court approval isn't the missing ingredient. Nothing in the waiver test turns on permission
+      from the tribunal to appear for both sides. The bar comes from two clients opposed in one action.
+    C: >-
+      The signed consents satisfy the consent condition alone. A claim by one client against another
+      client the lawyer represents in the same proceeding is never waivable, even with both clients'
+      consent.
+    D: >-
+      A reasonable belief in competent representation is one condition, not the whole test. The claim
+      condition is checked separately, and it fails when two of the lawyer's own clients are opposed
+      in the same lawsuit.
+- id: ch08-e02
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(4)"
+  rules:
+  - "1.7(b)(4)"
+  - "1.7(b)"
+  - "1.7(a)(2)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Employer and Employee asked Attorney to represent them both in the same wage arbitration, where
+    their positions were aligned. Attorney spent a long meeting explaining the risks of one lawyer
+    serving both, including the ways their interests could later pull apart. Each said aloud that
+    the risks were understood and that Attorney should proceed, but neither signed anything at the
+    meeting. That afternoon Attorney sent each of them a letter setting out the disclosure and confirming
+    the consent each had given. Attorney reasonably believed the representation could be handled
+    competently for both, no law barred it, and neither was pressing a claim against the other. Was
+    Attorney's conduct proper?
+  options:
+    A: "Yes, if the clients sign the confirming letters and return them to Attorney."
+    B: "Yes, because oral consent that a lawyer promptly confirms in writing satisfies the rule."
+    C: "No, because consent to a concurrent conflict must be signed by each affected client."
+    D: "No, because one lawyer may never appear for two clients in a single arbitration."
+  answer: B
+  why_right: >-
+    Rule 1.7(b)(4) requires informed consent from each affected client, confirmed in writing. That
+    isn't a signature requirement; Rules 1.8(a) and 1.8(g) demand one, Rule 1.7 does not. A client
+    may consent orally so long as the lawyer promptly transmits a writing confirming it. Attorney
+    took spoken consent and sent confirming letters the same afternoon. (Chapter 8, section 8.1.1)
+  why_wrong:
+    A: >-
+      Returned signatures aren't needed. The writing that counts is the one the lawyer transmits
+      confirming consent already given, so the condition is met on sending, not on receiving a countersigned
+      copy.
+    C: >-
+      Signature is the wrong test. Confirmed in writing means the lawyer promptly transmits a writing
+      confirming consent the client already gave. Rules 1.8(a) and 1.8(g) demand a signature; Rule
+      1.7 does not.
+    D: >-
+      No blanket ban exists. Aligned clients may share a lawyer where the lawyer reasonably believes
+      each can be competently and diligently represented, no law forbids it, neither presses a claim
+      against the other, and each gives informed consent.
+- id: ch08-e03
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  primary_rule: "1.7(a)(1)"
+  rules:
+  - "1.7(a)(1)"
+  - "1.7(b)(4)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represents Company in a lease dispute with its landlord and separately represents Corporation
+    in defending an unrelated wrongful-termination suit. Company and Corporation sell competing meal-delivery
+    subscriptions in the same three cities and bid against each other for the same customers every
+    month. Neither of them is a party to the other's case, and nothing Attorney does in either matter
+    touches the other's legal position. Attorney told neither client about the other engagement and
+    obtained consent from neither. A disciplinary complaint asserts that serving two head-to-head
+    rivals is itself a breach of loyalty. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because representing two direct market rivals is a conflict requiring consent from both.
+    B: >-
+      Yes, because chasing the same customers puts these two clients directly adverse to each other.
+    C: "No, because neither client has yet suffered a measurable loss from the arrangement."
+    D: "No, because rivalry in the market is not adversity in a matter between the clients."
+  answer: D
+  why_right: >-
+    Direct adversity under Rule 1.7(a)(1) means one current client is literally opposite another:
+    suing a current client on someone else's behalf, or a harmful or embarrassing cross-examination
+    of one. Economic adversity is different; representing two competing businesses in unrelated litigation
+    isn't ordinarily a conflict. Company and Corporation compete for subscribers only, so no consent
+    was owed. (Chapter 8, section 8.1.2)
+  why_wrong:
+    A: >-
+      Market rivalry isn't the trigger. What matters is whether one client is opposed to another
+      in a matter, not whether the two chase the same buyers. Neither engagement does that here.
+    B: >-
+      Right prong, wrong facts. Direct adversity means opposition in a legal matter, such as a suit
+      against a current client or a hostile cross-examination of one. Competing for subscriptions
+      is economic adversity.
+    C: >-
+      Harm isn't the measure. Loyalty is breached by the structure of a representation rather than
+      by proven loss, so an absence of damage neither creates a conflict nor excuses one.
+- id: ch08-e04
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  primary_rule: "1.7(a)(1)"
+  rules:
+  - "1.7(a)(1)"
+  - "1.7(b)(4)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents Witness in an ongoing estate matter that has nothing to do with any litigation.
+    The same firm defends Defendant in a fraud trial, and Attorney is trial counsel in that case.
+    As the trial approached, Attorney learned that Witness would testify for the other side and that
+    the defense depended on a hostile cross-examination attacking Witness's honesty and memory on
+    the stand. Attorney neither told Witness about the problem nor sought consent from either client,
+    reasoning that the estate matter had nothing to do with the fraud trial. Attorney conducted the
+    cross-examination as planned and the estate work continued. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because the estate matter and the fraud trial are wholly unrelated to each other."
+    B: "Yes, because Witness is a testifying witness rather than a party to the trial."
+    C: "No, because attacking a current client on the stand opposes that client directly."
+    D: "No, unless the estate matter and the fraud trial share a common factual core."
+  answer: C
+  why_right: >-
+    A harmful or embarrassing cross-examination of a current client is direct adversity under Rule
+    1.7(a)(1), and it counts even in an unrelated matter. Attorney attacked Witness, a current
+    client, on the stand for the benefit of another client. The firm could go on only if it
+    reasonably believed it could still represent both clients competently and diligently, and both
+    gave informed consent, confirmed in writing; otherwise it had to withdraw. (Chapter 8, section
+    8.1.2)
+  why_wrong:
+    A: >-
+      Unrelatedness is exactly what the rule still condemns. A client attacked on the stand by that
+      client's own lawyer has lost the loyalty the relationship was for, whether or not the two files
+      touch each other.
+    B: >-
+      Party status isn't the line. The rule protects a current client who is opposed in a matter,
+      and a client called to testify is opposed when the lawyer's assignment is to damage that client's
+      credibility.
+    D: >-
+      A shared factual core isn't required. Direct adversity exists even where the two matters are
+      wholly unrelated. Conditioning the answer on overlap borrows a test from the former-client
+      rule.
+- id: ch08-e05
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(b)(1)"
+  rules:
+  - "1.7(b)(1)"
+  - "1.7(b)"
+  - "1.7(a)(2)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney was retained by two co-defendants charged together with stealing from a warehouse. At
+    the first meeting Attorney described the risks of one lawyer serving both, and each of them signed
+    a written consent acknowledging that their defenses might later diverge. Discovery then showed
+    that one co-defendant drove the truck and knew nothing of the plan, while the other assembled
+    the crew and picked the target. Each now intends to testify at trial that the other is responsible
+    for the theft. Attorney believes the trial can still be managed for both of them and wants to
+    keep the joint representation. May Attorney continue to represent both co-defendants?
+  options:
+    A: "Yes, because each co-defendant signed a written consent after the risks were explained."
+    B: "Yes, if Attorney warns each co-defendant again that their defenses have now diverged."
+    C: >-
+      No, unless the trial court approves the joint representation after questioning both co-defendants.
+    D: "No, because no lawyer could competently serve both once each one blames the other."
+  answer: D
+  why_right: >-
+    A lawyer ordinarily should not represent two criminal co-defendants, because their interests
+    are very likely to diverge. Waiver is permitted only where the lawyer reasonably believes competent
+    and diligent representation can be provided to each affected client. Each co-defendant now intends
+    to testify that the other is responsible, so every argument that helps one damages the other.
+    Attorney must withdraw. (Chapter 8, section 8.1.3)
+  why_wrong:
+    A: >-
+      Consent is necessary, never sufficient. A signed consent carries the representation only while
+      the other conditions hold, and the reasonable-belief condition doesn't. Date the conflict by
+      events, not by paperwork signed before the defenses split.
+    B: >-
+      A fresh warning changes nothing. Repeating the disclosure would produce better-informed consent,
+      but consent isn't the failing condition. What fails is the lawyer's ability to represent each
+      co-defendant competently and diligently once each blames the other.
+    C: >-
+      Court approval isn't the cure. The conflict rule doesn't hand this decision to the trial judge,
+      and questioning the co-defendants would only confirm what discovery already shows.
+- id: ch08-e06
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.1.3"
+  primary_rule: "1.7(a)(2)"
+  rules:
+  - "1.7(a)(2)"
+  - "1.7(b)(4)"
+  call_family: which
+  difficulty: 1
+  stem: >-
+    Husband and Wife asked Attorney to prepare an estate plan for the two of them together, including
+    wills, a trust, and beneficiary designations. Their goals are aligned, and neither of them has
+    raised anything the other does not already know. Attorney has explained the potential conflict
+    in the joint engagement, and each is ready to give informed consent in writing before any drafting
+    begins. Attorney has not yet said anything about how their conversations with Attorney would
+    be treated if the two of them ever ended up in court against each other. Which of the following
+    must Attorney tell them at the outset?
+  options:
+    A: "That either of them may direct Attorney to withhold information from the other."
+    B: "That their joint communications will not be privileged in later litigation between them."
+    C: "That whichever of them retained Attorney first controls any waiver of the privilege."
+    D: "That joint estate planning for spouses is barred whenever their interests are aligned."
+  answer: B
+  why_right: >-
+    A lawyer in a joint representation must advise the clients that attorney-client privilege won't
+    protect their joint communications if litigation later arises between them. For estate planning
+    and other multi-party work outside litigation, the lawyer discloses the potential conflict,
+    obtains informed consent, confirmed in writing, and gives that warning at intake. Attorney has
+    done the first two; the privilege warning is still owed. (Chapter 8, section 8.1.3)
+  why_wrong:
+    A: >-
+      This inverts the requirement. At the outset the lawyer advises each client that information
+      will be shared between them. If one of them later wants something material kept from the other,
+      continued common representation is almost certainly inadequate.
+    C: >-
+      There is no first-in-time holder of the privilege. Joint clients are owed an equal duty of
+      loyalty, and each has the right to be informed of anything bearing on the representation that
+      might affect that client's interests.
+    D: >-
+      Joint estate planning is permitted, not barred. Multi-party representations outside litigation
+      are allowed where the clients' interests are generally aligned, so long as the lawyer
+      discloses the conflict, obtains informed consent, confirmed in writing, and gives the intake
+      warning.
+- id: ch08-e07
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(b)"
+  rules:
+  - "1.9(b)"
+  - "1.9(a)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Attorney spent four years as an associate at Firm, which defended Company in a long-running products
+    case. Attorney was never assigned to that case and never billed an hour to it. Attorney did hold
+    standing access to the shared drive that held the case files, worked daily beside the paralegal
+    who ran its document review, and sat in on the weekly meetings where the defense strategy for
+    that case was worked through by name. Attorney has now joined the firm representing the injured
+    plaintiffs in the same case and argues that the absence of a formal assignment settles the question.
+    Is Attorney subject to disqualification?
+  options:
+    A: >-
+      Yes, because the file access and strategy meetings show material confidential information was
+      acquired.
+    B: "No, because Attorney was never assigned to that case at the former firm."
+    C: "No, because the two matters share the same parties but not the same dispute."
+    D: "No, unless Company can show that the move to the plaintiffs' firm has harmed it."
+  answer: A
+  why_right: >-
+    Rule 1.9(b) disqualifies a lateral on three requirements: the matter is the same or substantially
+    related, the new client's interests are materially adverse to the former firm's client, and the
+    lawyer actually acquired confidential information material to the matter. Actual acquisition,
+    not team assignment, is the trigger. Standing file access and strategy meetings naming the case
+    establish it. Attorney is disqualified. (Chapter 8, section 8.2.1)
+  why_wrong:
+    B: >-
+      Assignment records aren't the test. What the lawyer actually acquired controls, and the objective
+      circumstances answer that against Attorney: shared file access, the review paralegal's desk,
+      and strategy meetings where the case was discussed by name.
+    C: >-
+      These matters are not merely related; they are the same case, now litigated from the other
+      side. The same transaction or legal dispute is one route to substantial relation.
+    D: >-
+      Proof of harm isn't part of the test. The former client need not reveal the confidential information
+      to establish the risk, and where a lateral's knowledge is disputed the burden rests on the
+      firm resisting disqualification.
+- id: ch08-e08
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(c)(1)"
+  rules:
+  - "1.9(c)(1)"
+  - "1.9(c)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney formerly represented Bank and learned in detail how it priced risk and approved loans,
+    methods Bank guarded closely and never published. Years later a regulator filed an enforcement
+    order in a public court docket, and the exhibits to that order set out the same pricing and approval
+    methods. Those exhibits sit in the court file and nowhere else; nobody in the lending trade has
+    heard of them, and the methods are not recognized outside the case. Attorney now represents Borrower
+    against Bank in a separate dispute and has used the methods against Bank in briefing, without
+    asking for Bank's consent. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may never use a former client's information adversely to it."
+    B: "Yes, because a public court file does not by itself make information generally known."
+    C: "No, because the methods appear in a filing open to any member of the public."
+    D: "No, unless Bank shows that the briefing cost it a measurable competitive advantage."
+  answer: B
+  why_right: >-
+    Rule 1.9(c) bars a lawyer from using information relating to a prior representation to the disadvantage
+    of the former client. A lawyer may use generally known information adversely, though never reveal
+    it, and information isn't generally known merely because it is publicly available. Bank's methods
+    sit in a court file nobody in the trade has read. Attorney used them against Bank. (Chapter 8,
+    section 8.2.1)
+  why_wrong:
+    A: >-
+      This states the bar too broadly. A lawyer may use generally known information adversely to
+      a former client, though revealing such information stays off limits. These methods don't qualify
+      as generally known, which is why Attorney is disciplined.
+    C: >-
+      Availability isn't the same as general knowledge. A document on a public docket can still hold
+      information that nobody outside the case knows, and publicly available material isn't generally
+      known for that reason alone.
+    D: >-
+      Measurable loss isn't an element. The prohibition runs against using a former client's information
+      to that client's disadvantage, and the violation is complete on the use.
+- id: ch08-e09
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(c)"
+  rules:
+  - "1.18(c)"
+  - "1.18(a)"
+  - "1.18(b)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    A caller reached Attorney about a licensing fight with a software supplier and began describing
+    the trouble. Within two minutes Attorney recognized that the supplier was a current client of
+    the firm, said that a conflict might exist, and ended the call. By then the caller had said only
+    that the dispute concerned the wording of the license terms and had named the supplier. No figures,
+    no drafting history, no settlement posture, and no plan for the case had been mentioned. The
+    supplier now asks the firm to handle that same dispute, and the caller refuses to consent. Is
+    the firm subject to disqualification?
+  options:
+    A: "Yes, because any consultation about a matter bars the firm from the other side."
+    B: "Yes, unless the caller receives prompt written notice of the screening measures used."
+    C: "Yes, because naming the adverse party is itself significantly harmful to the caller."
+    D: "No, because Attorney received nothing that could be significantly harmful to the caller."
+  answer: D
+  why_right: >-
+    Someone who consults a lawyer about the possibility of forming a client-lawyer relationship is
+    a prospective client even where no representation follows. Rule 1.18(c) blocks the adverse representation
+    only where the lawyer received information that could be significantly harmful, a higher bar
+    than the substantially-related standard for former clients. Attorney ended the conversation once
+    the subject and the opponent were named. The firm isn't disqualified. (Chapter 8, section 8.2.2)
+  why_wrong:
+    A: >-
+      Consultation status alone doesn't disqualify. Being a prospective client protects what the
+      caller said from use or disclosure, but the firm is barred from the other side only where significantly
+      harmful information was received.
+    B: >-
+      Screening and written notice matter only where disqualifying information was received. None
+      was, so the firm has nothing to cure. This treats a cure as though it were the trigger.
+    C: >-
+      Naming the other side isn't significantly harmful information. A lawyer needs the opponent's
+      identity simply to run the conflict check. The bar sits at information capable of causing significant
+      harm, not merely of being relevant.
+- id: ch08-e10
+  tier: chapter-end
+  chapter: "10-ch08.md"
+  section: "8.2.2"
+  primary_rule: "1.18(d)(2)"
+  rules:
+  - "1.18(d)(2)"
+  - "1.18(c)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    A prospective client met Attorney once about a contested franchise buyout. Attorney asked only
+    the questions the intake decision required and took care to hear nothing beyond them. When the
+    prospective client began reciting cash-flow projections and the negotiating strategy for the
+    buyout, Attorney broke in after the opening figures, said a conflict might exist, and ended the
+    meeting on the spot. What Attorney heard in those moments could still significantly harm the
+    prospective client. The firm declined the engagement and now wants to represent the franchisee
+    on the other side of that same buyout, and the prospective client refuses to consent or to sign
+    anything at all. The firm has walled Attorney off from the file, apportioned Attorney no part
+    of any fee from it, and sent the prospective client prompt written notice. May the firm represent
+    the franchisee?
+  options:
+    A: "Yes, if Attorney also stops sharing office space with the lawyers handling the buyout."
+    B: "Yes, because Attorney cut the disclosure short and the screening conditions are met."
+    C: "No, because the refusal to consent blocks the firm from taking the other side."
+    D: >-
+      No, because written notice alone cures nothing without consent from the prospective client.
+  answer: B
+  why_right: >-
+    Screening under Rule 1.18(d)(2) cures the firm's imputed disqualification without the prospective
+    client's consent. It is available where the consulting lawyer took reasonable measures to avoid
+    exposure to more disqualifying information than was reasonably necessary to decide whether to
+    represent that person, that lawyer is timely screened and receives no part of the fee, and written
+    notice is promptly given. All three hold here. (Chapter 8, section 8.2.2)
+  why_wrong:
+    A: >-
+      Physical separation isn't what the rule asks for. A timely screen keeps the disqualified lawyer
+      out of the matter with no part of its fee, alongside prompt written notice to the prospective
+      client.
+    C: >-
+      Refusal isn't a veto. Informed consent from both the affected client and the prospective client
+      is one way past this disqualification; screening is the other, and it works without the prospective
+      client's consent.
+    D: >-
+      Notice isn't a stand-alone cure. It is one condition of the screening route, working alongside
+      reasonable measures at intake, a timely screen, and no share of the fee. Every one of those
+      conditions is satisfied here.

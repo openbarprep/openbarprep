@@ -1,0 +1,214 @@
+cards:
+- id: "ch11-k01"
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  rule: "1.1"
+  kind: mnemonic
+  front: >-
+    Which four components make up competence under Rule 1.1, and what mnemonic captures them?
+  back: >-
+    Competence is the legal knowledge, skill, thoroughness, and preparation (KSTP) reasonably
+    necessary for the representation — K for knowledge (legal), then skill, thoroughness,
+    preparation. (Chapter 11, section 11.1.1)
+- id: "ch11-k02"
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  rule: "1.1"
+  kind: rule
+  front: >-
+    What does competent handling of a particular matter include under Comment [5] to Rule 1.1?
+  back: >-
+    Comment [5]: competent handling of a particular matter includes inquiry into and analysis of
+    the factual and legal elements of the problem, and use of methods and procedures meeting the
+    standards of competent practitioners; it also includes adequate preparation.
+    (Chapter 11, section 11.1.1)
+- id: "ch11-k03"
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  rule: "1.1"
+  kind: condition
+  front: >-
+    How does the level of competence Rule 1.1 requires change with the matter a lawyer takes on?
+  back: >-
+    The required level scales with the matter. Comment [5]: major litigation and complex
+    transactions demand more. Routine matters demand less. (Chapter 11, section 11.1.1)
+- id: "ch11-k04"
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  rule: "1.1"
+  kind: rule
+  front: >-
+    How does a newly admitted lawyer measure against a practitioner with long experience under
+    Rule 1.1?
+  back: >-
+    Comment [2]: a lawyer need not necessarily have special training or prior experience to handle
+    legal problems of a type with which the lawyer is unfamiliar, and a newly admitted lawyer can
+    be as competent as a practitioner with long experience. (Chapter 11, section 11.1.1)
+- id: "ch11-k05"
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  rule: "1.1"
+  kind: rule
+  front: >-
+    How may a lawyer reach the competence a wholly novel field demands?
+  back: >-
+    Comment [2]: adequate representation in a wholly novel field can be provided through necessary
+    study. Comment [4] permits accepting a matter where the requisite level of competence can be
+    achieved by reasonable preparation. (Chapter 11, section 11.1.1)
+- id: "ch11-k06"
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  rule: "1.1"
+  kind: distinction
+  front: >-
+    Does a lawyer need the client's consent to consult or associate with a lawyer of established
+    competence?
+  back: >-
+    Comments [1] and [2]: a lawyer may associate with, or consult, a lawyer of established
+    competence in the field. Inside the firm, this needs no special consent. Before bringing in a
+    lawyer from outside the firm to work on the matter, the lawyer should ordinarily obtain the
+    client's informed consent (Comment [6]).
+    (Chapter 11, section 11.1.1)
+- id: "ch11-k07"
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  rule: "1.1"
+  kind: exception
+  front: >-
+    In an emergency, what makes it permissible to advise in a matter where the lawyer lacks the
+    skill ordinarily required?
+  back: >-
+    Comment [3]: a lawyer may give advice or assistance in a matter in which the lawyer does not
+    have the skill ordinarily required where referral to or consultation or association with
+    another lawyer would be impractical. Even in an emergency, assistance should be limited to
+    that reasonably necessary in the circumstances. (Chapter 11, section 11.1.1)
+- id: "ch11-k08"
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  rule: "1.1"
+  kind: condition
+  front: >-
+    What two duties attach before a lawyer retains or contracts with a lawyer outside the firm to
+    serve the client?
+  back: >-
+    Comment [6]: you must reasonably believe that the other lawyer's services will contribute to
+    the competent and ethical representation of the client, and you should ordinarily obtain the
+    client's informed consent. (Chapter 11, section 11.1.1)
+- id: "ch11-k09"
+  chapter: "13-ch11.md"
+  section: "11.1.1"
+  rule: "1.1"
+  kind: trap
+  front: >-
+    Why doesn't a client's signed acknowledgment of a lawyer's inexperience change what Rule 1.1
+    demands?
+  back: >-
+    The rule looks at the work, not at what the client signed. A lawyer whose work falls short can
+    be disciplined even if the client agreed to it, lost no money, or would have lost anyway.
+    (Chapter 11, section 11.1.1)
+- id: "ch11-k10"
+  chapter: "13-ch11.md"
+  section: "11.1.2"
+  rule: "1.1"
+  kind: rule
+  front: >-
+    What does maintaining the requisite knowledge and skill ask of a lawyer about relevant
+    technology?
+  back: >-
+    Comment [8]: to maintain the requisite knowledge and skill, a lawyer should keep abreast of
+    changes in the law and its practice, including the benefits and risks associated with relevant
+    technology. Technology competence covers the tools actually used in the representation.
+    (Chapter 11, section 11.1.2)
+- id: "ch11-k18"
+  chapter: "13-ch11.md"
+  section: "11.1.2"
+  rule: "1.1"
+  kind: trap
+  front: >-
+    How many continuing legal education hours do the ABA Model Rules mandate, and what does
+    Comment [8] ask of a lawyer instead?
+  back: >-
+    The ABA Model Rules don't mandate a specific number of CLE hours or credits; individual
+    states supply the credit-hour schemes. Comment [8] says a lawyer should keep abreast of
+    changes in the law and its practice, engage in continuing study and education, and comply
+    with all continuing legal education requirements to which the lawyer is subject. The word
+    "should" covers all three. (Chapter 11, section 11.1.2)
+- id: "ch11-k11"
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  rule: "1.3"
+  kind: rule
+  front: >-
+    What does Rule 1.3 require of a lawyer representing a client?
+  back: >-
+    A lawyer shall act with reasonable diligence and promptness in representing a client.
+    (Chapter 11, section 11.2.1)
+- id: "ch11-k12"
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  rule: "1.3"
+  kind: number
+  front: >-
+    How many unreasonable delays does discipline under Rule 1.3 take?
+  back: >-
+    One can be enough; no pattern is required.
+    Neglect doesn't require actual harm or a missed filing date; the unreasonable delay itself
+    violates Rule 1.3. (Chapter 11, section 11.2.1)
+- id: "ch11-k13"
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  rule: "1.3"
+  kind: exception
+  front: >-
+    When does promptness allow a lawyer to agree to a requested postponement?
+  back: >-
+    Comment [3]: promptness does not preclude agreeing to a reasonable request for a postponement
+    that will not prejudice the client. Agreeing to a delay that does prejudice the client can
+    itself violate Rule 1.3. (Chapter 11, section 11.2.1)
+- id: "ch11-k14"
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  rule: "1.3"
+  kind: condition
+  front: >-
+    What does diligence demand of the size of a lawyer's caseload?
+  back: >-
+    Control workload: manage the caseload so each matter can be handled competently.
+    (Chapter 11, section 11.2.1)
+- id: "ch11-k15"
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  rule: "1.3"
+  kind: rule
+  front: >-
+    How far must a lawyer press a client's cause against opposition, obstruction or personal
+    inconvenience?
+  back: >-
+    Dedication: take whatever lawful and ethical steps are necessary to vindicate the client's
+    cause; offensive tactics or discourteous treatment are not required, and a lawyer remains
+    "not bound to press for every advantage." (Chapter 11, section 11.2.1)
+- id: "ch11-k16"
+  chapter: "13-ch11.md"
+  section: "11.2.1"
+  rule: "1.4(a)(3), 8.4(c)"
+  kind: distinction
+  front: >-
+    Under which rules is misleading a client about the status of the matter disciplinable?
+  back: >-
+    Misleading a client about the status of the work is a separate violation on top of neglect,
+    and it breaks Rule 1.4(a)(3) (keep the client reasonably informed about the status of the
+    matter) and Rule 8.4(c) (conduct involving dishonesty, fraud, deceit or misrepresentation),
+    not Rule 1.3. (Chapter 11, section 11.2.1)
+- id: "ch11-k17"
+  chapter: "13-ch11.md"
+  section: "11.2.2"
+  rule: "1.3"
+  kind: condition
+  front: >-
+    What three actions must a sole practitioner's succession plan authorize the designated lawyer
+    to take?
+  back: >-
+    Comment [5]: the duty of diligence may require that each sole practitioner prepare a plan,
+    in conformity with applicable rules, designating another competent lawyer to: (1) review
+    client files; (2) notify each client of the lawyer's death or disability; (3) determine
+    whether there is a need for immediate protective action. (Chapter 11, section 11.2.2)

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 282" width="600"
+     role="img" aria-labelledby="dfb-t"
+     font-family="'Helvetica Neue', Arial, Helvetica, sans-serif">
+  <title id="dfb-t">One settlement check split four ways, with where each slice goes under Rule 1.15(e).</title>
+  <defs>
+    <marker id="dfb-arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/>
+    </marker>
+  </defs>
+
+  <text x="20" y="22" font-size="17" font-weight="700" fill="#111111">One settlement check, four destinations</text>
+  <text x="20" y="44" font-size="12.5" fill="currentColor">The whole amount lands in the client trust account first. Then it is sliced.</text>
+
+  <rect x="20" y="62" width="560" height="58" rx="3" fill="none" stroke="#111111" stroke-width="1.8"/>
+  <path d="M272 62 V120 M395 62 V120 M495 62 V120" fill="none" stroke="#111111" stroke-width="1.2"/>
+
+  <text x="32" y="88" font-size="15" font-weight="700" fill="#9a6710">1</text>
+  <text x="32" y="107" font-size="11.5" fill="currentColor">Client share</text>
+  <text x="284" y="88" font-size="15" font-weight="700" fill="#9a6710">2</text>
+  <text x="284" y="107" font-size="11.5" fill="currentColor">Earned fee</text>
+  <text x="407" y="88" font-size="15" font-weight="700" fill="#9a6710">3</text>
+  <text x="407" y="107" font-size="11.5" fill="currentColor">Disputed</text>
+  <text x="507" y="88" font-size="15" font-weight="700" fill="#9a6710">4</text>
+  <text x="507" y="107" font-size="11.5" fill="currentColor">Lien</text>
+
+  <path d="M146 124 V148" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#dfb-arrow)"/>
+  <path d="M333 124 V148" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#dfb-arrow)"/>
+  <path d="M445 124 V142 M432 142 H458" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <path d="M537 124 V142 M524 142 H550" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <text x="146" y="163" font-size="11.5" fill="#4d4d4d" text-anchor="middle">out</text>
+  <text x="333" y="163" font-size="11.5" fill="#4d4d4d" text-anchor="middle">out</text>
+  <text x="445" y="157" font-size="11.5" fill="#4d4d4d" text-anchor="middle">stays</text>
+  <text x="537" y="157" font-size="11.5" fill="#4d4d4d" text-anchor="middle">stays</text>
+
+  <text x="20" y="198" font-size="13" font-weight="700" fill="#9a6710">1</text>
+  <text x="44" y="198" font-size="13" fill="currentColor">The undisputed client share goes to the client promptly.</text>
+  <text x="20" y="224" font-size="13" font-weight="700" fill="#9a6710">2</text>
+  <text x="44" y="224" font-size="13" fill="currentColor">The undisputed part of the fee goes to the operating account.</text>
+  <text x="20" y="250" font-size="13" font-weight="700" fill="#9a6710">3</text>
+  <text x="44" y="250" font-size="13" fill="currentColor">The disputed portion stays in trust until the dispute is resolved.</text>
+  <text x="20" y="276" font-size="13" font-weight="700" fill="#9a6710">4</text>
+  <text x="44" y="276" font-size="13" fill="currentColor">A third party's lawful lien is held until that claim is resolved.</text>
+</svg>

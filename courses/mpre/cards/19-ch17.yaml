@@ -1,0 +1,61 @@
+cards:
+  - id: "ch17-k01"
+    chapter: "19-ch17.md"
+    section: "17.1.1"
+    rule: "4.3"
+    kind: rule
+    front: >-
+      When dealing on a client's behalf with a person who has no counsel, what may a lawyer not
+      state or imply?
+    back: >-
+      When dealing on behalf of a client with a person not represented by counsel, a lawyer shall
+      not state or imply that the lawyer is disinterested. (Chapter 17, section 17.1.1)
+  - id: "ch17-k02"
+    chapter: "19-ch17.md"
+    section: "17.1.1"
+    rule: "4.3"
+    kind: condition
+    front: >-
+      What does Rule 4.3 require of a lawyer whose role an unrepresented person has misunderstood?
+    back: >-
+      When the lawyer knows or reasonably should know that the person misunderstands the lawyer's
+      role, the lawyer shall make reasonable efforts to correct the misunderstanding. (Chapter 17,
+      section 17.1.1)
+  - id: "ch17-k03"
+    chapter: "19-ch17.md"
+    section: "17.1.1"
+    rule: "4.3"
+    kind: rule
+    front: >-
+      What is the only advice a lawyer may give an unrepresented person whose interests may conflict
+      with the client's?
+    back: >-
+      The advice to secure counsel. A lawyer shall not give legal advice to the unrepresented person,
+      other than that advice, when the lawyer knows or reasonably should know that the person's
+      interests are or have a reasonable possibility of being in conflict with the client's
+      interests. (Chapter 17, section 17.1.1)
+  - id: "ch17-k04"
+    chapter: "19-ch17.md"
+    section: "17.1.1"
+    rule: "4.3"
+    kind: distinction
+    front: >-
+      Under Rule 4.3, where does explaining the law in general terms end and forbidden advice begin?
+    back: >-
+      General legal explanation isn't forbidden; the prohibition reaches advice — applying the law to
+      the person's particular situation when interests may conflict. Accuracy and good intent don't
+      save it. (Chapter 17, section 17.1.1)
+  - id: "ch17-k05"
+    chapter: "19-ch17.md"
+    section: "17.1.1"
+    rule: "4.3"
+    kind: exception
+    front: >-
+      After a lawyer has explained the adverse representation, what may that lawyer still do with an
+      unrepresented person?
+    back: >-
+      Comment [2]: the rule does not stop a lawyer from negotiating the terms of a transaction or
+      settling a dispute. The lawyer may inform the person of the terms on which the client will
+      enter into an agreement or settle the matter, prepare documents that require the person's
+      signature, and explain the lawyer's own view of the document's meaning or of the underlying
+      legal obligations. (Chapter 17, section 17.1.1)

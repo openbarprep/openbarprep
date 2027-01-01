@@ -1,0 +1,141 @@
+cards:
+- id: "ch06-k01"
+  chapter: "08-ch06.md"
+  section: "6.1.1"
+  rule: "1.6"
+  kind: distinction
+  front: >-
+    How do attorney-client privilege and the Rule 1.6 duty of confidentiality differ in what
+    each covers and what each blocks?
+  back: >-
+    Privilege is an evidentiary rule: it covers confidential attorney-client communications made
+    for the purpose of legal assistance and blocks compelled disclosure. Rule 1.6 is an ethics
+    rule: it covers any information relating to the representation whatever its source, and bars
+    voluntary revealing. (Chapter 6, section 6.1.1)
+- id: "ch06-k02"
+  chapter: "08-ch06.md"
+  section: "6.1.1"
+  rule: "1.6"
+  kind: rule
+  front: >-
+    How long does each of the two shields last, and whose death does each survive?
+  back: >-
+    Privilege is perpetual and survives the client's death. The Rule 1.6 duty of confidentiality
+    is perpetual and survives the client's and the lawyer's death. (Chapter 6, section 6.1.1)
+- id: "ch06-k03"
+  chapter: "08-ch06.md"
+  section: "6.1.2"
+  rule: "—"
+  kind: number
+  front: >-
+    Which four elements must be present for privilege to attach, and what happens when one of
+    them is missing?
+  back: >-
+    An attorney authorized to practice, or reasonably believed by the client to be, acting as an
+    attorney; a client, including a prospective one; a communication made for the purpose of
+    obtaining legal assistance; and a reasonable belief that it would stay private. All four
+    must be present simultaneously: remove one and privilege doesn't attach. (Chapter 6, section
+    6.1.2)
+- id: "ch06-k04"
+  chapter: "08-ch06.md"
+  section: "6.1.2"
+  rule: "—"
+  kind: condition
+  front: >-
+    Which corporate people does privilege cover when the four elements are met, and which three
+    conditions does the usual exam test add for a lower-level employee?
+  back: >-
+    High-ranking corporate officials, the people who run the company, are covered when the four
+    elements are met. On the usual exam test (from the facts of Upjohn; courts vary), a lower-level
+    corporate employee must also have (a) communicated at the direction of a superior; (b) known the
+    communication was made so the corporation could receive legal advice; and (c) spoken on subject
+    matter falling within the employee's duties. (Chapter 6, section 6.1.2)
+- id: "ch06-k05"
+  chapter: "08-ch06.md"
+  section: "6.1.2"
+  rule: "—"
+  kind: distinction
+  front: >-
+    Which third parties present at a communication preserve privilege, and which destroy it?
+  back: >-
+    People whose help is needed preserve it: the lawyer's assistant, investigator or hired expert;
+    the client's translator or guardian. Someone who listens in secret, or overhears without anyone
+    noticing, does not end the privilege, and a court may keep that person from testifying. An
+    outsider who is allowed to sit in, and is not needed, does end it. (Chapter 6, section 6.1.2)
+- id: "ch06-k06"
+  chapter: "08-ch06.md"
+  section: "6.1.2"
+  rule: "—"
+  kind: rule
+  front: >-
+    Who holds the attorney-client privilege, and who asserts it when that person is absent?
+  back: >-
+    The client holds the privilege. The lawyer asserts it on the client's behalf when the client
+    is absent. (Chapter 6, section 6.1.2)
+- id: "ch06-k07"
+  chapter: "08-ch06.md"
+  section: "6.1.2"
+  rule: "—"
+  kind: condition
+  front: >-
+    Which two conditions keep an inadvertent disclosure from waiving privilege?
+  back: >-
+    The lawyer took reasonable steps to prevent disclosure, and the lawyer promptly took
+    reasonable corrective steps after the slip. (Chapter 6, section 6.1.2)
+- id: "ch06-k08"
+  chapter: "08-ch06.md"
+  section: "6.2.1"
+  rule: "—"
+  kind: number
+  front: >-
+    Which four circumstances void attorney-client privilege after it has attached?
+  back: >-
+    The client wanted help with a future or continuing crime or fraud; two former joint clients are
+    in civil litigation over the shared matter; people who all claim through a dead client dispute
+    the client's ability or intent over a will or a lifetime gift; and lawyer and client dispute a
+    duty that came with the relationship. (Chapter 6, section 6.2.1)
+- id: "ch06-k09"
+  chapter: "08-ch06.md"
+  section: "6.2.1"
+  rule: "—"
+  kind: distinction
+  front: >-
+    Which communications does the future-crime exception strip of privilege, and which stay
+    protected?
+  back: >-
+    What a client says to get a lawyer's help with a crime or fraud that is planned or still going
+    on has no privilege. What a client says about a crime already committed stays fully privileged.
+    (Chapter 6, section 6.2.1)
+- id: "ch06-k10"
+  chapter: "08-ch06.md"
+  section: "6.3"
+  rule: "—"
+  kind: rule
+  front: >-
+    What material does the work-product doctrine protect, and in how many tiers does protection
+    come?
+  back: >-
+    The work-product doctrine protects material the client, a lawyer or any litigation-team agent
+    prepares in anticipation of or for use in litigation. Protection comes in two tiers: ordinary
+    and opinion. (Chapter 6, section 6.3)
+- id: "ch06-k11"
+  chapter: "08-ch06.md"
+  section: "6.3.1"
+  rule: "—"
+  kind: condition
+  front: >-
+    Which two things must an opposing party demonstrate to reach ordinary work product?
+  back: >-
+    Substantial need for the material, and no way to get its substantial equivalent without undue
+    hardship. Both are required — substantial need alone isn't enough. (Chapter 6, section 6.3.1)
+- id: "ch06-k12"
+  chapter: "08-ch06.md"
+  section: "6.3.1"
+  rule: "—"
+  kind: rule
+  front: >-
+    What counts as opinion work product, and do substantial need and undue hardship open it?
+  back: >-
+    Opinion work product is the lawyer's mental impressions, opinions, legal conclusions, and legal
+    theories. Substantial need and undue hardship do not open it, and it must be redacted from any
+    court-ordered production. (Chapter 6, section 6.3.1)

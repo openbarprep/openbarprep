@@ -1,0 +1,443 @@
+questions:
+- id: ch21-e01
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.1.1"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney practices in a farming county and handles crop-insurance disputes for grain growers.
+    Last spring Attorney won an arbitration award of nine hundred thousand dollars for Client, whose
+    stored harvest had been ruined by a faulty dryer. Attorney then bought the back cover of the
+    county fair program, a booklet delivered to every household in the district. The advertisement
+    states in one line that Attorney recovered nine hundred thousand dollars for a local grower last
+    spring, and it gives Attorney's name, office address and telephone number. The figure is accurate.
+    Nothing on the page qualifies it or explains that every claim turns on its own facts. No reader
+    has yet telephoned the office about the advertisement. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may never publish a specific dollar recovery in advertising."
+    B: >-
+      Yes, because the unqualified past result invites an unjustified expectation of similar outcomes.
+    C: "No, because every figure in the advertisement is accurate and verifiable."
+    D: "No, because no reader has relied on the advertisement or been harmed."
+  answer: B
+  why_right: >-
+    Rule 7.1 bars false or misleading communications about a lawyer or the lawyer's services. A truthful
+    statement is still misleading when it creates an unjustified expectation of results from past
+    results without an appropriate caveat. The fair-program advertisement reports one large recovery
+    and qualifies nothing, so a reader is left expecting the same. The violation is complete at publication.
+    Attorney is subject to discipline. (Chapter 21, section 21.1.1)
+  why_wrong:
+    A: >-
+      The ban is not that broad. A past result may be reported; reporting one so that a reader is
+      left expecting the same is what the rule reaches. Appropriate qualifying language would have
+      kept this dollar figure permissible.
+    C: >-
+      Accuracy is not the test. The rule reaches beyond outright lies: a truthful statement is misleading
+      when it creates an unjustified expectation of results from past results with no appropriate
+      caveat. Literal truth is no defense.
+    D: >-
+      Harm and reliance are not elements. Rule 7.1 requires no proof that anyone relied or lost anything,
+      and the violation is complete at publication. That no reader has yet telephoned changes nothing
+      about the advertisement as published.
+- id: ch21-e02
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.1.2"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Alpha, Beta and Partner founded a firm two decades ago that handles municipal bond work, and
+    the firm name lists all three. Partner was appointed to a six-year term as the state insurance
+    commissioner, a full-time post. On taking the oath Partner resigned from every client matter,
+    moved out of the office, and stopped drawing any share of the firm income. Partner told Alpha
+    and Beta of an intention to rejoin the practice the day the term ends, and the three agreed that
+    the name should stay as it is. The letterhead, the signage and the website continue to carry
+    all three names. Callers who ask are told that Partner is away on public service. May the firm
+    keep Partner's name in the firm name during the term?
+  options:
+    A: "Yes, because Partner intends to rejoin the practice when the term ends."
+    B: "Yes, because callers who ask are told that Partner is away serving."
+    C: "Yes, unless a client is actually misled by the retained firm name."
+    D: "No, because Partner holds public office and is not actively practicing with the firm."
+  answer: D
+  why_right: >-
+    A firm name is a communication about legal services, measured by Rule 7.1's non-misleading standard.
+    A firm may not use the name of a lawyer who holds public office during any substantial period
+    when that lawyer is not actively and regularly practicing with the firm. Intent to return is
+    not the test. Partner has resigned every matter for a six-year full-time post, so the name must
+    come off. (Chapter 21, section 21.1.2)
+  why_wrong:
+    A: >-
+      Stated intent is not the test. What governs is whether the lawyer is actively and regularly
+      practicing with the firm, not whether the lawyer means to come back. Partner handles no matters
+      at all during a six-year term.
+    B: >-
+      Telling the few callers who ask does not cure the name. A firm name speaks to everyone who
+      reads the letterhead, the signage or the website, and it is measured by whether the name itself
+      misleads. A private explanation cannot repair a public communication.
+    C: >-
+      The restriction does not wait for proof that someone was deceived. It follows from the lawyer
+      holding public office while not actively and regularly practicing, and the violation is complete
+      without harm or reliance.
+- id: ch21-e03
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.1.2"
+  primary_rule: "7.1"
+  rules:
+  - "7.1"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Alpha and Beta are solo practitioners who lease adjoining rooms in one suite and split the rent,
+    the receptionist's wages and the copier lease. They keep separate client files, separate trust
+    accounts and separate operating accounts, and neither has ever worked on a matter for the other.
+    Neither has formed a partnership or any other association with the other. To save the cost of
+    two plates, they hung a single plate on the suite door bearing both surnames joined by an ampersand
+    and followed by the words attorneys at law. The suite stationery and the voicemail greeting use
+    the same combined designation. People who telephone are not told that the two practices are separate.
+    Was hanging the combined door plate proper?
+  options:
+    A: "Yes, because each lawyer keeps separate files, accounts and client matters."
+    B: "Yes, because a trade name may combine the names of lawyers sharing space."
+    C: "No, because the shared plate implies a partnership the two lawyers have not formed."
+    D: "No, unless the two lawyers actually divide fees on some shared matters."
+  answer: C
+  why_right: >-
+    A firm's name, its letterhead and its signage are communications about legal services and must
+    satisfy Rule 7.1's non-misleading standard. A name may not suggest a partnership or other organizational
+    structure that does not exist. Alpha and Beta share space and overhead but have formed no partnership,
+    and a passer-by reads one joined name as one firm. The combined plate was not proper. (Chapter
+    21, section 21.1.2)
+  why_wrong:
+    A: >-
+      How the two run their books is not what the sign says. A name is measured by the impression
+      it leaves on the reader, and separate files and separate accounts are invisible to the person
+      at the door.
+    B: >-
+      A trade name is permitted only where it is not false or misleading, which is the standard this
+      plate fails. Two surnames joined by an ampersand read as a partnership of the people named,
+      not as a trade name.
+    D: >-
+      Dividing fees is not what makes the plate misleading, and shared matters would not rescue it.
+      The defect is a sign announcing a joint enterprise the two have never formed. The cure is a
+      sign showing each practice on its own.
+- id: ch21-e04
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.2.1"
+  primary_rule: "7.2(d)"
+  rules:
+  - "7.2(d)"
+  - "7.2"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney runs a small practice devoted to landlord-tenant disputes on the tenant side. To reach
+    renters, Attorney bought advertising placards for the interior of every bus in the city fleet,
+    and the placards ran for three months. Each placard carries the practice name in large letters,
+    a line describing the kinds of eviction and repair matters the office takes, and a note that
+    fees are charged by the hour. Everything printed on the placard is accurate. The placard gives
+    no telephone number, no email address, no website and no street address, because Attorney wanted
+    riders to search for the practice by name. Several riders found the office without difficulty
+    and became clients. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the placards give no contact information for a responsible lawyer."
+    B: "No, because the practice name identifies the lawyer answerable for the content."
+    C: >-
+      No, because the requirement reaches printed and televised advertising, not transit placards.
+    D: "No, because riders located the office easily and no one was misled."
+  answer: A
+  why_right: >-
+    Every communication made under Rule 7.2, an advertisement and a targeted solicitation letter
+    alike, must carry the name of, and contact information for, at least one lawyer or law firm answerable
+    for its content. Contact information includes a website address, a telephone number, an email
+    address, or a physical office location. The placards give the name and nothing else. Attorney
+    is subject to discipline. (Chapter 21, section 21.2.1)
+  why_wrong:
+    B: >-
+      Naming the practice satisfies one half of the requirement and leaves the other unmet. Rule
+      7.2 demands the name of, and contact information for, a responsible lawyer or firm. A reader
+      of these placards gets no address, no number and no website.
+    C: >-
+      No medium sits outside the requirement. A lawyer may advertise through any medium, and the
+      identification requirement attaches to every communication made under the advertising rule.
+      A placard inside a bus is such a communication.
+    D: >-
+      Compliance is not measured by whether anyone was inconvenienced or deceived. The violation
+      is complete when the communication goes out. That some riders tracked down the office anyway
+      does not put the missing information onto the placard.
+- id: ch21-e05
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  primary_rule: "7.2(b)"
+  rules:
+  - "7.2(b)"
+  - "7.2(b)(1)"
+  - "7.2"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney limits the practice to guardianship and elder-law matters. Owner runs a licensed home-care
+    agency whose staff visit older adults in their houses each week. Attorney and Owner agreed that
+    whenever the agency staff meet a family that seems to need a guardianship, Owner will describe
+    Attorney as the most reliable guardianship lawyer in the county and will urge the family to call.
+    Attorney pays Owner two hundred fifty dollars for each family that telephones the office, whether
+    or not the family goes on to retain Attorney. Attorney enters the payments in the marketing ledger
+    and treats them as an advertising expense. Every family the agency has sent over has been well
+    served. Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless the families are told about the payment before they telephone."
+    B: "Yes, because the payments buy a personal endorsement rather than an advertising placement."
+    C: "No, because the payments are recorded and treated as ordinary marketing costs."
+    D: "No, because every family the agency sent over received competent representation."
+  answer: B
+  why_right: >-
+    Rule 7.2 forbids giving anything of value to a person for recommending the lawyer's services,
+    subject to five narrow exceptions. A communication is a recommendation when it endorses or vouches
+    for a lawyer's credentials, abilities, competence, character or other professional qualities.
+    Owner vouches for Attorney by name, and Attorney pays a set sum for each family that telephones.
+    Attorney is subject to discipline. (Chapter 21, section 21.2.2)
+  why_wrong:
+    A: >-
+      Disclosure does not cure paying for a recommendation. The only disclosure condition sits inside
+      the reciprocal-referral exception, which permits the trade of referrals rather than payment
+      for them. Telling the families would leave the payment what it is.
+    C: >-
+      A bookkeeping label does not decide which exception applies. The advertising-cost exception
+      is confined to the reasonable costs of permitted advertising media; a paid listing sits inside
+      it and a paid endorsement does not. What Attorney bought was the endorsement.
+    D: >-
+      Quality of representation is no defense to the payment bar. A recommendation stops carrying
+      information once money moves for each name sent over, and nothing in the bar turns on how the
+      referred clients later fared.
+- id: ch21-e06
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.2.2"
+  primary_rule: "7.2(b)(4)"
+  rules:
+  - "7.2(b)(4)"
+  - "7.2(b)"
+  - "7.2"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney handles business formations and commercial leases for small shops. Accountant keeps
+    the books for many of the same shops and is licensed in the state. The two shook hands on an
+    arrangement: Accountant will send every client who needs a lease reviewed to Attorney, Attorney
+    will send every client who needs bookkeeping to Accountant, and neither will send that work to
+    anyone else. No money passes between them in either direction. Neither one mentions the arrangement
+    to the clients they send over or to the clients they receive. Both say honestly that the arrangement
+    has never altered the advice either gives, and each still recommends whatever course the client's
+    own situation calls for. Was the arrangement proper?
+  options:
+    A: "Yes, because no money moved in either direction between the two professionals."
+    B: "Yes, because neither professional's independent judgment was affected by the arrangement."
+    C: "No, because the arrangement is exclusive and was never disclosed to the clients."
+    D: "No, unless each client later consents in writing to the referral arrangement."
+  answer: C
+  why_right: >-
+    Rule 7.2(b)(4) lets a lawyer refer clients to another lawyer or a nonlawyer professional, an
+    accountant included, under an agreement for that person to refer clients back. Two black-letter
+    conditions must be satisfied simultaneously: the arrangement is not exclusive, and the client
+    is informed of its existence and nature. Each side has bound itself to send that work nowhere
+    else and no client is told, so the arrangement was not proper. (Chapter 21, section 21.2.2)
+  why_wrong:
+    A: >-
+      The absence of money is what makes this exception the right place to look, not a way out of
+      it. The exception permits the trade of referrals rather than payment for them, and its two
+      conditions attach to that trade.
+    B: >-
+      Non-interference with professional judgment is comment material, not one of the two black-letter
+      conditions. Satisfying it leaves exclusivity and disclosure untouched, and both fail here.
+    D: >-
+      The client must be informed of the existence and nature of the arrangement, and written consent
+      is not required. Even a signed consent from every client would leave the exclusivity condition
+      unmet.
+- id: ch21-e07
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.2.3"
+  primary_rule: "7.2(c)"
+  rules:
+  - "7.2(c)"
+  - "7.2"
+  - "7.1"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney has spent fourteen years handling special-education disputes for parents and no other
+    kind of work. The practice website carries a page headed with the words board certified special
+    education specialist, set beside a gold seal that Attorney's web designer drew. No organization
+    has ever certified Attorney in anything. The state high court approves several bodies that certify
+    lawyers in particular fields, and one of them certifies in education law, but Attorney has never
+    applied to it. The rest of the page accurately describes the fourteen years of experience and
+    lists the school districts where Attorney appears. A parent who read the page later said the
+    seal was what made her telephone. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer may not claim certification without actually holding it."
+    B: "Yes, unless the seal comes down and only the printed words remain."
+    C: "No, because fourteen years of exclusive practice supports the specialist description used."
+    D: "No, because the page accurately describes the experience and the districts served."
+  answer: A
+  why_right: >-
+    A lawyer shall not state or imply certification as a specialist unless both conditions are met:
+    the lawyer has actually been certified by an organization that an appropriate state authority
+    has approved or the ABA has accredited, and the name of that certifying organization is clearly
+    identified in the communication.
+    No organization has certified Attorney, and none is named. Years of exclusive practice do not
+    substitute. Attorney is subject to discipline. (Chapter 21, section 21.2.3)
+  why_wrong:
+    B: >-
+      Removing the seal changes nothing, because the printed words claim certification outright.
+      The prohibition reaches stating and implying alike, so taking away the implication leaves the
+      express claim standing.
+    C: >-
+      Experience is not certification. A lawyer may say she concentrates in, focuses on, or limits
+      her practice to a field based on her experience, training or education, and those words trigger
+      no certification requirement. Attorney claimed a certification nobody granted.
+    D: >-
+      The accurate parts of the page do not repair the inaccurate heading. A communication is judged
+      as a whole, and a heading claiming certification is materially false where no certification
+      exists.
+- id: ch21-e08
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.3.1"
+  primary_rule: "7.3(b)(3)"
+  rules:
+  - "7.3(b)(3)"
+  - "7.3(b)"
+  - "7.3"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney practices commercial transactional law and drafts supply contracts and warehouse leases.
+    Owner runs a chain of four hardware stores and, year in and year out, has hired outside counsel
+    three or four times a year to review the chain leases and vendor agreements. Attorney has never
+    met Owner and has no relationship of any kind with the chain. Attorney learned from a trade newsletter
+    that the chain is about to open two more stores and will need leases drawn for both. Attorney
+    plans to telephone Owner directly, describe the practice, and offer to draft the two leases for
+    a flat fee that would be a welcome addition to a slow quarter. May Attorney telephone Owner?
+  options:
+    A: "Yes, because the chain routinely buys the kind of legal work being offered."
+    B: "Yes, if Attorney first mails a letter describing the practice and the fee."
+    C: "No, because a live telephone call to a specific prospect is always solicitation."
+    D: "No, because Attorney has no prior business or personal relationship with Owner."
+  answer: A
+  why_right: >-
+    Rule 7.3 prohibits soliciting by live person-to-person contact when a significant motive is the
+    lawyer's or the firm's pecuniary gain. Three categories of person may be reached that way: another
+    lawyer; a person with a family, close personal, or prior business or professional relationship
+    with the lawyer or firm; and a routine business user of the type of legal services offered. Owner
+    buys that work several times a year, so Attorney may telephone. (Chapter 21, section 21.3.1)
+  why_wrong:
+    B: >-
+      There is no sequencing requirement of this kind. Written outreach to a person known to be dealing
+      with a particular matter is generally permitted, but a letter is never a precondition to live
+      contact an exception already allows.
+    C: >-
+      A live telephone call is live person-to-person contact, but the prohibition is not absolute.
+      Three categories of person may be reached by live contact even where financial gain is a significant
+      motive, and Owner falls in the third.
+    D: >-
+      The prior-relationship category is one of three permitted targets, and failing it decides nothing
+      on its own. The routine-business-user category is an independent basis, and it holds even where
+      the lawyer and the prospect have never met.
+- id: ch21-e09
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.3.2"
+  primary_rule: "7.3"
+  rules:
+  - "7.3"
+  - "7.3(b)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney handles property-damage claims on a contingency fee. A gas main ruptured beneath a mobile-home
+    park and damaged eleven units, and the county published the addresses of the damaged units in
+    a public notice. Attorney knows that appearing at those doors in person would be improper, so
+    Attorney hands Investigator, who works for the office, the list of addresses. Investigator knocks
+    on each door, says the office handles explosion claims, gives each resident a card with the office
+    details, and leaves a blank retainer form behind. Investigator offers no legal advice and answers
+    no questions about the law. Attorney never goes to the park and never speaks to any resident.
+    Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless Investigator draws a salary rather than a payment for each signed case."
+    B: "Yes, because a lawyer may not send a proxy to make barred contact."
+    C: "No, because Investigator, not Attorney, went to the park and met the residents."
+    D: "No, because Investigator handed over printed material and gave no legal advice."
+  answer: B
+  why_right: >-
+    A lawyer cannot use an agent, a paralegal or a runner among them, to make contact the lawyer
+    is prohibited from making directly. A door-to-door approach to eleven identified households with
+    fresh damage claims, made for a contingency fee, is live in-person contact within the ban. The
+    agent rule carries no exception for delegation, and discipline runs to the directing lawyer.
+    (Chapter 21, section 21.3.2)
+  why_wrong:
+    A: >-
+      How the office pays its staff carries no weight here. Ask whether the lawyer could lawfully
+      make the contact directly; if not, no proxy may make it on the lawyer's behalf whatever the
+      proxy is paid.
+    C: >-
+      Physical absence does not insulate the directing lawyer. Discipline follows as if the visit
+      had been made personally, because responsibility runs to the lawyer who directed the contact
+      and not only to the person who made it.
+    D: >-
+      What the visitor handed over does not change what the visit was. An in-person approach to a
+      specific person known to have a legal need is live contact, and leaving a retainer form at
+      the door is an offer of representation.
+- id: ch21-e10
+  tier: chapter-end
+  chapter: "23-ch21.md"
+  section: "21.3.3"
+  primary_rule: "7.3(e)"
+  rules:
+  - "7.3(e)"
+  - "7.3"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney provides estate-planning services through a prepaid legal plan run by a farmers cooperative.
+    The cooperative owns and directs the plan, and Attorney holds no interest in it and gives it
+    no instructions. During open enrollment the plan staff telephone members to describe the benefit
+    in general terms, and Attorney takes calls from members who ring the office afterward. This year
+    the cooperative claims department drew up a list of nine members whose parents had recently died,
+    and the plan staff telephoned each of those nine to press them to enroll and use the plan for
+    the estate work ahead. Attorney made none of those calls and learned of them a month later. Is
+    it proper for Attorney to keep taking work from the plan?
+  options:
+    A: "Yes, because the cooperative owns and directs the plan without any input from Attorney."
+    B: "Yes, because Attorney personally made none of the nine telephone calls."
+    C: "No, because the plan targeted members already known to need covered legal services."
+    D: "No, unless Attorney refunds the fees earned from the nine members contacted."
+  answer: C
+  why_right: >-
+    Rule 7.3(e) lets a lawyer take part in a prepaid or group legal service plan that recruits by
+    live person-to-person contact on two black-letter conditions: the plan is not owned or directed
+    by the lawyer, and the people it reaches are not, at the time of contact, known to need legal
+    services in a matter it covers. The second fails: nine members were picked out because they needed
+    estate work. Continuing is not proper. (Chapter 21, section 21.3.3)
+  why_wrong:
+    A: >-
+      Independence is one condition, not the whole permission. Both black-letter conditions must
+      be met simultaneously, so satisfying the ownership condition leaves the targeting condition
+      to be answered on its own.
+    B: >-
+      The rule governs the plan the lawyer takes part in, not only the calls the lawyer places. A
+      participating lawyer must reasonably assure that the plan sponsors comply with the advertising
+      and solicitation rules.
+    D: >-
+      No refund remedy exists, and none is a condition of participation. What is required is that
+      the plan's outreach reach people not already known to need a covered service, and returning
+      fees would leave that outreach as it was.

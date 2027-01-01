@@ -1,0 +1,428 @@
+questions:
+- id: ch09-e01
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)(2)"
+  rules:
+  - "1.10(a)(2)"
+  - "1.10(a)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney practiced for three years at a small litigation firm that acted for Plaintiff in a pending
+    suit over a spoiled grain shipment, and Attorney learned confidential information about how Plaintiff
+    would prove its losses. Attorney has since moved to a larger firm that defends the shipping line
+    in that same suit. The larger firm learned of the conflict when Attorney accepted its offer and
+    walled Attorney off that day, shutting Attorney out of the paper and electronic documents and
+    crediting Attorney with none of the fee. Its written notice to Plaintiff described the screening
+    procedures, stated that the firm was complying with them, told Plaintiff how review of the screen
+    could be obtained, and promised answers to any inquiries. Plaintiff refused to consent and demanded
+    that the firm withdraw. May the firm continue to defend the shipping line?
+  options:
+    A: "Yes, if the new firm also obtains its own client's written consent."
+    B: "Yes, because the conflict arose at the prior firm and screening was timely."
+    C: "No, because the former client's refusal to consent defeats the screening."
+    D: "No, because the conflict is imputed to every lawyer in the new firm."
+  answer: B
+  why_right: >-
+    Rule 1.10(a) bars every lawyer in a firm from knowingly taking a matter one of them, practicing
+    alone, could not take, unless an exception applies. Screening cures that imputed bar only where
+    the conflict arose at a prior firm. Attorney's conflict began at the old firm, the screen went
+    up the day the firm learned of it, and the notice carried each required item. The firm may continue.
+    (Chapter 9, section 9.1)
+  why_wrong:
+    A: >-
+      The new client's approval is not a condition of the screen. The exception runs to timely isolation
+      of the disqualified lawyer, no fee from that matter, written notice to the affected former
+      client, and certifications of compliance.
+    C: >-
+      Consent cures a conflict that arose at the current firm. A conflict carried in from a prior
+      firm is cured by a proper screen instead, and the former client's refusal does not undo one.
+      The former client gets notice, not a veto.
+    D: >-
+      Imputation is the starting point, not the finish. Rule 1.10(a) spreads one lawyer's disqualification
+      across the firm and then supplies the screening exception that lifts it, and these facts satisfy
+      that exception.
+- id: ch09-e02
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)(2)"
+  rules:
+  - "1.10(a)(2)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney left one firm for another while a suit over a canceled catering franchise was pending.
+    Attorney's old firm acted for the franchisee in that suit, and the new firm defends the franchisor.
+    The new firm screened Attorney from the matter on arrival, denied Attorney any access to the
+    file, and gave the franchisee prompt written notice describing the screening procedures. Attorney's
+    partnership agreement with the new firm, signed a year before the suit was filed, fixes Attorney's
+    share of firm profits at a set percentage of annual revenue. The firm has continued to pay Attorney
+    that share and Attorney's regular salary, while crediting Attorney with no part of the fee billed
+    on the screened matter. The franchisee has complained that Attorney is still profiting from the
+    case. Is the firm's payment arrangement proper?
+  options:
+    A: "Yes, because only the fee from the screened matter must be withheld."
+    B: "Yes, if the former client consents to the continued partnership payments."
+    C: "No, because a screened lawyer may receive no firm compensation while screened."
+    D: "No, because the profit share is funded partly by that matter's fee."
+  answer: A
+  why_right: >-
+    A proper screen withholds the disqualified lawyer's share of the fee from the screened matter.
+    Comment [8] adds the salary exception: a screened lawyer may still receive regular salary and
+    a partnership share established by prior independent agreement. The partnership agreement here
+    predates the suit by a year, and Attorney drew none of that matter's fee. The arrangement is
+    proper. (Chapter 9, section 9.1)
+  why_wrong:
+    B: >-
+      The salary exception operates on its own terms once the share rests on a prior independent
+      agreement. Ordinary compensation needs nobody's approval, and the former client's consent is
+      not what makes these payments permissible.
+    C: >-
+      No rule cuts off a screened lawyer's pay. The screen isolates the lawyer from the matter and
+      from the fee that matter generates; it does not suspend salary or a partnership share fixed
+      before the matter arrived.
+    D: >-
+      A partnership share drawn from general firm revenue is not that matter's fee. Comment [8] allows
+      the share where it rests on an earlier independent agreement, and Attorney drew no part of
+      the screened matter's fee.
+- id: ch09-e03
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(a)"
+  rules:
+  - "1.11(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney served four years as a deputy director of a state environmental agency. In that post
+    Attorney took weekly status briefings on every open enforcement file and signed enforcement orders
+    that staff lawyers had drafted, including one order in a proceeding against a fertilizer plant.
+    Attorney never read the underlying evidence in that proceeding, never attended an interview or
+    hearing in it, and made no substantive decision about how it would be handled. Attorney has since
+    entered private practice and now represents the plant's owner in civil litigation arising from
+    the same discharges. Attorney never asked the agency for consent before taking the case. Is Attorney
+    subject to discipline?
+  options:
+    A: "Yes, because Attorney signed the enforcement order in that very proceeding."
+    B: "Yes, unless the agency later gives informed consent, confirmed in writing."
+    C: "No, because a supervisor is never disqualified by a subordinate's work."
+    D: "No, because Attorney did not participate personally and substantially in that proceeding."
+  answer: D
+  why_right: >-
+    Rule 1.11(a) bars a former government lawyer from representing a client in connection with a
+    matter in which the lawyer participated personally and substantially in that role, absent the
+    appropriate government agency's informed consent, confirmed in writing. That means actual, meaningful
+    participation. Attorney read no evidence, attended no proceeding and decided nothing substantive,
+    so no consent was needed. Attorney is not subject to discipline. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      A signature on a document staff prepared is sign-off, not participation. Actual, meaningful
+      involvement in the matter is what the rule looks for, and Attorney never read the evidence,
+      attended a proceeding, or decided anything substantive in it.
+    B: >-
+      Agency consent matters only once the lawyer is personally disqualified. Attorney did not participate
+      personally and substantially in the proceeding, so the bar never attached and there was nothing
+      for the agency to consent to.
+    C: >-
+      Supervisors are not categorically safe. A supervisor who was actually and meaningfully involved
+      in a matter is disqualified like anyone else; what saves Attorney is the absence of real involvement,
+      not the job title.
+- id: ch09-e04
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(b)"
+  rules:
+  - "1.11(b)"
+  - "1.11(a)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Attorney spent six years in a federal prosecutor's office, where Attorney ran a grand jury investigation
+    into bid rigging by a road-paving contractor, questioned the witnesses and drafted the subpoenas.
+    Attorney has now joined a private firm that the same contractor retained in the matter. On Attorney's
+    first day the firm isolated Attorney from the file, denied Attorney access to the documents,
+    and arranged the billing so that no part of the fee would reach Attorney. The firm promptly sent
+    the prosecutor's office written notice describing the screening procedures. The office wrote
+    back objecting to the representation and stating that it would not consent to it. The firm has
+    continued the representation. Is the firm subject to disqualification?
+  options:
+    A: "Yes, because the agency withheld its consent to the firm's continued representation."
+    B: "Yes, unless Attorney withdraws from the firm before the representation continues."
+    C: "No, because the rule requires notice to the agency, not its consent."
+    D: "No, if the contractor gives informed consent, confirmed in writing, to the screen."
+  answer: C
+  why_right: >-
+    When a former government lawyer is personally disqualified, Rule 1.11(b) disqualifies the rest
+    of the firm unless three conditions are met: timely screening, no part of the fee to that lawyer,
+    and prompt written notice to the appropriate government agency. Screening here does not require
+    the agency's advance consent, so the agency's objection carries no effect. All three conditions
+    are satisfied. The firm is not subject to disqualification. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      The agency receives notice, not a veto. Screening under Rule 1.11(b) does not require the agency's
+      advance consent, so an objection filed after a proper screen leaves the screen intact.
+    B: >-
+      Nothing in the rule asks the disqualified lawyer to leave the firm. Screening exists so the
+      lawyer may stay while the firm keeps the matter, on timely isolation, no fee to that lawyer,
+      and written notice to the agency.
+    D: >-
+      The new client's consent is not one of the three conditions, which run to timely screening,
+      the fee, and written notice to the agency. The facts satisfy all three without the contractor's
+      agreement.
+- id: ch09-e05
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(a)"
+  rules:
+  - "1.12(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney sat as one of three arbitrators in a dispute among a hotel owner, its general contractor,
+    and the surety that had guaranteed the contractor's work. Attorney heard the evidence, questioned
+    witnesses and joined the panel's award. Attorney was not chosen by any side as its own partisan
+    on the panel. Two years later the hotel owner asked Attorney to act for it in a court action
+    arising from the same construction failures. The owner and the contractor each gave informed
+    consent, confirmed in writing; the surety refused to consent. Attorney entered an appearance
+    for the owner anyway. Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless Attorney sat as a neutral rather than as a party's partisan."
+    B: "Yes, because every party to the arbitration had to consent in writing."
+    C: "No, because a majority of the parties gave informed consent in writing."
+    D: "No, because the surety was not the party seeking Attorney's representation."
+  answer: B
+  why_right: >-
+    Rule 1.12(a) bars a lawyer from representing anyone in connection with a matter in which the
+    lawyer participated personally and substantially as an arbitrator or other third-party neutral,
+    unless all parties to the proceeding give informed consent, confirmed in writing. The surety
+    was a party to the arbitration and refused, and one party's refusal is dispositive however the
+    others vote. Attorney is subject to discipline. (Chapter 9, section 9.2.2)
+  why_wrong:
+    A: >-
+      Neutral service is what triggers the bar, and partisan selection is the exception. An arbitrator
+      chosen as a partisan of one party on a multimember panel may afterward represent that party;
+      Attorney sat as a neutral and needed the informed consent of all parties, confirmed in writing.
+    C: >-
+      The rule counts parties, not majorities. Consent must come from all parties to the proceeding,
+      and one party's refusal is dispositive however the others vote.
+    D: >-
+      The bar is not limited to the party asking for representation. It reaches representing anyone
+      in connection with the matter, and the consent requirement runs to every party to the original
+      proceeding.
+- id: ch09-e06
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.2.2"
+  primary_rule: "1.12(b)"
+  rules:
+  - "1.12(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Clerk is a licensed lawyer serving a trial judge who is presiding over a wrongful-termination
+    case. Clerk drafted the bench memorandum on the summary-judgment motion and discussed the proposed
+    ruling with the judge at length. During the trial that followed, the firm representing the employer
+    in that same case invited Clerk to interview for an associate position. Clerk interviewed with
+    the firm, negotiated a salary and a start date, and accepted the offer. Only after accepting
+    did Clerk mention the discussions to the judge, who raised no objection. Clerk continued to work
+    on the case for the rest of the term. Is Clerk subject to discipline?
+  options:
+    A: "Yes, unless the judge approved the negotiations after learning of them."
+    B: "Yes, because Clerk had to notify the judge before negotiating with the firm."
+    C: "No, because the ban on employment negotiations reaches judges, not their clerks."
+    D: "No, because Clerk told the judge before starting work at the firm."
+  answer: B
+  why_right: >-
+    Rule 1.12(b) bars a judge or other neutral from negotiating for employment with a party, or a
+    party's lawyer, in a matter in which the lawyer is participating personally and substantially.
+    A law clerk may negotiate with a party or counsel in the matter, but must first notify the judge.
+    Clerk drafted the bench memorandum, discussed the ruling, and notified the judge only after accepting
+    the offer. Clerk is subject to discipline. (Chapter 9, section 9.2.2)
+  why_wrong:
+    A: >-
+      Approval after the fact is not what the rule asks for. The clerk exception is satisfied only
+      by notifying the judge before negotiating, and a later blessing does not move that deadline.
+    C: >-
+      The prohibition is not confined to the judge. It reaches the neutral, and a law clerk gets
+      a separate, conditional path: the clerk may negotiate, but only after notifying the judge first.
+    D: >-
+      Notice must precede the negotiations, not the new job. Telling the judge after the offer has
+      been accepted leaves the judge nothing to act on while the case is still being decided.
+- id: ch09-e07
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.3.1"
+  primary_rule: "1.13(c)"
+  rules:
+  - "1.13(c)"
+  - "1.13(b)"
+  call_family: must
+  difficulty: 3
+  stem: >-
+    Attorney serves as outside counsel to a farm-equipment cooperative. While reviewing vendor files
+    Attorney learned that the cooperative's finance officer had been routing payments through a shell
+    supplier into a personal account, and that the losses were large enough to threaten the cooperative's
+    solvency. The finance officer told Attorney the matter was private and asked Attorney to say
+    nothing. Attorney took the matter to the cooperative's board, which is the highest authority
+    that can act on its behalf. The board reviewed the evidence, called the diversion a bookkeeping
+    dispute, and decided to do nothing. The conduct violates the law, and Attorney reasonably believes
+    that substantial injury to the cooperative is now reasonably certain to follow. Must Attorney
+    reveal the diversion to persons outside the cooperative?
+  options:
+    A: "Yes, because the highest authority failed to address a violation of law."
+    B: "Yes, unless the finance officer repays the diverted funds before any disclosure."
+    C: "No, because outside disclosure under this rule is permitted, not required."
+    D: "No, unless the board's inaction was itself a violation of law."
+  answer: C
+  why_right: >-
+    The lawyer for an organization represents the entity. Rule 1.13(b)'s duty is to proceed as is
+    reasonably necessary in the organization's best interest, referral to higher authority the default.
+    Report-out under Rule 1.13(c) is permissive: this Rule never requires the lawyer to report outside
+    the organization. The board is the highest authority and refused to act, which opens that permission
+    and nothing more. Attorney need not reveal the diversion. (Chapter 9, section 9.3.1)
+  why_wrong:
+    A: >-
+      That condition opens the permission, not a duty. Once the highest authority fails to address
+      the violation and substantial injury is reasonably certain, the lawyer may reveal information
+      outside the entity to prevent it. May is not must.
+    B: >-
+      Whether the officer later repays changes nothing. Outside disclosure was never required here,
+      so a condition that would supposedly excuse it has nothing to excuse, and no duty turns on
+      the wrongdoer's later conduct.
+    D: >-
+      Whether the board's own inaction breaks a law is beside the point. Report-out stays permissive
+      whatever the board did, and the mandatory duty runs inside the entity: proceed as is reasonably
+      necessary in the organization's best interest.
+- id: ch09-e08
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.3.1"
+  primary_rule: "1.13(g)"
+  rules:
+  - "1.13(g)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represents a regional credit union in an enforcement proceeding brought by a banking
+    agency. The agency has also named the credit union's chief executive personally, and the chief
+    executive has asked Attorney to act for him as well. Attorney concluded that she could give competent
+    and diligent representation to each, that no law forbade the joint representation, and that neither
+    client would be asserting a claim against the other in the proceeding. The chief executive then
+    signed two consent forms: one in his own name, and one on the credit union's behalf as its authorized
+    officer. No other officer, no director and no shareholder was consulted before the forms were
+    signed. Is it proper for Attorney to undertake the joint representation?
+  options:
+    A: "Yes, because both required consents were signed before the representation began."
+    B: "Yes, if the chief executive was authorized to bind the credit union."
+    C: "No, because the organization's consent must come from a different responsible official."
+    D: "No, because a lawyer may never represent an entity and its officer together."
+  answer: C
+  why_right: >-
+    Rule 1.13(g) lets a lawyer for an organization also represent one of its constituents, subject
+    to Rule 1.7. Where the organization's consent to the dual representation is required, that consent
+    must be given by an appropriate official of the organization other than the individual who is
+    to be represented, or by the shareholders. Here the officer to be represented signed for the
+    credit union. The joint representation is not proper. (Chapter 9, section 9.3.1)
+  why_wrong:
+    A: >-
+      Both forms came from the individual who is to be jointly represented. The entity's consent
+      must come from someone else, another appropriate official or the shareholders, so counting
+      signatures settles nothing.
+    B: >-
+      General authority to bind the entity does not decide this. The rule takes this particular consent
+      away from that officer precisely because he is the person who is to be represented.
+    D: >-
+      A lawyer for an organization may represent a constituent as well, subject to the conditions
+      of Rule 1.7. What defeats the arrangement here is the source of the organization's consent,
+      not a flat ban on joint representation.
+- id: ch09-e09
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.3.2"
+  primary_rule: "3.7"
+  rules:
+  - "3.7"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney drafted and negotiated a distribution agreement for Client, a maker of greenhouse sensors.
+    The buyer later sued Client, claiming that Attorney had promised at the signing meeting that
+    the exclusive territory would run for ten years. Client denies that any such promise was made,
+    and the point is disputed at trial. Apart from the parties themselves, Attorney is the only person
+    who attended that meeting and can testify about what was said there. Three other lawyers at Attorney's
+    firm know the file well and could try the case without hardship to Client. Attorney nonetheless
+    appeared as trial counsel and also took the stand. Is Attorney subject to discipline?
+  options:
+    A: "Yes, unless another lawyer in Attorney's firm also tries the case."
+    B: "Yes, because Attorney is a necessary witness on a contested trial issue."
+    C: "No, because the testimony concerned the nature and value of legal services."
+    D: "No, because disqualification would work substantial hardship on a long-standing client."
+  answer: B
+  why_right: >-
+    Rule 3.7 bars a lawyer likely to be a necessary witness from serving as trial advocate, subject
+    to three exceptions: an uncontested issue, the nature and value of legal services rendered, or
+    substantial hardship to the client from disqualification. Apart from the parties, Attorney alone
+    can say what was said at the signing meeting, and that is disputed. None of the three exceptions
+    fits. Attorney is subject to discipline. (Chapter 9, section 9.3.2)
+  why_wrong:
+    A: >-
+      The bar is personal and does not spread to the firm. Another firm lawyer may serve as trial
+      advocate, which keeps the firm in the case, but it does not let the lawyer-witness try it.
+    C: >-
+      That exception covers testimony about the nature and value of the legal services the lawyer
+      rendered. Attorney's testimony is about what was promised at a signing meeting, which goes
+      to the merits of the buyer's claim.
+    D: >-
+      Substantial hardship is a real exception, but these facts close it. Three other lawyers at
+      the firm know the file and could try the case, so removing Attorney from the trial role costs
+      the client nothing.
+- id: ch09-e10
+  tier: chapter-end
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.0"
+  rules:
+  - "1.0"
+  - "1.10(a)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Alpha and Beta are solo practitioners who rent adjoining suites on one floor. They share a receptionist,
+    a single telephone line and one filing system, and each may open the other's client files without
+    asking. The door, the letterhead and the website all carry a single joint name and describe the
+    two as one practice group. They keep separate books and have never signed a partnership agreement.
+    Alpha represents Plaintiff in a suit over a defective irrigation pump. The pump's distributor
+    then asked Beta to defend it in that same suit, and Beta accepted, reasoning that the two practices
+    are legally separate. Is Beta subject to discipline?
+  options:
+    A: "Yes, because lawyers who share a receptionist are always treated as partners."
+    B: "Yes, because the two present themselves to the public as one firm."
+    C: "No, because separate books and no partnership agreement keep the practices apart."
+    D: "No, because sharing office space alone does not create a single firm."
+  answer: B
+  why_right: >-
+    Whether two or more lawyers constitute a firm under Rule 1.0 depends on the specific facts. Lawyers
+    who present themselves to the public as a firm, or conduct themselves as one, are regarded as
+    a firm; mutual access to client information is relevant. A single joint name sits on the door,
+    the letterhead and the website, and each may open the other's files. Alpha's disqualification
+    is imputed to Beta, who knowingly took the matter. Beta is subject to discipline. (Chapter 9,
+    section 9.1)
+  why_wrong:
+    A: >-
+      Sharing staff does not by itself make lawyers partners. The test looks at how the two present
+      themselves to the public and whether they conduct themselves as a firm, weighing mutual access
+      to client information.
+    C: >-
+      Bookkeeping and the absence of a partnership agreement are relevant but do not settle the point.
+      The test asks how the lawyers hold themselves out and conduct themselves, and the joint name
+      plus shared file access points the other way.
+    D: >-
+      Shared space alone ordinarily does not make a firm. But lawyers who hold themselves out as
+      a firm, or conduct themselves as one, are regarded as a firm anyway, and these facts sit on
+      that side of the line.

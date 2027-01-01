@@ -1,0 +1,1274 @@
+questions:
+- id: sim2-01
+  tier: sim
+  chapter: "10-ch08.md"
+  section: "8.1.2"
+  primary_rule: "1.7(a)(1)"
+  rules:
+  - "1.7(a)(1)"
+  - "1.7(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney's firm handles the lease renewals for Tenant, who runs a cooperage at the edge of a
+    river town, and that file is open. A different partner in the same firm defends Contractor in
+    a suit over a loading dock that came down at the property next to the cooperage. Tenant watched
+    the dock fall from her own yard and gave the plaintiff a signed statement describing the welds
+    she had looked at a week earlier. Contractor's defense depends on showing that Tenant's view
+    of the yard was blocked and that she has run two visits together in her memory. Attorney is trial
+    counsel for Contractor and would take the cross-examination herself. The lease work is routine
+    and will finish in the spring, and Tenant has paid every invoice on time. The two matters overlap
+    only in Tenant herself. Attorney has told Contractor that a hard cross-examination of Tenant
+    is the strongest path at trial. Is it proper for Attorney to cross-examine Tenant?
+  options:
+    A: >-
+      Yes, because two clients whose interests are only economically adverse may both be represented.
+    B: "Yes, unless Tenant objects once the firm tells her what it plans."
+    C: >-
+      No, because attacking a current client's credibility on the stand opposes that client even
+      in an unrelated matter.
+    D: "No, because a lawyer may never appear against a person the firm has ever advised."
+  answer: C
+  why_right: >-
+    Direct adversity under Rule 1.7(a)(1) exists when one current client is literally on the
+    opposing side of another, and the rule reaches an unrelated matter as readily as a related one.
+    Conducting a harmful or embarrassing cross-examination of a current client is the classic
+    illustration. Tenant's lease file is open, so she is a current client of the firm, and the
+    defense Attorney plans is built on showing that Tenant saw less than she says and has confused
+    her own visits. That is opposition to a client the firm is presently serving. The firm could go
+    on only if it reasonably believed it could still represent both clients competently and
+    diligently, and each gave informed consent, confirmed in writing; otherwise it must step out of
+    the case. (Chapter 8, section 8.1.2)
+  why_wrong:
+    A: >-
+      Economic competition between clients is a different animal. Two businesses fighting for the
+      same customers, litigating separate matters, ordinarily present no conflict at all. Tenant
+      and Contractor are not competitors, and the adversity here is not commercial: one client will
+      be discredited on the stand by her own firm.
+    B: >-
+      Loyalty does not wait for a client's complaint. Adversity of this kind is cured only by
+      telling each affected client what is at stake and obtaining informed consent from each,
+      confirmed in writing; without that the firm steps out instead. Treating silence as agreement
+      puts the burden on Tenant to police a firm she is paying to look after her.
+    D: >-
+      Blanket permanence overstates the reach of loyalty. A lawyer may take a matter against a former
+      client whenever the new matter is neither the same nor substantially related and confidences
+      are safe. What forbids this cross-examination is Tenant's present status, not a lifetime bar
+      running from every past engagement.
+- id: sim2-02
+  tier: sim
+  chapter: "03-ch01.md"
+  section: "1.3.1"
+  primary_rule: "8.3(a)"
+  rules:
+  - "8.3(a)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha and Beta rent offices on the same floor above a sail loft and send each other work. Over
+    lunch Beta said, "I have been covering payroll out of the escrow money on the closings, and most
+    months I put it back." Alpha believed him. Beta has always been a friend of Alpha's rather than
+    a client. Alpha told Beta to make the account whole by the end of the quarter and to hire a bookkeeper,
+    and Beta agreed to do both. Alpha kept the conversation to himself and went back to his own docket.
+    Is Alpha subject to discipline?
+  options:
+    A: "Yes, because a violation raising a substantial fitness question calls for a report."
+    B: "Yes, if any of Beta's clients lost money."
+    C: "No, because Alpha has Beta's word and nothing more."
+    D: "No, because Alpha's warning to Beta sufficed."
+  answer: A
+  why_right: >-
+    Rule 8.3 turns on two conditions together: actual knowledge of another lawyer's violation of
+    the Rules, and a violation raising a substantial question as to that lawyer's honesty, trustworthiness,
+    or fitness. Both are present. Beta described taking client escrow money to meet payroll, and
+    Alpha believed him, which is knowledge inferable from the circumstances. Money taken from a client
+    trust account goes to the heart of honesty and trustworthiness, so the second condition is met
+    without argument. The duty that follows is to inform the appropriate professional authority.
+    Extracting a promise of repayment is not that, and nothing in the exception for information protected
+    by Rule 1.6 reaches a conversation with a friend who is not a client. (Chapter 1, section 1.3.1)
+  why_wrong:
+    B: >-
+      Rule 8.3 does not ask whether a client lost money. It asks what the violation says about
+      Beta's honesty, trustworthiness, or fitness, and spending escrow money on payroll
+      answers that even if every dollar goes back. Making the duty wait for a loss adds a
+      condition the rule does not have.
+    C: >-
+      Knowledge can be inferred from the circumstances, and it does not wait for proof. Beta described
+      taking client escrow money to meet payroll and Alpha believed him, which is knowledge of the
+      violation. A lawyer who hears an admission of that kind is not asked to audit the account before
+      reporting what he has been told.
+    D: >-
+      Telling Beta to fix the shortfall may have been sensible, but the rule specifies where the
+      information has to go. A report to the appropriate professional authority is the required step
+      once both conditions are satisfied, and a private warning substitutes an informal remedy for
+      the one the profession chose.
+- id: sim2-03
+  tier: sim
+  chapter: "22-ch20.md"
+  section: "20.1.2"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  - "1.5(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Client sews canvas awnings and has hired Attorney for a trademark fight with a supplier. The
+    engagement letter calls the opening payment of $9,000 a nonrefundable retainer, earned on receipt,
+    and says it covers the first forty hours of work on the dispute. Client wired the money on a
+    Monday. Attorney has put in three hours so far and expects the matter to run for months. Which
+    of the following describes the proper handling of the $9,000?
+  options:
+    A: >-
+      A payment made solely to secure Attorney's availability is earned on receipt and belongs in
+      the operating account.
+    B: "The whole payment goes to the client trust account and stays there until the matter ends."
+    C: "The payment goes to the client trust account until earned."
+    D: >-
+      The payment may go to the operating account, with any unearned part returned when the matter
+      ends.
+  answer: C
+  why_right: >-
+    Rule 1.15(c) governs legal fees and expenses paid in advance: money handed over before the work
+    is performed belongs to the client until it is earned, so it goes into the client trust account,
+    and the lawyer withdraws amounts as fees are earned or expenses incurred. Any unearned balance
+    comes back to the client at the end. A contract label does not settle the category; substance
+    does. This $9,000 was tied to the first forty hours of a dispute expected to run for months,
+    so it funds future services and is an advance whatever the letter calls it. Three hours of work
+    has been earned; the rest is the client's money. (Chapter 20, section 20.1.2)
+  why_wrong:
+    A: >-
+      A true retainer, paid for availability alone and connected to no particular work, really is
+      earned when it arrives and goes straight to the operating account. That description does not
+      fit a payment measured out in hours of work on a named dispute. Once the money buys future
+      services, it is an advance.
+    B: >-
+      The account is right and the timing is wrong. A lawyer does not hold earned fees for a client,
+      and money left in trust once it belongs to the lawyer breaches the separation rule from the
+      other direction. Fees come out as they are earned, and whatever is left when the matter closes
+      goes back to the client.
+    D: >-
+      Returning the unearned part at the end of the representation is required whatever account the
+      money sat in, so that promise repairs nothing. An advance belongs to the client from the moment
+      it arrives, which is why it goes into trust on receipt rather than after someone counts the
+      hours. The operating account holds money the lawyer has already earned, and here that is three
+      hours' worth.
+- id: sim2-04
+  tier: sim
+  chapter: "09-ch07.md"
+  section: "7.2.3"
+  primary_rule: "1.6(b)(5)"
+  rules:
+  - "1.6(b)(5)"
+  - "1.6(a)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Client runs a funeral home and hired Attorney for a licensing hearing that went badly. Client
+    then posted a rating-site review of Attorney: "He billed me for a hearing he slept through."
+    Attorney drafted a reply for the same site setting out the hours she worked, the dates of the
+    two continuances Client had asked for, and Client's own decision to skip the state inspection.
+    May Attorney post the reply?
+  options:
+    A: "Yes, because a lawyer may answer a public assertion of complicity."
+    B: "Yes, if the reply goes no further than what Client's own review already made public."
+    C: "No, because a lawyer may reveal a client's information only under a court order."
+    D: "No, because a negative review is not by itself a controversy between lawyer and client."
+  answer: D
+  why_right: >-
+    Rule 1.6(b)(5) lets a lawyer reveal information to establish a claim or defense in a controversy
+    between the lawyer and the client, to defend a criminal charge or civil claim based on conduct
+    the client was involved in, or to respond to allegations in a proceeding concerning the
+    representation. ABA Formal Opinion 496 draws the line these facts sit on: public criticism, such
+    as a negative online review of the lawyer or the lawyer's services, is not in itself a
+    controversy between that lawyer and the client. Client has posted a complaint on a rating site
+    and started no proceeding. The hours, the continuances, and the missed inspection all relate to
+    the representation, and Rule 1.6(a) still bars putting them online. (Chapter 7, section 7.2.3)
+  why_wrong:
+    A: >-
+      The right to respond does arise as soon as an assertion of complicity is made, without waiting
+      for a suit to be filed, and it may be exercised directly to the person who made the assertion.
+      It opens where a proceeding concerns the representation or a claim is being pressed against
+      the lawyer. A star rating and a sentence about sleeping is neither.
+    B: >-
+      Proportion matters once an exception has opened, and never before. Even inside a permitted
+      disclosure, the lawyer reveals no more than reasonably necessary. Here nothing has opened,
+      so measuring the reply against the review answers a step the analysis never reaches.
+    C: >-
+      A court order is one route to permitted disclosure and far from the only one. Client consent
+      opens the door, so does implied authority to carry out the representation, and so do seven
+      exceptions running from threatened bodily harm to securing ethics advice. Reducing the whole
+      list to a judge's signature misstates the rule.
+- id: sim2-05
+  tier: sim
+  chapter: "06-ch04.md"
+  section: "4.1.1"
+  primary_rule: "1.18(a)"
+  rules:
+  - "1.18(a)"
+  - "1.18(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Beta's firm keeps a website listing its lawyers, their admission dates, and the kinds of work
+    the firm does, with a general inbox at the foot of the page. On a Monday the owner of an aquarium-filtration
+    business sent that inbox a message: "This is everything on my fight with the distributor, so
+    tell me what you think it is worth." Attached were the supply contract and a spreadsheet of the
+    invoices in dispute. The firm had never heard of the sender. Beta opened the message the next
+    morning, read the first two lines, saw the distributor's name, and closed it. Three weeks later
+    the distributor asked the firm to sue that same owner over those invoices. Is it proper for Beta
+    to accept the representation?
+  options:
+    A: "Yes, unless what the sender attached could significantly harm him in the dispute."
+    B: "Yes, because a message sent unasked to a firm's public inbox is not a consultation."
+    C: >-
+      No, because the sender put the disputed invoices in front of the firm before anyone was retained.
+    D: >-
+      No, because any person who sends a lawyer the facts of a dispute becomes a prospective client.
+  answer: B
+  why_right: >-
+    A prospective client under Rule 1.18(a) is someone who consults a lawyer about the possibility
+    of forming a client-lawyer relationship, and whether a consultation occurred depends on the circumstances.
+    A person who sends information unilaterally, with no reasonable expectation that the lawyer is
+    willing to discuss forming a relationship, has not consulted; a reply to a listing that merely
+    sets out credentials and practice areas is the example the rule gives. The website invited nothing
+    and promised nothing, the firm had no dealings with the sender, and the attachments arrived unasked.
+    With no consultation there is no prospective client, so the bar in Rule 1.18(c) never engages
+    and Beta may take the distributor's case. (Chapter 4, section 4.1.1)
+  why_wrong:
+    A: >-
+      Information that could be significantly harmful is what narrows Rule 1.18(c): it decides which
+      consultations disqualify, not which senders consulted. A supply contract and a list of disputed
+      invoices might well clear that bar. The bar sits behind a door the sender never opened, and
+      reading the first two lines of an unasked email does not open it.
+    C: >-
+      What a sender chose to attach cannot manufacture a relationship the sender was never in a position
+      to form. Status comes first and content second: a lawyer reads disqualifying material only
+      if a consultation happened. Beta stopped two lines in, which is also why nothing significantly
+      harmful was ever absorbed.
+    D: >-
+      This would make every unsolicited email a disqualifying event and hand any party a cheap way
+      to close the firms on the other side. The rule anticipates precisely that move and excludes
+      a communication sent in order to disqualify, along with information sent with no reasonable
+      expectation of a willing listener.
+- id: sim2-06
+  tier: sim
+  chapter: "06-ch04.md"
+  section: "4.2.1"
+  primary_rule: "1.2(a)"
+  rules:
+  - "1.2(a)"
+  - "1.4(a)(1)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represents a model-railroad maker in a suit over a derailment at a hobby fair. Defense
+    counsel telephoned an offer of a full refund plus costs, open for a week. Attorney judged it
+    far below what the claim was worth, let the week run out, and prepared for trial. Client heard
+    about the offer from a competitor. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the decision on every settlement proposal belongs to the client."
+    B: "Yes, if Client would have taken that offer."
+    C: "No, because weighing the offer against the claim is a tactical judgment."
+    D: "No, because Client learned of it anyway."
+  answer: A
+  why_right: >-
+    Rule 1.2(a) gives the client the objectives of the representation, and whether to accept a civil
+    settlement is the client's own decision. The lawyer must convey every settlement offer, with
+    a single exception: the client has already indicated that a proposal of that kind is acceptable
+    or unacceptable, or has authorized the lawyer to accept or reject. Nothing of the sort happened
+    here. Attorney received a concrete offer with a deadline, formed a view about its worth, and
+    let the deadline pass in silence. The duty to communicate is not conditioned on the lawyer's
+    opinion of the offer, and Rule 1.4(a)(1) reinforces it. (Chapter 4, section 4.2.1)
+  why_wrong:
+    B: >-
+      Predicting the answer is not the same as asking. A lawyer's confidence about how the client
+      would have responded excuses nothing, because the point of the duty is to move the decision
+      out of the lawyer's head and into the client's. The violation was complete when the week ran
+      out.
+    C: >-
+      Means and tactics really do belong to the lawyer: which witnesses to call, how to run a cross-examination,
+      which arguments to press. Valuing an offer is judgment the lawyer brings to the conversation.
+      Whether to take the money is the objective, and the rule assigns it to the person who lives
+      with the result.
+    D: >-
+      Word reaching the client through a competitor is not communication by the lawyer, and it arrived
+      too late to restore the choice. Learning of an offer secondhand, after the deadline, gives
+      the client the news and none of the decision the rule was written to protect.
+- id: sim2-07
+  tier: sim
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  primary_rule: "1.11(a)"
+  rules:
+  - "1.11(a)"
+  - "1.11(e)"
+  - "1.11(b)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    For four years Attorney drafted safety regulations at a state labor agency. She wrote the rule
+    that governs rope-access window cleaning, ran the comment period, and told a trade paper at the
+    time, "This one is written for the whole industry, building by building." A building-services
+    company now asks her to defend a citation issued last month under that rule. Attorney has asked
+    the agency for written consent and is still waiting. May Attorney take the defense?
+  options:
+    A: "Yes, because Attorney has left the agency."
+    B: >-
+      Yes, because writing a rule of general application is not a matter involving specific parties.
+    C: "No, because the citation was issued under the very rule Attorney wrote."
+    D: "No, because a firm in this position must screen the lawyer and notify the agency."
+  answer: B
+  why_right: >-
+    Rule 1.11(a) bars a former government lawyer from representing a client in connection with a
+    matter in which the lawyer participated personally and substantially in public service, absent
+    the appropriate agency's informed consent confirmed in writing. Everything turns on what counts
+    as a matter. Rule 1.11(e) defines it as a proceeding, application, request for a ruling, contract,
+    claim, controversy, investigation, charge, accusation, arrest, or other particular matter involving
+    a specific party or parties. General rulemaking and the enactment of legislation fall outside,
+    because no specific party is involved. Attorney wrote a rule for an entire industry and handled
+    no citation. The consent she is waiting for is not required. (Chapter 9, section 9.2.1)
+  why_wrong:
+    A: >-
+      The bar carries no expiration date. A lawyer who participated personally and substantially
+      in a government matter stays disqualified from it years later, absent the agency's informed
+      consent confirmed in writing, and the duty under Rule 1.9(c) not to use or disclose the former
+      client's information runs alongside it.
+    C: >-
+      Writing the rule and litigating under it are two different exercises. Personal and substantial
+      participation attaches to the particular matter, and this citation was issued to one company
+      last month over conduct at one building. Attorney's work predates the citation and reached
+      every company in the trade equally.
+    D: >-
+      Timely screening, no share of the fee, and prompt written notice to the agency are exactly
+      what the firm of a disqualified former government lawyer must put in place, and notice alone
+      suffices without the agency's consent. That machinery answers imputation to a firm once a lawyer
+      is personally disqualified, which Attorney is not.
+- id: sim2-08
+  tier: sim
+  chapter: "07-ch05.md"
+  section: "5.1.3"
+  primary_rule: "1.5(e)"
+  rules:
+  - "1.5(e)"
+  - "1.5(a)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A worker at a gravel pit lost three fingers to an unguarded crusher and came to Attorney, who
+    had handled his mother's estate. Attorney sent him on to a products specialist at another firm,
+    and the two lawyers agreed on a 25/75 division of any fee. Client signed a letter that named
+    both firms, said the two of them would share the fee, and set the total at one-third of any recovery.
+    The letter left the percentages to the lawyers. Attorney's part after the referral ran to two
+    telephone calls and a set of notes from the estate file. Both lawyers signed a memorandum accepting
+    joint responsibility for the case. The recovery was $480,000. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because both lawyers took joint responsibility."
+    B: "Yes, because a one-third contingency is customary for products cases of this size."
+    C: "No, because a lawyer who refers a case may take no fee."
+    D: "No, unless the client's agreement states the share each firm will receive."
+  answer: D
+  why_right: >-
+    A fee division between lawyers at different firms satisfies Rule 1.5(e) only when three conditions
+    hold together: the split is proportional to the services each lawyer performed or each lawyer
+    assumes joint responsibility; the client agrees to the arrangement, including the share each
+    lawyer will receive, and that agreement is confirmed in writing; and the total fee is reasonable.
+    Two of the three are satisfied here. The signed memorandum supplies joint responsibility, and
+    one-third of the recovery is an ordinary contingency. The client's letter fails the second condition,
+    because it confirms that a division exists and stops there. Client agreed to sharing without
+    agreeing to a 25/75 split. (Chapter 5, section 5.1.3)
+  why_wrong:
+    A: >-
+      Joint responsibility is doing real work in this arrangement. It is what lets two lawyers divide
+      a fee out of proportion to the services each performed, and without it the 25/75 split would
+      fail on its own. Satisfying one condition of three leaves the client's agreement, which is
+      a separate requirement, unmet.
+    B: >-
+      Reasonableness of the total is the third condition, and it is comfortably met: a one-third
+      contingency in a products case is unremarkable, and the client pays no more because two firms
+      are dividing it. A fee can be entirely reasonable and still be divided in a way the client
+      never approved.
+    C: >-
+      Referral fees are not forbidden outright. A lawyer who performs services or assumes joint responsibility
+      may share, and the memorandum here does the second. What a referring lawyer may not do is take
+      a slice while performing no services and accepting no responsibility, which is a different
+      arrangement from this one.
+- id: sim2-09
+  tier: sim
+  chapter: "09-ch07.md"
+  section: "7.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  - "1.9(c)(2)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney defended a cable-car operator in a wrongful-termination suit brought by a mechanic.
+    The case settled and a local paper ran a story naming both sides. Two years later, at a continuing-education
+    panel, Attorney named the operator, described the mechanic's disciplinary file, and explained
+    how the settlement figure had been reached. The operator learned of the talk from a former board
+    member. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because the duty over a client's matter outlives the representation."
+    B: "Yes, unless the operator had ended the engagement by written notice."
+    C: >-
+      No, because a newspaper account of the settlement put the whole matter into public view before
+      the panel.
+    D: >-
+      No, because the mechanic's disciplinary history was never the operator's own confidential communication.
+  answer: A
+  why_right: >-
+    Rule 1.6(a) covers information relating to the representation whatever its source, and the duty
+    runs to former clients through Rule 1.9(c)(2), surviving both the end of the engagement and the
+    client's death. Attorney named the operator, opened the mechanic's disciplinary history, and
+    walked an audience through how the settlement number was built. Every piece of that relates to
+    a matter he handled. A lawyer may draw on client matters when teaching or lecturing, provided
+    the client stays unnamed and cannot be reassembled from the surrounding detail, which is the
+    opposite of what happened at the panel. (Chapter 7, section 7.1)
+  why_wrong:
+    B: >-
+      Ending an engagement changes the client's label and leaves the obligation standing. Rule 1.9(c)(2)
+      carries the duty forward to former clients precisely so a closed file is not an invitation
+      to talk, and a written termination notice would have made the operator a former client with
+      the same protection.
+    C: >-
+      Publicly available and generally known are different measures, and neither one lifts Rule 1.6.
+      A newspaper story, a filed judgment, a published opinion: each is accessible, and none of them
+      frees the lawyer to describe the matter. There is no generally-known exception to the disclosure
+      duty at all.
+    D: >-
+      Rule 1.6 is not built on what a client said. It reaches information relating to the representation
+      from any source, so a personnel file read while preparing the defense sits inside the duty
+      exactly as the operator's own words do. Opening the mechanic's discipline to a room of lawyers
+      opens the operator's matter with it.
+- id: sim2-10
+  tier: sim
+  chapter: "11-ch09.md"
+  section: "9.3.1"
+  primary_rule: "1.13(f)"
+  rules:
+  - "1.13(f)"
+  - "1.13(a)"
+  - "1.13(b)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Corporation makes electronic door hardware for locksmiths. Its board hired Attorney's firm to
+    find out how a shipment of master keys invoiced at $61,000 reached a salvage broker. Attorney
+    started at the warehouse and worked toward the front office. Officer, who runs purchasing, sat
+    for a long interview and did most of the talking. She had signed the release forms for the pallets,
+    she said, because "the numbers matched what the broker's paperwork showed, and I have signed
+    a hundred of these." Attorney thanked her and asked her to gather her emails. The general counsel
+    had already told Attorney that the board wanted names. Attorney's engagement letter runs to Corporation
+    and is signed by the board chair. Officer has worked at Corporation for eleven years, reports
+    to a vice president who was interviewed last week, and keeps her own lawyer for an unrelated
+    custody matter. The warehouse supervisor, interviewed on the first day, loaded the pallets onto
+    the broker's truck and produced a printed pick list that matches nothing in the purchasing system.
+    The insurer has asked for a copy of any report the firm produces. Two of the missing pallets
+    surfaced in August at a lock shop three counties away. Must Attorney explain to Officer whom
+    the firm represents?
+  options:
+    A: "Yes, unless Officer herself first asks whom the firm represents."
+    B: "Yes, if Corporation's interests have turned against Officer."
+    C: "No, because what Officer told Attorney stays protected whether or not she is the client."
+    D: "No, because Officer may hire counsel of her own at any time."
+  answer: B
+  why_right: >-
+    A lawyer for an organization represents the entity acting through its duly authorized constituents,
+    not those constituents personally. Rule 1.13(f) requires the lawyer to explain the identity of
+    the client whenever the lawyer knows or reasonably should know that the organization's interests
+    are adverse to those of the constituent being dealt with. The board wants names, and Officer
+    has described releasing the pallets on the strength of the broker's own paperwork. Her account
+    is the material the report will be built from, and the report is what the board will act on.
+    Comment [10] adds that the lawyer should tell such a constituent that the lawyer cannot represent
+    her, that she may want her own counsel, and that their discussions may not be privileged. (Chapter
+    9, section 9.3.1)
+  why_wrong:
+    A: >-
+      Nothing in the duty waits on the constituent's curiosity. The explanation is owed the moment
+      the organization's interests turn against the person being dealt with, and it falls on the
+      lawyer to offer it. Someone who does not know whose lawyer is asking the questions is exactly
+      the person the requirement was written for.
+    C: >-
+      Rule 1.6 does shield what employees say in an internal investigation, because the information
+      relates to the organization's representation. That shield belongs to the entity and can be
+      waived by it. Protection of the information is not the same as telling Officer whose lawyer
+      is sitting across the table.
+    D: >-
+      The freedom to hire counsel is real and it tells Officer nothing about her position. Rule 1.13(f)
+      puts the explanation on the lawyer, at the moment adversity is apparent, rather than leaving
+      a constituent to work out her own standing from the shape of an interview.
+- id: sim2-11
+  tier: sim
+  chapter: "04-ch02.md"
+  section: "2.2.1"
+  primary_rule: "5.5(c)(3)"
+  rules:
+  - "5.5(c)(3)"
+  - "5.5(b)"
+  - "5.5(c)(2)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Alpha is admitted in State One, where her practice is supply-contract work for textile manufacturers.
+    A carpet mill she has advised for years buys its dye from a supplier in State Two, and their
+    contract sends every dispute to a private arbitration panel that sits in State Two. The panel's
+    rules admit counsel licensed anywhere in the country. Alpha flew out for four days of hearings,
+    worked from a hotel room, examined the supplier's plant manager, and flew home. She had prepared
+    the claim earlier at her State One desk from the mill's own shipping records. Her letterhead
+    and her website give her State One address and her State One admission. A State Two lawyer sat
+    in the gallery on the second day out of curiosity. Alpha billed the mill at her usual rate. Is
+    Alpha subject to discipline?
+  options:
+    A: "Yes, because Alpha appeared in State Two."
+    B: "Yes, unless a State Two lawyer actively participated with her."
+    C: "No, because a lawyer licensed in one state may practice in any other state as needed."
+    D: "No, if the claim grew out of Alpha's home-state practice."
+  answer: D
+  why_right: >-
+    Rule 5.5(c) opens four temporary doors for a lawyer admitted in at least one jurisdiction and
+    suspended or disbarred in none. One of them covers services in or reasonably related to a mediation,
+    arbitration, or other alternative dispute resolution proceeding, where the services arise out
+    of or are reasonably related to the lawyer's practice in the jurisdiction where the lawyer is
+    admitted, and the forum does not require pro hac vice admission. Alpha's supply-contract practice
+    in State One produced this claim, the panel admits counsel from anywhere, and her stay ran to
+    four days in a hotel. The baseline prohibitions are untouched: no office, no systematic presence,
+    and a letterhead that states where she is admitted. (Chapter 2, section 2.2.1)
+  why_wrong:
+    A: >-
+      Crossing a state line to work is not itself unauthorized practice, or the temporary doors would
+      have nothing to open. What the rule forbids a lawyer admitted elsewhere is an office in the
+      jurisdiction, a systematic and continuous presence there, and holding out as admitted locally.
+      Four days of hearings is none of them.
+    B: >-
+      Association with an actively participating local lawyer is a separate door, and a real one;
+      a name on the letterhead without genuine involvement does not open it. Alpha needs no local
+      associate here, because the arbitration door stands open on its own. The State Two lawyer in
+      the gallery was a spectator in any event.
+    C: >-
+      Admission in one jurisdiction is not a national license. The doors in Rule 5.5(c) are narrow
+      and specific, each with its own trigger, and a lawyer who walks past them into regular local
+      practice commits unauthorized practice however competent the work. The exception has to be
+      identified, not assumed.
+- id: sim2-12
+  tier: sim
+  chapter: "10-ch08.md"
+  section: "8.2.1"
+  primary_rule: "1.9(a)"
+  rules:
+  - "1.9(a)"
+  - "1.9(c)(1)"
+  call_family: disqualified
+  difficulty: 3
+  stem: >-
+    For six years Attorney served as outside counsel to a mountain tram operator. Most of the work
+    was contract drafting with the cable supplier, but Attorney also sat in on the meetings where
+    the operator decided to stretch its cable-inspection interval from 30 days to 90, and he read
+    the engineer's memo behind that decision. The engagement ended when the operator moved its legal
+    work in house. Two years later a rider was thrown against a bulkhead when a car jolted at the
+    upper tower, and she asked Attorney to sue the operator. Her theory is that the inspection interval
+    had grown too long. The state's own inspection reports for the tram are posted online and record
+    that the operator met every requirement. Attorney's old files went back to the operator when
+    the engagement closed, and the operator's insurer has hired separate counsel to handle the defense
+    of the rider's suit. The operator has moved to disqualify him and refuses consent. Is Attorney
+    subject to disqualification?
+  options:
+    A: "Yes, because Attorney drew the cable-supply contracts throughout those six years."
+    B: >-
+      Yes, because what he learned about the interval decision would materially advance the rider's
+      case.
+    C: "No, because a lawyer's duty to a former client ends when the file goes back."
+    D: "No, because generally known information may be used against a former client."
+  answer: B
+  why_right: >-
+    Rule 1.9(a) bars a lawyer from representing a person whose interests are materially adverse to
+    a former client in the same or a substantially related matter, absent the former client's informed
+    consent confirmed in writing. Matters are substantially related where they involve the same transaction
+    or legal dispute, or where there is a substantial risk that confidential factual information
+    normally obtained in the earlier work would materially advance the new client's position. Either
+    prong alone suffices. Attorney sat through the meetings that produced the inspection interval
+    and read the engineer's memo behind it. The rider's whole theory is that the interval was too
+    long, and the operator has refused consent. (Chapter 8, section 8.2.1)
+  why_wrong:
+    A: >-
+      Six years of supplier drafting is accurate history and decides nothing. What counts is whether
+      the earlier work and the present claim are the same, or carry a substantial risk that confidential
+      information would advance the rider's case. A jolt at the upper tower has no quarrel with the
+      supply agreements; the interval material is what reaches this suit.
+    C: >-
+      Returning the paper does not return the knowledge. The obligations to a former client outlast
+      the file by design, which is why Rule 1.9 speaks of a lawyer who formerly represented a client
+      rather than a lawyer who still holds the documents. Information can go stale; it does not travel
+      back in a box.
+    D: >-
+      Rule 1.9(c)(1) does permit adverse use of generally known information, and the posted state
+      reports may well be in that category. Those reports say the operator complied. The disqualifying
+      material is the internal reasoning behind the interval, which no member of the public has ever
+      seen.
+- id: sim2-13
+  tier: sim
+  chapter: "06-ch04.md"
+  section: "4.1.3"
+  primary_rule: "1.14(b)"
+  rules:
+  - "1.14(b)"
+  - "1.14(a)"
+  call_family: must
+  difficulty: 1
+  stem: >-
+    Client is eighty-seven and grows saffron on a parcel her family has farmed for three generations.
+    She retained Attorney to sell the far field. Across three meetings Client asked the same four
+    questions about the boundary, each time as though for the first time, and twice forgot that an
+    appraisal had already come back. A buyer's agent telephones her most evenings and has pushed
+    the price to less than half the appraised figure. Client's daughter farms the next county over
+    and has offered to sit in on the closing. The far field is most of what Client has left to live
+    on. The buyer's agent wants the deed signed by the end of the month, and Client has told Attorney
+    twice that she would rather have the calls stop than argue about the price. Must Attorney seek
+    the appointment of a conservator?
+  options:
+    A: "Yes, because Attorney has grounds to believe all three conditions are present."
+    B: "Yes, because a lawyer must act when substantial harm looms."
+    C: "No, because protective action is permitted, not required."
+    D: "No, because a client with decision-making limitations still directs the matter where possible."
+  answer: C
+  why_right: >-
+    Rule 1.14(b) says a lawyer may take reasonably necessary protective action when the lawyer reasonably
+    believes three things at once: that the client has decision-making limitations (the older text: diminished capacity), that the client is at
+    risk of substantial physical, financial, or other harm unless action is taken, and that the client
+    cannot adequately act in her own interest. The verb is permissive. A lawyer who holds all three
+    beliefs and takes no protective step violates nothing. Attorney also has a range of gentler options
+    than a conservatorship, including consulting a person able to protect the client, and any disclosure
+    that follows is limited to what protecting the client reasonably requires. (Chapter 4, section
+    4.1.3)
+  why_wrong:
+    A: >-
+      Every element is indeed satisfied, which is why the choice is a close one. Satisfying the three
+      conditions unlocks the lawyer's discretion rather than compelling its exercise. What follows
+      from them is permission to act, and permission does not become a command because the facts
+      are alarming.
+    B: >-
+      No such command exists. A lawyer facing a client in financial danger has options and judgment,
+      not an obligation to intervene, and the rule was written that way to keep two failures off
+      the table at once: a lawyer taking over the client's life, and a lawyer watching harm run its
+      course.
+    D: >-
+      Maintaining an ordinary client-lawyer relationship as far as reasonably possible is the general
+      duty, and it is accurately stated. It describes how the lawyer treats the client and says nothing
+      about whether protective action is compulsory. Rule 1.14(b) answers that, and it answers with
+      may.
+- id: sim2-14
+  tier: sim
+  chapter: "08-ch06.md"
+  section: "6.1.1"
+  primary_rule: "1.6(a)"
+  rules:
+  - "1.6(a)"
+  - "1.6(b)(6)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney has handled permits and insurance renewals for a small zoo for a decade. Three years
+    ago, walking the enclosures for a renewal inspection, Attorney stopped to see a retired welder
+    who had worked on a keeper gate. Over an hour at the welder's kitchen table, the welder described
+    rewelding the latch twice with an alloy the drawings did not call for. Attorney wrote it all
+    down. A keeper whose hand was crushed when that latch let go has now sued the zoo, and her lawyer
+    has subpoenaed Attorney and moved for an order requiring him to describe what the welder said.
+    May the court compel Attorney to answer?
+  options:
+    A: "Yes, because the welder was never Attorney's client."
+    B: "Yes, only if the zoo agrees to let Attorney answer."
+    C: "No, because Attorney gathered the welder's account while representing the zoo."
+    D: "No, because information relating to a representation is protected whatever its source."
+  answer: A
+  why_right: >-
+    Two shields run side by side and cover different ground. The attorney-client privilege is an
+    evidentiary rule protecting confidential communications between attorney and client made for
+    the purpose of legal assistance, and it blocks compelled disclosure. Rule 1.6 is an ethics rule
+    covering any information relating to the representation whatever its source, and it bars the
+    lawyer from revealing that information voluntarily. A retired welder at his own kitchen table
+    is a third-party witness, so no attorney-client communication took place and no privilege attaches.
+    Rule 1.6 still protects the notes from voluntary disclosure, and a lawyer may reveal information
+    to comply with a court order. A valid order therefore reaches what a subpoena alone could not
+    have pried out of Attorney. (Chapter 6, section 6.1.1)
+  why_wrong:
+    B: >-
+      Agreement from the zoo lifts the ethical bar on a voluntary disclosure and has nothing to say
+      about a court's power. Where no privilege attaches, the compulsion side is already settled,
+      and a client cannot withhold an objection the evidence law never gave it.
+    C: >-
+      Where a lawyer learned something has never been the privilege test. Privilege attaches to confidential
+      communications between the lawyer and the client made for the purpose of legal assistance,
+      and an hour at a welder's kitchen table is neither of those. What Attorney heard there is confidential
+      under Rule 1.6, which forbids him to volunteer a word of it and gives way to a valid court
+      order.
+    D: >-
+      Rule 1.6 does reach information relating to the representation from any origin, an hour with
+      a retired welder included, and it forbids the lawyer to volunteer any of it. What it does not
+      do is stop a court. Compliance with a court order is itself a permitted disclosure, so the
+      protection that governs voluntary talk gives way to a valid order.
+- id: sim2-15
+  tier: sim
+  chapter: "03-ch01.md"
+  section: "1.2.2"
+  primary_rule: "8.4(c)"
+  rules:
+  - "8.4(c)"
+  - "8.4(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    At the interview for an apartment he wanted, Attorney told the building board, "I am a name partner
+    and I bring in a third of the firm's work." He is a salaried associate who has originated two
+    small files. The board approved his application and learned the truth a year later. Is Attorney
+    subject to discipline?
+  options:
+    A: >-
+      Yes, because a knowing misrepresentation is misconduct in any setting, related to practice
+      or not.
+    B: "Yes, unless Attorney corrects the record with the board."
+    C: "No, because a single lapse outside the practice of law is not misconduct."
+    D: "No, because the board suffered no loss."
+  answer: A
+  why_right: >-
+    Rule 8.4(c) makes it professional misconduct for a lawyer to engage in conduct involving dishonesty,
+    fraud, deceit, or misrepresentation. The paragraph carries no harm element, no reliance element,
+    and no requirement that the conduct touch the practice of law. Deceit is complete when the false
+    statement is made. Attorney told a co-op board he was a name partner bringing in a third of the
+    firm's work while he was a salaried associate with two originations of his own. That the board
+    admitted him, that the apartment had nothing to do with any client, and that the truth surfaced
+    a year later leave the violation exactly where it was. (Chapter 1, section 1.2.2)
+  why_wrong:
+    B: >-
+      Correction is not a defense this paragraph offers. Deceit is complete when the false statement
+      is made, and putting the record right afterward goes to what discipline should follow rather
+      than to whether the rule was broken. A lawyer who walks a lie back has mitigated it, not undone
+      it.
+    C: >-
+      A single minor offense in private life frequently falls short of the discipline threshold;
+      a lone traffic conviction is the standard illustration, while a pattern of them is not. Dishonesty
+      sits in its own paragraph with its own elements, and a knowing lie about one's position at
+      a firm is squarely inside it.
+    D: >-
+      Absence of loss is the intuition the paragraph was drafted against. A lawyer who lies to strangers
+      at a reception about his class rank and a clerkship commits misconduct although nobody hires
+      him, relies on him, or loses a dollar. The measure is the falsehood, not its consequences.
+- id: sim2-16
+  tier: sim
+  chapter: "11-ch09.md"
+  section: "9.1"
+  primary_rule: "1.10(a)"
+  rules:
+  - "1.10(a)"
+  - "1.10(a)(2)"
+  - "5.3(a)"
+  call_family: disqualified
+  difficulty: 2
+  stem: >-
+    Paralegal spent 14 months at Firm One indexing the document set in a franchise dispute, working
+    for the franchisor that supplies a chain of butcher shops. She attended the weekly strategy meetings
+    and prepared the chronology the trial team used. She then took a better-paying job at Firm Two,
+    which represents the franchisee in that same dispute. On her first morning Firm Two cut her access
+    to the electronic file, told the trial team in writing to keep the matter away from her, and
+    gave her a desk in a different practice group. That week Firm Two wrote to the franchisor's counsel
+    describing what it had done. Paralegal draws her regular salary and takes no share of any fee
+    in the matter. Two lawyers at Firm Two once did unrelated tax work for the franchisor's founder.
+    The franchisor has moved to disqualify Firm Two. Is the firm subject to disqualification?
+  options:
+    A: "Yes, because every person who moves between firms carries the old firm's conflicts along."
+    B: "Yes, because Paralegal sat in the franchisor's weekly strategy meetings."
+    C: "No, because Firm Two met every condition Rule 1.10(a)(2) sets for screening a lawyer."
+    D: "No, because a nonlawyer carries no imputed conflict."
+  answer: D
+  why_right: >-
+    Rule 1.10(a) imputes a conflict across a firm when any one of its lawyers practicing alone would
+    be barred by Rule 1.7 or Rule 1.9. Paralegals and other nonlawyers fall outside that sentence,
+    so a firm is not disqualified by the arrival of a nonlawyer who worked on the other side, and
+    the same is true where a lawyer's prohibition arises from events before the person became a lawyer.
+    Such a person ordinarily must be screened from the matter, which is what Firm Two did on her
+    first morning: access cut, the team instructed in writing, a desk in another group, and no share
+    of the fee. Rule 5.3 supplies the supervisory duty that makes the screen stick. (Chapter 9, section
+    9.1)
+  why_wrong:
+    A: >-
+      Conflicts travel with lawyers, and even then not automatically: a lateral is caught only where
+      the matters are the same or substantially related, interests are materially adverse, and the
+      lawyer actually acquired material confidential information. Stretching that to every employee
+      who changes jobs would put support staff under a rule written about lawyers.
+    B: >-
+      Sitting in the strategy meetings is why the screen was needed, and it is not why the firm would
+      be disqualified. Knowledge of the franchisor's confidences creates the duty to isolate her
+      from the matter. Imputation to the firm is a separate step, and Rule 1.10(a) does not take
+      it for a nonlawyer.
+    C: >-
+      Timely screening, no part of the fee, prompt written notice to the affected former client,
+      and certifications of compliance from the screened lawyer and a firm partner are what let a
+      firm keep a matter after a lateral carries a conflict in from a prior firm. Firm Two certified
+      nothing, so it did not meet every condition, and Paralegal is no lawyer. Those conditions
+      answer a disqualification that has attached, and for a paralegal imputation never attached.
+- id: sim2-17
+  tier: sim
+  chapter: "07-ch05.md"
+  section: "5.2.1"
+  primary_rule: "1.16(b)(5)"
+  rules:
+  - "1.16(b)(5)"
+  - "1.16(b)(1)"
+  - "1.16(c)"
+  call_family: may
+  difficulty: 2
+  stem: >-
+    Attorney has represented a touring chamber choir since its suit against a concert hall began.
+    The company's last payment arrived in March and the balance now stands at $18,400. Twice Attorney
+    has written to the artistic director about the account, and both letters asked when the balance
+    would be cleared; both drew the same answer, that the winter tour would cover it. Attorney has
+    decided he would rather spend the year on paying work. He now wants to file a motion to be relieved.
+    May Attorney withdraw from the representation?
+  options:
+    A: "Yes, because the unpaid account is reason enough."
+    B: "Yes, if Attorney first warns of withdrawal."
+    C: "No, because the court must first find that the unpaid balance is a reasonable fee."
+    D: "No, unless withdrawal can be accomplished without harm to the company's position."
+  answer: B
+  why_right: >-
+    Rule 1.16(b)(5) permits withdrawal where the client fails substantially to fulfill an obligation
+    to the lawyer regarding the lawyer's services, fees included, and has been given reasonable warning
+    that the lawyer will withdraw unless the obligation is met. Both elements are required, and the
+    second is missing. Attorney's two letters asked when the balance would be cleared and said nothing
+    about ending the representation, so the company has been chased for money and never warned of
+    the consequence. A warning now cures that. Because the suit is before a tribunal, Rule 1.16(c)
+    still requires Attorney to comply with any law demanding notice to or permission from the court.
+    (Chapter 5, section 5.2.1)
+  why_wrong:
+    A: >-
+      Arrears alone are not enough, and the rule says so in two parts. Substantial failure to meet
+      an obligation is the first; reasonable warning that withdrawal will follow is the second. A
+      client who has heard only that the balance is outstanding has not been told what is coming.
+    C: >-
+      Judicial review of the fee is not a precondition to anything here. Where the matter is pending
+      before a tribunal, what the lawyer owes is compliance with applicable law requiring notice
+      or permission before terminating, and the court then rules on the motion. That is a procedural
+      gate, not an inquiry into whether $18,400 was fairly earned.
+    D: >-
+      Withdrawal accomplished without material adverse effect on the client's interests is a separate
+      permissive ground standing on its own footing. Treating it as a condition on the fee ground
+      reverses the structure of Rule 1.16(b): the grounds there are alternatives, and satisfying
+      any one of them permits the exit.
+- id: sim2-18
+  tier: sim
+  chapter: "09-ch07.md"
+  section: "7.2.1"
+  primary_rule: "1.6(b)(1)"
+  rules:
+  - "1.6(b)(1)"
+  - "1.6(a)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney represents a nonprofit that owns a decommissioned observatory and has begun running
+    school tours under the dome. The nonprofit handed Attorney an engineer's report prepared for
+    its insurer: the counterweight cable that turns the dome has three broken strands, the report
+    says the cable will part within a season, and the gallery where visitors stand sits directly
+    beneath it. Attorney urged the board to close the gallery until the cable is replaced. The board
+    voted to keep the tours running through the spring, and the chair told Attorney, "The report
+    goes in the file, and the board will handle the schedule." The county inspector who signs off
+    on the tours has asked the nonprofit for its engineering records. May Attorney tell the inspector
+    what the report says?
+  options:
+    A: >-
+      Yes, because disclosure to prevent reasonably certain substantial bodily harm is permitted.
+    B: "Yes, if the board confirms its vote next month."
+    C: "No, because the exception reaches only harm the lawyer's services caused."
+    D: "No, unless the inspector's request carries the force of a court order."
+  answer: A
+  why_right: >-
+    Rule 1.6(b)(1) permits a lawyer to reveal information relating to the representation to prevent
+    reasonably certain death or substantial bodily harm. Death need not be imminent, the threat may
+    come from any source, and the lawyer's own services need not have been involved. The engineer's
+    report puts three broken strands in a cable that will part within a season, above the spot where
+    school groups stand. That is reasonably certain substantial bodily harm from an ongoing condition
+    rather than past harm nobody can now prevent. The permission is the lawyer's to exercise, and
+    Attorney did first press the board to close the gallery, which is what the rule asks a lawyer
+    to try. (Chapter 7, section 7.2.1)
+  why_wrong:
+    B: >-
+      A second vote would tell Attorney the board is settled and would move the cable not at all.
+      The exception opens on the danger, not on the client's decision-making calendar, and a board
+      that reaffirms its plan in April leaves the gallery where it is for the whole spring schedule.
+    C: >-
+      The financial-harm exceptions carry a services-used element; this one does not. That difference
+      is the point of separating them. A lawyer may reveal to prevent physical harm threatened by
+      the client, by a third party, or by a failing piece of machinery nobody built with the lawyer's
+      help.
+    D: >-
+      Complying with a court order is a different permission with its own conditions, including asserting
+      available non-frivolous objections first. Attorney needs none of it. Where an exception already
+      authorizes disclosure, the absence of compulsion is beside the point, because the lawyer may
+      act without being made to.
+- id: sim2-19
+  tier: sim
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(d)"
+  rules:
+  - "1.8(d)"
+  - "1.6(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney defends Client against charges of razoring rare maps out of library atlases. During
+    the second week of trial a documentary producer offered Attorney a fee for exclusive rights to
+    his own account of the defense. Attorney signed a term sheet that afternoon; the money is payable
+    only after the verdict comes in and the appeal period runs. Was Attorney's conduct proper?
+  options:
+    A: "Yes, because the account is Attorney's own work."
+    B: "Yes, because a lawyer may acquire such rights once the representation is over."
+    C: "No, because Client's consent had to be signed."
+    D: "No, because a lawyer may never make such an agreement before the representation ends."
+  answer: D
+  why_right: >-
+    Rule 1.8(d) forbids a lawyer, prior to the conclusion of the representation, from making or
+    negotiating an agreement giving the lawyer literary or media rights to a portrayal or account
+    based substantially on information relating to the representation. The trigger is the making or
+    negotiating, so a signature during the second week of trial violates the rule even though the
+    money is deferred. The reason is structural: media rights hand the lawyer a financial stake in a
+    dramatic outcome, which pulls against a client whose interest may lie in a quiet plea. What the
+    lawyer may do is acquire such rights after the representation has concluded, any appeal the
+    lawyer handles included. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Authorship is not the measure. The bar reaches an account based substantially on information
+      relating to the representation, whoever writes it, because the danger is the lawyer's stake
+      in how the story ends rather than any claim the client has to the prose.
+    B: >-
+      When the agreement is made is exactly what saves such a deal, and this one came early. Rights
+      acquired after the representation has concluded are permitted. Attorney signed during trial,
+      while he was still defending Client.
+    C: >-
+      Consent has no work to do in this paragraph. Some provisions on lawyer-client dealings are
+      built on disclosure and a writing the client signs, and Rule 1.8(a) on business transactions
+      is the obvious one. Rule 1.8(d) is a flat bar for the duration, and a signature from Client
+      would not lift it.
+- id: sim2-20
+  tier: sim
+  chapter: "10-ch08.md"
+  section: "8.1.1"
+  primary_rule: "1.7(b)(3)"
+  rules:
+  - "1.7(b)(3)"
+  - "1.7(a)(1)"
+  - "1.7(b)(1)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Two performers who build and sell aerial rigging came to Attorney together when they formed their
+    company. Attorney drew the operating agreement, and each of them signed a waiver that ran four
+    pages and was reviewed by a lawyer of her own choosing. For six years Attorney handled the company's
+    leases, its equipment warranties, and a trademark registration, and billed the two owners equally.
+    Last spring the partnership broke down over a set of imported trusses. One owner has now filed
+    a suit for an accounting against the other in the county court, and both of them have asked Attorney
+    to stay on: one wants Attorney to press the accounting, the other wants Attorney to defend it.
+    The firm has put a wall between the two lawyers who would handle the sides. Both owners say in
+    writing that they understand what they are giving up and want Attorney to carry on. Is it proper
+    for Attorney to continue representing both owners?
+  options:
+    A: >-
+      Yes, because a conflict each owner waived in writing at the outset stays waived for the life
+      of the relationship.
+    B: "Yes, because Attorney can give each owner competent and diligent work."
+    C: "No, because consent cannot reach a claim by one client against another in the same case."
+    D: "No, because each owner would need separate trial counsel for the accounting."
+  answer: C
+  why_right: >-
+    A concurrent conflict may be waived only when four conditions hold together: the lawyer reasonably
+    believes competent and diligent representation can be given to each affected client, the representation
+    is not prohibited by law, it does not involve the assertion of a claim by one client against
+    another client represented by the lawyer in the same litigation or other proceeding before a
+    tribunal, and each affected client gives informed consent confirmed in writing. The third condition
+    is a bar rather than a factor. One owner has sued the other for an accounting in the county court,
+    and Attorney represents both. Signed waivers, separate advice, and an internal wall change none
+    of it; Attorney must withdraw. (Chapter 8, section 8.1.1)
+  why_wrong:
+    A: >-
+      Advance waivers are tested like any other consent, and what decides them is how well the client
+      understood the risks being accepted. Even a strong one, from a sophisticated client advised
+      by separate counsel, reaches no conflict that is unconsentable to begin with. A client may
+      also revoke consent at any time.
+    B: >-
+      Confidence in the quality of the work satisfies the first waiver condition, and where that
+      belief is unreasonable consent is irrelevant. Passing one condition does not carry an arrangement
+      past the others. The claim by one client against another sits in a separate condition that
+      no amount of competence answers.
+    D: >-
+      Bringing in separate trial counsel is what has to happen to the case, and it is not a reason
+      Attorney may stay. Once one client sues another, the firm's problem is that it acts for both
+      sides of the same proceeding, and handing the courtroom work to strangers leaves that structure
+      intact.
+- id: sim2-21
+  tier: sim
+  chapter: "05-ch03.md"
+  section: "3.2.1"
+  primary_rule: "5.1(c)(2)"
+  rules:
+  - "5.1(c)(2)"
+  - "5.1(a)"
+  - "5.1(c)(1)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Associate at Firm handled a lien claim for a stone-carving workshop and let the filing window
+    close, then wrote to the workshop that the lien was on record. Partner heads a different practice
+    group at Firm and has never supervised Associate. A paralegal brought Partner the file two days
+    after the letter went out, while a savings statute still allowed a late filing and while the
+    workshop could still have been told the truth. Partner read the file, decided the matter belonged
+    to the group leader who was traveling, and handed it back to the paralegal. Is Partner subject
+    to discipline?
+  options:
+    A: "Yes, because the group leader who owned the file was away."
+    B: "Yes, because a partner at Firm knew in time."
+    C: "No, because a manager's duty runs to firm systems rather than other groups."
+    D: "No, because responsibility attaches only to a lawyer who ordered the conduct."
+  answer: B
+  why_right: >-
+    Responsibility for another lawyer's violation runs along two tracks under Rule 5.1(c). The second
+    attaches where the lawyer is a partner or holds comparable managerial authority in the firm in
+    which the other lawyer practices, or has direct supervisory authority over that person, and knows
+    of the conduct at a time when its consequences can be avoided or mitigated but fails to take
+    reasonable remedial action. Partner is a partner at Firm, which satisfies the status limb whatever
+    practice group he sits in. The paralegal put the file in his hands while a late filing was still
+    possible and the workshop could still have been told what happened. Handing it back was not remedial
+    action. (Chapter 3, section 3.2.1)
+  why_wrong:
+    A: >-
+      A colleague's travel schedule neither creates responsibility nor excuses it. What matters is
+      that Partner himself held the file while something could still be done. Had the group leader
+      been at his desk, Partner's own knowledge and inaction would look exactly the same.
+    C: >-
+      Rule 5.1(a) does put the systems obligation on managers: conflict checks, calendar controls,
+      trust accounting, supervision of inexperienced lawyers. That paragraph is about building structures
+      before anything goes wrong. Rule 5.1(c)(2) is about a particular lawyer who learns of a particular
+      violation in time to do something about it.
+    D: >-
+      Ordering or ratifying conduct with knowledge of the specifics is one of the two tracks, and
+      the narrower one. Making it the whole rule would leave every partner free to shrug at misconduct
+      he had no hand in starting, which is the result the second track was written to prevent.
+- id: sim2-22
+  tier: sim
+  chapter: "06-ch04.md"
+  section: "4.2.4"
+  primary_rule: "1.4(a)(3)"
+  rules:
+  - "1.4(a)(3)"
+  - "1.4(a)(4)"
+  - "1.4(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney handles trademark work for a studio that screen-prints concert posters. In April she
+    filed an opposition against a rival's mark, used the wrong class, and the office rejected the
+    filing. The refiling deadline ran out on May 3 while the file sat in her queue. Attorney found
+    the mistake on May 9, called an outside specialist the same afternoon, and spent 11 days working
+    out whether a petition to revive could still save the opposition. During those days the studio's
+    owner emailed twice asking how the opposition was going, and Attorney answered both times that
+    the matter was moving. The specialist eventually said a petition was worth filing, and Attorney
+    filed one on May 20 and telephoned the owner that evening to explain everything that had happened.
+    The studio's designer had supplied the specimen photograph that produced the wrong class in the
+    first place. The petition was granted in July and the opposition went forward. Was it proper
+    for Attorney to wait?
+  options:
+    A: >-
+      Yes, because an error found after a representation ends calls for no report to that client.
+    B: >-
+      Yes, because Attorney had to learn whether the filing could be saved before saying anything.
+    C: "No, because a physician must advise delay."
+    D: "No, unless immediate word would have prompted the owner to react imprudently."
+  answer: D
+  why_right: >-
+    Rule 1.4(a)(3) requires a lawyer to keep the client reasonably informed about the status of the
+    matter, significant developments included, and Rule 1.4(a)(4) requires prompt compliance with
+    reasonable requests for information. ABA Formal Opinion 481 (2018), reading Rule 1.4, adds that a lawyer must promptly inform a
+    current client of a material error in that client's representation. A missed refiling deadline
+    is such an error. Opinion 481 allows a short pause to consult the firm's counsel, another lawyer
+    or an insurer, or to try a quick fix, but the pause must itself be prompt and must not leave the
+    client misinformed. Rule 1.4 Comment [7] allows delay where immediate word would likely make the
+    client react imprudently, as when a physician advises waiting. Neither covers what happened here.
+    The owner asked twice and was told the matter was moving, which is the opposite
+    of keeping a client informed. (Chapter 4, section 4.2.4)
+  why_wrong:
+    A: >-
+      A lawyer who discovers an error only after the relationship has ended owes the former client
+      no report of it, and that limit is real. The poster studio is a current client with a live
+      opposition, so the duty that applies is the one running to clients whose matters are still
+      open.
+    B: >-
+      Opinion 481 lets a lawyer take a short, reasonable time to consult or try a fix, but nothing
+      required Attorney to wait, and the time must not leave the client misled. Eleven days in which
+      the owner asked twice and was told the matter was moving is what the duty to keep the client
+      informed forbids.
+    C: >-
+      Medical advice is the standard illustration of permitted delay, not its definition. What the
+      rule asks is whether immediate communication would likely cause an imprudent reaction, which
+      can be shown in other ways. Requiring a doctor in every case would narrow a flexible standard
+      to one profession's say-so.
+- id: sim2-23
+  tier: sim
+  chapter: "09-ch07.md"
+  section: "7.2.2"
+  primary_rule: "1.6(b)(3)"
+  rules:
+  - "1.6(b)(3)"
+  - "1.6(b)(2)"
+  - "1.6(b)(5)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Client imports orchids from two growers. Attorney formed three holding companies for Client and
+    wired the opening deposits at Client's direction. Client has since said, "The customs paperwork
+    on the orchid shipments went in under the middle company, and every line of it is invented."
+    Client's bookkeeper typed those entries. The duty on the shipments is now owing. Is it proper
+    for Attorney to tell the customs authority?
+  options:
+    A: "Yes, if Client used Attorney's own services."
+    B: "Yes, because a lawyer may prove the services rendered in a fee action."
+    C: "No, because the customs fraud is already complete."
+    D: "No, because only a court order could compel Attorney to produce."
+  answer: A
+  why_right: >-
+    Rule 1.6(b)(3) permits a lawyer to reveal information relating to the representation to prevent,
+    mitigate, or rectify substantial injury to the financial interests or property of another that
+    is reasonably certain to result or has resulted from the client's commission of a crime or fraud
+    in furtherance of which the client has used the lawyer's services. Rule 1.6(b)(2) covers the
+    same ground before the harm lands. Attorney incorporated the entities and moved the opening money,
+    and the middle company is the one carrying the invented customs entries. That is the lawyer's
+    services put to use in the fraud, which is the element the physical-harm exception does not require
+    and this one does. (Chapter 7, section 7.2.2)
+  why_wrong:
+    B: >-
+      Collecting a fee is a permitted use of client information under a different exception, which
+      also covers a lawyer defending a claim or answering allegations about the representation. Attorney
+      is owed nothing here and faces no accusation. Borrowing that permission for a disclosure aimed
+      at the customs loss misapplies it.
+    C: >-
+      Completion is what the rectify branch was written for. One branch reaches a crime or fraud
+      the client is about to commit, and the other reaches injury that has already resulted, permitting
+      disclosure to mitigate or rectify it. A finished fraud narrows the lawyer's options; it does
+      not close them.
+    D: >-
+      Compulsion and permission are different questions. An order would oblige Attorney to produce,
+      after asserting whatever non-frivolous objections were available. Rule 1.6(b) lists seven situations
+      in which a lawyer may reveal voluntarily, and one of them fits these facts without any judge
+      being involved.
+- id: sim2-24
+  tier: sim
+  chapter: "03-ch01.md"
+  section: "1.1.2"
+  primary_rule: "8.1(b)"
+  rules:
+  - "8.1(b)"
+  - "8.1(a)"
+  - "1.6(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Before law school an applicant for admission worked the counter at a locksmith supply
+    business that Beta, now a lawyer, owns with his brother. The admissions committee wrote to
+    Beta as a listed reference, asking
+    what he knew about a cash shortage during those years and enclosing a form to sign and return.
+    Beta set the letter on the corner of his desk and left it there through two follow-up requests
+    and a telephone message from the committee's staff. Beta has known the applicant only as an employee.
+    Is Beta subject to discipline?
+  options:
+    A: "Yes, unless the answer would incriminate Beta."
+    B: "Yes, because a lawyer must answer a lawful demand from an admissions authority."
+    C: "No, because a reference has no duty to volunteer what an applicant left out."
+    D: "No, because Beta owes the applicant a client's silence."
+  answer: B
+  why_right: >-
+    Rule 8.1 binds applicants and admitted lawyers alike in bar admission and disciplinary matters,
+    and it carries three prohibitions: knowingly making a false statement of material fact, failing
+    to disclose a fact necessary to correct a known misapprehension, and knowingly failing to respond
+    to a lawful demand for information from an admissions or disciplinary authority. Beta was written
+    to as a listed reference, asked a specific question, and sent a form to return. Two follow-ups
+    and a telephone message put his knowledge of the demand beyond argument. Silence in the face
+    of it is the third prohibition, and neither exception is available: Beta never represented the
+    applicant, so Rule 1.6 protects nothing. (Chapter 1, section 1.1.2)
+  why_wrong:
+    A: >-
+      Constitutionally privileged material is carved out, and the privilege against self-incrimination
+      is the reason. Comment [2] adds that it should be claimed openly rather than used as cover
+      for ignoring the rule. A lawyer who invokes it says so; he does not leave three requests unanswered
+      on the corner of a desk.
+    C: >-
+      Rule 8.1 imposes no duty to investigate, and a reference who writes what the applicant told
+      him breaks nothing. That is a different situation from this one. Once an authority makes a
+      lawful demand for particular information, the choice between answering and staying quiet is
+      no longer the lawyer's.
+    D: >-
+      Confidentiality attaches to a client-lawyer relationship, and Beta and the applicant never
+      had one. Had he learned of the cash shortage while acting as her personally retained ethics
+      counsel, Rule 1.6 would block the duty entirely. What he has instead is a former employee and
+      a committee's letter.
+- id: sim2-25
+  tier: sim
+  chapter: "22-ch20.md"
+  section: "20.3.2"
+  primary_rule: "1.15(e)"
+  rules:
+  - "1.15(e)"
+  - "1.15(d)"
+  - "1.15(c)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Client was thrown from a swing ride at a county fair when a chain hanger gave way, and Attorney
+    took the case on a one-third contingency under a written agreement Client signed at the first
+    meeting. The fair's insurer paid $240,000 into Attorney's trust account on a Friday. Attorney's
+    fee under the agreement is $80,000. Client has since written to Attorney disputing $12,000 of
+    that fee, on the ground that a junior lawyer redid the medical chronology twice and billed both
+    passes; Client accepts the rest of the fee as earned. Attorney's costs advanced in the case came
+    to $6,300, and Client has never questioned them. A hospital that treated Client has sent Attorney
+    a letter claiming $31,000 under a lien the state gives medical providers, and Client agrees the
+    hospital is owed that amount. A chiropractor has also sent a bill for $2,000, which Client says
+    was paid in cash at the time and which is secured by nothing. Attorney's paralegal has already
+    drawn up a closing statement setting out each figure and where it came from. Attorney would like
+    to close the file before the end of the month and has asked whether he may hold the whole fund
+    until the fee argument is settled. Which of the following is the proper distribution?
+  options:
+    A: "Hold the whole fund in trust until the fee dispute ends."
+    B: >-
+      Ask a court to decide the entire distribution, since substantial grounds for dispute exist
+      as to the fee.
+    C: >-
+      Pay Client $134,700, move $74,300 to the operating account, and hold the hospital's $31,000
+      in trust.
+    D: >-
+      Pay Client $122,700, move $74,300 into the operating account, pay the hospital $31,000, and
+      hold $12,000 in trust until the argument ends.
+  answer: D
+  why_right: >-
+    Rule 1.15(e) applies when two or more persons, the lawyer possibly among them, claim an interest
+    in property the lawyer holds. Every portion as to which interests are not in dispute goes promptly
+    to whoever is entitled to it, and only the contested slice stays in trust until the dispute is
+    resolved. Three portions here are uncontested: the client's share of $122,700, the undisputed
+    part of the fee at $68,000 plus $6,300 in advanced costs, and the hospital's $31,000, which Client
+    agrees is owed under a statutory lien. The chiropractor has a bill but no claim on this
+    fund, so nothing is held back for it. The $12,000 Client challenges is the only money in
+    genuine
+    dispute. Withholding the rest as leverage is itself a violation. (Chapter 20, section 20.3.2)
+  why_wrong:
+    A: >-
+      Freezing everything looks like the cautious course and is an independent violation. The undisputed
+      portions belong to the people entitled to them today, and holding them while one argument runs
+      turns the trust account into a bargaining chip. Caution about the contested $12,000 is right;
+      extending it to the other $228,000 is not.
+    B: >-
+      Where substantial grounds for dispute exist over who is entitled to funds, a lawyer may indeed
+      file an action and let a court decide, and should suggest prompt means of resolution such as
+      arbitration rather than arbitrating it himself. That route exists for the contested portion.
+      Sending an undisputed $228,000 to a judge simply delays it further.
+    C: >-
+      Two errors run in opposite directions. Client is handed the $12,000 that is actually in dispute,
+      which is the one sum that had to stay put, while the hospital's $31,000 is frozen although
+      Client concedes the lien. Money nobody contests moves out, and money two people claim stays
+      in.

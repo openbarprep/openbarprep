@@ -1,0 +1,164 @@
+cards:
+- id: "ch09-k01"
+  chapter: "11-ch09.md"
+  section: "9.1"
+  rule: "1.10(a)"
+  kind: rule
+  front: >-
+    While lawyers are associated in a firm, when is every lawyer in that firm barred from knowingly taking a matter?
+  back: >-
+    While associated in a firm, no lawyer shall knowingly represent a client when any one of
+    them practicing alone would be prohibited by Rule 1.7 or Rule 1.9, unless one of two
+    exceptions applies. (Chapter 9, section 9.1)
+- id: "ch09-k02"
+  chapter: "11-ch09.md"
+  section: "9.1"
+  rule: "1.10(a)(2)"
+  kind: trap
+  front: >-
+    Where must a conflict have arisen before screening can cure the imputed bar?
+  back: >-
+    Under Rule 1.10, screening cures the imputed bar only where the conflict arose at a prior firm,
+    not the
+    current one. No Rule 1.10 screen cures a current-firm conflict; only a Rule 1.7 waiver from the
+    affected client removes the bar. (Chapter 9, section 9.1)
+- id: "ch09-k03"
+  chapter: "11-ch09.md"
+  section: "9.1"
+  rule: "1.10(a)(2)"
+  kind: condition
+  front: >-
+    Which four conditions must a firm satisfy to continue a matter under the Rule 1.10(a)(2) screening exception?
+  back: >-
+    The disqualified lawyer is timely screened from any participation; receives no part of the
+    fee from that matter; written notice is promptly given to the affected former client,
+    including a description of screening procedures, a statement of compliance, information about
+    review availability, and an agreement to respond to inquiries; and certifications of
+    compliance come from the screened lawyer and a firm partner at reasonable intervals on
+    written request and at termination. (Chapter 9, section 9.1)
+- id: "ch09-k04"
+  chapter: "11-ch09.md"
+  section: "9.1"
+  rule: "1.10(b)"
+  kind: condition
+  front: >-
+    After a lawyer departs, which two conditions together bar the remaining firm from work materially adverse to that lawyer's former client?
+  back: >-
+    The matter is the same or substantially related to the departed lawyer's prior matter, and
+    at least one remaining lawyer holds confidential information material to that matter. This
+    reaches a former client the firm no longer represents. (Chapter 9, section 9.1)
+- id: "ch09-k05"
+  chapter: "11-ch09.md"
+  section: "9.1"
+  rule: "1.0(k)"
+  kind: rule
+  front: >-
+    What must a firm actually do before a lawyer counts as screened under Rule 1.0(k)?
+  back: >-
+    Screening is the isolation of the lawyer from any participation in the matter through the
+    timely imposition of procedures within the firm that are reasonably adequate under the
+    circumstances to protect the information the isolated lawyer is obliged to protect.
+    Announcing a screen is not the same as having one. (Chapter 9, section 9.1)
+- id: "ch09-k06"
+  chapter: "11-ch09.md"
+  section: "9.1"
+  rule: "1.0 cmt [9]"
+  kind: rule
+  front: >-
+    Which screening measures does Rule 1.0, Comment [9] name as ones that may be appropriate?
+  back: >-
+    Measures that may be appropriate include a written undertaking by the screened lawyer to
+    avoid any communication with other firm personnel and any contact with firm files or other
+    information relating to the matter; written notice and instructions to all other firm
+    personnel forbidding communication with the screened lawyer about the matter; denial of the
+    screened lawyer's access to those files and information, including information in electronic
+    form; and periodic reminders of the screen. (Chapter 9, section 9.1)
+- id: "ch09-k07"
+  chapter: "11-ch09.md"
+  section: "9.1"
+  rule: "1.0 cmt [10]"
+  kind: condition
+  front: >-
+    When must a firm impose a screen for that screen to count as timely?
+  back: >-
+    Timely means as soon as practical after the firm knows or reasonably should know that a
+    screen is needed. The clock starts on knowledge of the need, not on the lawyer's arrival.
+    (Chapter 9, section 9.1)
+- id: "ch09-k08"
+  chapter: "11-ch09.md"
+  section: "9.1"
+  rule: "1.0 cmt [2]"
+  kind: distinction
+  front: >-
+    How are two practitioners who share office space and occasionally consult or assist each other ordinarily regarded?
+  back: >-
+    Two practitioners who share office space and occasionally consult or assist each other
+    ordinarily would not be regarded as a firm. Whether two or more lawyers constitute a firm
+    can depend on the specific facts. (Chapter 9, section 9.1)
+- id: "ch09-k09"
+  chapter: "11-ch09.md"
+  section: "9.1"
+  rule: "1.0 cmt [2]"
+  kind: trap
+  front: >-
+    What turns lawyers who are not formally associated into a firm for purposes of the Rules?
+  back: >-
+    Where they present themselves to the public in a way that suggests they are a firm, or
+    conduct themselves as a firm, they should be regarded as a firm for purposes of the Rules.
+    Mutual access to information concerning the clients they serve is relevant, as are the terms
+    of any formal agreement. (Chapter 9, section 9.1)
+- id: "ch09-k10"
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  rule: "1.11(a)"
+  kind: rule
+  front: >-
+    Which matters may a lawyer who formerly served as a public officer or government employee not take on for a private client?
+  back: >-
+    Except as law may otherwise expressly permit, the lawyer shall not represent a client in
+    connection with a matter in which the lawyer participated personally and substantially as a
+    public officer or employee, unless the appropriate government agency gives informed consent,
+    confirmed in writing. (Chapter 9, section 9.2.1)
+- id: "ch09-k11"
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  rule: "1.11(a)"
+  kind: condition
+  front: >-
+    What does participating personally and substantially in a matter require?
+  back: >-
+    Personally and substantially means actual, meaningful participation. A supervisor who signed
+    off on files without real involvement did not personally and substantially participate in
+    each case. (Chapter 9, section 9.2.1)
+- id: "ch09-k12"
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  rule: "1.11(b)"
+  kind: condition
+  front: >-
+    Which three conditions let a firm keep a matter when a former government lawyer is personally disqualified?
+  back: >-
+    The disqualified lawyer is timely screened from any participation; the disqualified lawyer
+    receives no part of the fee; and written notice is promptly given to the appropriate
+    government agency. (Chapter 9, section 9.2.1)
+- id: "ch09-k13"
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  rule: "1.11(b)"
+  kind: trap
+  front: >-
+    What weight does the agency's own position carry when a firm screens a former government lawyer under Rule 1.11(b)?
+  back: >-
+    Screening under Rule 1.11(b) does not require the agency's advance consent. Notice is
+    sufficient. (Chapter 9, section 9.2.1)
+- id: "ch09-k14"
+  chapter: "11-ch09.md"
+  section: "9.2.1"
+  rule: "1.11(c)"
+  kind: distinction
+  front: >-
+    What cures the imputed bar where a lawyer knows they hold confidential government information about a person?
+  back: >-
+    The imputed disqualification is cured by timely screening and no fee apportionment. Written
+    notice to the agency is not required for this sub-rule — that absent notice requirement is
+    the critical difference from Rule 1.11(b). (Chapter 9, section 9.2.1)

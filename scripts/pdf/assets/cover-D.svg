@@ -1,0 +1,56 @@
+<!--
+  Cover D: the ribbon through pages.
+
+  Fourteen sheet edges seen face on, and one ribbon running down through the
+  whole stack, tailed top and bottom. Every sheet line is drawn in two
+  segments with a gap where the ribbon crosses, which is how a stroke only
+  drawing says "in front" without any fill to hide behind.
+  Coordinates run at 100 units to the inch. The viewBox is cropped to
+  the ink, so the cover's 4x3in art box scales the drawing up to fill it.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 58 229 224" width="229" height="224" role="img">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- the stack: left halves, ends ragged by a few units as real paper is -->
+    <g stroke-width="2.6">
+      <path d="M100 104 L181 104"/>
+      <path d="M104 112 L181 112"/>
+      <path d="M98 120 L181 120"/>
+      <path d="M102 128 L181 128"/>
+      <path d="M106 136 L181 136"/>
+      <path d="M100 144 L181 144"/>
+      <path d="M103 152 L181 152"/>
+      <path d="M98 160 L181 160"/>
+      <path d="M105 168 L181 168"/>
+      <path d="M101 176 L181 176"/>
+      <path d="M99 184 L181 184"/>
+      <path d="M104 192 L181 192"/>
+      <path d="M102 200 L181 200"/>
+      <path d="M100 208 L181 208"/>
+    </g>
+
+    <!-- the stack: right halves -->
+    <g stroke-width="2.6">
+      <path d="M231 104 L308 104"/>
+      <path d="M231 112 L304 112"/>
+      <path d="M231 120 L310 120"/>
+      <path d="M231 128 L306 128"/>
+      <path d="M231 136 L302 136"/>
+      <path d="M231 144 L309 144"/>
+      <path d="M231 152 L305 152"/>
+      <path d="M231 160 L311 160"/>
+      <path d="M231 168 L303 168"/>
+      <path d="M231 176 L307 176"/>
+      <path d="M231 184 L310 184"/>
+      <path d="M231 192 L304 192"/>
+      <path d="M231 200 L308 200"/>
+      <path d="M231 208 L306 208"/>
+    </g>
+
+    <!-- the ribbon: one closed outline, a swallowtail at each end, and a
+         slight twist down its length so it does not read as a plank -->
+    <path
+      d="M190 66 L205 86 L220 66 C229 118 213 170 226 224 L226 274 L212 254 L198 274 L198 224 C185 170 201 118 190 66 Z"
+      stroke-width="3.2"/>
+  </g>
+</svg>

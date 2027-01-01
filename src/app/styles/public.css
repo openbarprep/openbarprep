@@ -1,0 +1,572 @@
+/* The public frame and the pages inside it: home, course, downloads, the auth
+   column, terms and privacy.
+
+   The grey ramp and its measured ratios are written out once, at the top of
+   `products.css`. The short of it: a 10-12px mono label is `--g700` (8.45:1),
+   numerals and separators are `--g600` (5.74:1), and `--g500` (3.95:1) is
+   used in no text run at all — a middle dot is read with the words around it
+   whatever a screen reader does with it. */
+
+/* THE ONE TYPOGRAPHIC PRIMITIVE THE WHOLE SITE SHARES.
+
+   A separator belongs to the item before it, and a line never opens with one.
+   `.nodot` is what holds a wrapping RUN's separator to the item it follows —
+   a footer link, a rule number, a correction's date. A PAIR needs no class at
+   all: it is glued with a non-breaking space on each side of the dot, which
+   keeps the separator off both line edges and still lets a long tail wrap at
+   its own spaces. The reasoning is in `src/components/ui/DotRun.tsx`. One
+   declaration, here because the frame uses it and so does every screen inside
+   the frame. */
+.nodot { white-space: nowrap; }
+
+/* A small link a thumb can hit (December audit, report 07, item 5). The words
+   keep their size and place; an invisible box 44px tall lies over them and is
+   part of the link. It takes no room, so two stacked lines of links need about
+   44px between them, which is what the phone gaps marked "tap" are for. */
+@media (max-width: 1023px), (pointer: coarse) {
+  .tap { position: relative; }
+  .tap::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 44px;
+    transform: translateY(-50%);
+  }
+}
+
+/* The public frame is not the study shell: no sidebar, no session, one bar at
+   the top and one line at the foot, with the content centred between them.
+   The frame floors at the viewport height and the footer's auto margin
+   pushes it to the bottom of that floor: a short page (sign-in, a course
+   with nothing under it yet) still gets a footer at the foot of the window
+   rather than one riding up under the content; a page taller than the
+   window runs the footer in after it, margin resolved to 0 — .pubmain's own
+   96px bottom padding is what keeps a gap above the footer on those pages. */
+.pub { display: flex; min-height: 100vh; flex-direction: column; }
+
+.pubbar { border-bottom: 1px solid var(--g200); }
+/* The bar and the footer are 72rem of CONTENT, the same as `.pubwrap`, so
+   their padding goes on top of it: at 72rem flat, with 24px of padding
+   inside, the wordmark sat 24px right of the page's own left edge on a
+   laptop (x=88 against x=64 at 1280, F2-17). */
+.pubbar-in {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  max-width: calc(72rem + 48px);
+  margin: 0 auto;
+  padding: 20px 24px;
+}
+.pubmark {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+.pubnav {
+  margin-left: auto;
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--g700);
+}
+.pubnav a:hover { color: var(--ink); }
+/* The dark-mode switch, after the menu (F2-25): the course header's one
+   word, at the bar's scale. Pressed (dark on) is ink with an underline, as
+   it is in the course header. */
+.pubtheme {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--g700);
+}
+.pubtheme:hover { color: var(--ink); }
+.pubtheme[aria-pressed="true"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+/* The reader who is already signed in. The study header's own account box, at
+   the public bar's scale: two letters in a hairline square, and the way back
+   into the course beside it. A signed-in reader met "SIGN IN" on every house
+   page until this. */
+.pubnav-you {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--g300);
+  letter-spacing: 0;
+  align-self: center;
+}
+.pubnav-you:hover { border-color: var(--ink); }
+
+.pubmain { flex: 1; padding: 56px 24px 96px; }
+.pubwrap, .pubprose { max-width: 72rem; margin: 0 auto; }
+
+.pubfoot { border-top: 1px solid var(--g200); margin-top: auto; }
+.pubfoot-in {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  max-width: calc(72rem + 48px); /* the bar's edge: see .pubbar-in */
+  margin: 0 auto;
+  padding: 20px 24px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500: 3.95:1 at 11px */
+}
+.pubfoot a:hover { color: var(--ink); }
+.pubfoot-house { color: var(--ink); }
+/* The dot belongs to the word BEFORE it. As loose flex items the footer
+   wrapped mid-run at 390 and left a dot at a line edge with nothing beside
+   it; bound to the link AFTER it, the wrapped line opened "· PRIVACY", which
+   is the fault this round is here to fix. Bound to the link before it, a
+   wrapped line ends with the dot and the next line opens on a word.
+   `.nodot` is the binding — see `DotRun.tsx`. */
+.pubfoot-sep { color: var(--g600); margin-left: 8px; }
+.pubfoot-free { margin-left: auto; }
+
+/* Hero: the label, the name at the top of the scale, the edition under it. */
+.pubh1 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 66px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.042em;
+  max-width: 18ch;
+  margin: 16px 0 0;
+}
+.pubh1-sm { font-size: 42px; letter-spacing: -.035em; margin-top: 0; max-width: 24ch; }
+.pubhero-line {
+  margin: 20px 0 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g600 at 12px mono: the label voice */
+}
+.pubacts { margin-top: 36px; display: flex; gap: 14px; flex-wrap: wrap; }
+/* The one main action on a screen is filled ink; everything beside it is the
+   outline, `.pubbtn-quiet` (December audit, report 07, item 7). The two used
+   to be outlines a shade apart. */
+.pubbtn {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--paper);
+  border: 1px solid var(--ink);
+  padding: 13px 22px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.pubbtn:hover { background: var(--paper); color: var(--ink); }
+/* P4 in the pre-beta audit: this used to read `border-color: var(--g300);
+   color: var(--g700);` — a border measured at about 1.5:1 against the page,
+   pale enough that "Download the ten PDFs" and "Go to the course" read as
+   disabled. `--g900` (about 14.5:1 on paper) is the label, so the words are
+   as readable as the primary button's; `--g500` (about 4:1, over the 3:1 a
+   control's own outline needs under WCAG 1.4.11) is a border a reader can
+   actually see. */
+.pubbtn-quiet { background: none; border-color: var(--g500); color: var(--g900); }
+.pubbtn-quiet:hover { background: none; border-color: var(--ink); color: var(--ink); }
+.pubnote {
+  margin: 22px 0 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500 */
+}
+.pubnote-rule { border-top: 1px solid var(--g200); padding-top: 16px; margin-top: 28px; }
+
+/* The lead under the house headline: body type at the top of the scale, on
+   the reading measure, in the grey the site gives a sentence that is not the
+   headline and not a label. */
+.publead {
+  margin: 24px 0 0;
+  max-width: var(--read);
+  font-size: 21px;
+  line-height: 1.45;
+  color: var(--g700);
+}
+
+/* ── the front page's first screen ─────────────────────────────────────── */
+
+/* The hero text on the left, one real question on the right (version B,
+   December 2026). One column under 1024. */
+.homehero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 30rem);
+  gap: 56px;
+  align-items: start;
+}
+.homehero-text { min-width: 0; }
+
+/* Three real numbers under the title, in the label voice. */
+.homefacts {
+  margin: 20px 0 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--g700);
+}
+.homefacts b { color: var(--ink); font-weight: 600; }
+.homefacts i { font-style: normal; color: var(--g600); margin: 0 4px 0 12px; }
+.homefacts + .publead { margin-top: 18px; }
+
+/* Plain links to the three other ways in. */
+.homego {
+  margin: 26px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 22px;
+  font-size: 15px;
+  color: var(--g700);
+}
+.homego a {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--g400);
+  padding: 6px 0;
+}
+.homego a:hover { text-decoration-color: var(--sig); }
+/* Two even lines on a phone, no last word alone. */
+.homego + .pubnote { margin-top: 18px; text-wrap: balance; }
+
+/* The question: a section's own grammar, a 2px rule and a label, nothing
+   boxed. The card's margin label is a section's, and there is no margin here. */
+.hometry { min-width: 0; border-top: 2px solid var(--ink); padding-top: 14px; margin-top: 6px; }
+.hometry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin: 0 0 22px;
+}
+.hometry-head h2 { font-weight: 400; letter-spacing: .12em; margin: 0; color: var(--ink); }
+.hometry .qp-inline { display: block; }
+.hometry .qp-gut { display: none; }
+/* Start reading is this screen's one filled button, so Check is an outline
+   here once a choice is picked (the button rule, above `.pubbtn`). */
+.hometry .qp-check:not(:disabled) { background: none; color: var(--ink); }
+.hometry .qp-check:hover:not(:disabled) { background: var(--g50); }
+
+/* The ledger: the chapter map, quoted whole on the front page. It brings its
+   own head (`.maphead`), its own subject blocks (`.subj`) and its own rows
+   (`.chrow`) from `map.css`, so there is nothing to style here but the air
+   above it. The rows are the reason the front page has a bottom: a page that
+   claimed 24 chapters and then stopped left 550px of nothing above the
+   footer, because `.pub` floors at the viewport height and the footer's auto
+   margin has to fill whatever is left. */
+.publedger { margin-top: 72px; }
+.publedger .maphead { margin-bottom: 36px; }
+
+/* A section on the course page: name over a 2px rule, the way a chapter map
+   files its subjects. One measure for all of them — two rules of different
+   lengths down one page read as two pages. */
+.pubsec { margin-top: 72px; max-width: var(--read); }
+.pubsec-h {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -.03em;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 12px;
+  margin: 0 0 8px;
+}
+
+/* What is inside: ten rows, the numeral in mono, the description beside the
+   name rather than under it, because the page is wide enough to hold both. */
+.plist { list-style: none; margin: 0; padding: 0; }
+.prow {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 13rem) minmax(0, 1fr);
+  gap: 16px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--g150);
+  padding: 14px 0;
+}
+.prow-no { font-family: var(--font-mono), ui-monospace, monospace; font-size: 13px; color: var(--g600); }
+.prow-name {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -.018em;
+}
+.prow-desc { font-size: 15px; line-height: 1.45; color: var(--g600); }
+
+/* The head belongs to the text under it, and a prose section wants more air
+   between the two than a list does. */
+.pubsec-prose .pubsec-h { margin-bottom: 24px; }
+
+/* Downloads: the row is the link. */
+.pubhead {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 16px;
+  margin-bottom: 8px;
+}
+.pubhead-stat {
+  margin: 0 0 0 auto;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g500 */
+}
+.dlist { list-style: none; margin: 0; padding: 0; }
+.drow {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 92px 84px;
+  gap: 20px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--g150);
+  padding: 16px 0;
+  transition: background .12s ease;
+}
+.drow:hover { background: var(--g50); }
+.drow-no { font-family: var(--font-mono), ui-monospace, monospace; font-size: 13px; color: var(--g600); }
+.drow-main { min-width: 0; }
+.drow-name {
+  display: block;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -.018em;
+  line-height: 1.25;
+}
+.drow-desc { display: block; font-size: 15px; line-height: 1.45; color: var(--g600); margin-top: 3px; }
+.drow-size {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  color: var(--g600);
+  text-align: right;
+}
+.drow-go {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--g700);
+  text-align: right;
+}
+.drow:hover .drow-go { color: var(--ink); }
+
+/* The auth pages: one narrow column, centred in the frame rather than pinned
+   to the top of a page that is mostly empty. */
+.authwrap { min-height: 60vh; display: grid; place-items: center; }
+.authcol { width: 100%; max-width: 26rem; }
+.authh1 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 33px;
+  font-weight: 800;
+  letter-spacing: -.03em;
+  margin: 0;
+}
+
+/* Terms and privacy: prose, with the draft note boxed above the title so it
+   cannot be mistaken for part of the text. */
+.pubdraft {
+  display: inline-block;
+  border: 1px solid var(--g300);
+  padding: 6px 10px;
+  margin: 0 0 24px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--g700); /* was --g600 */
+}
+.pubprose .reader { margin-top: 28px; }
+/* Terms and Privacy write their links by hand; they look like the course's. */
+.pubprose .reader a, .pubnote-rule a { text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--g400); }
+.pubprose .reader a:hover, .pubnote-rule a:hover { text-decoration-color: var(--ink); }
+.pubprose .reader h2 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -.022em;
+  margin: 34px 0 10px;
+}
+.pubprose .reader > h2:first-child { margin-top: 0; }
+.pubplaceholder {
+  border-left: 1px solid var(--g300);
+  padding-left: 12px;
+  font-size: 13px;
+  color: var(--g700); /* was --g500 */
+}
+
+/* Corrections. The downloads page's grammar at a smaller scale: a mono file
+   name on a rule, and the rows under it — date, place, correction — on one
+   line each, the date in mono so the column of them reads down. */
+/* The line under the title is a sentence a reader reads, not a footnote:
+   `.pubnote` is mono and uppercased, which is right for "these links are
+   placeholders" and wrong for the one instruction on the page. */
+.corr-lead {
+  margin: 18px 0 0;
+  max-width: var(--read);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--g600);
+}
+.corr-lead a { text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--g400); }
+.corr-lead a:hover { color: var(--ink); text-decoration-color: var(--ink); }
+/* An empty list is still the list, and it is designed rather than left blank.
+
+   The rule runs the READING MEASURE and not the page: it is the top of a list
+   that has nothing in it, and a 2px rule 72rem wide over one short sentence
+   reads as a mistake. Under it: "None yet." at the size of a heading, because
+   it is the answer to the question the reader came with; then one mono line
+   saying what will appear here and when; then the line telling them how to
+   put something on it. Three lines and a rule is a designed empty state. The
+   failed read takes the same frame and says something different. */
+.corr-empty { margin-top: 40px; max-width: var(--read); }
+.corr-none {
+  border-top: 2px solid var(--ink);
+  padding-top: 16px;
+  margin: 0;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -.028em;
+  color: var(--ink);
+}
+/* A sentence, so it is set as one. It was mono, which is the house's voice
+   for a LABEL — a file name, a count, a date — and this is the line that
+   explains the page to somebody reading it. Mono stays for labels only. */
+.corr-when {
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--g600);
+  max-width: var(--read);
+}
+/* The report line sits with the empty state rather than above the list: with
+   nothing on the page it is the only thing a reader can act on. */
+.corr-empty .corr-lead { margin-top: 18px; }
+.corr-list { margin-top: 40px; }
+.corr-group + .corr-group { margin-top: 36px; }
+.corr-file {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--g700); /* was --g600 */
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 8px;
+  margin: 0;
+}
+.corr-rows { list-style: none; margin: 0; padding: 0; }
+.corr-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+  border-bottom: 1px solid var(--g200);
+  padding: 14px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.corr-date {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  color: var(--g700); /* was --g500 */
+  white-space: nowrap;
+}
+.corr-sep { color: var(--g600); margin-left: 8px; }
+/* The date and the dot that follows it are one unbreakable item; the gap is
+   the separation between items, so the dot needs none after it. */
+.corr-when-cell { display: inline; }
+.corr-loc { color: var(--g600); }
+.corr-text { flex: 1 1 24ch; min-width: 0; }
+
+@media (max-width: 1023px) {
+  .pubh1 { font-size: 53px; }
+  .homehero { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .hometry { max-width: var(--read); }
+  .drow { grid-template-columns: 40px minmax(0, 1fr) 88px 76px; gap: 16px; }
+}
+
+@media (max-width: 780px) {
+  .prow { grid-template-columns: 34px minmax(0, 1fr); gap: 4px 14px; }
+  .prow-desc { grid-column: 2; }
+  /* The row keeps its affordance on a phone. "Download" used to be
+     `display: none` here, which left a row whose only mono words were "READ
+     ON THE SITE" — the one thing the row does NOT do when you press it. It
+     moves under the name instead, on its own mono line, where the rest of
+     this site puts a way out. */
+  .drow { grid-template-columns: 34px minmax(0, 1fr) auto; gap: 4px 14px; }
+  .drow-no { grid-column: 1; grid-row: 1; }
+  .drow-main { grid-column: 2; grid-row: 1; }
+  .drow-size { grid-column: 3; grid-row: 1; }
+  .drow-go { grid-column: 2 / -1; grid-row: 2; text-align: left; }
+}
+
+@media (max-width: 640px) {
+  /* On a phone the three parts of a row stack rather than wrap mid-sentence:
+     the date and the place sit on one line, the correction under them. */
+  .corr-row { gap: 0 6px; }
+  .corr-text { flex-basis: 100%; margin-top: 4px; }
+  .corr-sep-wrap { display: none; }
+  .pubmain { padding: 32px 20px 64px; }
+  /* tap: the two lines of the bar sit 40px apart, centre to centre. */
+  .pubbar-in { padding: 12px 20px 14px; flex-wrap: wrap; gap: 19px 18px; }
+  /* 11px, not 10 (item 5). The letters closed up a little so the signed-in
+     menu, the longer of the two, still fits one line at 375. */
+  .pubnav { margin-left: 0; width: 100%; gap: 12px; letter-spacing: .04em; order: 1; }
+  /* The menu takes its own line under the wordmark; the switch stays up
+     on the wordmark's line, at its right end. */
+  .pubtheme { margin-left: auto; letter-spacing: .1em; }
+  .pubfoot-in { padding: 16px 20px; row-gap: 24px; } /* tap */
+  .pubfoot-free { margin: -10px 0 0; width: 100%; }
+  .pubh1 { font-size: 33px; max-width: none; }
+  .pubh1-sm { font-size: 28px; }
+  .pubhead { align-items: flex-start; }
+  .pubhead-stat { margin-left: 0; }
+  .pubacts { gap: 10px; }
+  .pubbtn { width: 100%; text-align: center; }
+  .homehero { gap: 40px; }
+  /* tap: the label takes its own line, so each link has room round it. */
+  .homego { gap: 0 20px; margin-top: 18px; }
+  .homego-lab { flex-basis: 100%; }
+  .homego a { padding: 12px 0; }
+  .homego + .pubnote { margin-top: 10px; }
+  /* The three numbers side by side, each over its words. */
+  .homefacts {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 18px;
+    font-size: 10px;
+  }
+  .homefacts .nodot { display: flex; flex-direction: column; gap: 2px; }
+  .homefacts b { font-size: 17px; letter-spacing: .02em; }
+  .homefacts i { display: none; }
+  .homefacts + .publead { margin-top: 20px; }
+}
+
+/* The robot check on the forms that send email (RobotCheck.tsx). Turnstile
+   draws a 65px-high frame; holding the room before it arrives keeps the
+   button from jumping down when it does. "flexible" fills the column (at
+   least 300px, which a 375px phone has). */
+.robotcheck { min-height: 65px; }

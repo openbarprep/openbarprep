@@ -1,0 +1,232 @@
+cards:
+- id: "ch10-k01"
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  rule: "1.8(a)"
+  kind: "mnemonic"
+  front: >-
+    Which four FAST conditions must a lawyer satisfy before entering a business transaction with a
+    client?
+  back: >-
+    Fair and reasonable terms, fully disclosed in a writing the client can understand; Advised in
+    writing that independent legal counsel is desirable; Space, meaning a reasonable opportunity to
+    seek that counsel; Terms, meaning the client's informed consent, in a writing the client signs,
+    to the essential terms and to the lawyer's role. (Chapter 10, section 10.1.1)
+- id: "ch10-k02"
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  rule: "1.8(a)"
+  kind: "exception"
+  front: >-
+    Which transactions with a client fall outside Rule 1.8(a)?
+  back: >-
+    Ordinary commercial transactions in which the client routinely sells goods or services to the
+    general public - buying groceries at a client's store, ordering a meal at a client's restaurant.
+    Before you run FAST, ask: is this the client's regular trade, open to anyone who walks in?
+    (Chapter 10, section 10.1.1)
+- id: "ch10-k03"
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  rule: "1.8(a)(2)"
+  kind: "exception"
+  front: >-
+    What changes under Rule 1.8(a) when the client is already independently represented in the
+    transaction?
+  back: >-
+    Rule 1.8(a)(2) is inapplicable in full (Comment [4]) - neither the written advisement to seek
+    independent counsel nor the reasonable opportunity to seek it is separately required. The other
+    conditions still apply, and the full disclosure may come in writing from the lawyer or from the
+    client's independent counsel. (Chapter 10, section 10.1.1)
+- id: "ch10-k04"
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  rule: "1.8(a)"
+  kind: "trap"
+  front: >-
+    What does a client's signature on a standard purchase contract fail to supply under Rule
+    1.8(a)?
+  back: >-
+    A signed record of deal terms isn't informed consent to the lawyer's role; both must appear in a
+    writing signed by the client. (Chapter 10, section 10.1.1)
+- id: "ch10-k05"
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  rule: "1.8(b)"
+  kind: "rule"
+  front: >-
+    What use of information relating to the representation does Rule 1.8(b) bar?
+  back: >-
+    A lawyer shall not use information relating to the representation to the disadvantage of the
+    client unless the client gives informed consent (no writing required) or the Model Rules permit
+    or require it. (Chapter 10, section 10.1.2)
+- id: "ch10-k06"
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  rule: "1.8(b)"
+  kind: "rule"
+  front: >-
+    A lawyer learns through the representation that a client intends to purchase a specific
+    parcel of land; what may the lawyer not do?
+  back: >-
+    The lawyer may not purchase that parcel first (Comment [5]) - that is use of information
+    relating to the representation to the disadvantage of the client. (Chapter 10, section
+    10.1.2)
+- id: "ch10-k07"
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  rule: "1.8(c)"
+  kind: "exception"
+  front: >-
+    When may a lawyer prepare, on a client's behalf, an instrument giving the lawyer or a relative
+    of the lawyer a substantial gift?
+  back: >-
+    Only when the client is related to the lawyer or to the gift recipient. Related includes
+    spouse, child, grandchild, parent, grandparent, or another relative or individual with whom
+    the lawyer or client maintains a close familial relationship. (Chapter 10, section 10.1.2)
+- id: "ch10-k08"
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  rule: "1.8(c)"
+  kind: "distinction"
+  front: >-
+    What may a lawyer do with an unsolicited substantial gift from a client?
+  back: >-
+    A lawyer may accept an unsolicited gift, even a substantial one, though it may be voidable
+    under the undue influence doctrine (Comment [6]). The prohibition targets soliciting and
+    drafting the instrument - not accepting. (Chapter 10, section 10.1.2)
+- id: "ch10-k09"
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  rule: "1.8(d)"
+  kind: "rule"
+  front: >-
+    When may a lawyer make or negotiate an agreement for literary or media rights to an account
+    based substantially on the representation?
+  back: >-
+    Not before the representation of the client has concluded. A lawyer who handles the case on
+    appeal is still representing the client, so the bar lasts until the appeals the lawyer is
+    handling are over. (Chapter 10, section 10.1.2)
+- id: "ch10-k10"
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  rule: "1.8(e)(1)"
+  kind: "rule"
+  front: >-
+    Which clients may a lawyer advance court costs and litigation expenses for under Rule
+    1.8(e)?
+  back: >-
+    Any client. A lawyer may advance court costs and litigation expenses, and repayment may be
+    contingent on the outcome. Guaranteeing a client's bank loan for litigation expenses falls
+    within this contingent-advance tier. (Chapter 10, section 10.1.2)
+- id: "ch10-k11"
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  rule: "1.8(e)"
+  kind: "distinction"
+  front: >-
+    Which financial assistance tier under Rule 1.8(e) requires pro bono representation as well
+    as an indigent client?
+  back: >-
+    Modest gifts for food, rent, transportation, medicine, and other basic living expenses go
+    to an indigent pro bono client. Outright payment of court costs and litigation expenses,
+    with no repayment obligation, goes to an indigent client. (Chapter 10, section 10.1.2)
+- id: "ch10-k12"
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  rule: "1.8(e)"
+  kind: "trap"
+  front: >-
+    Which payments a client needs are not court costs or expenses of litigation under Rule
+    1.8(e)?
+  back: >-
+    Bail, living expenses and personal loans are not court costs or expenses of litigation.
+    Rent is a living expense, reachable only under tier three, which requires both indigency
+    and pro bono representation. (Chapter 10, section 10.1.2)
+- id: "ch10-k13"
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  rule: "1.8(i)"
+  kind: "rule"
+  front: >-
+    Which interests may a lawyer acquire in the cause of action or subject matter of litigation
+    the lawyer is conducting for a client?
+  back: >-
+    A lien authorized by law to secure the lawyer's fee or expenses, and a contingent fee in a
+    civil case, subject to the reasonableness and writing requirements of Rule 1.5. A lawyer
+    shall not otherwise acquire a proprietary interest in that cause of action or subject
+    matter. (Chapter 10, section 10.1.2)
+- id: "ch10-k14"
+  chapter: "12-ch10.md"
+  section: "10.2"
+  rule: "1.8(f)"
+  kind: "condition"
+  front: >-
+    Which three conditions permit a lawyer to accept compensation for representing a client
+    from someone other than the client?
+  back: >-
+    The client gives informed consent, and no writing is required; there is no interference
+    with the lawyer's independent professional judgment or the client-lawyer relationship; and
+    client confidentiality is maintained. (Chapter 10, section 10.2)
+- id: "ch10-k15"
+  chapter: "12-ch10.md"
+  section: "10.2"
+  rule: "1.8(f)"
+  kind: "trap"
+  front: >-
+    The client agrees that someone else will pay the lawyer. Which two kinds of control may the
+    payer still not have?
+  back: >-
+    The payer may not make the lawyer get approval before acting on the lawyer's own judgment, and
+    may not set the kind or size of a settlement. The client's consent does not cure either one,
+    because Rule 1.8(f) asks for consent and for no interference, separately. (An insurance policy
+    may give the insurer control of settlement; if the insured objects, the insured must first get
+    the chance to take over the defense.) (Chapter 10, section 10.2)
+- id: "ch10-k16"
+  chapter: "12-ch10.md"
+  section: "10.2"
+  rule: "1.8(g)"
+  kind: "condition"
+  front: >-
+    What consent must a lawyer obtain from each client before participating in an aggregate
+    settlement?
+  back: >-
+    Informed consent in a writing signed by the client. (Chapter 10, section 10.2)
+- id: "ch10-k17"
+  chapter: "12-ch10.md"
+  section: "10.2"
+  rule: "1.8(g)"
+  kind: "trap"
+  front: >-
+    In an aggregate settlement, what must the lawyer disclose beyond the fact that a settlement
+    exists?
+  back: >-
+    The existence and nature of all the claims or pleas and the participation of each person in the
+    settlement. Every co-client must know what every other co-client will receive or pay. Individual
+    signed forms showing only that client's amount satisfy the signature requirement, not this one.
+    (Chapter 10, section 10.2)
+- id: "ch10-k18"
+  chapter: "12-ch10.md"
+  section: "10.2"
+  rule: "1.8(j)"
+  kind: "rule"
+  front: >-
+    When may a lawyer have sexual relations with a current client?
+  back: >-
+    Only when a consensual sexual relationship existed between them when the client-lawyer
+    relationship commenced. The client's consent is not a defense. The client's initiation is
+    not a defense. (Chapter 10, section 10.2)
+- id: "ch10-k19"
+  chapter: "12-ch10.md"
+  section: "10.2"
+  rule: "1.8(k)"
+  kind: "distinction"
+  front: >-
+    Which Rule 1.8 paragraph is not imputed to the other lawyers in a firm, and may the firm
+    carry on?
+  back: >-
+    Paragraph (j) is the one that stays personal; the involved lawyer steps aside. The same
+    facts usually also create a Rule 1.7(a)(2) personal-interest conflict, and Rule 1.10(a)(1)
+    imputes that one to the firm unless it presents no significant risk of materially limiting
+    the remaining lawyers' representation. A prohibition in paragraphs (a) through (i) applies
+    to every lawyer associated in the firm, whether or not a given lawyer worked on the
+    matter. (Chapter 10, section 10.2)

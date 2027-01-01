@@ -1,0 +1,67 @@
+cards:
+- id: "ch12-k01"
+  chapter: "14-ch12.md"
+  section: "12.1.1"
+  rule: "—"
+  kind: rule
+  front: >-
+    What must a plaintiff prove to make out negligence-based legal malpractice?
+  back: >-
+    Duty, breach, causation, and damages — the four elements of the negligence track.
+    (Chapter 12, section 12.1.1)
+- id: "ch12-k02"
+  chapter: "14-ch12.md"
+  section: "12.1.1"
+  rule: "—"
+  kind: trap
+  front: >-
+    When does an attorney's mistaken decision fall short of breach?
+  back: >-
+    A judgment call reached on adequate information and within the range of reasonable choices
+    is not a breach, even if the outcome disappoints. The yardstick is reasonable attorney
+    conduct, not perfection. (Chapter 12, section 12.1.1)
+- id: "ch12-k03"
+  chapter: "14-ch12.md"
+  section: "12.1.2"
+  rule: "—"
+  kind: rule
+  front: >-
+    What must a malpractice plaintiff show on causation where the lawyer lost or failed to file a case?
+  back: >-
+    The injury would not have occurred but for the lawyer's negligence, and the plaintiff must prove the
+    underlying claim would have succeeded — a second case tried inside the first. (Chapter 12, section
+    12.1.2)
+- id: "ch12-k06"
+  chapter: "14-ch12.md"
+  section: "12.1.2"
+  rule: "—"
+  kind: distinction
+  front: >-
+    How does a meritless underlying claim cut differently for civil recovery and for discipline?
+  back: >-
+    Where the underlying claim was meritless, the lawyer's breach caused no recoverable harm and the
+    malpractice claim fails. A client may file a bar complaint regardless of harm; discipline does not
+    require the underlying case to have been meritorious. (Chapter 12, section 12.1.2)
+- id: "ch12-k04"
+  chapter: "14-ch12.md"
+  section: "12.2.1"
+  rule: "—"
+  kind: rule
+  front: >-
+    In a general partnership, which partners are personally exposed when one commits malpractice in the
+    ordinary course of firm business?
+  back: >-
+    Every partner carries joint and several liability for a co-partner's negligent act done in the
+    ordinary course of partnership business; a partner's role in management does not shrink that
+    exposure. (Chapter 12, section 12.2.1)
+- id: "ch12-k05"
+  chapter: "14-ch12.md"
+  section: "12.2.2"
+  rule: "—"
+  kind: trap
+  front: >-
+    Who besides a client may bring a malpractice claim against the lawyer?
+  back: >-
+    A non-client who was an intended beneficiary of the lawyer's legal services, and an outsider to
+    whom the lawyer signaled that reliance on the opinion or work product was expected. (Chapter 12,
+    section 12.2.2)

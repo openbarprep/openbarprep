@@ -1,0 +1,439 @@
+questions:
+- id: ch10-e01
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  primary_rule: "1.8(a)(2)"
+  rules:
+  - "1.8(a)(2)"
+  - "1.8(a)"
+  - "1.8(a)(1)"
+  - "1.8(a)(3)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented Client in a long-running property tax appeal. During the representation
+    Client mentioned wanting to sell a vacant lot beside Client's home. Attorney offered to buy the
+    lot, and an independent appraiser confirmed that the offered price matched fair market value.
+    Attorney sent Client a plain-language letter setting out the price, the closing date, and every
+    other term of the sale. Client signed a separate writing consenting to those essential terms
+    and to Attorney's role as the buying lawyer. Attorney never told Client in writing that it would
+    be wise to consult another lawyer about the sale, and no other lawyer advised Client on it. Is
+    Attorney subject to discipline?
+  options:
+    A: "Yes, because Client was never advised in writing to seek independent counsel."
+    B: "No, because the appraised price was fair and the terms were reasonable."
+    C: "No, because Client signed a writing consenting to the terms and Attorney's role."
+    D: "No, because the letter disclosed every term of the sale in writing."
+  answer: A
+  why_right: >-
+    Rule 1.8(a) sets four conditions, and a lawyer may enter a business transaction with a client
+    only when all four are met. One is that the client be advised in writing that independent legal
+    counsel is desirable. Attorney disclosed the terms and obtained the signed consent; the advisement
+    never went out, so Attorney is subject to discipline. Meeting most of the conditions is not enough.
+    (Chapter 10, section 10.1.1)
+  why_wrong:
+    B: >-
+      A fair price satisfies one condition only. All four must be met as a set, and a substantively
+      fair bargain does not excuse the missing written advisement to seek independent counsel.
+    C: >-
+      The signed consent is a different condition, and Attorney did obtain it. A client's signature
+      records agreement to the deal and to the lawyer's role; it is not the lawyer's written advice
+      that another lawyer should look first.
+    D: >-
+      Full written disclosure of the terms is its own condition, and Attorney met it. A separate
+      condition calls for a writing telling the client that independent counsel is desirable. A complete
+      term sheet does not carry that message.
+- id: ch10-e02
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.1.1"
+  primary_rule: "1.8(a)"
+  rules:
+  - "1.8(a)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented Company, which owns a dozen coin-operated laundromats open to the public
+    seven days a week. Company retained Attorney to renew its commercial leases and to answer routine
+    employment questions. Attorney lives near one of the laundromats and washes clothes there most
+    weekends, paying the posted price that every walk-in customer pays. Attorney negotiated no discount,
+    no account, and no other special arrangement about these visits, and Company markets the same
+    service to anyone who comes through the door. Attorney sent Company no writing about the visits
+    and never suggested that Company consult another lawyer about them. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because any purchase from a current client requires the transaction conditions to be met.
+    B: "Yes, because Attorney gave Company no writing advising it to consult another lawyer."
+    C: "No, because Attorney paid the posted price and Company therefore suffered no harm."
+    D: "No, because a client's regular trade open to the public falls outside the rule."
+  answer: D
+  why_right: >-
+    Rule 1.8(a) does not apply to ordinary commercial transactions in which the client routinely
+    sells goods or services to the general public; buying groceries at a client's store is the standard
+    example. Company markets laundromat service to anyone who walks in, and Attorney pays the posted
+    price. Nothing was negotiated, so no condition attaches and Attorney is not subject to discipline.
+    (Chapter 10, section 10.1.1)
+  why_wrong:
+    A: >-
+      A purchase from a client does not always trigger the conditions. A client's ordinary commercial
+      dealings with the general public are carved out of the rule precisely because the lawyer gets
+      no advantage there.
+    B: >-
+      The written advisement is one of the conditions that attach to a covered transaction. Weekend
+      visits to a business open to anyone are an ordinary commercial purchase, so no condition applies
+      and nothing was required in writing.
+    C: >-
+      The result is right but the reason is not. Harm to the client is not the test, and a covered
+      transaction violates the rule even on fair terms. What saves Attorney is that laundromat service
+      is Company's regular trade.
+- id: ch10-e03
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(b)"
+  rules:
+  - "1.8(b)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney handled zoning work for Developer for several years. While preparing a rezoning petition,
+    Attorney learned from Developer's internal files that Developer planned to assemble a shopping
+    center and needed one particular corner parcel to complete the block. Developer had not yet approached
+    the owner of that parcel. Attorney said nothing to Developer, bought the corner parcel in Attorney's
+    own name that month, and later offered to resell it to Developer at three times what Attorney
+    had paid. Developer never consented to any such use of the information and learned of the purchase
+    only afterward. Was Attorney's purchase of the parcel proper?
+  options:
+    A: "Yes, because the parcel was available to any buyer on the open market."
+    B: "Yes, because Attorney learned of the plan from files rather than from Developer directly."
+    C: "No, unless Developer can prove it lost money on the shopping center project."
+    D: >-
+      No, because Attorney used information from the representation against Developer's interests.
+  answer: D
+  why_right: >-
+    Rule 1.8(b) bars a lawyer from using information relating to the representation to the disadvantage
+    of the client unless the client gives informed consent. A lawyer who learns through the representation
+    that a client intends to buy a specific parcel may not buy it first. Attorney learned the parcel's
+    importance from Developer's files, bought ahead, and now charges a markup. The purchase was not
+    proper. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      That the parcel sat on the open market is not the point; what matters is what Attorney used
+      to know the parcel mattered. The knowledge came from the representation, and using it against
+      the client is barred.
+    B: >-
+      The source inside the representation makes no difference. Information relating to the representation
+      covers what the lawyer reads in the client's own records as much as what the client says out
+      loud.
+    C: >-
+      Proof of loss is not part of the test. The rule turns on use of the client's information to
+      the client's disadvantage, not on a measured injury, and the violation would stand even if
+      the project were abandoned.
+- id: ch10-e04
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(c)"
+  rules:
+  - "1.8(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney had prepared tax filings for Client for eleven years. Client, a widowed retired surveyor
+    with no living relatives, told Attorney of a wish to leave Attorney a cash bequest of one hundred
+    fifty thousand dollars in thanks for the years of work. The idea was entirely Client's; Attorney
+    had never raised the subject of Client's estate and asked for nothing. At Client's request, Attorney
+    personally drafted the will containing the bequest and supervised its signing. Attorney is not
+    related to Client by blood, by marriage, or by any close familial relationship. Is Attorney subject
+    to discipline?
+  options:
+    A: "Yes, unless Client understood the bequest and signed the will free of any pressure."
+    B: >-
+      Yes, because Attorney prepared an instrument giving Attorney a substantial gift from an unrelated
+      client.
+    C: "No, because Client originated the bequest and Attorney solicited nothing at all."
+    D: "No, because a lawyer may accept a substantial gift a client freely chooses to make."
+  answer: B
+  why_right: >-
+    Rule 1.8(c) carries two prohibitions: a lawyer shall not solicit any substantial gift from a
+    client, including a testamentary gift, and shall not prepare, on behalf of a client, an
+    instrument giving the lawyer or a relative a substantial gift, unless the client is related to
+    the lawyer or to the recipient. Attorney solicited nothing but drafted the will conveying the
+    bequest, and Client is no relative, so drafting was barred. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Freedom from pressure is not the gate. The rule keys on whether the client is related to the
+      lawyer or to the recipient. A calm, fully informed client still may not have the benefited
+      lawyer draft the instrument.
+    C: >-
+      Solicitation is one of the two prohibited acts, not both. Attorney is clean on that half and
+      fails the other: preparing the instrument that conveys a substantial gift to the drafting lawyer
+      is separately barred.
+    D: >-
+      Accepting is permitted. A lawyer may accept an unsolicited gift, even a substantial one. The
+      issue is not whether Attorney could take the money but whether Attorney could write the document
+      that gives it, and that step is barred.
+- id: ch10-e05
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(d)"
+  rules:
+  - "1.8(d)"
+  call_family: may
+  difficulty: 1
+  stem: >-
+    Attorney defended Client at a six-week arson trial that drew heavy news coverage. The trial ended
+    in a conviction, and Attorney filed a notice of appeal and continues to represent Client in the
+    appellate court, where briefing is not yet finished. Publisher then approached Attorney about
+    a book telling the inside story of the defense, drawn almost entirely from what Attorney learned
+    while representing Client. Publisher has offered a substantial advance and wants the contract
+    negotiated and signed this month. Client, fully informed of what a book deal would mean, says
+    the project is welcome and puts that in a signed writing. May Attorney negotiate the agreement
+    now?
+  options:
+    A: "Yes, because Client gave informed consent to the book in a signed writing."
+    B: "Yes, because the trial is over and the account concerns a completed proceeding."
+    C: "No, unless Publisher agrees to withhold anything Client wishes kept confidential."
+    D: "No, because the representation has not concluded while the appeal is pending."
+  answer: D
+  why_right: >-
+    Rule 1.8(d) bars a lawyer, prior to the conclusion of representation, from making or negotiating
+    an agreement giving the lawyer literary or media rights to an account based substantially on
+    information relating to the representation. Media rights give the lawyer a financial stake that
+    can conflict with settling. The appeal is noticed and briefing unfinished, so the representation
+    has not concluded and negotiating now is barred. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      Consent does not open this door. The line falls at the conclusion of the representation, not
+      at the client's willingness, because the danger is what a book contract does to the lawyer's
+      own judgment about pressing or settling.
+    B: >-
+      The verdict is not the finish line. The bar runs to the end of the lawyer's representation of
+      the client, and Attorney still represents Client on appeal. Rights may be acquired once that
+      representation has concluded, the appeal included.
+    C: >-
+      A confidentiality side deal does not cure a timing problem. The bar is on making or negotiating
+      the agreement at all before the representation ends, whatever the finished account would or
+      would not expose.
+- id: ch10-e06
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(e)"
+  rules:
+  - "1.8(e)"
+  - "1.8(e)(1)"
+  - "1.8(e)(3)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney defended Client against a civil fraud suit brought by a former business partner. Client
+    is not indigent, pays each monthly invoice in full, and has never asked for a reduced rate. Four
+    months into the case Client fell behind on rent and received an eviction notice. Worried that
+    a housing crisis would derail trial preparation, Attorney paid three months of rent straight
+    to the landlord out of Attorney's own funds. Attorney and Client agreed in writing that Client
+    would repay that amount if the suit ended in a defense verdict. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because rent is a living expense and Client is neither indigent nor pro bono."
+    B: "Yes, unless Attorney documented each rent payment in the client's file."
+    C: "No, because repayment of the rent was contingent on the outcome of the litigation."
+    D: "No, because the payment protected Client's ability to prepare properly for trial."
+  answer: A
+  why_right: >-
+    Rule 1.8(e) allows three tiers of financial assistance: advancing court costs and expenses of
+    litigation with repayment contingent on the outcome, open to any client; paying them outright
+    for an indigent client; and modest gifts for basic living expenses to an indigent client represented
+    pro bono. Living expenses are not litigation expenses. Rent is a living expense and Client is
+    not indigent, so no tier reaches this payment. (Chapter 10, section 10.1.2)
+  why_wrong:
+    B: >-
+      There is no paperwork cure. Financial assistance turns on what the payment covered and whether
+      the client is indigent and represented without charge, not on recordkeeping. A well-documented
+      rent payment for a fee-paying client is still outside the rule.
+    C: >-
+      Contingent repayment puts a payment in the first tier only if the money went to court costs
+      or expenses of litigation. Living expenses are not litigation expenses, so the contingency
+      is attached to the wrong kind of payment.
+    D: >-
+      A good motive is not one of the tiers. Assistance is sorted by what the money pays for and
+      who the client is, not by how much the help improved the defense. Rent here falls outside all
+      three.
+- id: ch10-e07
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(e)(3)"
+  rules:
+  - "1.8(e)(3)"
+  - "1.8(e)"
+  - "1.8(e)(1)"
+  call_family: proper
+  difficulty: 3
+  stem: >-
+    Attorney agreed to defend Client, a tenant facing eviction from a rented room, and charged nothing
+    for the work. No nonprofit group, public interest body, or law school program stood behind the
+    representation; Attorney took the case on alone. Client has no income beyond a small disability
+    benefit and is indigent by any measure. Attorney said nothing about money before being retained
+    and promised no help of any kind. Two weeks before the hearing Client could not afford bus fare
+    to the courthouse or that week's groceries, so Attorney gave Client eighty dollars for transport
+    and food. Attorney sought no repayment from Client or anyone connected to Client and has never
+    advertised such help. Was Attorney's conduct proper?
+  options:
+    A: "Yes, if Client agrees in writing to repay the eighty dollars after the hearing."
+    B: >-
+      Yes, because a lawyer serving an indigent client without charge may give modest living gifts.
+    C: "No, because gifts for basic living expenses require a legal services or clinical program."
+    D: "No, because a lawyer may only advance court costs and expenses of the litigation."
+  answer: B
+  why_right: >-
+    The third tier of Rule 1.8(e) lets a lawyer give modest gifts for transportation, food and other
+    basic living expenses to an indigent client the lawyer represents pro bono; no organizational
+    channel is required. The lawyer may not promise the gift before retention, may not seek reimbursement
+    from the client or anyone affiliated with the client, and may not advertise. Attorney stayed
+    inside each limit. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      A repayment promise would break the tier rather than save it. The lawyer may not seek or accept
+      reimbursement from the client, a relative, or anyone affiliated with the client, so conditioning
+      the gift on repayment is forbidden.
+    C: >-
+      The organizational channel is not required. This tier is open to any lawyer representing an
+      indigent client pro bono, whether directly, through a nonprofit legal services or public interest
+      organization, or through a law school clinical program.
+    D: >-
+      That describes the first tier and stops there. Advancing court costs and expenses of litigation
+      with contingent repayment is open to any client, but two further tiers follow, and one allows
+      modest gifts for basic living expenses.
+- id: ch10-e08
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.1.2"
+  primary_rule: "1.8(i)"
+  rules:
+  - "1.8(i)"
+  - "1.8(i)(1)"
+  - "1.8(i)(2)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    Attorney represented Client in a suit to settle who owns a lakeside boathouse that a neighbor
+    also claimed. Client could not pay hourly rates and offered instead to deed Attorney a quarter
+    interest in the boathouse, the very thing the suit would decide. Attorney accepted, recorded the
+    deed, and went on with the case. Attorney took no lien of any kind and made no contingent fee
+    agreement; the quarter interest was the whole fee. The suit is still pending in the trial court.
+    Was Attorney's acceptance of the quarter interest proper?
+  options:
+    A: "Yes, because a lawyer may take an ownership stake as payment for legal work."
+    B: "Yes, if the interest Attorney received is reasonable in light of the work required."
+    C: "No, because a lawyer may not acquire ownership of the subject matter being litigated."
+    D: "No, unless Client was independently advised before deeding the quarter interest."
+  answer: C
+  why_right: >-
+    Rule 1.8(i) bars a lawyer from acquiring a proprietary interest in the cause of action or the
+    subject matter of litigation the lawyer is conducting for a client, allowing instead a lien
+    authorized by law and a contingent fee in a civil case. The boathouse is the subject matter of
+    the suit Attorney is conducting, and a quarter interest in it is a proprietary interest.
+    Attorney took neither permitted route. (Chapter 10, section 10.1.2)
+  why_wrong:
+    A: >-
+      A share of property is not always a permitted fee. Outside a lawsuit it can be, if the rule on
+      business deals with clients is met. Where the property is the very thing being litigated, the
+      proprietary interest bar applies.
+    B: >-
+      Reasonableness is the measure for a contingent fee, and Attorney made no such agreement. An
+      outright share in the disputed boathouse is a proprietary interest, and no level of
+      reasonableness converts it into a permitted arrangement.
+    D: >-
+      Independent advice does not appear in this rule. The bar on acquiring a proprietary interest
+      is not lifted by sending the client for counsel first. The routes left open are a lien authorized
+      by law and a contingent fee.
+- id: ch10-e09
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(f)(2)"
+  rules:
+  - "1.8(f)(2)"
+  - "1.8(f)"
+  - "1.8(f)(1)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney was retained by Insurer to defend Defendant, its policyholder, in a claim arising from
+    a warehouse fire. Defendant was told that Insurer would pay the defense fees and, after Attorney
+    explained the arrangement and its risks, agreed to it. Insurer then sent Attorney a standing
+    directive: Attorney must obtain written authorization from Insurer before noticing any deposition,
+    and Attorney must settle the claim for no more than forty thousand dollars whatever Attorney's
+    own view of its value. Attorney followed both instructions and settled at that ceiling over Defendant's
+    objection. Is Attorney subject to discipline?
+  options:
+    A: >-
+      Yes, because the payor controlled Attorney's work and settlement despite Defendant's consent.
+    B: "Yes, because Defendant's consent to third-party payment was never put in writing."
+    C: "No, because Defendant gave informed consent to Insurer paying the defense fees."
+    D: >-
+      No, unless Defendant's consent to the payment arrangement was confirmed in a signed writing.
+  answer: A
+  why_right: >-
+    Rule 1.8(f) lets a lawyer accept compensation from someone other than the client only where the
+    client gives informed consent, there is no interference with the lawyer's independent
+    professional judgment or the client-lawyer relationship, and confidentiality is maintained. The
+    client's consent does not let the payer run the case or set the settlement. Insurer required its
+    authorization before any deposition and dictated the settlement figure. The special case for
+    insurance does not help: Defendant objected, and nobody offered Defendant the chance to take over
+    the defense first. Attorney is subject to discipline. (Chapter 10, section 10.2)
+  why_wrong:
+    B: >-
+      The result is right for the wrong reason. Oral informed consent is enough for third-party compensation,
+      so the absence of a writing is not the violation. What breaks the rule is the payor dictating
+      depositions and the settlement figure.
+    C: >-
+      Consent satisfies one condition and no more. The no-interference condition stands on its own,
+      and no consent meets it. Defendant agreed that Insurer would pay, not that Insurer would run
+      the case and set the settlement.
+    D: >-
+      No signed writing is required. A client's informed consent to third-party payment needs no
+      writing, and the confirmation-in-writing standard of the general conflicts rule does not carry
+      over. The defect is the payor's control.
+- id: ch10-e10
+  tier: chapter-end
+  chapter: "12-ch10.md"
+  section: "10.2"
+  primary_rule: "1.8(g)"
+  rules:
+  - "1.8(g)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney represents four growers whose orchards lost a season to mislabeled spray. The maker
+    offers one sum for all four claims, to be divided by acres. Three growers have signed a sheet
+    showing the whole division. The fourth, who is traveling, writes, "I trust you. Just tell me my
+    number and I will sign." Attorney would like to send her number alone. Is Attorney required to
+    tell her what the other three will receive?
+  options:
+    A: >-
+      Yes, unless the maker insists that the allocation figures stay confidential among the growers.
+    B: "Yes, because the disclosure must cover each person's participation in the settlement."
+    C: "No, because she asked for her own number and will sign a written consent."
+    D: "No, if each grower's own share is fair in light of that grower's losses."
+  answer: B
+  why_right: >-
+    Rule 1.8(g) permits an aggregate settlement only where each client gives informed consent in a
+    writing signed by the client and the lawyer discloses the existence and nature of all the claims
+    and the participation of each person in the settlement. Sending one number would collect a
+    signature and hide the division, so Attorney must tell her what the other three will receive.
+    (Chapter 10, section 10.2)
+  why_wrong:
+    A: >-
+      The maker's preference for secrecy does not lift the disclosure duty. The lawyer must disclose
+      the participation of each person before any client consents; if that cannot be done, the
+      lawyer may not take part.
+    C: >-
+      Signed consent is one half of the rule. It pairs with a disclosure duty covering the existence
+      and nature of all the claims and the participation of each person. Her trust in Attorney is no
+      substitute for that disclosure, and her signature without it leaves half the rule undone.
+    D: >-
+      Fairness of an individual share is not the standard. Each co-client must see how the whole sum
+      is divided in order to judge the offer against what the others are getting.

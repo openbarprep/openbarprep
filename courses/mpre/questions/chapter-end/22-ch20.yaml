@@ -1,0 +1,416 @@
+questions:
+- id: ch20-e01
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  primary_rule: "1.15(a)"
+  rules:
+  - "1.15(a)"
+  - "1.15(b)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney maintained a single pooled client trust account for a small litigation practice. The
+    account held funds belonging to several clients, including a deposit Client had wired to cover
+    an upcoming filing fee. On a Monday the firm's quarterly malpractice insurance premium came due,
+    and the firm operating account was short by six thousand dollars. Attorney moved six thousand
+    dollars out of the trust account into the operating account and paid the premium that afternoon.
+    Four days later a fee payment arrived and Attorney returned the full six thousand dollars to
+    the trust account. No client balance was ever reported as short, and the account records reconciled
+    at the end of the month. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because client money paid a firm expense, and repayment does not cure that."
+    B: "No, because Attorney restored the full amount within the same week."
+    C: "No, because no client balance ever fell short and the records reconciled."
+    D: "No, unless a client can show an actual loss from the four-day shortfall."
+  answer: A
+  why_right: >-
+    A lawyer holds the property of clients and third persons separately from the lawyer's own. Rule
+    1.15(a). Attorney moved six thousand dollars of client money out of trust to pay the firm's malpractice
+    premium, a firm expense. Commingling is complete at the moment of transfer, so full repayment
+    four days later doesn't undo it. Attorney is subject to discipline. (Chapter 20, section 20.1.1)
+  why_wrong:
+    B: >-
+      Repayment comes after the fact. The violation fixes at the moment of transfer, and brief, fully
+      remedied borrowing is commingling all the same.
+    C: >-
+      A reconciled ledger shows only that no client was left short. The duty to keep the two pools
+      apart doesn't turn on whether a client ends up short.
+    D: >-
+      Actual loss is not an element. The wall has to hold before any loss occurs, not after, and
+      a single instance can trigger suspension. There is no harmless-borrowing exception.
+- id: ch20-e02
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.1.1"
+  primary_rule: "1.15(b)"
+  rules:
+  - "1.15(b)"
+  - "1.15(a)"
+  call_family: which
+  difficulty: 2
+  stem: >-
+    Attorney opened a pooled client trust account for a two-lawyer practice. The account holds advance
+    payments and settlement proceeds for a number of separate matters, and each client's balance
+    is tracked on its own ledger card. The bank assessed a monthly maintenance charge against the
+    account, and twice that charge came out of client money because the account carried nothing else
+    to absorb it. Attorney wanted to stop that from happening again and considered putting some of
+    the firm's own money into the account. The practice was also short of cash that quarter, and
+    Attorney wondered whether a reserve for unexpected expenses could sit in the same account. Which
+    of the following deposits of firm money into the client trust account is proper?
+  options:
+    A: "The minimum amount of firm money needed to cover the bank service charges."
+    B: "Enough firm money to serve as a general reserve for the practice."
+    C: "Any amount of firm money, so long as the records show the firm's share."
+    D: "No firm money at all, because firm money may never enter the trust account."
+  answer: A
+  why_right: >-
+    A lawyer may deposit firm funds into trust solely to pay bank service charges, and only in
+    the amount necessary. Rule 1.15(b). No other business reason justifies firm funds in trust,
+    and the records must show which part of the funds is the lawyer's. The bank's monthly maintenance
+    charge is what the exception covers, so Attorney may place the minimum needed to absorb it. (Chapter
+    20, section 20.1.1)
+  why_wrong:
+    B: >-
+      A reserve for the practice is an ordinary business reason, and no business reason other than
+      bank service charges justifies firm funds in trust. Money parked there for the firm's convenience
+      is the firm's money sitting among client money.
+    C: >-
+      Accurate records are a condition attached to the narrow exception, not a substitute for it.
+      The deposit is limited by purpose and by size: bank service charges only, and only the
+      amount necessary.
+    D: >-
+      This states the wall as absolute. Firm money may go into trust to pay bank service
+      charges, only in the amount necessary, with the records showing which part of the funds
+      is the lawyer's.
+- id: ch20-e03
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.1.2"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  call_family: proper
+  difficulty: 2
+  stem: >-
+    A manufacturing Company retained Attorney to defend an environmental enforcement proceeding.
+    The written fee agreement described the opening payment of forty thousand dollars as nonrefundable
+    and earned on receipt. The same agreement stated that the payment would be applied against the
+    hours Attorney expected to bill during the first phase of the case. Attorney had performed no
+    work when the payment arrived and deposited the entire sum into the firm operating account that
+    day. Attorney began work the following week and had billed roughly half the sum by the end of
+    the month. Was Attorney's deposit of the payment into the firm operating account proper?
+  options:
+    A: "Yes, because the agreement called the payment nonrefundable and earned on receipt."
+    B: "Yes, if the Company understood and agreed to the nonrefundable term."
+    C: "No, unless Attorney billed the full amount within the first month."
+    D: "No, because the payment funded work not yet done and belonged to the Company."
+  answer: D
+  why_right: >-
+    Money paid to fund future services belongs to the client until those services are performed and
+    goes into the client trust account. Rule 1.15(c). A label such as nonrefundable or earned on
+    receipt doesn't settle the category; substance governs. The agreement tied the forty thousand
+    dollars to hours Attorney expected to bill, so the money funded future work. Depositing it into
+    the operating account on day one was not proper. (Chapter 20, section 20.1.2)
+  why_wrong:
+    A: >-
+      The label is the very thing that doesn't control. Calling a payment nonrefundable or earned
+      on receipt doesn't make it so where the payment funds future services, because substance governs.
+    B: >-
+      Consent adds nothing the label had not already supplied. The client's assent doesn't turn money
+      that funds future work into money earned on receipt, and any unearned portion must still be
+      refunded at the end of the representation.
+    C: >-
+      Later billing doesn't repair an improper deposit. Propriety is measured at the moment the payment
+      arrived, and no work had been performed then.
+- id: ch20-e04
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.2.1"
+  primary_rule: "1.15(a)"
+  rules:
+  - "1.15(a)"
+  call_family: proper
+  difficulty: 1
+  stem: >-
+    Attorney represented Client in the sale of a small courier business. At closing the Buyer's agent
+    handed Attorney the original title certificates for two delivery vans, together with a signed
+    transfer form belonging to Client. Attorney put the certificates and the form in a plain folder
+    in a drawer of her own desk, alongside her personal tax papers, and made no note of what the
+    folder held. The documents stayed there untouched for eleven months. When Client finally asked
+    for them, Attorney found the folder and handed everything back undamaged. Was Attorney's handling
+    of the certificates and the transfer form proper?
+  options:
+    A: "Yes, because the documents came back intact and nothing was lost or damaged."
+    B: "Yes, because the safekeeping duty reaches money rather than paper documents."
+    C: "No, because client property must be identified as the client's and kept separate."
+    D: "No, unless Client can show the eleven-month delay caused some actual harm."
+  answer: C
+  why_right: >-
+    Property of a client or third person received in connection with a representation must be identified
+    as belonging to that person: labeled, inventoried and segregated from the lawyer's own property.
+    Rule 1.15(a). Attorney left the certificates unmarked in her own desk drawer among her personal
+    tax papers. Failure to label client property is itself a violation even where nothing is lost,
+    stolen or damaged. The handling was not proper. (Chapter 20, section 20.2.1)
+  why_wrong:
+    A: >-
+      This rests everything on the outcome. The identification duty isn't conditional on harm, and
+      failing to label client property breaks the rule even where the property is never lost, stolen
+      or damaged.
+    B: >-
+      The duty isn't limited to money. The fiduciary duty extends beyond cash to securities, deeds
+      and other valuables, and non-cash property received in a representation must be identified
+      as the client's and kept physically separate.
+    D: >-
+      Harm is not an element of this duty either. The obligation is to identify and segregate at
+      receipt, so compliance is measured by what Attorney did the day the documents arrived, not
+      by what the delay cost Client.
+- id: ch20-e05
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.2.2"
+  primary_rule: "1.15(d)"
+  rules:
+  - "1.15(d)"
+  call_family: discipline
+  difficulty: 1
+  stem: >-
+    Attorney represented Client in a claim over defective roofing work on a warehouse. The claim
+    settled, and the Contractor's insurer wired ninety thousand dollars into Attorney's client trust
+    account on a Tuesday. Attorney saw the wire the day it landed but said nothing to Client, wanting
+    first to confirm that the transfer could not be reversed and to work out the costs that would
+    be deducted. Attorney told Client about the money nine business days later and paid over Client's
+    share the following week. The amount paid over was correct to the dollar, and Client had not
+    asked about the settlement in the meantime. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because notice of receipt was due promptly and did not await verification."
+    B: "No, because Client got the correct amount and asked no questions meanwhile."
+    C: "No, if confirming that the wire was final protected Client's own interest."
+    D: "No, because the duty to account arises only when a client requests one."
+  answer: A
+  why_right: >-
+    Upon receiving funds in which a client or third person has an interest, a lawyer must promptly
+    notify that person of the receipt, with no waiting for processing, clearance or convenience.
+    Rule 1.15(d). The money landed Tuesday and Attorney saw it that day, so the duty arose then.
+    Waiting nine business days to confirm the wire is a processing-delay excuse, and there is none.
+    Attorney is subject to discipline. (Chapter 20, section 20.2.2)
+  why_wrong:
+    B: >-
+      A correct payment at the end doesn't answer a duty measured at the beginning. Delay is a violation
+      even where the full amount is eventually delivered correctly, and notice isn't conditioned
+      on the client asking.
+    C: >-
+      Waiting to verify accuracy before notifying is the excuse the rule rejects. Notice is automatic
+      upon receipt and doesn't wait for the funds to clear or for the lawyer's arithmetic to settle.
+    D: >-
+      This borrows the wrong duty. Accounting arises only on request, while notice and delivery arise
+      automatically upon receipt. Whether Client asked bears on the accounting, not on prompt word
+      that the money had arrived.
+- id: ch20-e06
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.2.2"
+  primary_rule: "1.15(d)"
+  rules:
+  - "1.15(d)"
+  call_family: must
+  difficulty: 2
+  stem: >-
+    Attorney handled a wrongful-termination claim for Client against a former Employer. The claim
+    settled for sixty thousand dollars, which the Employer paid into Attorney's client trust account.
+    Attorney telephoned Client the day the money arrived, worked out the hourly fee under the
+    written agreement
+    within a week, and paid Client's share into Client's own bank account three days after that.
+    Attorney kept full ledgers of every deposit and disbursement but sent Client nothing describing
+    how the sixty thousand dollars had been divided. Client has never asked Attorney for any statement
+    of the figures. Must Attorney send Client a full accounting of the settlement funds?
+  options:
+    A: "Yes, because a full accounting is owed whenever trust funds are disbursed."
+    B: "Yes, because the duty to account arises on receipt alongside notice and delivery."
+    C: "No, unless Client's share came out below the figure in the written agreement."
+    D: "No, because the duty to render an accounting arises only upon request."
+  answer: D
+  why_right: >-
+    Three duties follow receipt of funds in which a client or third person has an interest: prompt
+    notice, prompt delivery, and a full accounting upon request. Rule 1.15(d). Notice and delivery
+    arise automatically; the accounting duty arises upon request only. Attorney gave notice the day
+    the money arrived and paid Client's share within days, and Client has never asked for a statement,
+    so no accounting is owed. (Chapter 20, section 20.2.2)
+  why_wrong:
+    A: >-
+      This makes the accounting duty automatic. It is the one of the three that a request triggers,
+      though a lawyer disbursing trust funds must keep the records that would support an accounting.
+    B: >-
+      Notice and delivery arise upon receipt; the accounting duty doesn't. Attorney satisfied the
+      two duties that ran automatically, and the third hasn't started because Client has made no
+      request.
+    C: >-
+      This invents a trigger. Nothing about the accounting duty turns on whether the client's share
+      came out above or below a figure in the fee agreement. The trigger is a request.
+- id: ch20-e07
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.2.3"
+  primary_rule: "1.15(c)"
+  rules:
+  - "1.15(c)"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    A Developer engaged Attorney to obtain permits for a small housing project and paid twenty-four
+    thousand dollars in advance against the work. Attorney deposited the payment into the client
+    trust account the day it arrived. Two days later, before doing anything on the file, Attorney
+    moved the whole twenty-four thousand dollars into the firm operating account, confident that
+    the permitting work would take about six weeks. The work went as expected, and Attorney finished
+    every task within six weeks so that the full fee was earned. The Developer was pleased with the
+    result and raised no complaint about the fee or the timing. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because Attorney drew the fee before performing any of the work."
+    B: "No, because Attorney earned the entire fee within the expected six weeks."
+    C: "No, if Attorney reasonably expected to earn the fee that quickly."
+    D: "No, because the Developer never complained about the fee or the result."
+  answer: A
+  why_right: >-
+    A lawyer may withdraw funds from the client trust account only as fees are earned or expenses
+    are incurred, and premature withdrawal is a violation even where the lawyer ultimately earns
+    the full amount. Rule 1.15(c). Attorney moved the whole twenty-four thousand dollars out of trust
+    two days in, before touching the file. The permitted sequence is work done, then withdraw; Attorney
+    reversed it. Attorney is subject to discipline. (Chapter 20, section 20.2.3)
+  why_wrong:
+    B: >-
+      Eventual earning can't save the timing. A lawyer who draws fees before doing the work has already
+      broken the rule even if she later earns every cent.
+    C: >-
+      A confident forecast is not performance. The rule ties the draw to work actually done or expenses
+      actually incurred, so a compliant practice would draw incrementally as the permitting work
+      was completed.
+    D: >-
+      A satisfied client doesn't change the timing. The trust account keeps the client's money out
+      of the lawyer's hands until it is earned, and no complaint is needed for the violation to be
+      complete.
+- id: ch20-e08
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.3.1"
+  primary_rule: "1.15"
+  rules:
+  - "1.15"
+  call_family: discipline
+  difficulty: 2
+  stem: >-
+    Attorney practices employment law in a two-person firm. A longtime Friend, who has never been
+    Attorney's client and has never consulted Attorney about any legal matter, agreed to sell a vintage
+    tractor to a private Buyer. The two wanted someone neutral to hold the Buyer's twelve thousand
+    dollars while the title paperwork was completed, and the Friend asked Attorney to do it as a
+    favor. No lawyer acted for either side in the sale, and Attorney gave no advice about any part
+    of it. Attorney agreed, deposited the twelve thousand dollars into the firm operating account,
+    and paid it over to the Friend once the title transferred. Is Attorney subject to discipline?
+  options:
+    A: "Yes, because a lawyer holding another person's money must use the trust account."
+    B: "Yes, because outside money was mixed with the firm's own operating funds."
+    C: "No, because the money reached Attorney outside any representation or consultation."
+    D: "No, because the Friend and the Buyer both agreed to the arrangement."
+  answer: C
+  why_right: >-
+    The nexus to a representation, not the identity of whoever owns the funds, triggers Rule 1.15.
+    Funds received outside any representation or prospective-client consultation, a casual escrow
+    favor among them, are not governed by it. Friend was never a client and never consulted Attorney,
+    no lawyer acted in the sale, and Attorney gave no advice. Attorney is not subject to discipline.
+    (Chapter 20, section 20.3.1)
+  why_wrong:
+    A: >-
+      This overstates the rule. The instinct that any time a lawyer holds someone else's money the
+      safekeeping duties apply is wrong, because connection to a representation is the gatekeeping
+      condition.
+    B: >-
+      There was nothing this rule required Attorney to keep separate. The money did not arrive in
+      connection with a representation, so the operating account was permitted. A lawyer acting only
+      as an escrow agent is governed by the law of fiduciaries.
+    D: >-
+      Agreement of the parties cuts neither way. Consent can't pull funds inside a rule whose trigger
+      is missing, and no representation or consultation connects Attorney to the sale.
+- id: ch20-e09
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.3.2"
+  primary_rule: "1.15(e)"
+  rules:
+  - "1.15(e)"
+  - "1.15(d)"
+  call_family: discipline
+  difficulty: 3
+  stem: >-
+    Attorney recovered two hundred forty thousand dollars for Client in a case over a botched grain-silo
+    installation. Under the written contingent-fee agreement Attorney's share was one quarter of
+    the recovery, or sixty thousand dollars. When the money arrived Client wrote to Attorney disputing
+    eighteen thousand dollars of that fee, saying that part of it covered work a second firm had
+    already done. Attorney deposited the whole two hundred forty thousand dollars into the client
+    trust account and wrote to Client that all of the money would stay there until the fee question
+    was settled. Nothing was paid out for five months, when the two of them agreed on a figure. Is
+    Attorney subject to discipline?
+  options:
+    A: "Yes, because the portions nobody disputed had to be paid out promptly."
+    B: "No, because holding all the funds until the dispute resolved protected both sides."
+    C: "No, if the five-month delay was reasonable given the size of the dispute."
+    D: "No, because Client eventually received every dollar Client was entitled to."
+  answer: A
+  why_right: >-
+    When a lawyer holds property in which two or more persons, who may include the lawyer, claim
+    an interest, the lawyer must promptly distribute every portion not in dispute, and may not hold
+    undisputed funds as leverage. Rule 1.15(e). Only eighteen thousand dollars was contested. Client's
+    undisputed one hundred eighty thousand dollars and the undisputed forty-two thousand dollars
+    of fee both had to move promptly. Attorney is subject to discipline. (Chapter 20, section 20.3.2)
+  why_wrong:
+    B: >-
+      Freezing the whole fund looks like the cautious course and is not. The disputed-funds rule
+      doesn't freeze undisputed portions, and withholding them is a violation in its own right.
+    C: >-
+      The length of the delay is not the test. The undisputed amounts were owed promptly from the
+      moment the dispute arose, so the violation was complete when Attorney announced that everything
+      would stay in trust.
+    D: >-
+      Eventual payment doesn't cure the freeze. Holding the entire sum is a violation even where
+      the dispute resolves quickly, because the duty is to move the undisputed portions promptly.
+- id: ch20-e10
+  tier: chapter-end
+  chapter: "22-ch20.md"
+  section: "20.3.3"
+  primary_rule: "1.15(e)"
+  rules:
+  - "1.15(e)"
+  - "1.15(d)"
+  call_family: may
+  difficulty: 3
+  stem: >-
+    Attorney settled Client's personal-injury claim for one hundred ten thousand dollars and deposited
+    the money into the client trust account. Before any distribution, a rehabilitation clinic that
+    had treated Client sent Attorney written notice of a lien on the recovery for nine thousand dollars
+    in unpaid charges, attaching the assignment Client had signed. Attorney read the papers and concluded
+    that the lien was good under the law of the state and that the clinic's claim was in no way frivolous.
+    Client then told Attorney that the clinic had overcharged, that the lien should be ignored, and
+    that the entire one hundred ten thousand dollars should be paid over at once. May Attorney pay
+    the entire sum to Client as instructed?
+  options:
+    A: "Yes, because the recovery belongs to Client, who directs how it is distributed."
+    B: "Yes, if Client indemnifies Attorney against any claim the clinic later brings."
+    C: "No, because the clinic asserts a lawful claim that is not frivolous."
+    D: "No, because Attorney must hold the whole recovery until a court rules."
+  answer: C
+  why_right: >-
+    Where applicable law gives the lawyer a duty to protect a third party's lawful claim against
+    wrongful interference by the client, and the claim is not frivolous, the lawyer must refuse to
+    surrender the property to the client until the claims are resolved. Rule 1.15(e). The clinic
+    asserts a lien on the settlement Attorney holds, which Attorney has concluded is good and not
+    frivolous. Attorney may not pay the whole sum over. (Chapter 20, section 20.3.3)
+  why_wrong:
+    A: >-
+      Client's ownership of the recovery is the starting point, not the answer. A client's characterization
+      of a third party's claim isn't dispositive, and an instruction to disregard a lien doesn't
+      discharge the lawyer's duty.
+    B: >-
+      An indemnity from Client doesn't answer the clinic. The duty runs to protecting the third party's
+      lawful claim against wrongful interference by the client, so a promise from the person interfering
+      can't satisfy it.
+    D: >-
+      This freezes too much. The undisputed portion must be delivered to the client promptly, and
+      only the contested nine thousand dollars stays in trust until the claim is resolved.
