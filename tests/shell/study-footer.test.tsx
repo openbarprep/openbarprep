@@ -17,11 +17,12 @@ const links = (html: string) =>
 describe("the course pages' footer", () => {
   const html = renderToStaticMarkup(<StudyFooter />);
 
-  it("links Terms, Privacy, Corrections and Contact, and nothing else", () => {
+  it("links Terms, Privacy, Corrections, Code and Contact, and nothing else", () => {
     expect(links(html)).toEqual([
       ["/terms", "Terms"],
       ["/privacy", "Privacy"],
       ["/corrections", "Corrections"],
+      ["https://github.com/openbarprep/openbarprep", "Code"],
       ["mailto:hello@openbarprep.com", "Contact"],
     ]);
   });

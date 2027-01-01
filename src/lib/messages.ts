@@ -363,6 +363,7 @@ const EN = {
   "public.terms": "Terms",
   "public.privacy": "Privacy",
   "public.corrections": "Corrections",
+  "public.code": "Code",
   "public.contact": "Contact",
   "public.free": FREE_TO_SHARE,
   "public.independent": NOT_AFFILIATED,

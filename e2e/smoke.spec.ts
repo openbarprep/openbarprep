@@ -40,6 +40,10 @@ test("prefs api accepts and rejects values", async ({ page }) => {
 // the worker, each with a memory of its own (five visits were too few on
 // 24 Dec 2026, when 43 of 60 were remembered).
 test("the health address says ok, is not cached, and sets no cookie", async ({ request }) => {
+  test.skip(
+    !process.env.E2E_BASE_URL && !process.env.DATABASE_URL,
+    "needs a database: set DATABASE_URL",
+  );
   const kinds: string[] = [];
   for (let i = 0; i < 40 && !(i >= 5 && kinds.includes("remembered")); i++) {
     const res = await request.get("/api/health");

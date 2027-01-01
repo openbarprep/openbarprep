@@ -197,8 +197,8 @@ describe("the footer's separators", () => {
   it("bind each dot to the word before it, and print none after the last", async () => {
     const html = await render();
     const foot = html.slice(html.indexOf("pubfoot-in"));
-    expect(foot.match(/class="pubfoot-sep"/g)).toHaveLength(4);
-    // House · Terms · Privacy · Corrections · Contact — the last word carries
+    expect(foot.match(/class="pubfoot-sep"/g)).toHaveLength(5);
+    // House · Terms · Privacy · Corrections · Code · Contact — the last word carries
     // no dot, and it is the address rather than a route.
     expect(foot).toContain(
       '<span class="nodot pubfoot-item"><a href="mailto:hello@openbarprep.com" class="tap">Contact</a></span>',

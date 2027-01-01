@@ -21,6 +21,11 @@ import { test, expect } from "@playwright/test";
  */
 test.describe("corrections", () => {
   test("renders, and says either none yet or the rows", async ({ page }) => {
+    // The public copy of this project has no database in its tests.
+    test.skip(
+      !process.env.E2E_BASE_URL && !process.env.DATABASE_URL,
+      "needs a database: set DATABASE_URL",
+    );
     await page.goto("/corrections");
 
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(

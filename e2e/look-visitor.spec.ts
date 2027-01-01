@@ -58,7 +58,7 @@ test.describe("on a phone", () => {
     for (const path of ["/mpre/practice/rounds/1", "/mpre/exams", "/mpre/chapters/13/13.2.5"]) {
       await page.goto(path);
       const foot = page.locator("footer.sfoot");
-      await expect(foot.getByRole("link")).toHaveText(["Terms", "Privacy", "Corrections", "Contact"]);
+      await expect(foot.getByRole("link")).toHaveText(["Terms", "Privacy", "Corrections", "Code", "Contact"]);
       await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
       const box = (await foot.boundingBox())!;
       const bar = (await page.locator(".mnav").boundingBox())!;

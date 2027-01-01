@@ -190,11 +190,11 @@ test.describe("on a phone", () => {
   test("the footer never opens a line on a separator", async ({ page }) => {
     await page.goto("/corrections");
 
-    // House · Terms · Privacy · Corrections · Contact — five items, four
+    // House · Terms · Privacy · Corrections · Code · Contact: six items, five
     // dots, and the last word carries none.
     const items = page.locator(".pubfoot-item");
-    await expect(items).toHaveCount(5);
-    await expect(page.locator(".pubfoot-sep")).toHaveCount(4);
+    await expect(items).toHaveCount(6);
+    await expect(page.locator(".pubfoot-sep")).toHaveCount(5);
 
     // The footer does wrap at 390: this is the width the fault showed at.
     const lines = await page.locator(".pubfoot-item").evaluateAll((nodes) =>
